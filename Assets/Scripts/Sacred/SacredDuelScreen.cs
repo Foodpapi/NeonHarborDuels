@@ -1,7 +1,6 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
-using System.Linq;
 using UnityEngine;
 using UnityEngine.UI;
 using NeonHarborDuels.Bootstrap;
@@ -24,6 +23,11 @@ namespace NeonHarbor.Sacred
         readonly DuelEngine engine;
         readonly DuelAi ai;
 
+        readonly int[] playerMain, playerExtra, aiMain, aiExtra;
+        readonly string opponentName;
+        Action<bool> onEnd;
+        bool endFired;
+
         readonly Text phaseText;
         readonly Text turnText;
         readonly Text logText;
@@ -35,6 +39,7 @@ namespace NeonHarbor.Sacred
         readonly Button nextPhaseButton;
         readonly Button menuButton;
         readonly Button extraDeckButton;
+        readonly Button resultButton;
 
         readonly GameObject handPanel;
         readonly GameObject contextPanel;
@@ -64,15 +69,33 @@ namespace NeonHarbor.Sacred
         readonly HashSet<int> pickedMaterials = new HashSet<int>();
 
         public SacredDuelScreen(GameBootstrapper game, Transform root)
+            : this(game, root, SacredDecks.PlayerMain, SacredDecks.PlayerExtra,
+                   SacredDecks.AiMain, SacredDecks.AiExtra, "Opponent", null)
+        {
+        }
+
+        /// <summary>
+        /// Creates a duel. The RPG mode passes its own deck lists, an opponent name and an end callback;
+        /// the standalone mode uses the default decks.
+        /// </summary>
+        public SacredDuelScreen(GameBootstrapper game, Transform root, int[] playerMain, int[] playerExtra,
+            int[] aiMain, int[] aiExtra, string opponentName, Action<bool> onEnd)
         {
             this.game = game;
             this.root = root;
+            this.playerMain = playerMain != null ? playerMain : SacredDecks.PlayerMain;
+            this.playerExtra = playerExtra != null ? playerExtra : SacredDecks.PlayerExtra;
+            this.aiMain = aiMain != null ? aiMain : SacredDecks.AiMain;
+            this.aiExtra = aiExtra != null ? aiExtra : SacredDecks.AiExtra;
+            this.opponentName = string.IsNullOrEmpty(opponentName) ? "Opponent" : opponentName;
+            this.onEnd = onEnd;
+
             codex = CardCodex.Load();
             engine = new DuelEngine(codex, seed: (int)DateTime.Now.Millisecond);
             ai = new DuelAi(Ai, seed: (int)DateTime.Now.Millisecond + 7);
 
-            engine.LoadDeck(Human, SacredDecks.PlayerMain, SacredDecks.PlayerExtra);
-            engine.LoadDeck(Ai, SacredDecks.AiMain, SacredDecks.AiExtra);
+            engine.LoadDeck(Human, this.playerMain, this.playerExtra);
+            engine.LoadDeck(Ai, this.aiMain, this.aiExtra);
             engine.Log += OnLog;
             engine.Changed += Refresh;
             engine.Prompt += _ => Refresh();
@@ -124,6 +147,8 @@ namespace NeonHarbor.Sacred
                 TextAnchor.MiddleCenter, new Vector2(0.25f, 0.4f), new Vector2(0.75f, 0.6f),
                 Vector2.zero, Vector2.zero);
             resultText.gameObject.SetActive(false);
+            resultButton = MakeButton("Continue", "Continue", new Vector2(280f, 64f), new Vector2(0f, -130f), () => Finish());
+            resultButton.gameObject.SetActive(false);
 
             engine.Start();
             StartLoop();
@@ -528,7 +553,7 @@ namespace NeonHarbor.Sacred
                 ? (engine.Winner == Human ? "You win!" : "You lose")
                 : $"Turn {engine.TurnNumber} · {(engine.TurnPlayer == Human ? "your turn" : "opponent's turn")}";
             playerLpText.text = "You: " + engine.Sides[Human].LP + " LP";
-            oppLpText.text = "Opponent: " + engine.Sides[Ai].LP + " LP";
+            oppLpText.text = opponentName + ": " + engine.Sides[Ai].LP + " LP";
             playerDeckText.text = "Deck " + engine.Sides[Human].Deck.Count + " · Grave " + engine.Sides[Human].Grave.Count + " · Extra " + engine.Sides[Human].Extra.Count;
             oppDeckText.text = "Deck " + engine.Sides[Ai].Deck.Count + " · Grave " + engine.Sides[Ai].Grave.Count + " · Extra " + engine.Sides[Ai].Extra.Count;
 
@@ -536,7 +561,7 @@ namespace NeonHarbor.Sacred
             RenderField(Ai, oppMonsterButtons, oppSpellButtons, showBacks: true);
             RenderHand();
 
-            logText.text = string.Join("\n", logLines.Count == 0 ? new[] { "Duel start." } : logLines.ToArray());
+            logText.text = string.Join("\n", logLines.Count == 0 ? new[] { "Duel start." } : logLines);
 
             if (engine.Pending != shownPrompt)
             {
@@ -548,11 +573,13 @@ namespace NeonHarbor.Sacred
             {
                 resultText.text = engine.Winner == Human ? "VICTORY" : "DEFEAT";
                 resultText.gameObject.SetActive(true);
+                resultButton.gameObject.SetActive(true);
                 nextPhaseButton.interactable = false;
             }
             else
             {
                 resultText.gameObject.SetActive(false);
+                resultButton.gameObject.SetActive(false);
                 nextPhaseButton.interactable = engine.TurnPlayer == Human && engine.Pending == null;
             }
 
@@ -630,10 +657,21 @@ namespace NeonHarbor.Sacred
             ShowHandActions(index);
         }
 
+        /// <summary>Returns the duel result to the caller exactly once.</summary>
+        public void Finish()
+        {
+            if (endFired) return;
+            endFired = true;
+            var cb = onEnd;
+            onEnd = null;
+            cb?.Invoke(engine.Winner == Human);
+        }
+
         public void Shutdown()
         {
             shutdown = true;
             if (loop != null) game.StopCoroutine(loop);
+            Finish();
             engine.Log -= OnLog;
             engine.Changed -= Refresh;
         }

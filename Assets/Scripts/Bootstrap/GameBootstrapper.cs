@@ -2,6 +2,7 @@ using System;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
+using NeonHarbor;
 using NeonHarborDuels.Core;
 using NeonHarborDuels.UI;
 using NeonHarbor.Sacred;
@@ -117,6 +118,60 @@ namespace NeonHarborDuels.Bootstrap
             ShowScreen("SacredDuel", new Color(0.02f, 0.03f, 0.07f, 0.96f),
                 root => new SacredDuelScreen(this, root));
             Log("sacred duel started.");
+        }
+
+        /// <summary>Sacred RPG hub: roster, shop, deck editor and save.</summary>
+        public void ShowSacredRpg()
+        {
+            SacredRpg.Boot();
+            ShowScreen("SacredRpg", new Color(0.02f, 0.03f, 0.07f, 0.96f),
+                root => new SacredRpgScreen(this, root));
+            Log("sacred rpg shown.");
+        }
+
+        /// <summary>Starts an RPG duel against one opponent, then applies the reward and returns to the hub.</summary>
+        public void StartSacredRpgDuel(SacredOpponent opp)
+        {
+            if (opp == null) return;
+            SacredRpg.Boot();
+
+            int[] main = SacredRpg.BuildMainDeck();
+            int[] extra = SacredRpg.BuildExtraDeck();
+
+            ShowScreen("SacredDuel", new Color(0.02f, 0.03f, 0.07f, 0.96f),
+                root => new SacredDuelScreen(this, root, main, extra,
+                    opp.mainDeck != null ? opp.mainDeck : new int[0],
+                    opp.extraDeck != null ? opp.extraDeck : new int[0],
+                    opp.displayName, win =>
+                    {
+                        var save = SaveData.Current;
+                        if (win)
+                        {
+                            save.money += opp.rewardMoney;
+                            if (opp.rewardCards != null)
+                                foreach (int c in opp.rewardCards) save.AddCard((uint)c, 1);
+                            save.SetFlag(SacredRpg.WinFlag(opp));
+                            save.Save();
+                        }
+                        ShowSacredRpg();
+                    }));
+            Log("sacred rpg duel vs " + opp.displayName + ".");
+        }
+
+        public void ShowSacredShop()
+        {
+            SacredRpg.Boot();
+            ShowScreen("SacredShop", new Color(0.02f, 0.03f, 0.07f, 0.96f),
+                root => new SacredShopScreen(this, root, SacredRpg.Shop));
+            Log("sacred shop shown.");
+        }
+
+        public void ShowSacredDeck()
+        {
+            SacredRpg.Boot();
+            ShowScreen("SacredDeck", new Color(0.02f, 0.03f, 0.07f, 0.96f),
+                root => new SacredDeckScreen(this, root));
+            Log("sacred deck editor shown.");
         }
 
         public void PlayCard(int handIndex)

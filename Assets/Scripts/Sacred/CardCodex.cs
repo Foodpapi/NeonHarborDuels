@@ -85,7 +85,7 @@ namespace NeonHarbor.Sacred
         public bool IsSpell => type == CardType.Spell;
         public bool IsTrap => type == CardType.Trap;
 
-        public bool IsExtraDeck => IsMonster && (RawKind == "Fusion" || RawKind == "Synchro" || RawKind == "Xyz");
+        public bool IsExtraDeck => IsMonster && (RawKind == "Fusion" || RawKind == "Synchro" || RawKind == "Xyz" || RawKind == "Ritual");
         public bool IsFusion => IsMonster && RawKind == "Fusion";
         public bool IsSynchro => IsMonster && RawKind == "Synchro";
         public bool IsXyz => IsMonster && RawKind == "Xyz";
@@ -102,8 +102,10 @@ namespace NeonHarbor.Sacred
     {
         readonly Dictionary<int, CardDef> _byId = new Dictionary<int, CardDef>();
         readonly Dictionary<string, CardDef> _byName = new Dictionary<string, CardDef>(StringComparer.OrdinalIgnoreCase);
+        readonly List<CardDef> _list = new List<CardDef>();
 
-        public IReadOnlyCollection<CardDef> All => _byId.Values;
+        /// <summary>All cards in codex order; indexable so screens can page through them.</summary>
+        public List<CardDef> All => _list;
         public int Count => _byId.Count;
 
         public CardDef Get(int id) => _byId.TryGetValue(id, out var c) ? c : null;
@@ -123,6 +125,7 @@ namespace NeonHarbor.Sacred
                 if (card == null) continue;
                 codex._byId[card.id] = card;
                 codex._byName[card.name] = card;
+                codex._list.Add(card);
             }
             return codex;
         }
@@ -166,6 +169,7 @@ namespace NeonHarbor.Sacred
             {
                 codex._byId[c.id] = c;
                 codex._byName[c.name] = c;
+                codex._list.Add(c);
             }
             return codex;
         }
