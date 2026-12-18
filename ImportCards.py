@@ -1,5 +1,5 @@
 """Local card library importer. Python 3.8+, no downloads or dependencies."""
-import json, sqlite3, sys, os, tempfile
+import time, stat, json, sqlite3, sys, os, tempfile
 from pathlib import Path
 
 RACES="Warrior Spellcaster Fairy Fiend Zombie Machine Aqua Pyro Rock WingedBeast Plant Insect Thunder Dragon Beast BeastWarrior Dinosaur Fish SeaSerpent Reptile Psychic DivineBeast CreatorGod Wyrm Cyberse Illusion".split()
@@ -52,20 +52,49 @@ def usable_database(path):
         return False
 
 def discover(folder,require_cards=True):
-    files=sorted((p for p in folder.rglob('*') if p.is_file()),key=lambda p:(len(p.parts),str(p).lower()))
-    dbs=[p for p in files if require_cards and p.suffix.lower()=='.cdb' and usable_database(p)]
-    exports=[p for p in files if p.name.lower() in ('cards.json','cardinfo.json','yugioh-cards.json','card_data.json')]
-    if require_cards and not dbs and exports: print('Using JSON export:',exports[0])
-    paths=dbs or exports
+    folder=Path(folder)
+    todo=[folder]
+    dbs=[]; exports=[]; art={}; scripts=set()
+    total=0
+    last=time.monotonic()
+    def priority(path):
+        return (len(path.parts),str(path).lower())
+    def rank(image):
+        return ('thumbnail' in image.lower(),image.count('/'),image.lower())
+    while todo:
+        directory=todo.pop()
+        with os.scandir(directory) as items:
+            for item in items:
+                total+=1
+                if total%5000==0 or time.monotonic()-last>=2:
+                    print(f'Scanned {total:,} entries | {len(art):,} images | {len(scripts):,} scripts | {directory}',flush=True)
+                    last=time.monotonic()
+                if item.is_dir(follow_symlinks=False):
+                    if os.name=='nt' and item.stat(follow_symlinks=False).st_file_attributes & stat.FILE_ATTRIBUTE_REPARSE_POINT:
+                        continue
+                    todo.append(Path(item.path))
+                    continue
+                name=item.name.lower()
+                stem,ext=os.path.splitext(name)
+                if ext not in ('.cdb','.json','.png','.jpg','.jpeg','.lua') or not item.is_file(follow_symlinks=False):
+                    continue
+                if ext=='.cdb' and require_cards:
+                    dbs.append(Path(item.path))
+                elif name in ('cards.json','cardinfo.json','yugioh-cards.json','card_data.json'):
+                    exports.append(Path(item.path))
+                elif ext in ('.jpg','.jpeg','.png') and stem.isdecimal():
+                    n=int(stem)
+                    image=Path(item.path).relative_to(folder).as_posix()
+                    if n not in art or rank(image)<rank(art[n]): art[n]=image
+                elif ext=='.lua' and stem.startswith('c') and stem[1:].isdecimal():
+                    scripts.add(int(stem[1:]))
+    print(f'Scan complete: {total:,} entries, {len(dbs)} databases, {len(exports)} JSON exports.',flush=True)
+    paths=[]
+    for path in sorted(dbs,key=priority):
+        print('Checking',path,flush=True)
+        if usable_database(path): paths.append(path)
+    if not paths: paths=sorted(exports,key=priority)
     if require_cards and not paths:raise ValueError('No usable card data. Expected a .cdb with datas and texts, or cards.json/cardinfo.json under '+str(folder))
-    art={};scripts=set()
-    for p in files:
-        if p.suffix.lower() in ('.jpg','.jpeg','.png') and p.stem.isdecimal():
-            n=int(p.stem)
-            if n not in art or ('thumbnail' in str(art[n]).lower() and 'thumbnail' not in str(p).lower()):
-                art[n]=p.relative_to(folder).as_posix()
-        if p.suffix.lower()=='.lua' and p.stem.startswith('c') and p.stem[1:].isdecimal():
-            scripts.add(int(p.stem[1:]))
     return paths,art,scripts
 
 def build(paths,dest,art=None,scripts=None):
@@ -75,7 +104,8 @@ def build(paths,dest,art=None,scripts=None):
     for path in paths:
         if path.suffix.lower()=='.cdb' and not usable_database(path): continue
         print('Reading',path)
-        for raw in rows(path):
+        for index,raw in enumerate(rows(path),1):
+            if index%2000==0: print(f"Read {index:,} records | {len(cards):,} unique cards so far",flush=True)
             num=int(raw['id'])
             if not 0<num<1000000000:raise ValueError('ID outside supported range: '+str(num))
             if num in cards:
@@ -94,6 +124,7 @@ def build(paths,dest,art=None,scripts=None):
             cards[num]=dict(number=num,image=art.get(num),scriptFound=num in scripts,name=name,category=typ,description=str(raw.get('desc') or raw.get('text') or ''),
                 stats=' / '.join(str(v) for v in [race,attr,*stats] if v not in (None,'')),card=card,source=raw)
     if not cards:raise ValueError('Empty input. Existing library left untouched.')
+    print(f"Writing {len(cards):,} cards to {dest}",flush=True)
     dest.parent.mkdir(parents=True,exist_ok=True)
     with tempfile.NamedTemporaryFile('w',dir=dest.parent,encoding='utf8',delete=False) as f:
         json.dump({'entries':sorted(cards.values(),key=lambda x:x['name'].casefold())},f,ensure_ascii=False,allow_nan=False)
