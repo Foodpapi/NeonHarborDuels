@@ -142,7 +142,7 @@ namespace NeonHarborDuels.Bootstrap
                 root => new SacredDuelScreen(this, root, main, extra,
                     opp.mainDeck != null ? opp.mainDeck : new int[0],
                     opp.extraDeck != null ? opp.extraDeck : new int[0],
-                    opp.displayName, win =>
+                    opp.displayName, "Back to Hub", win =>
                     {
                         var save = SaveData.Current;
                         if (win)

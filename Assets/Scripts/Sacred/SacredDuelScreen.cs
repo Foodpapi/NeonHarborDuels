@@ -25,6 +25,8 @@ namespace NeonHarbor.Sacred
 
         readonly int[] playerMain, playerExtra, aiMain, aiExtra;
         readonly string opponentName;
+        readonly string menuLabel;
+        readonly bool isRpg;
         Action<bool> onEnd;
         bool endFired;
 
@@ -70,16 +72,16 @@ namespace NeonHarbor.Sacred
 
         public SacredDuelScreen(GameBootstrapper game, Transform root)
             : this(game, root, SacredDecks.PlayerMain, SacredDecks.PlayerExtra,
-                   SacredDecks.AiMain, SacredDecks.AiExtra, "Opponent", null)
+                   SacredDecks.AiMain, SacredDecks.AiExtra, "Opponent", "Main Menu", null)
         {
         }
 
         /// <summary>
-        /// Creates a duel. The RPG mode passes its own deck lists, an opponent name and an end callback;
-        /// the standalone mode uses the default decks.
+        /// Creates a duel. The RPG mode passes its own deck lists, an opponent name, a menu label and an
+        /// end callback; the standalone mode uses the default decks.
         /// </summary>
         public SacredDuelScreen(GameBootstrapper game, Transform root, int[] playerMain, int[] playerExtra,
-            int[] aiMain, int[] aiExtra, string opponentName, Action<bool> onEnd)
+            int[] aiMain, int[] aiExtra, string opponentName, string menuLabel, Action<bool> onEnd)
         {
             this.game = game;
             this.root = root;
@@ -88,7 +90,9 @@ namespace NeonHarbor.Sacred
             this.aiMain = aiMain != null ? aiMain : SacredDecks.AiMain;
             this.aiExtra = aiExtra != null ? aiExtra : SacredDecks.AiExtra;
             this.opponentName = string.IsNullOrEmpty(opponentName) ? "Opponent" : opponentName;
+            this.menuLabel = string.IsNullOrEmpty(menuLabel) ? "Main Menu" : menuLabel;
             this.onEnd = onEnd;
+            isRpg = onEnd != null;
 
             codex = CardCodex.Load();
             engine = new DuelEngine(codex, seed: (int)DateTime.Now.Millisecond);
@@ -121,7 +125,8 @@ namespace NeonHarbor.Sacred
                 new Vector2(40f, -160f), new Vector2(340f, -110f));
 
             nextPhaseButton = MakeButton("NextPhase", "Next Phase", new Vector2(220f, 60f), new Vector2(620f, -40f), () => OnNextPhase());
-            menuButton = MakeButton("Menu", "Main Menu", new Vector2(180f, 50f), new Vector2(830f, -40f), () => game.ShowMainMenu());
+            menuButton = MakeButton("Menu", menuLabel, new Vector2(180f, 50f), new Vector2(830f, -40f),
+                () => { if (isRpg) Finish(); else game.ShowMainMenu(); });
             extraDeckButton = MakeButton("ExtraDeck", "Extra Deck", new Vector2(190f, 50f), new Vector2(-830f, -40f), () => ShowExtraList());
 
             logPanel = UIFactory.CreatePanel(root, "LogPanel", new Color(0.02f, 0.04f, 0.08f, 0.9f),
