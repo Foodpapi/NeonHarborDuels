@@ -87,7 +87,9 @@ namespace NeonHarbor.Sacred
 
         public static int Owned(int id)
         {
-            SaveData.Current.collection.TryGetValue((uint)id, out var n);
+            var owned = SaveData.Current.collection;
+            if (owned == null) return 0;
+            owned.TryGetValue((uint)id, out var n);
             return n;
         }
 
