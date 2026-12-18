@@ -6,12 +6,14 @@ RACES="Warrior Spellcaster Fairy Fiend Zombie Machine Aqua Pyro Rock WingedBeast
 ATTR="EARTH WATER FIRE WIND LIGHT DARK DIVINE".split()
 def flag(n,names):
     return names[n.bit_length()-1] if n>0 and n&(n-1)==0 and n.bit_length()<=len(names) else 'Unknown'
+CARD_QUERY='SELECT d.id,t.name,t.desc,d.type,d.atk,d.def,d.level,d.race,d.attribute,d.alias FROM datas d LEFT JOIN texts t ON d.id=t.id'
+
 def rows(path):
     if path.suffix.lower()=='.cdb':
         db=sqlite3.connect(path.resolve().as_uri()+'?mode=ro',uri=True)
         try:
             db.execute('pragma trusted_schema=OFF')
-            for id,name,desc,t,a,d,l,r,h,alias in db.execute('SELECT d.id,t.name,t.desc,d.type,d.atk,d.def,d.level,d.race,d.attribute,d.alias FROM datas d LEFT JOIN texts t ON d.id=t.id'):
+            for id,name,desc,t,a,d,l,r,h,alias in db.execute(CARD_QUERY):
                 kind={17:'Normal Monster',4113:'Normal Tuner Monster'}.get(t)
                 if not kind:
                     kind=next((label for bit,label in [(2,'Spell'),(4,'Trap'),(0x4000,'Token'),(0x4000000,'Link'),(0x800000,'Xyz'),(0x2000,'Synchro'),(64,'Fusion'),(128,'Ritual'),(0x1000000,'Pendulum'),(32,'Effect Monster')] if bit&t),'Other')
@@ -29,12 +31,33 @@ def staging():
         if candidate.is_dir(): return candidate
     return Path.home()/'Downloads'/'yugioh-cards-staging'
 
+def usable_database(path):
+    """Probe read-only before preferring a CDB over JSON exports."""
+    try:
+        db=sqlite3.connect(path.resolve().as_uri()+'?mode=ro',uri=True)
+        try:
+            db.execute('PRAGMA trusted_schema=OFF')
+            tables=[r[0] for r in db.execute("SELECT name FROM sqlite_master WHERE type='table'")]
+            missing={'datas','texts'}-{name.lower() for name in tables}
+            if missing:
+                raise ValueError("missing "+", ".join(sorted(missing))+
+                                 "; tables found: "+(", ".join(tables[:12]) or "none"))
+            if db.execute(CARD_QUERY+' LIMIT 1').fetchone() is None:
+                raise ValueError("empty datas table")
+            return True
+        finally:
+            db.close()
+    except (sqlite3.Error,ValueError,OSError) as error:
+        print(f"Skipping {path}: {error}")
+        return False
+
 def discover(folder,require_cards=True):
     files=sorted((p for p in folder.rglob('*') if p.is_file()),key=lambda p:(len(p.parts),str(p).lower()))
-    dbs=[p for p in files if p.suffix.lower()=='.cdb']
+    dbs=[p for p in files if require_cards and p.suffix.lower()=='.cdb' and usable_database(p)]
     exports=[p for p in files if p.name.lower() in ('cards.json','cardinfo.json','yugioh-cards.json','card_data.json')]
+    if require_cards and not dbs and exports: print('Using JSON export:',exports[0])
     paths=dbs or exports
-    if require_cards and not paths:raise ValueError('No .cdb or recognized card JSON found under '+str(folder))
+    if require_cards and not paths:raise ValueError('No usable card data. Expected a .cdb with datas and texts, or cards.json/cardinfo.json under '+str(folder))
     art={};scripts=set()
     for p in files:
         if p.suffix.lower() in ('.jpg','.jpeg','.png') and p.stem.isdecimal():
@@ -50,6 +73,8 @@ def build(paths,dest,art=None,scripts=None):
     scripts=scripts or set()
     cards={}; duplicates=0
     for path in paths:
+        if path.suffix.lower()=='.cdb' and not usable_database(path): continue
+        print('Reading',path)
         for raw in rows(path):
             num=int(raw['id'])
             if not 0<num<1000000000:raise ValueError('ID outside supported range: '+str(num))
