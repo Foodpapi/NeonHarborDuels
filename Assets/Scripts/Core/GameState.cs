@@ -50,7 +50,7 @@ namespace NeonHarborDuels.Core
             state.PlayerMana = state.PlayerMaxMana;
             state.OpponentMana = state.OpponentMaxMana;
 
-            var rng = new Random(20261217);
+            var rng = new System.Random(20261217);
             int deckSize = Mathf.Max(config.StartingHandSize, config.DeckSize);
             for (int i = 0; i < deckSize; i++)
             {
@@ -128,7 +128,7 @@ namespace NeonHarborDuels.Core
                     if (Discard.Count == 0) break;
                     Deck.AddRange(Discard);
                     Discard.Clear();
-                    Shuffle(Deck, new Random());
+                    Shuffle(Deck, new System.Random());
                 }
 
                 Hand.Add(Deck[Deck.Count - 1]);
@@ -136,7 +136,7 @@ namespace NeonHarborDuels.Core
             }
         }
 
-        private static void Shuffle(List<CardDefinition> list, Random rng)
+        private static void Shuffle(List<CardDefinition> list, System.Random rng)
         {
             for (int i = list.Count - 1; i > 0; i--)
             {

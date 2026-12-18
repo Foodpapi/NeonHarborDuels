@@ -69,5 +69,14 @@ ProjectSettings/             Editor/version and player settings for 2022.3.55f1
 The project is pinned to Unity 2022.3.55f1. Package versions in
 `Packages/manifest.json` are the ones shipped with the 2022.3 LTS registry
 (`com.unity.textmeshpro 3.0.7`, `com.unity.timeline 1.7.6`,
-`com.unity.visualscripting 1.9.4`, `com.unity.collab-proxy 2.7.1`, and the
+`com.unity.visualscripting 1.9.4`, `com.unity.collab-proxy 2.7.1`,
+`com.unity.inputsystem 1.7.0`, `com.unity.nuget.newtonsoft-json 3.2.1`, and the
 `com.unity.modules.*` 1.0.0 set).
+
+**Active Input Handling** is set to **Both** (`activeInputHandler: 2`) so the
+legacy `StandaloneInputModule` used by the code-built uGUI and the new Input
+System (`GridPlayerController`) work side by side. Changing it requires an
+editor restart.
+
+`Assets/Scripts/NeonHarbor.asmdef` references the `Unity.InputSystem` and
+`Unity.Newtonsoft.Json` assemblies; both packages must stay in the manifest.
