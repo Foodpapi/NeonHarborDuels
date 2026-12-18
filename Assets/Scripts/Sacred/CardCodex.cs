@@ -134,6 +134,11 @@ namespace NeonHarbor.Sacred
             try
             {
                 if (File.Exists(path)) return LoadJson(File.ReadAllText(path));
+
+                // Editor fallback: streamingAssetsPath can be relative to the project root.
+                string editorPath = Path.Combine(Application.dataPath, "StreamingAssets", "Sacred", "cards.json");
+                if (File.Exists(editorPath)) return LoadJson(File.ReadAllText(editorPath));
+
                 Debug.LogWarning("[Sacred] cards.json not found at " + path + " - using built-in codex.");
             }
             catch (Exception e)
