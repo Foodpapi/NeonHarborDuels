@@ -162,13 +162,13 @@ namespace NeonHarborDuels.Bootstrap
             StartCampaignDuel(opp, won => { if (after != null) after(); else ShowSacredRpg(); });
         }
 
-        public void StartCampaignDuel(SacredOpponent opp, Action<bool> after, string actor = null, bool concordance = false)
+        public void StartCampaignDuel(SacredOpponent opp, Action<bool> after, string actor = null, bool concordance = false, SacredOpponent loan = null, string avatar = null)
         {
             if (opp == null) return;
             SacredRpg.Boot();
 
-            int[] main = SacredRpg.BuildMainDeck();
-            int[] extra = SacredRpg.BuildExtraDeck();
+            int[] main = loan?.mainDeck ?? SacredRpg.BuildMainDeck();
+            int[] extra = loan?.extraDeck ?? SacredRpg.BuildExtraDeck();
 
             ShowScreen("SacredDuel", new Color(0.02f, 0.03f, 0.07f, 0.96f),
                 root => new SacredDuelScreen(this, root, main, extra,
@@ -177,7 +177,7 @@ namespace NeonHarborDuels.Bootstrap
                     opp.displayName, actor == null ? "Back to Hub" : "Withdraw", win =>
                     {
                         var save = SaveData.Current;
-                        if (win)
+                        if (win && avatar == null)
                         {
                             save.money += opp.rewardMoney;
                             if (opp.rewardCards != null)
@@ -186,7 +186,7 @@ namespace NeonHarborDuels.Bootstrap
                             save.Save();
                         }
                         after(win);
-                    }, actor, concordance));
+                    }, actor, concordance, avatar));
             Log("sacred rpg duel vs " + opp.displayName + ".");
         }
 

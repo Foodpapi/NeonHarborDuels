@@ -85,7 +85,7 @@ namespace NeonHarbor.Sacred
         /// end callback; the standalone mode uses the default decks.
         /// </summary>
         public SacredDuelScreen(GameBootstrapper game, Transform root, int[] playerMain, int[] playerExtra,
-            int[] aiMain, int[] aiExtra, string opponentName, string menuLabel, Action<bool> onEnd, string actor = null, bool concordance = false)
+            int[] aiMain, int[] aiExtra, string opponentName, string menuLabel, Action<bool> onEnd, string actor = null, bool concordance = false, string avatar = null)
         {
             this.game = game;
             this.root = root;
@@ -102,7 +102,7 @@ namespace NeonHarbor.Sacred
             CreateFieldArt();
             oppPortrait = CreateRaw(root, "OppPortrait", actor == null ? SpriteLibrary.Portrait(PortraitKey(this.opponentName)) : Resources.Load<Texture2D>("Crown/Actors/"+actor),
                 new Vector2(110f, 110f), new Vector2(-830f, 360f));
-            playerPortrait = CreateRaw(root, "PlayerPortrait", actor == null ? SpriteLibrary.Portrait("player") : Resources.Load<Texture2D>("Crown/Actors/nico"),
+            playerPortrait = CreateRaw(root, "PlayerPortrait", actor == null ? SpriteLibrary.Portrait("player") : Resources.Load<Texture2D>("Crown/Actors/"+(avatar ?? "nico")),
                 new Vector2(110f, 110f), new Vector2(-830f, -360f));
 
             codex = CardCodex.Load();

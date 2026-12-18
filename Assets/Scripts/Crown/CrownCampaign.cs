@@ -7,7 +7,7 @@ using NeonHarborDuels.UI;
 
 namespace NeonHarbor.Crown
 {
-    public sealed class CrownCampaign : MonoBehaviour, IGameScreen
+    public sealed partial class CrownCampaign : MonoBehaviour, IGameScreen
     {
         class Beat
         {
@@ -21,7 +21,7 @@ namespace NeonHarbor.Crown
                 pos=new Vector2(int.Parse(t[4]),int.Parse(t[5])); action=t[6]; goal=t[7];
             }
         }
-        enum Mode { Field, Talk, Task, Message, Menu, Shop, Journal, Travel, Ending }
+        enum Mode { Field, Talk, Task, Message, Menu, Shop, Journal, Travel, Ending, Machines, Episode, Exchange }
         readonly List<Beat> beats=new List<Beat>();
         readonly List<string[]> lines=new List<string[]>();
         readonly Dictionary<string,Texture2D> portraits=new Dictionary<string,Texture2D>();
@@ -79,6 +79,8 @@ namespace NeonHarbor.Crown
                 beats.Add(new Beat(s));
             Save.crownStep=Mathf.Clamp(Save.crownStep,0,beats.Count);
             Enter(Current.room);
+            LoadMachines();
+            if(mode==Mode.Message)return;
             if(!string.IsNullOrEmpty(arrival)){Say(arrival);arrival=null;}
             else if(Done) mode=Mode.Ending;
             else if(Save.crownStep==0) Say("PROVIDENCE   /   5:12 AM\nYour family won a trip to Elysium World. First, Luca needs the espresso machine working before the shop opens.");
@@ -102,8 +104,9 @@ namespace NeonHarbor.Crown
         bool Visible(Beat b) => b.room==room && !(b.id=="king" && b.room==5 && Current.room>5);
         void Update()
         {
-            if(Input.GetKeyDown(KeyCode.F8) && mode==Mode.Field){walking=false;library.Toggle();return;}
+            if(Input.GetKeyDown(KeyCode.F8) && (mode==Mode.Field || mode==Mode.Machines || mode==Mode.Episode)){walking=false;library.Toggle();return;}
             if(LocalLibrary.Open) return;
+            if(Connected && Input.GetKeyDown(KeyCode.M) && mode==Mode.Field){walking=false;mode=Mode.Machines;return;}
             if(Input.GetKeyDown(KeyCode.Escape))
             {
                 mode=mode==Mode.Field?Mode.Menu:Mode.Field;walking=false;return;
@@ -144,7 +147,9 @@ namespace NeonHarbor.Crown
             Beat near=null;float dist=110;
             foreach(var b in beats)if(Visible(b)&&Vector2.Distance(player,b.pos)<dist){near=b;dist=Vector2.Distance(player,b.pos);}
             if(near==null){Say("Move closer to a character or the gold memory marker. Use J for your journal.");return;}
-            if(near==Current&&!Done){line=near.start;mode=Mode.Talk;return;}
+            if(near==Current&&!Done){
+                if(Current.action=="boss" && Locked){mode=Mode.Machines;return;}
+                line=near.start;mode=Mode.Talk;return;}
             if(beats.IndexOf(near)<Save.crownStep)
             {
                 if(Done && near==Current) mode=Mode.Ending;
@@ -156,6 +161,12 @@ namespace NeonHarbor.Crown
         {
             int old=room;Save.crownStep++;Save.Save();
             if(Done){mode=Mode.Ending;return;}
+            if(Save.crownStep==8)
+            {
+                Enter(Current.room);
+                Say("Six machines light up. Choose a life to enter. Switch machines with M between duels. Each seal needs five victories.",Mode.Machines);
+                return;
+            }
             if(Current.room!=old){Enter(Current.room);Say(crossings[old]);}
             else mode=Mode.Field;
         }
@@ -172,6 +183,7 @@ namespace NeonHarbor.Crown
         void Duel(Beat b,bool practice)
         {
             bool boss=b.action=="boss";
+            if(boss && Locked){mode=Mode.Machines;return;}
             var template=rivals[boss?"boss":b.id];
             int step=beats.IndexOf(b);
             int prize=goods[step%goods.Length];
@@ -233,12 +245,16 @@ namespace NeonHarbor.Crown
             Panel(0,0,1280,78);
             Text("CROWN OF MEMORY",24,7,312,34,24,gold);
             Text(places[room],24,40,310,28,18,ice);
-            Text(Done?"After breakfast  /  Free play":room==Current.room?Current.goal:"Travel to "+places[Current.room]+" via Menu",340,8,586,60,22,Color.white);
+            Text(Done?"After breakfast  /  Free play":Current.action=="boss"&&Locked?"Clear the six simulations   /   M":room==Current.room?Current.goal:"Travel to "+places[Current.room]+" via Menu",340,8,586,60,22,Color.white);
             Text(Save.money+" cr",923,8,133,60,20,gold,true);
             if(Btn("Menu   Esc",1070,16,182)){walking=false;mode=mode==Mode.Menu?Mode.Field:Mode.Menu;}
             switch(mode)
             {
+                case Mode.Machines: MachinesUI();break;
+                case Mode.Episode: EpisodeUI();break;
+                case Mode.Exchange: ExchangeUI();break;
                 case Mode.Field:
+                    if(Connected && Btn("Machines   M    "+Simulation.Clears(Save)+"/6",24,90,244)) {walking=false;mode=Mode.Machines;}
                     Panel(0,634,1280,86);
                     Text("WASD / arrows   Move      E   Interact      J   Journal      F8   Deck",26,646,785,58,19,Color.white);
                     if(Btn("Journal",842,653,165))mode=Mode.Journal;
@@ -274,7 +290,8 @@ namespace NeonHarbor.Crown
                     if(Btn("Card exchange",413,298,454))mode=Mode.Shop;
                     if(Btn("Journal  /  "+Found+" of 9 keepsakes",413,354,454))mode=Mode.Journal;
                     if(Btn("Travel & practice",413,410,454))mode=Mode.Travel;
-                    if(Btn("Save and return",413,466,454)){Save.Save();Say(Save.ReadOnly?"Protected save. Changes cannot be stored.":"Story checkpoint saved.");}
+                    if(Connected && Btn("Simulation machines",413,466,454))mode=Mode.Machines;
+                    if(!Connected && Btn("Save and return",413,466,454)){Save.Save();Say(Save.ReadOnly?"Protected save. Changes cannot be stored.":"Story checkpoint saved.");}
                     if(Btn("Last Crossing",413,522,454)) game.ShowOverworld();
                     if(Btn("Quit",413,578,454))game.Quit();
                     break;
@@ -303,7 +320,7 @@ namespace NeonHarbor.Crown
                     for(int i=0;i<=Current.room;i++) if(Btn(places[i],160,167+i*53,427))Enter(i);
                     int k=0;
                     for(int i=0;i<Save.crownStep;i++){
-                        var b=beats[i];if(b.action=="-"||tasks.ContainsKey(b.action))continue;
+                        var b=beats[i];if(b.action=="-"||tasks.ContainsKey(b.action)||(b.action=="boss"&&Locked))continue;
                         if(Btn(Name(b),610+250*(k%2),167+60*(k/2),236,53)){Duel(b,true);break;} k++;
                     }
                     if(Btn("Current objective",610,608,485))Enter(Current.room);

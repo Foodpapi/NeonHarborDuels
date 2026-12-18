@@ -3,7 +3,7 @@
 0|sofia|4|4|310|476|-|Get ready for the photo
 0|bianca|5|5|805|268|-|Collect Elena's envelope
 1|denise|6|6|344|384|-|Read the admission waiver
-1|sorn|7|7|636|254|ro|Pass Sorn's calibration duel
+1|sorn|7|7|636|254|-|Hear Sorn’s welcome
 1|gia|8|8|965|414|waiver|Compare the timestamps
 2|host|9|10|640|255|sable|Win back the sound of home
 2|puzzle|11|13|347|394|-|Find the voice in your head

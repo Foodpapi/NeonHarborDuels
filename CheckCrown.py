@@ -16,8 +16,8 @@ for r,id,a,b,x,y,kind,goal in route:
  if kind in ('ines','ro','voss','sable','boss'):
   duels.append('boss' if kind=='boss' else id)
  else: assert kind in '- repair waiver ask knock light cut listen choice'.split()
-assert cursor==len(story)+1 and set(duels)==set(rivals)
-assert len({tuple(sorted(d['mainDeck'])) for d in rivals.values()})==len(duels)
+assert cursor==len(story)+1 and set(duels)==set(rivals)-{"sorn"}
+assert len({tuple(sorted(d['mainDeck'])) for d in rivals.values()})==len(rivals)
 for name,d in rivals.items():
  main=d['mainDeck'];extra=d['extraDeck']
  assert 40<=len(main)<=60 and len(extra)<=15 and max(collections.Counter(main+extra).values())<=3
@@ -37,3 +37,14 @@ for r,points in rooms.items():
  for pos in points:
   assert any(math.dist(q,marker)>76 and math.dist(q,pos)<105 and min(points,key=lambda p:math.dist(p,q))==pos for q in reachable),(r,pos)
 print(len(story),'lines;',len(route),'beats;',len(rooms),'maps;',len(duels),'distinct decks. All interactions and keepsakes reachable.')
+episodes=read('Episodes')
+assert len(episodes)==30
+actors=['puzzle','academy','mechanic','twins','performer','synthetic']
+for i,(hero,enemy,title,opening,closing) in enumerate(episodes):
+ assert actors[i//5]==hero and enemy in rivals and enemy not in ('sorn','boss')
+ assert all((root/'Actors'/f'{a}.png').exists() for a in (hero,enemy))
+ assert all((opening,title,closing))
+assert len({row[2] for row in episodes})==30
+assert all(x in rivals for x in ['king','academy','mechanic','menkheru','performer','synthetic'])
+assert [r[6] for r in route if r[1]=='sorn']==['-','boss']
+print('Six simulations, 30 unique stories, all portraits and templates resolved; no early Sorn duel.')

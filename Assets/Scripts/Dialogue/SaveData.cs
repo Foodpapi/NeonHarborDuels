@@ -14,6 +14,7 @@ namespace NeonHarbor
         public int version = CurrentVersion;
         [JsonIgnore] public bool ReadOnly { get; private set; }
         public int crownStep;
+        public int simMachine, simPoints;
         public int money = 500;
         public Dictionary<uint, int> collection = new();
         public List<uint> deck = new();

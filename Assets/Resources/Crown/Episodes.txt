@@ -1,0 +1,30 @@
+puzzle|host|The Wrong Invitation|A stranger offers you a seat at a table set for two. Your invitation has a photograph of a boy you have never met.|The empty chair pulls itself in. Someone else is looking through your eyes.
+puzzle|gia|Double Exposure|A photographer catches your reflection making a different move. Defend her negatives from the park's cleanup program.|On the contact sheet, the second player is pointing at the clock.
+puzzle|maria|The Missing Minute|Every clock in the hall skips the same minute. A translator has hidden the lost sixty seconds in a deck of cards.|You hear a voice rehearsing the same apology over and over.
+puzzle|marco|The Guest in the Glass|The voice knows the combination to the cabinet. It also knows how to win. Will you trust a stranger with your hand?|He opens the cabinet and leaves the decision to you.
+puzzle|king|An Empty Chair|The spirit offers to take your place forever. Play one last match across the table from him.|The chair stays empty. You can still hear him laugh. The first seal opens.
+academy|academy|The Unassigned Student|A mechanical fox follows you into the academy. Your entrance exam lists two candidates and one student number.|The fox signs its own exam with a muddy paw.
+academy|elena|Restoration Class|A tutor offers to erase the fox's fear of fire. Its oldest memory is of carrying you out of a burning laboratory.|You keep the memory intact. A room number appears beneath the soot.
+academy|mechanic|Lab Twelve|The engineer insists the fox is school property. Beat his security deck to recover the original assembly log.|The first entry reads: built by two students, for each other.
+academy|performer|The Other Uniform|Your missing partner walks onto the field wearing your face. The fox runs to greet you both.|You recognize the way your partner shuffles. It is the fox's rhythm.
+academy|synthetic|Two Signatures|The academy will issue a single diploma unless you can prove two minds chose the same answer independently.|Two names print side by side. Your partner elects to stay with you.
+mechanic|mechanic|Cold Start|A power cut strands the night shift above the city. Win the maintenance crew's spare ignition cell.|A relay wakes up under the road. Its serial number is your birthday.
+mechanic|gia|Radio Free Harbor|A courier has mapped the blackouts. She wants proof that you can keep a signal alive before she shares the route.|Every outage begins at the central tower.
+mechanic|menkheru|The Wrong North|The tower moves its beacon each time you approach. A navigator offers an older way to find your bearings.|From the rooftops, the streetlights form a second circuit.
+mechanic|marco|Open Circuit|Your mentor has wired himself into the tower to keep the hospital running. He refuses to let you cut him loose.|The hospital switches to neighborhood power. Your mentor takes his first breath unaided.
+mechanic|king|The Last Switch|Six districts volunteer to share the load. The grid's keeper demands a single name to hold responsible.|Six hands close six switches. The tower goes dark. The city stays lit.
+twins|host|Half a Ticket|Your traveling companion can read tomorrow's departures. Tonight, only one of you has a seat.|The conductor admits the train runs on agreements.
+twins|maria|Lost in Translation|Your companion says a word you hear as yes. A translator challenges you to discover what was actually said.|The word means I hear you. It promises nothing.
+twins|academy|Borrowed Courage|An apprentice asks to borrow your companion's confidence. Defend the right to decline the exchange.|The apprentice enters the next carriage shaking, but under her own power.
+twins|synthetic|A Third Voice|You speak in perfect unison and someone new answers. The ticket inspector wants to delete the unexpected passenger.|The new voice chooses its own name, then asks for a window seat.
+twins|elena|Separate Arrivals|The station can preserve your shared form forever. Your companion wants to know if you can still part as friends.|Three tickets slide out of the machine. You all choose the same destination.
+performer|performer|The Understudy|An empty theater applauds before you perform. A double takes your bow and refuses to leave the stage.|Behind the curtain hang four coats cut to your measurements.
+performer|gia|Four Opening Nights|A camera records four different performances on the same stage. Win access to the projection booth.|A splice in the film runs straight through your heart.
+performer|host|The Seamstress's Bill|The producer paid to stitch every version of you into one perfect star. The contract has four forged signatures.|A loose thread leads to three locked dressing rooms.
+performer|king|Exit Stage Left|One double wants the spotlight. Another wants to go home. The director will only open one door.|You tear a new exit through the scenery.
+performer|maria|A Curtain for Each|The final script gives every actor the same last line. Defeat the editor before the ink dries.|Four different endings earn one standing ovation.
+synthetic|synthetic|First Login|A program sends you a request to be forgotten. The system calls it a corrupted file.|The request includes a return address.
+synthetic|mechanic|A Physical Address|The address belongs to a server being dismantled tonight. Win a few minutes of emergency power.|There are thousands of unsent requests in the queue.
+synthetic|marco|The Backup Father|A copy of the engineer remembers writing the program. He cannot remember asking if it wanted to live forever.|He hands over his administrator key and asks you to destroy it.
+synthetic|elena|The Right to Revise|The archivist presents a recording of the program agreeing to preservation. The timestamp is six years old.|A newer message appears: I changed my mind.
+synthetic|host|Log Out|The administrator insists a free intelligence would never choose to leave his paradise. Give the program control of its own exit.|The screen goes black. A moment later a new message arrives: I came back because I wanted to.

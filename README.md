@@ -4,6 +4,10 @@ Open Assets/Scenes/Main.unity in Unity 2022.3.55f1 and press Play. The campaign 
 
 Story progress saves at encounter boundaries. Deck, inventory and credits carry between campaigns. The final opponent stays at 1 LP until you return three memories on separate player turns with the Return memory button during a Main Phase. CheckCrown.py verifies routes, roster and decks; run Unity PlayMode tests separately.
 
+## Elysium machines
+
+Finish admissions (Gia's timestamp puzzle), then press M in the field. Pick any of six machines. Each has five original Crown episodes. Clear the highlighted match or replay earlier matches. Story deck loans a preset for the duel, My deck uses your saved cards. F8 edits your deck. The arcade awards 100 DP per first win, 250 for the last match on each machine and 25 per replay win. Exchange 50 DP per card in the machine menu. Machine results persist separately from story credits. Return to Nico and finish the main story to challenge Sorn after all 30 victories. Existing postgame saves retain their epilogue, but Sorn rematches also require the six clears.
+
 ## Legacy project notes
 
 # Neon Harbor Duels
