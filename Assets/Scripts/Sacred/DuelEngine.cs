@@ -857,7 +857,10 @@ namespace NeonHarbor.Sacred
                 if (c == null) continue;
                 var e = c.Def.effect;
                 if (e == null) continue;
-                bool chainable = (c.Def.IsTrap && (e.trigger == EffectTrigger.Quick || e.trigger == EffectTrigger.OnAttackDeclared || e.trigger == EffectTrigger.OnMonsterDestroyed))
+                // Attack-triggered traps can only be chained while an attack is actually pending.
+                bool attackPending = Chain.Exists(l => l.IsAttack);
+                bool chainable = (c.Def.IsTrap && (e.trigger == EffectTrigger.Quick
+                                                || (e.trigger == EffectTrigger.OnAttackDeclared && attackPending)))
                                 || (c.Def.IsSpell && e.trigger == EffectTrigger.Quick);
                 if (chainable) list.Add(new PromptOption { Label = c.Def.name, Card = c, Zone = i, Effect = e });
             }
