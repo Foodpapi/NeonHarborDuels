@@ -42,6 +42,8 @@ namespace NeonHarbor.Sacred
         readonly Button menuButton;
         readonly Button extraDeckButton;
         readonly Button resultButton;
+        readonly RawImage oppPortrait;
+        readonly RawImage playerPortrait;
 
         readonly GameObject handPanel;
         readonly GameObject contextPanel;
@@ -53,6 +55,7 @@ namespace NeonHarbor.Sacred
         readonly List<Button> oppMonsterButtons = new List<Button>();
         readonly List<Button> oppSpellButtons = new List<Button>();
         readonly List<Button> handButtons = new List<Button>();
+        readonly List<RawImage> handArt = new List<RawImage>();
         readonly List<Text> contextLabels = new List<Text>();
         readonly List<Button> contextButtons = new List<Button>();
         readonly List<Text> promptLabels = new List<Text>();
@@ -94,6 +97,13 @@ namespace NeonHarbor.Sacred
             this.onEnd = onEnd;
             isRpg = onEnd != null;
 
+            // Original harbor backdrop plus the two duelists' portraits.
+            CreateFieldArt();
+            oppPortrait = CreateRaw(root, "OppPortrait", SpriteLibrary.Portrait(PortraitKey(this.opponentName)),
+                new Vector2(110f, 110f), new Vector2(-830f, 360f));
+            playerPortrait = CreateRaw(root, "PlayerPortrait", SpriteLibrary.Portrait("player"),
+                new Vector2(110f, 110f), new Vector2(-830f, -360f));
+
             codex = CardCodex.Load();
             engine = new DuelEngine(codex, seed: (int)DateTime.Now.Millisecond);
             ai = new DuelAi(Ai, seed: (int)DateTime.Now.Millisecond + 7);
@@ -111,18 +121,19 @@ namespace NeonHarbor.Sacred
                 TextAnchor.MiddleCenter, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f),
                 new Vector2(-220f, -140f), new Vector2(220f, -95f));
 
+            // Left column: portrait on the outside, LP / deck counts just to its right.
             playerLpText = UIFactory.CreateLabel(root, "PlayerLp", "", 34, new Color(0.4f, 1f, 0.7f),
-                TextAnchor.MiddleLeft, new Vector2(0f, 0f), new Vector2(0f, 0f),
-                new Vector2(40f, 40f), new Vector2(340f, 100f));
+                TextAnchor.MiddleLeft, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
+                new Vector2(-760f, -475f), new Vector2(-440f, -425f));
             oppLpText = UIFactory.CreateLabel(root, "OppLp", "", 34, new Color(1f, 0.55f, 0.55f),
-                TextAnchor.MiddleLeft, new Vector2(0f, 1f), new Vector2(0f, 1f),
-                new Vector2(40f, -110f), new Vector2(340f, -50f));
+                TextAnchor.MiddleLeft, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
+                new Vector2(-760f, 425f), new Vector2(-440f, 475f));
             playerDeckText = UIFactory.CreateLabel(root, "PlayerDeck", "", 20, new Color(0.8f, 0.85f, 0.95f),
-                TextAnchor.MiddleLeft, new Vector2(0f, 0f), new Vector2(0f, 0f),
-                new Vector2(40f, 100f), new Vector2(340f, 150f));
+                TextAnchor.MiddleLeft, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
+                new Vector2(-760f, -415f), new Vector2(-440f, -375f));
             oppDeckText = UIFactory.CreateLabel(root, "OppDeck", "", 20, new Color(0.8f, 0.85f, 0.95f),
-                TextAnchor.MiddleLeft, new Vector2(0f, 1f), new Vector2(0f, 1f),
-                new Vector2(40f, -160f), new Vector2(340f, -110f));
+                TextAnchor.MiddleLeft, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
+                new Vector2(-760f, 375f), new Vector2(-440f, 415f));
 
             nextPhaseButton = MakeButton("NextPhase", "Next Phase", new Vector2(220f, 60f), new Vector2(620f, -40f), () => OnNextPhase());
             menuButton = MakeButton("Menu", menuLabel, new Vector2(180f, 50f), new Vector2(830f, -40f),
@@ -197,6 +208,56 @@ namespace NeonHarbor.Sacred
         Button MakeButton(string name, string label, Vector2 size, Vector2 pos, Action onClick)
         {
             return UIFactory.CreateButton(root, name, label, size, pos, onClick);
+        }
+
+        /// <summary>Paints the generated harbor backdrop behind every widget on the duel screen.</summary>
+        void CreateFieldArt()
+        {
+            var go = new GameObject("FieldArt", typeof(RectTransform), typeof(RawImage));
+            go.transform.SetParent(root, false);
+            go.transform.SetAsFirstSibling();
+
+            RectTransform rect = go.GetComponent<RectTransform>();
+            rect.anchorMin = Vector2.zero;
+            rect.anchorMax = Vector2.one;
+            rect.offsetMin = Vector2.zero;
+            rect.offsetMax = Vector2.zero;
+
+            RawImage raw = go.GetComponent<RawImage>();
+            raw.texture = SpriteLibrary.Field();
+            raw.color = new Color(1f, 1f, 1f, 0.55f);
+            raw.raycastTarget = false;
+        }
+
+        /// <summary>Centred <see cref="RawImage"/> used for the portraits and the card art.</summary>
+        RawImage CreateRaw(Transform parent, string name, Texture2D texture, Vector2 size, Vector2 pos)
+        {
+            var go = new GameObject(name, typeof(RectTransform), typeof(RawImage));
+            go.transform.SetParent(parent, false);
+
+            RectTransform rect = go.GetComponent<RectTransform>();
+            rect.anchorMin = new Vector2(0.5f, 0.5f);
+            rect.anchorMax = new Vector2(0.5f, 0.5f);
+            rect.pivot = new Vector2(0.5f, 0.5f);
+            rect.sizeDelta = size;
+            rect.anchoredPosition = pos;
+
+            RawImage raw = go.GetComponent<RawImage>();
+            raw.texture = texture;
+            raw.raycastTarget = false;
+            return raw;
+        }
+
+        /// <summary>Maps a display name onto a generated portrait key.</summary>
+        internal static string PortraitKey(string name)
+        {
+            if (string.IsNullOrEmpty(name)) return "player";
+            if (name.IndexOf("Ines", StringComparison.OrdinalIgnoreCase) >= 0) return "ines";
+            if (name.IndexOf("Ferryman", StringComparison.OrdinalIgnoreCase) >= 0) return "ferryman";
+            if (name.IndexOf("Sable", StringComparison.OrdinalIgnoreCase) >= 0) return "sable";
+            if (name.IndexOf("Voss", StringComparison.OrdinalIgnoreCase) >= 0) return "voss";
+            if (name.IndexOf("Ro", StringComparison.OrdinalIgnoreCase) >= 0) return "ro";
+            return "player";
         }
 
         Text MakeText(Transform parent, string name, string text, int size, Color color, Vector2 anchorMin, Vector2 anchorMax, Vector2 offsetMin, Vector2 offsetMax)
@@ -634,8 +695,21 @@ namespace NeonHarbor.Sacred
             while (handButtons.Count < hand.Count)
             {
                 int index = handButtons.Count;
-                var btn = MakeButton("Hand" + index, "", new Vector2(128f, 96f),
-                    new Vector2(-(hand.Count - 1) * 68f + index * 136f, -450f), () => OnHandClicked(index));
+                int count = hand.Count;
+                var btn = MakeButton("Hand" + index, "", new Vector2(140f, 128f),
+                    new Vector2(-(count - 1) * 71f + index * 142f, -450f), () => OnHandClicked(index));
+
+                // Card art fills the top of the button; the name and stats sit below it.
+                Text label = btn.GetComponentInChildren<Text>();
+                if (label != null)
+                {
+                    RectTransform lr = label.rectTransform;
+                    lr.anchorMin = new Vector2(0f, 0f);
+                    lr.anchorMax = new Vector2(1f, 0.36f);
+                    lr.offsetMin = new Vector2(4f, 2f);
+                    lr.offsetMax = new Vector2(-4f, 0f);
+                }
+                handArt.Add(CreateRaw(btn.transform, "Art", null, new Vector2(132f, 84f), new Vector2(0f, 22f)));
                 handButtons.Add(btn);
             }
             for (int i = 0; i < handButtons.Count; i++)
@@ -644,14 +718,20 @@ namespace NeonHarbor.Sacred
                 btn.gameObject.SetActive(i < hand.Count);
                 if (i >= hand.Count) continue;
                 btn.GetComponent<RectTransform>().anchoredPosition =
-                    new Vector2(-(hand.Count - 1) * 68f + i * 136f, -450f);
+                    new Vector2(-(hand.Count - 1) * 71f + i * 142f, -450f);
                 var c = hand[i];
                 string stats = c.Def.IsMonster
                     ? c.Def.level + "★ " + c.Def.atk + "/" + c.Def.def
                     : (c.Def.IsTrap ? "Trap" : c.Def.RawKind);
                 btn.GetComponentInChildren<Text>().text = c.Def.name + "\n" + stats;
-                btn.GetComponentInChildren<Text>().fontSize = 15;
+                btn.GetComponentInChildren<Text>().fontSize = 13;
                 btn.interactable = engine.TurnPlayer == Human && !engine.GameOver && engine.Pending == null;
+
+                if (i < handArt.Count)
+                {
+                    Texture2D art = SpriteLibrary.Card(c.Def.id);
+                    if (art != null) handArt[i].texture = art;
+                }
             }
         }
 

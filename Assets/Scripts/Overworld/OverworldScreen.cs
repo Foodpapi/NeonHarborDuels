@@ -66,6 +66,7 @@ namespace NeonHarbor.Overworld
         Image fadeImage;
 
         GameObject dialoguePanel;
+        RawImage speakerImage;
         Text speakerText;
         Text bodyText;
         readonly List<Button> choiceButtons = new List<Button>();
@@ -154,18 +155,20 @@ namespace NeonHarbor.Overworld
             box.offsetMin = Vector2.zero;
             box.offsetMax = Vector2.zero;
 
-            // children are positioned in the panel's own space (about +/-864 x, +/-189 y)
-            speakerText = MakeLabel("Speaker", "", 26, new Color(0.35f, 0.92f, 1f), TextAnchor.MiddleLeft, -40f, 160f, 34f, 1600f, dialoguePanel.transform);
-            bodyText = MakeLabel("Body", "", 24, new Color(0.95f, 0.96f, 1f), TextAnchor.UpperLeft, -40f, 70f, 120f, 1600f, dialoguePanel.transform);
+            // Children are positioned in the panel's own space (about +/-864 x, +/-189 y):
+            // portrait far left, speaker above the text, choices along the bottom.
+            speakerImage = MakeRaw("SpeakerArt", null, new Vector2(150f, 150f), new Vector2(-740f, -20f), dialoguePanel.transform);
+            speakerText = MakeLabel("Speaker", "", 26, new Color(0.35f, 0.92f, 1f), TextAnchor.MiddleLeft, -20f, 160f, 34f, 1600f, dialoguePanel.transform);
+            bodyText = MakeLabel("Body", "", 24, new Color(0.95f, 0.96f, 1f), TextAnchor.UpperLeft, 120f, 40f, 110f, 1360f, dialoguePanel.transform);
 
             for (int i = 0; i < MaxChoices; i++)
             {
                 int index = i;
-                var b = MakeButton("Choice" + i, "", 1600f, 38f, 40f, -20f - i * 44f, () => Choose(index), dialoguePanel.transform);
+                var b = MakeButton("Choice" + i, "", 1360f, 38f, 120f, -30f - i * 44f, () => Choose(index), dialoguePanel.transform);
                 choiceButtons.Add(b);
             }
 
-            nextButton = MakeButton("Next", "Next  (E)", 280f, 44f, 560f, -150f, () => Advance(), dialoguePanel.transform);
+            nextButton = MakeButton("Next", "Next  (E)", 260f, 44f, 620f, -160f, () => Advance(), dialoguePanel.transform);
             dialoguePanel.SetActive(false);
         }
 
@@ -509,6 +512,12 @@ namespace NeonHarbor.Overworld
             speakerText.text = node.speaker ?? "";
             bodyText.text = node.text ?? "";
 
+            if (speakerImage != null)
+            {
+                Texture2D portrait = SpriteLibrary.Portrait(SpeakerKey(node.speaker));
+                if (portrait != null) speakerImage.texture = portrait;
+            }
+
             bool hasChoices = node.choices != null && node.choices.Count > 0;
             for (int i = 0; i < choiceButtons.Count; i++)
             {
@@ -755,6 +764,35 @@ namespace NeonHarbor.Overworld
         {
             var t = button.GetComponentInChildren<Text>();
             if (t != null) t.text = text;
+        }
+
+        /// <summary>Centred <see cref="RawImage"/>, used for the dialogue portrait.</summary>
+        RawImage MakeRaw(string name, Texture2D texture, Vector2 size, Vector2 pos, Transform parent)
+        {
+            var go = new GameObject(name, typeof(RectTransform), typeof(RawImage));
+            go.transform.SetParent(parent, false);
+            var rect = go.GetComponent<RectTransform>();
+            rect.anchorMin = new Vector2(0.5f, 0.5f);
+            rect.anchorMax = new Vector2(0.5f, 0.5f);
+            rect.pivot = new Vector2(0.5f, 0.5f);
+            rect.sizeDelta = size;
+            rect.anchoredPosition = pos;
+            var raw = go.GetComponent<RawImage>();
+            raw.texture = texture;
+            raw.raycastTarget = false;
+            return raw;
+        }
+
+        /// <summary>Maps a dialogue speaker onto a generated portrait key.</summary>
+        static string SpeakerKey(string speaker)
+        {
+            if (string.IsNullOrEmpty(speaker)) return "player";
+            if (speaker.IndexOf("Ines", StringComparison.OrdinalIgnoreCase) >= 0) return "ines";
+            if (speaker.IndexOf("Ferryman", StringComparison.OrdinalIgnoreCase) >= 0) return "ferryman";
+            if (speaker.IndexOf("Sable", StringComparison.OrdinalIgnoreCase) >= 0) return "sable";
+            if (speaker.IndexOf("Voss", StringComparison.OrdinalIgnoreCase) >= 0) return "voss";
+            if (speaker.IndexOf("Ro", StringComparison.OrdinalIgnoreCase) >= 0) return "ro";
+            return "player";
         }
 
         static RawImage CreateRaw(Transform parent, string name, Texture2D texture, Vector2 size, Vector2 position)

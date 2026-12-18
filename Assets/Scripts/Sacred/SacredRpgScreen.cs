@@ -54,8 +54,11 @@ namespace NeonHarbor.Sacred
             for (int i = 0; i < opponentList.Count; i++)
             {
                 int index = i;
+                var opp = opponentList[i];
                 var btn = MakeButton("Opp" + i, "", 680f, 64f, 140f, 200f - i * 80f,
                     () => game.StartSacredRpgDuel(opponentList[index]));
+                MakeRaw(btn.transform, "Portrait", SpriteLibrary.Portrait(PortraitKey(opp.displayName)),
+                    new Vector2(56f, 56f), new Vector2(-290f, 0f));
                 opponentButtons.Add(btn);
             }
         }
@@ -88,6 +91,33 @@ namespace NeonHarbor.Sacred
         Button MakeButton(string name, string label, float w, float h, float x, float y, Action onClick)
         {
             return UIFactory.CreateButton(root, name, label, new Vector2(w, h), new Vector2(x, y), onClick);
+        }
+
+        RawImage MakeRaw(Transform parent, string name, Texture2D texture, Vector2 size, Vector2 pos)
+        {
+            var go = new GameObject(name, typeof(RectTransform), typeof(RawImage));
+            go.transform.SetParent(parent, false);
+            var rect = go.GetComponent<RectTransform>();
+            rect.anchorMin = new Vector2(0.5f, 0.5f);
+            rect.anchorMax = new Vector2(0.5f, 0.5f);
+            rect.pivot = new Vector2(0.5f, 0.5f);
+            rect.sizeDelta = size;
+            rect.anchoredPosition = pos;
+            var raw = go.GetComponent<RawImage>();
+            raw.texture = texture;
+            raw.raycastTarget = false;
+            return raw;
+        }
+
+        static string PortraitKey(string name)
+        {
+            if (string.IsNullOrEmpty(name)) return "player";
+            if (name.IndexOf("Ines", StringComparison.OrdinalIgnoreCase) >= 0) return "ines";
+            if (name.IndexOf("Ferryman", StringComparison.OrdinalIgnoreCase) >= 0) return "ferryman";
+            if (name.IndexOf("Sable", StringComparison.OrdinalIgnoreCase) >= 0) return "sable";
+            if (name.IndexOf("Voss", StringComparison.OrdinalIgnoreCase) >= 0) return "voss";
+            if (name.IndexOf("Ro", StringComparison.OrdinalIgnoreCase) >= 0) return "ro";
+            return "player";
         }
 
         public void Shutdown() { }

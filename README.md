@@ -48,6 +48,23 @@ Everything is generated in code — no tilemap, sprite or scene assets are requi
 | `Assets/StreamingAssets/Dialogue/old_ferryman.json` | Old Ferryman dialogue. |
 | `Assets/StreamingAssets/Dialogue/cranes_ro.json` | Dockhand Ro dialogue. |
 
+#### Art
+
+All art is **original and generated from code** — the project ships no third-party or ripped
+assets. `Assets/Resources/Sprites/` holds the PNGs, loaded at runtime by
+`Assets/Scripts/UI/SpriteLibrary.cs` (`Resources.Load` with a cache; if art is missing the UI
+falls back to flat colour).
+
+| Folder | Contents |
+| --- | --- |
+| `Portraits/` | Six 192×192 busts: `ines`, `ro`, `sable`, `voss`, `ferryman`, `player`. |
+| `Cards/` | Forty 128×128 card arts, one per Sacred card id (`card_<id>.png`). |
+| `Duel/field.png` | 1600×900 harbor-dusk backdrop for the duel screen. |
+
+The art appears on the duel field and both duelists, in the card hand, beside each dialogue
+speaker, and next to every opponent in the RPG roster. Keep the file names and `SpriteLibrary`
+picks up replacements automatically.
+
 ### Main menu
 
 | Button | Action |
@@ -131,8 +148,10 @@ Assets/
     UI/CollectionUI.cs              Card browser
     UI/DuelUI.cs                    Playable duel screen
     UI/CardView.cs                  Single card widget
+    UI/SpriteLibrary.cs             Loads the generated PNG art from Resources
     Sacred/                     Master Rule 5 duel mode (engine, AI, codex, screen)
     Overworld/                  Top-down harbor (map data, procedural art, screen)
+  Resources/Sprites/          Original generated art (portraits, card art, duel backdrop)
   StreamingAssets/Sacred/
     cards.json                  Sacred Cards card codex (40 cards)
     opponents.json              RPG mode opponents, decks and rewards
