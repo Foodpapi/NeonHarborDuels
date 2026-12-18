@@ -152,7 +152,8 @@ namespace NeonHarbor.Sacred
                 TextAnchor.MiddleCenter, new Vector2(0.25f, 0.4f), new Vector2(0.75f, 0.6f),
                 Vector2.zero, Vector2.zero);
             resultText.gameObject.SetActive(false);
-            resultButton = MakeButton("Continue", "Continue", new Vector2(280f, 64f), new Vector2(0f, -130f), () => Finish());
+            resultButton = MakeButton("Continue", "Continue", new Vector2(280f, 64f), new Vector2(0f, -130f),
+                () => { if (isRpg) Finish(); else game.ShowMainMenu(); });
             resultButton.gameObject.SetActive(false);
 
             engine.Start();
