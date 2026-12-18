@@ -83,10 +83,21 @@ namespace NeonHarborDuels.Bootstrap
             uiRect.offsetMax = Vector2.zero;
 
             Log($"bootstrapped v{Config.Version} · {Cards.Count} cards loaded.");
-            ShowOverworld();
+            ShowCrown();
         }
 
         // ---------------------------------------------------------------- screens
+
+        public void ShowCrown()
+        {
+            SacredRpg.Boot();
+            ShowScreen("CrownOfMemory", Color.clear, root =>
+            {
+                var screen = root.gameObject.AddComponent<NeonHarbor.Crown.CrownCampaign>();
+                screen.Init(this);
+                return screen;
+            });
+        }
 
         public void ShowMainMenu()
         {
@@ -151,7 +162,7 @@ namespace NeonHarborDuels.Bootstrap
             StartCampaignDuel(opp, won => { if (after != null) after(); else ShowSacredRpg(); });
         }
 
-        public void StartCampaignDuel(SacredOpponent opp, Action<bool> after)
+        public void StartCampaignDuel(SacredOpponent opp, Action<bool> after, string actor = null, bool concordance = false)
         {
             if (opp == null) return;
             SacredRpg.Boot();
@@ -163,7 +174,7 @@ namespace NeonHarborDuels.Bootstrap
                 root => new SacredDuelScreen(this, root, main, extra,
                     opp.mainDeck != null ? opp.mainDeck : new int[0],
                     opp.extraDeck != null ? opp.extraDeck : new int[0],
-                    opp.displayName, "Back to Hub", win =>
+                    opp.displayName, actor == null ? "Back to Hub" : "Withdraw", win =>
                     {
                         var save = SaveData.Current;
                         if (win)
@@ -175,7 +186,7 @@ namespace NeonHarborDuels.Bootstrap
                             save.Save();
                         }
                         after(win);
-                    }));
+                    }, actor, concordance));
             Log("sacred rpg duel vs " + opp.displayName + ".");
         }
 

@@ -13,6 +13,7 @@ namespace NeonHarbor
         public const int CurrentVersion = 1;
         public int version = CurrentVersion;
         [JsonIgnore] public bool ReadOnly { get; private set; }
+        public int crownStep;
         public int money = 500;
         public Dictionary<uint, int> collection = new();
         public List<uint> deck = new();

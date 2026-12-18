@@ -1,0 +1,39 @@
+0|luca|1|2|480|240|repair|Fix the espresso machine
+0|gia|3|3|943|370|ines|Play Gia for the park tickets
+0|sofia|4|4|310|476|-|Get ready for the photo
+0|bianca|5|5|805|268|-|Collect Elena's envelope
+1|denise|6|6|344|384|-|Read the admission waiver
+1|sorn|7|7|636|254|ro|Pass Sorn's calibration duel
+1|gia|8|8|965|414|waiver|Compare the timestamps
+2|host|9|10|640|255|sable|Win back the sound of home
+2|puzzle|11|13|347|394|-|Find the voice in your head
+2|king|14|14|950|408|ask|Decide who plays the hand
+3|giovanni|15|16|579|258|knock|Answer the lift
+3|marco|17|19|953|381|voss|Open the hidden recording
+3|angela|20|20|293|400|-|Identify the engineer
+3|luca|21|21|460|532|-|Ask Luca about Marco
+3|gia|22|22|803|510|-|Call home
+4|menkheru|23|23|474|256|ines|Rebuild the star chart
+4|thaleia|24|24|820|270|light|Guide the fleet
+4|pietro|25|26|305|400|-|Inspect Pietro's photographs
+4|chiara|27|27|986|401|-|Ask about graduation
+4|elena|28|28|645|483|ro|Recover the conservation notes
+5|leontios|29|29|337|281|-|Read the unsent letter
+5|andreas|30|30|853|291|-|Bring the letter to Andreas
+5|caterina|31|31|999|421|cut|Open the binding
+5|maria|32|32|302|479|sable|Translate the margin
+5|bianca|33|33|521|378|-|Compare the shopping list
+5|king|34|35|680|237|voss|Let the king leave
+6|academy|36|36|236|305|ro|Open the scholar's door
+6|mechanic|37|37|431|367|ines|Disconnect the central relay
+6|twins|38|38|645|295|listen|Hear the two voices
+6|performer|39|39|853|367|sable|Find the seams
+6|synthetic|40|40|1042|305|voss|Free the witness
+7|sorn|41|41|641|270|boss|Break Concordance
+7|elena|42|44|356|426|choice|Choose what to do with Elena's card
+7|marco|45|48|958|424|-|Hold the exits open
+7|denise|49|50|524|478|-|Send Gia's evidence
+8|bianca|51|51|315|437|-|Check the refund
+8|luca|52|53|586|257|-|Talk to Luca before opening
+8|gia|54|54|912|293|-|Take the after picture
+8|puzzle|55|56|954|502|-|Answer the voice on the counter

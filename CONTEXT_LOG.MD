@@ -88,7 +88,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 **Session 2 note (2026-12-18).** The repository is no longer on the Session-1 plan: it is a clean **Unity 2022.3.55f1 LTS** project (built-in RP, code-only uGUI) and the ocgcore/WindBot duel path is dormant because `libocgcore`, `cards.cdb` and the Lua scripts are not shipped. Duels run on a hand-written Master Rule 5 engine plus a JSON codex (`Assets/Scripts/Sacred/`), with a progression layer on top (`SacredRpg`). The overworld added this session is code-drawn (`Assets/Scripts/Overworld/`) and is now the entry screen. All of it is still unverified.
 
-**Next action:** Put local data in Assets/Cards and run ImportCards.bat without arguments on Windows, then check F8 art and hand images.  Run all PlayMode tests including LocalDeckTests and Neon Harbor > Check duel rules. Exercise F8 draft/save/cancel, post-victory return and protected saves on a copy. Session 5 baseline follows. Have a person play Last Crossing from a fresh save in Unity and judge the layout and both broadcasts (the graph logic itself is now covered by `CampaignGraphTests`). Next engineering work: fix R-21 (dialogue after a duel is lost), grant starter cards (M6-05), add the save-version field (M8-04), and give the AI card-setting/positioning smarts (R-24). The old M0/M1 ocgcore items stay dormant until the native pieces exist.
+**Next action:** Run Unity 2022.3.55f1 PlayMode including CrownTests, check keyboard/mouse, F8, travel, victory/withdraw, save reload and ending. Prior work: Put local data in Assets/Cards and run ImportCards.bat without arguments on Windows, then check F8 art and hand images.  Run all PlayMode tests including LocalDeckTests and Neon Harbor > Check duel rules. Exercise F8 draft/save/cancel, post-victory return and protected saves on a copy. Session 5 baseline follows. Have a person play Last Crossing from a fresh save in Unity and judge the layout and both broadcasts (the graph logic itself is now covered by `CampaignGraphTests`). Next engineering work: fix R-21 (dialogue after a duel is lost), grant starter cards (M6-05), add the save-version field (M8-04), and give the AI card-setting/positioning smarts (R-24). The old M0/M1 ocgcore items stay dormant until the native pieces exist.
 
 ---
 
@@ -162,6 +162,10 @@ Overworld  (GridPlayerController, Npc, MapExit)
 ### Session 6 local card workflow
 ImportCards.py reads local CDB/JSON into StreamingAssets/Sacred/local-library.json. IDs use a billion offset. Catalogue entries are searchable; only supported normal and normal tuner records go into CardCodex. F8 in OverworldScreen opens LocalLibrary. One draft, saved via SaveData.deck. Built-in and imported cards share the editor. Save format v1 reads unversioned data; SaveData.PathOverride retained.
 Night Watch carried forward: custom engine, new art, Link-2, Pendulum, corrected opening/overlay mechanics. Fixed assigned extra zones, simplified targets, fusion and chains remain.
+
+### Crown of Memory • Session 9
+GameBootstrapper.ShowCrown opens CrownCampaign on a transparent screen. Resources/Crown/Route.txt columns: map index, actor key, first/last Story.txt line inclusive (one-based), feet x/y in 1280×720 coordinates, action, objective. Rivals.txt is JSON keyed by actor, with boss reserved for final Sorn. Keep row order stable for saved crownStep. Nine keepsakes and one-time prizes use crown.* flags. Card inventory, deck and credits are shared with Last Crossing. Map positions and existing flags are independent.
+Run python CheckCrown.py with Pillow. PlayMode coverage is pending. No new native dependencies.
 
 ## 6. Reference sources (verify here, do not guess)
 
@@ -505,6 +509,8 @@ Add every new dependency here with its license and where it is used.
 | 7 | 2026-12-18 | Codex | External staging directory | ImportCards.py defaults to Downloads/yugioh-cards-staging. F8 and hand art read ID images. Lua presence only. | TestImport.py, check.py, validate.py passed | Windows files and Unity unavailable |
 
 | 8 | 2026-12-18 | Codex | Project-relative import | ImportCards.bat scans Assets/Cards, then Assests/Cards, then Downloads staging. Unity reads the matched local-library.json and ID images. | TestImport.py including both folder names and failure recovery, check.py and validate.py passed | Unity, real collection and Lua execution unverified |
+
+| 9 | 2026-12-18 | Codex | Make Crown of Memory the default campaign | 9 rooms, 39 encounters, 13 duels, journal, collectibles, shop, save progress, rematches, Concordance rule, legacy menu | CheckCrown.py, check.py and validate.py passed | Unity compilation, PlayMode, balance and presentation unverified |
 
 ## 13. Quick reference
 

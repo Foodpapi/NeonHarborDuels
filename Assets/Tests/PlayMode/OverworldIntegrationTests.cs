@@ -49,7 +49,10 @@ namespace NeonHarbor.Tests
 
             host = new GameObject("TestBootstrapper");
             boot = host.AddComponent<GameBootstrapper>();
-            yield return null; // Awake -> ShowOverworld, then one tick
+            yield return null;
+            Assert.IsInstanceOf<NeonHarbor.Crown.CrownCampaign>(Field<object>(boot, "currentScreen"));
+            boot.ShowOverworld();
+            yield return null; // Test the legacy campaign explicitly.
         }
 
         [UnityTearDown]
@@ -73,7 +76,7 @@ namespace NeonHarbor.Tests
         public IEnumerator TheHarborBootsAndInesSellsACard()
         {
             var screen = Field<OverworldScreen>(boot, "currentScreen");
-            Assert.IsNotNull(screen, "the overworld should be the entry screen");
+            Assert.IsNotNull(screen, "the legacy overworld should open on request");
             Assert.AreEqual("Ferry Landing", Field<Text>(screen, "districtText").text);
 
             // Stand next to Ines at (14,9) and talk.
@@ -173,3 +176,4 @@ namespace NeonHarbor.Tests
         }
     }
 }
+

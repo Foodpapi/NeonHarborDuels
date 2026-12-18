@@ -1,3 +1,11 @@
+# Crown of Memory
+
+Open Assets/Scenes/Main.unity in Unity 2022.3.55f1 and press Play. The campaign opens in Providence. Follow ! markers and search for gold + signs. Move with WASD, arrow keys or click a destination. E interacts, 1/2 select a response, F8 opens the deck, J opens the journal, and Esc opens travel, practice, card exchange and Last Crossing. Use the Last Crossing pause menu to return.
+
+Story progress saves at encounter boundaries. Deck, inventory and credits carry between campaigns. The final opponent stays at 1 LP until you return three memories on separate player turns with the Return memory button during a Main Phase. CheckCrown.py verifies routes, roster and decks; run Unity PlayMode tests separately.
+
+## Legacy project notes
+
 # Neon Harbor Duels
 
 A neon-drenched harbor card duel, built as a clean **Unity 2022.3.55f1 LTS** project.

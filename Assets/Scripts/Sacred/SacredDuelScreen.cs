@@ -38,6 +38,7 @@ namespace NeonHarbor.Sacred
         readonly Text playerDeckText;
         readonly Text oppDeckText;
         readonly Text resultText;
+        readonly Button releaseButton;
         readonly Button nextPhaseButton;
         readonly Button menuButton;
         readonly Button extraDeckButton;
@@ -84,7 +85,7 @@ namespace NeonHarbor.Sacred
         /// end callback; the standalone mode uses the default decks.
         /// </summary>
         public SacredDuelScreen(GameBootstrapper game, Transform root, int[] playerMain, int[] playerExtra,
-            int[] aiMain, int[] aiExtra, string opponentName, string menuLabel, Action<bool> onEnd)
+            int[] aiMain, int[] aiExtra, string opponentName, string menuLabel, Action<bool> onEnd, string actor = null, bool concordance = false)
         {
             this.game = game;
             this.root = root;
@@ -99,9 +100,9 @@ namespace NeonHarbor.Sacred
 
             // Original harbor backdrop plus the two duelists' portraits.
             CreateFieldArt();
-            oppPortrait = CreateRaw(root, "OppPortrait", SpriteLibrary.Portrait(PortraitKey(this.opponentName)),
+            oppPortrait = CreateRaw(root, "OppPortrait", actor == null ? SpriteLibrary.Portrait(PortraitKey(this.opponentName)) : Resources.Load<Texture2D>("Crown/Actors/"+actor),
                 new Vector2(110f, 110f), new Vector2(-830f, 360f));
-            playerPortrait = CreateRaw(root, "PlayerPortrait", SpriteLibrary.Portrait("player"),
+            playerPortrait = CreateRaw(root, "PlayerPortrait", actor == null ? SpriteLibrary.Portrait("player") : Resources.Load<Texture2D>("Crown/Actors/nico"),
                 new Vector2(110f, 110f), new Vector2(-830f, -360f));
 
             codex = CardCodex.Load();
@@ -167,6 +168,12 @@ namespace NeonHarbor.Sacred
                 () => { if (isRpg) Finish(); else game.ShowMainMenu(); });
             resultButton.gameObject.SetActive(false);
 
+            if (concordance)
+            {
+                engine.BeginConcordance();
+                releaseButton = MakeButton("Return", "Return memory", new Vector2(290f,64f),
+                    new Vector2(-745f,80f), engine.ReleaseMemory);
+            }
             engine.Start();
             StartLoop();
             Refresh();
@@ -648,6 +655,12 @@ namespace NeonHarbor.Sacred
         {
             if (shutdown || engine == null) return;
 
+            if (releaseButton != null)
+            {
+                releaseButton.interactable = engine.CanRelease;
+                releaseButton.GetComponentInChildren<Text>().text = engine.CaptiveMemories == 0 ?
+                    "All memories free" : "Return memory  /  " + engine.CaptiveMemories + " left";
+            }
             phaseText.text = "Phase: " + engine.Phase;
             turnText.text = engine.GameOver
                 ? (engine.Winner == Human ? "You win!" : "You lose")

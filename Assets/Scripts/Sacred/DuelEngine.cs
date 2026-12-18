@@ -113,6 +113,22 @@ namespace NeonHarbor.Sacred
 
         public readonly Field[] Sides = { new Field(0), new Field(1) };
 
+        // Story-only rule. Ordinary matches start with zero captive memories.
+        public int CaptiveMemories { get; private set; }
+        int releaseTurn = -1;
+        public void BeginConcordance() { CaptiveMemories = 3; releaseTurn = -1; }
+        public bool CanRelease => CaptiveMemories > 0 && TurnPlayer == 0 && releaseTurn != TurnNumber &&
+            !GameOver && Pending == null && (Phase == Phase.Main1 || Phase == Phase.Main2);
+        public void ReleaseMemory()
+        {
+            if (!CanRelease) return;
+            releaseTurn = TurnNumber;
+            CaptiveMemories--;
+            Sides[0].LP += 500;
+            Log?.Invoke("Hearthbound: returned a memory. +500 LP.");
+            Changed?.Invoke();
+        }
+
         public int TurnPlayer;
         public int TurnNumber;
         public Phase Phase = Phase.Draw;
@@ -216,8 +232,8 @@ namespace NeonHarbor.Sacred
             if (f.Deck.Count == 0)
             {
                 GameOver = true;
-                Winner = 1 - side;
-                Log?.Invoke($"Player {side + 1} cannot draw and loses.");
+                Winner = side == 1 && CaptiveMemories > 0 ? 1 : 1 - side;
+                Log?.Invoke($"Player {side + 1} cannot draw. Duel ends.");
                 Changed?.Invoke();
                 return;
             }
@@ -1321,6 +1337,11 @@ namespace NeonHarbor.Sacred
         public void Damage(int side, int amount)
         {
             if (amount <= 0) return;
+            if (side == 1 && CaptiveMemories > 0 && amount >= Sides[1].LP)
+            {
+                amount = Sides[1].LP - 1;
+                Log?.Invoke("Concordance protects Sorn. Return the remaining memories.");
+            }
             Sides[side].LP -= amount;
             Log?.Invoke($"Player {side + 1} takes {amount} damage (LP {Mathf.Max(0, Sides[side].LP)}).");
             if (Sides[side].LP <= 0)

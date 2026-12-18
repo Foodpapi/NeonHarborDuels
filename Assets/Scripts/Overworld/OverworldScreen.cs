@@ -222,7 +222,7 @@ namespace NeonHarbor.Overworld
             MakeButton("Resume", "Resume", 420f, 62f, 0f, 200f, () => TogglePause(false), pausePanel.transform);
             MakeButton("Save", "Save Game", 420f, 62f, 0f, 120f, () => { SaveGame(); }, pausePanel.transform);
             MakeButton("Collection", "Collection", 420f, 62f, 0f, 40f, () => { TogglePause(false); game.ShowCollection(); }, pausePanel.transform);
-            MakeButton("Menu", "Main Menu", 420f, 62f, 0f, -40f, () => { TogglePause(false); game.ShowMainMenu(); }, pausePanel.transform);
+            MakeButton("Menu", "Crown of Memory", 420f, 62f, 0f, -40f, () => { TogglePause(false); game.ShowCrown(); }, pausePanel.transform);
             MakeButton("Quit", "Quit", 420f, 62f, 0f, -120f, () => game.Quit(), pausePanel.transform);
             pausePanel.SetActive(false);
         }
