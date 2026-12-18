@@ -331,7 +331,7 @@ namespace NeonHarbor.Overworld
                     // body
                     float bodyD = (fx * fx) / (13f * 13f) + ((fy - 6f) * (fy - 6f)) / (16f * 16f);
                     if (bodyD < 1f)
-                        col = new Color32(body.r, body.g, body.b, 255);
+                        col = (Color32)body;
 
                     // head
                     float headD = (fx * fx) + ((fy + 12f) * (fy + 12f));
@@ -340,7 +340,7 @@ namespace NeonHarbor.Overworld
 
                     // hair cap
                     if (headD < 12f * 12f && fy < -11f)
-                        col = new Color32(hair.r, hair.g, hair.b, 255);
+                        col = (Color32)hair;
 
                     px[y * size + x] = col;
                 }
