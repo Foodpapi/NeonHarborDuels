@@ -1,0 +1,23 @@
+{
+  "nodes": {
+    "start": {
+      "speaker": "Ines",
+      "text": "Fresh packs off the night ferry. Looking to trade, or just warming up your deck?",
+      "choices": [
+        { "text": "Show me what you've got.", "next": "shop_done", "action": "shop:harbor_stall" },
+        { "text": "I want a duel.", "next": "after_duel", "action": "duel:ines" },
+        { "text": "Just passing through.", "next": "bye" }
+      ]
+    },
+    "shop_done": { "speaker": "Ines", "text": "Come back any time.", "next": null },
+    "after_duel": {
+      "speaker": "Ines",
+      "text": "Good game. Come back when your deck has grown.",
+      "requiresFlag": "beat_ines",
+      "elseNext": "lost_duel",
+      "next": null
+    },
+    "lost_duel": { "speaker": "Ines", "text": "Not today. Tune your deck and try again.", "next": null },
+    "bye": { "speaker": "Ines", "text": "Mind the cranes on your way out.", "next": null }
+  }
+}

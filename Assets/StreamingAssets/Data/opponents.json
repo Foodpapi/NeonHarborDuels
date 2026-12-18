@@ -1,0 +1,9 @@
+{
+  "ines": {
+    "displayName": "Ines",
+    "windBotDeck": "Blue-Eyes",
+    "rewardMoney": 300,
+    "rewardCards": [],
+    "winFlag": "beat_ines"
+  }
+}
