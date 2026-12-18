@@ -60,3 +60,29 @@ with tempfile.TemporaryDirectory() as tmp:
     assert dest.read_bytes()==before
  assert not (root/'Assets/StreamingAssets/Sacred/local-library.json').exists()
  print('Both project locations and failure recovery passed')
+
+with tempfile.TemporaryDirectory() as tmp:
+ folder=Path(tmp)
+ bad=folder/'metadata.cdb'
+ db=sqlite3.connect(bad)
+ db.execute('create table metadata(key text)')
+ db.close()
+ (folder/'empty.cdb').touch()
+ (folder/'broken.cdb').write_bytes(b'not sqlite')
+ export=folder/'cards.json'
+ export.write_text('[{"id":123,"name":"Example","type":"Spell"}]')
+ assert discover(folder)[0]==[export]
+ good=folder/'real.cdb'
+ db=sqlite3.connect(good)
+ db.executescript('create table datas(id,type,atk,def,level,race,attribute,alias);create table texts(id,name,desc);insert into datas values(123,17,800,900,3,1,1,0);insert into texts values(123,"Example","");')
+ db.close()
+ assert discover(folder)[0]==[good]
+ dest=folder/'local-library.json'
+ build([bad,good],dest)
+ assert json.loads(dest.read_text())['entries'][0]['name']=='Example'
+ good.unlink()
+ export.unlink()
+ try: discover(folder)
+ except ValueError as e: assert 'No usable card data' in str(e)
+ else: raise AssertionError('invalid databases accepted')
+ print('Mixed database and JSON recovery passed')
