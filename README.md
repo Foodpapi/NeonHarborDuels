@@ -66,6 +66,28 @@ Implemented rules:
 | `Assets/Scripts/Sacred/DuelAi.cs` | Greedy AI that plans and steps through its turn. |
 | `Assets/Scripts/Sacred/SacredDecks.cs` | Player and AI deck lists. |
 | `Assets/Scripts/Sacred/SacredDuelScreen.cs` | Playable duel screen (zones, hand, log, prompts). |
+| `Assets/Scripts/Sacred/SacredRpg.cs` | RPG mode data: opponents, shop, deck builder, rewards. |
+| `Assets/Scripts/Sacred/SacredRpgScreen.cs` | RPG hub (roster, money, beaten counter). |
+| `Assets/Scripts/Sacred/SacredShopScreen.cs` | RPG shop (buy and sell against the collection). |
+| `Assets/Scripts/Sacred/SacredDeckScreen.cs` | RPG deck editor (main/extra limits, 3 copies). |
+| `Assets/StreamingAssets/Sacred/opponents.json` | RPG opponent roster and their decks/rewards. |
+| `Assets/StreamingAssets/Sacred/shop.json` | RPG shop stock, prices and flag-locked cards. |
+
+### Sacred Cards RPG mode
+
+The **Sacred RPG** button opens a progression layer on top of the same duel engine. It uses the
+existing save system (`SaveData`: money, collection, deck, flags), the existing shop service
+(`ShopService`) and the same card codex.
+
+- Four opponents (`ines`, `ro`, `sable`, `voss`) with their own decks and escalating rewards;
+  each win sets a flag, and the boss unlocks the strongest extra-deck cards in the shop.
+- The shop sells cards into the collection and buys back at half price; some stock is limited and
+  some cards are unlocked by beating an opponent.
+- The deck editor pages through the whole codex, respects 40–60 main / 15 extra and 3 copies, and
+  shows owned and deck counts. The deck is persisted in `SaveData`, so the standalone duel and
+  the RPG mode share it.
+- A duel from the RPG mode plays with the player's saved deck against the opponent's deck and
+  returns to the hub with the reward applied.
 
 ## Project layout
 
@@ -86,6 +108,8 @@ Assets/
     Sacred/                     Master Rule 5 duel mode (engine, AI, codex, screen)
   StreamingAssets/Sacred/
     cards.json                  Sacred Cards card codex (40 cards)
+    opponents.json              RPG mode opponents, decks and rewards
+    shop.json                   RPG mode shop stock and prices
   Scripts/Duel/                   EDOPro/ocgcore client (dormant; needs native binaries)
 Packages/manifest.json       2022.3-compatible package versions
 ProjectSettings/             Editor/version and player settings for 2022.3.55f1

@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.UI;
 using NeonHarborDuels.Bootstrap;
@@ -21,31 +22,32 @@ namespace NeonHarborDuels.UI
 
         private void Build()
         {
-            UIFactory.CreateLabel(root, "Title", game.Config.GameTitle, 84, new Color(0.20f, 0.90f, 1.00f),
-                TextAnchor.MiddleCenter, new Vector2(0f, 1f), new Vector2(1f, 1f),
-                new Vector2(0f, -240f), new Vector2(0f, -90f));
+            Label("Title", game.Config.GameTitle, 84, new Color(0.20f, 0.90f, 1.00f),
+                TextAnchor.MiddleCenter, 0f, 300f, 120f, 1400f);
 
-            UIFactory.CreateLabel(root, "Subtitle",
-                $"A neon harbor card duel  ·  v{game.Config.Version}", 26, new Color(0.70f, 0.80f, 0.95f),
-                TextAnchor.MiddleCenter, new Vector2(0f, 1f), new Vector2(1f, 1f),
-                new Vector2(0f, -330f), new Vector2(0f, -250f));
+            Label("Subtitle", $"A neon harbor card duel  ·  v{game.Config.Version}", 26,
+                new Color(0.70f, 0.80f, 0.95f), TextAnchor.MiddleCenter, 0f, 225f, 50f, 1000f);
 
-            UIFactory.CreateButton(root, "PlayButton", "Enter the Harbor",
-                new Vector2(460f, 84f), new Vector2(0f, -20f), () => game.StartDuel());
+            Button("PlayButton", "Enter the Harbor", 460f, 76f, 0f, 120f, () => game.StartDuel());
+            Button("SacredButton", "Sacred Duel (Modern Rules)", 460f, 76f, 0f, 30f, () => game.StartSacredDuel());
+            Button("SacredRpgButton", "Sacred RPG", 460f, 76f, 0f, -60f, () => game.ShowSacredRpg());
+            Button("CollectionButton", "Collection", 460f, 76f, 0f, -150f, () => game.ShowCollection());
+            Button("QuitButton", "Quit", 460f, 76f, 0f, -240f, () => game.Quit());
 
-            UIFactory.CreateButton(root, "SacredButton", "Sacred Duel (Modern Rules)",
-                new Vector2(460f, 84f), new Vector2(0f, -120f), () => game.StartSacredDuel());
+            Label("Footer", "Unity 2022.3.55f1 LTS  ·  built-in render pipeline", 18,
+                new Color(0.45f, 0.55f, 0.70f), TextAnchor.MiddleCenter, 0f, -480f, 40f, 1000f);
+        }
 
-            UIFactory.CreateButton(root, "CollectionButton", "Collection",
-                new Vector2(460f, 84f), new Vector2(0f, -210f), () => game.ShowCollection());
+        void Label(string name, string text, int size, Color color, TextAnchor align, float x, float y, float h, float w)
+        {
+            UIFactory.CreateLabel(root, name, text, size, color, align,
+                new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
+                new Vector2(x - w * 0.5f, y - h * 0.5f), new Vector2(x + w * 0.5f, y + h * 0.5f));
+        }
 
-            UIFactory.CreateButton(root, "QuitButton", "Quit",
-                new Vector2(460f, 84f), new Vector2(0f, -305f), () => game.Quit());
-
-            UIFactory.CreateLabel(root, "Footer",
-                "Unity 2022.3.55f1 LTS  ·  built-in render pipeline", 18, new Color(0.45f, 0.55f, 0.70f),
-                TextAnchor.MiddleCenter, new Vector2(0f, 0f), new Vector2(1f, 0f),
-                new Vector2(0f, 20f), new Vector2(0f, 60f));
+        void Button(string name, string label, float w, float h, float x, float y, Action onClick)
+        {
+            UIFactory.CreateButton(root, name, label, new Vector2(w, h), new Vector2(x, y), onClick);
         }
 
         public void Shutdown()
