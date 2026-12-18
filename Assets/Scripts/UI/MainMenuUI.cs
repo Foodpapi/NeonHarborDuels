@@ -33,11 +33,14 @@ namespace NeonHarborDuels.UI
             UIFactory.CreateButton(root, "PlayButton", "Enter the Harbor",
                 new Vector2(460f, 84f), new Vector2(0f, -20f), () => game.StartDuel());
 
+            UIFactory.CreateButton(root, "SacredButton", "Sacred Duel (Modern Rules)",
+                new Vector2(460f, 84f), new Vector2(0f, -120f), () => game.StartSacredDuel());
+
             UIFactory.CreateButton(root, "CollectionButton", "Collection",
-                new Vector2(460f, 84f), new Vector2(0f, -130f), () => game.ShowCollection());
+                new Vector2(460f, 84f), new Vector2(0f, -210f), () => game.ShowCollection());
 
             UIFactory.CreateButton(root, "QuitButton", "Quit",
-                new Vector2(460f, 84f), new Vector2(0f, -240f), () => game.Quit());
+                new Vector2(460f, 84f), new Vector2(0f, -305f), () => game.Quit());
 
             UIFactory.CreateLabel(root, "Footer",
                 "Unity 2022.3.55f1 LTS  ·  built-in render pipeline", 18, new Color(0.45f, 0.55f, 0.70f),

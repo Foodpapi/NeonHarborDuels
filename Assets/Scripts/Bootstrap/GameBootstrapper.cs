@@ -4,6 +4,7 @@ using UnityEngine.EventSystems;
 using UnityEngine.UI;
 using NeonHarborDuels.Core;
 using NeonHarborDuels.UI;
+using NeonHarbor.Sacred;
 
 namespace NeonHarborDuels.Bootstrap
 {
@@ -106,6 +107,16 @@ namespace NeonHarborDuels.Bootstrap
                 root => new DuelUI(this, root));
             DuelStarted?.Invoke(State);
             Log("duel started.");
+        }
+
+        /// <summary>
+        /// Starts a Sacred Cards duel: the self-contained modern-rules engine against the built-in AI.
+        /// </summary>
+        public void StartSacredDuel()
+        {
+            ShowScreen("SacredDuel", new Color(0.02f, 0.03f, 0.07f, 0.96f),
+                root => new SacredDuelScreen(this, root));
+            Log("sacred duel started.");
         }
 
         public void PlayCard(int handIndex)
