@@ -765,8 +765,10 @@ namespace NeonHarbor.Sacred
 
                 if (i < handArt.Count)
                 {
-                    Texture2D art = SpriteLibrary.Card(c.Def.id);
-                    if (art != null) handArt[i].texture = art;
+                    Texture2D art = LocalLibrary.Available(c.Def.id)
+                        ? LocalLibrary.Picture(c.Def.id-1000000000) : SpriteLibrary.Card(c.Def.id);
+                    handArt[i].texture = art;
+                    handArt[i].enabled = art != null;
                 }
             }
         }
