@@ -23,7 +23,31 @@ def rows(path):
         if not isinstance(raw,list):raise ValueError('Expected JSON array, data array or cards array')
         yield from raw
 
-def build(paths,dest):
+def staging():
+    root=Path(__file__).resolve().parent
+    for candidate in (root/'Assets'/'Cards', root/'Assests'/'Cards'):
+        if candidate.is_dir(): return candidate
+    return Path.home()/'Downloads'/'yugioh-cards-staging'
+
+def discover(folder,require_cards=True):
+    files=sorted((p for p in folder.rglob('*') if p.is_file()),key=lambda p:(len(p.parts),str(p).lower()))
+    dbs=[p for p in files if p.suffix.lower()=='.cdb']
+    exports=[p for p in files if p.name.lower() in ('cards.json','cardinfo.json','yugioh-cards.json','card_data.json')]
+    paths=dbs or exports
+    if require_cards and not paths:raise ValueError('No .cdb or recognized card JSON found under '+str(folder))
+    art={};scripts=set()
+    for p in files:
+        if p.suffix.lower() in ('.jpg','.jpeg','.png') and p.stem.isdecimal():
+            n=int(p.stem)
+            if n not in art or ('thumbnail' in str(art[n]).lower() and 'thumbnail' not in str(p).lower()):
+                art[n]=p.relative_to(folder).as_posix()
+        if p.suffix.lower()=='.lua' and p.stem.startswith('c') and p.stem[1:].isdecimal():
+            scripts.add(int(p.stem[1:]))
+    return paths,art,scripts
+
+def build(paths,dest,art=None,scripts=None):
+    art=art or {}
+    scripts=scripts or set()
     cards={}; duplicates=0
     for path in paths:
         for raw in rows(path):
@@ -42,15 +66,42 @@ def build(paths,dest):
                 all(type(n)==int and 0<=n<=100000 for n in stats) and 1<=stats[0]<=12)
             card=dict(id=1000000000+num,name=name,type='Monster',kind='Tuner' if 'Tuner' in typ else 'Normal',
                       text=str(raw.get('desc') or raw.get('text') or ''),level=stats[0],atk=stats[1],**{'def':stats[2]},attribute=attr,race=race) if playable else None
-            cards[num]=dict(number=num,name=name,category=typ,description=str(raw.get('desc') or raw.get('text') or ''),
+            cards[num]=dict(number=num,image=art.get(num),scriptFound=num in scripts,name=name,category=typ,description=str(raw.get('desc') or raw.get('text') or ''),
                 stats=' / '.join(str(v) for v in [race,attr,*stats] if v not in (None,'')),card=card,source=raw)
     if not cards:raise ValueError('Empty input. Existing library left untouched.')
     dest.parent.mkdir(parents=True,exist_ok=True)
     with tempfile.NamedTemporaryFile('w',dir=dest.parent,encoding='utf8',delete=False) as f:
         json.dump({'entries':sorted(cards.values(),key=lambda x:x['name'].casefold())},f,ensure_ascii=False,allow_nan=False)
     os.replace(f.name,dest)
+    print(len(cards.keys() & art.keys()),'images and',len(cards.keys() & scripts),'script IDs matched (scripts not executed)')
     print(len(cards),'catalogued,',sum(v['card'] is not None for v in cards.values()),'deck-ready,',duplicates,'duplicate IDs skipped')
-if __name__=='__main__':
+def main(args):
     root=Path(__file__).resolve().parent
-    paths=[Path(p) for p in sys.argv[1:]] or [root/'cards.cdb']
-    build(paths,root/'Assets/StreamingAssets/Sacred/local-library.json')
+    folder=staging()
+    if len(args)==1 and Path(args[0]).is_dir():
+        folder=Path(args[0]).resolve()
+        if folder!=staging().resolve():
+            raise ValueError('Move the collection to Assets/Cards, then run ImportCards.bat without arguments.')
+        args=[]
+    if not args and folder.is_dir():
+        print('Scanning',folder)
+        paths,art,scripts=discover(folder)
+        dest=folder/'local-library.json'
+        build(paths,dest,art,scripts)
+    else:
+        paths=[Path(p).resolve() for p in args] or [root/'cards.cdb']
+        if not all(p.is_file() for p in paths):
+            raise ValueError('Place your database in Assets/Cards or specify a valid .cdb or JSON file.')
+        dest=root/'Assets/StreamingAssets/Sacred/local-library.json'
+        if folder.is_dir():
+            _,art,scripts=discover(folder,require_cards=False)
+            dest=folder/'local-library.json'
+            build(paths,dest,art,scripts)
+        else:
+            build(paths,dest)
+    print('Saved',dest)
+
+if __name__=='__main__':
+    try: main(sys.argv[1:])
+    except (OSError,ValueError,KeyError,TypeError,sqlite3.Error) as e:
+        sys.exit('Import failed: '+str(e))
