@@ -28,7 +28,7 @@ namespace NeonHarborDuels.UI
             Label("Subtitle", $"A neon harbor card duel  ·  v{game.Config.Version}", 26,
                 new Color(0.70f, 0.80f, 0.95f), TextAnchor.MiddleCenter, 0f, 225f, 50f, 1000f);
 
-            Button("PlayButton", "Enter the Harbor", 460f, 76f, 0f, 120f, () => game.StartDuel());
+            Button("PlayButton", "Enter the Harbor", 460f, 76f, 0f, 120f, () => game.ShowOverworld());
             Button("SacredButton", "Sacred Duel (Modern Rules)", 460f, 76f, 0f, 30f, () => game.StartSacredDuel());
             Button("SacredRpgButton", "Sacred RPG", 460f, 76f, 0f, -60f, () => game.ShowSacredRpg());
             Button("CollectionButton", "Collection", 460f, 76f, 0f, -150f, () => game.ShowCollection());

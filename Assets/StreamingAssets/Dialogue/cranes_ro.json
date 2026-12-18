@@ -1,0 +1,35 @@
+{
+  "nodes": {
+    "start": {
+      "speaker": "Dockhand Ro",
+      "text": "You are on my quay, and my cranes do not stop for strangers. Speak fast, or lift something.",
+      "choices": [
+        { "text": "I will duel you for the quay.", "next": "after_duel", "action": "duel:ro" },
+        { "text": "Tell me about the cranes.", "next": "cranes" },
+        { "text": "I will get out of your way.", "next": "bye" }
+      ]
+    },
+    "cranes": {
+      "speaker": "Dockhand Ro",
+      "text": "Three cranes, all mine. They move containers all night and they never complain. I respect that.",
+      "next": "bye"
+    },
+    "after_duel": {
+      "speaker": "Dockhand Ro",
+      "text": "Ha! You held the quay. Come back when you are stronger, I will be here.",
+      "requiresFlag": "beat_ro",
+      "elseNext": "lost_duel",
+      "next": null
+    },
+    "lost_duel": {
+      "speaker": "Dockhand Ro",
+      "text": "The quay keeps its champion. Tune your deck and come back.",
+      "next": null
+    },
+    "bye": {
+      "speaker": "Dockhand Ro",
+      "text": "Watch your step on the west road. The ferry landing is soft ground.",
+      "next": null
+    }
+  }
+}

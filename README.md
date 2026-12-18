@@ -22,11 +22,37 @@ The scene contains a single `GameBootstrapper` GameObject. On play it:
 - builds the card database (10 starter cards);
 - builds the main menu and waits for input.
 
+The game opens straight into the harbor overworld; the main menu is reachable from the pause
+screen (**Esc** → Main Menu).
+
+### Harbor overworld
+
+Press **Play** and you are standing in **Ferry Landing**, a rain-lit port district drawn top-down.
+Everything is generated in code — no tilemap, sprite or scene assets are required.
+
+- Two authored districts, **Ferry Landing** and **Cranes Row**, connected by the east road.
+- Smooth tile movement (WASD / arrow keys) with collision, a camera that follows the player, and a
+  fade when you cross a district border.
+- Three NPCs with dialogue: **Ines** (stall vendor — shop and duel), **Old Ferryman** (lore, and a
+  card if you ask) and **Dockhand Ro** (Cranes Row — duel). Choices are clicked or picked with
+  **1-4**; **E** advances.
+- The stall reuses `ShopService` and the Sacred codex, so cards you buy are the cards you duel with.
+- **Esc** opens the pause menu (resume, save, collection, main menu, quit). The player's district
+  and tile are persisted in `SaveData`, so quitting and reloading drops you back where you were.
+
+| File | Purpose |
+| --- | --- |
+| `Assets/Scripts/Overworld/HarborMap.cs` | Tile types, ASCII-authored districts, NPCs, exits, persisted position. |
+| `Assets/Scripts/Overworld/MapArt.cs` | Paints a district into a texture (water, sand, grass, stone, planks, roofs, props). |
+| `Assets/Scripts/Overworld/OverworldScreen.cs` | The overworld screen: viewport, camera, movement, dialogue, shop, pause menu. |
+| `Assets/StreamingAssets/Dialogue/old_ferryman.json` | Old Ferryman dialogue. |
+| `Assets/StreamingAssets/Dialogue/cranes_ro.json` | Dockhand Ro dialogue. |
+
 ### Main menu
 
 | Button | Action |
 | --- | --- |
-| **Enter the Harbor** | Starts a duel against the Harbor Warden. |
+| **Enter the Harbor** | Opens the top-down harbor overworld. |
 | **Sacred Duel (Modern Rules)** | Starts a Sacred Cards duel with Master Rule 5 mechanics against the AI. |
 | **Collection** | Shows every card in the database. |
 | **Quit** | Stops play mode (editor) or quits the build. |
@@ -106,10 +132,15 @@ Assets/
     UI/DuelUI.cs                    Playable duel screen
     UI/CardView.cs                  Single card widget
     Sacred/                     Master Rule 5 duel mode (engine, AI, codex, screen)
+    Overworld/                  Top-down harbor (map data, procedural art, screen)
   StreamingAssets/Sacred/
     cards.json                  Sacred Cards card codex (40 cards)
     opponents.json              RPG mode opponents, decks and rewards
     shop.json                   RPG mode shop stock and prices
+  StreamingAssets/Dialogue/
+    harbor_vendor.json          Ines (shop + duel)
+    old_ferryman.json           Old Ferryman (lore + a card)
+    cranes_ro.json              Dockhand Ro (Cranes Row duel)
   Scripts/Duel/                   EDOPro/ocgcore client (dormant; needs native binaries)
 Packages/manifest.json       2022.3-compatible package versions
 ProjectSettings/             Editor/version and player settings for 2022.3.55f1

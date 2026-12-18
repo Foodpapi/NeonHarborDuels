@@ -69,7 +69,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 ## 3. Status dashboard (UPDATE EVERY SESSION)
 
-**Last updated:** 2026-12-17 by Claude (Sonnet 5.5), Session 1.
+**Last updated:** 2026-12-18 by the Arena agent, Session 2 (overworld).
 
 | Milestone | Title | Items | `[x]` | `[~]` | `[ ]` | Gate |
 |---|---|---|---|---|---|---|
@@ -86,7 +86,9 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 **Honest state of the codebase:** ~7,600 lines of C# + sample JSON, **written entirely without Unity or a .NET SDK, never compiled, never run.** Expect compile errors on first open. Every layout in `DuelProtocol.cs` / `DuelState.cs` / `YgoProLoopbackHost.cs` was read from the ocgcore / WindBot source but has **not** been checked against a live duel.
 
-**Next action:** M0 → M1. Get the project to compile in Unity 6, then run `DuelConsoleTest` and paste the console log into §12.
+**Session 2 note (2026-12-18).** The repository is no longer on the Session-1 plan: it is a clean **Unity 2022.3.55f1 LTS** project (built-in RP, code-only uGUI) and the ocgcore/WindBot duel path is dormant because `libocgcore`, `cards.cdb` and the Lua scripts are not shipped. Duels run on a hand-written Master Rule 5 engine plus a JSON codex (`Assets/Scripts/Sacred/`), with a progression layer on top (`SacredRpg`). The overworld added this session is code-drawn (`Assets/Scripts/Overworld/`) and is now the entry screen. All of it is still unverified.
+
+**Next action:** open the 2022.3.55f1 project, fix any compile errors, then **walk the harbor**, talk to Ines, buy a card, and duel — paste the console log into §12. Then M0/M1 in §8.
 
 ---
 
@@ -288,20 +290,20 @@ Engine/host/state, verified by real duels.
 - [ ] **M3-14** Performance pass: no per-frame allocations from OnGUI-era code. *Gate:* a full duel is playable with the mouse alone.
 
 ### M4 — Overworld core
-- [~] **M4-01** Tile-by-tile movement + interact (`GridPlayerController`, new Input System actions required).
-- [~] **M4-02** `Npc` component (talk via dialogue JSON).
-- [~] **M4-03** `MapExit` scene transition + `PendingSpawn` (spawn placement **not implemented** — see M4-05).
-- [~] **M4-04** Auto-boot `WorldController` in every scene.
-- [~] **M4-05** (partial) Input lock while dialogue/shop/duel is open.
-- [ ] **M4-06** Create InputActionAsset (Move, Interact, Cancel, Menu); bind to the controller.
-- [ ] **M4-07** Tilemap authoring conventions (layers: Ground, Decor, Solid, Above; collider setup).
-- [ ] **M4-08** Spawn-point component + apply `MapExit.PendingSpawn` on scene load.
-- [ ] **M4-09** Camera follow with bounds (Cinemachine 2D or custom).
-- [ ] **M4-10** Player/NPC sprite animation (4-direction walk, idle).
-- [ ] **M4-11** NPC patrol/facing; interact prompt icon.
-- [ ] **M4-12** Scene loader with fade + persistent services (no duplicate `World` object on reload).
-- [ ] **M4-13** Pause/menu screen (resume, save, settings, quit).
-- [ ] **M4-14** Build the first two maps: Ferry Landing + Cranes Row. *Gate:* walk between them with collisions and return.
+- [~] **M4-01** Tile-by-tile movement + interact (`GridPlayerController`, new Input System actions required). *Note 2026-12-18:* a code-driven controller (`OverworldScreen`) now moves the player smoothly with collision and an interact key; it uses the legacy `Input` class, not an InputActionAsset (see §11).
+- [~] **M4-02** `Npc` component (talk via dialogue JSON). *Note 2026-12-18:* NPCs are spawned from the map data and talk through the dialogue JSONs.
+- [~] **M4-03** `MapExit` scene transition + `PendingSpawn` (spawn placement **not implemented** — see M4-05). *Note 2026-12-18:* district changes are an in-place map swap with a fade, not a scene load; spawn points are explicit per exit.
+- [~] **M4-04** Auto-boot `WorldController` in every scene. *Note 2026-12-18:* unchanged; the new overworld screen does not use `WorldController` (its ocgcore/WindBot duel path is dormant).
+- [~] **M4-05** (partial) Input lock while dialogue/shop/duel is open. *Note 2026-12-18:* movement is locked while dialogue, the shop, the pause menu or a fade is open.
+- [-] **M4-06** Create InputActionAsset (Move, Interact, Cancel, Menu); bind to the controller. *Dropped for now:* the overworld uses `UnityEngine.Input` (activeInputHandler is `Both`). Revisit if gamepad support is wanted.
+- [-] **M4-07** Tilemap authoring conventions (layers: Ground, Decor, Solid, Above; collider setup). *Dropped for now:* districts are ASCII tile grids painted into a texture (see §11).
+- [~] **M4-08** Spawn-point component + apply `MapExit.PendingSpawn` on scene load. *Note 2026-12-18:* the player's district and tile are persisted in `SaveData` (`mapId`, `posX`, `posY`).
+- [~] **M4-09** Camera follow with bounds (Cinemachine 2D or custom). *Note 2026-12-18:* custom follow clamped to the district bounds.
+- [ ] **M4-10** Player/NPC sprite animation (4-direction walk, idle). *Still to do.*
+- [~] **M4-11** NPC patrol/facing; interact prompt icon. *Note 2026-12-18:* the interact prompt ("E Talk to …") exists; no patrol or facing yet.
+- [~] **M4-12** Scene loader with fade + persistent services (no duplicate `World` object on reload). *Note 2026-12-18:* a fade exists; there is no scene reload.
+- [~] **M4-13** Pause/menu screen (resume, save, settings, quit). *Note 2026-12-18:* Esc opens resume / save / collection / main menu / quit. No settings yet.
+- [~] **M4-14** Build the first two maps: Ferry Landing + Cranes Row. *Gate:* walk between them with collisions and return. *Note 2026-12-18:* both districts are authored (40×24 tiles) and linked by the east road; **not yet observed in play**.
 
 ### M5 — Dialogue & NPCs
 - [~] **M5-01** `DialogueGraph` JSON + `DialogueRunner` with flags and conditional nodes.
@@ -403,6 +405,10 @@ Engine/host/state, verified by real duels.
 | R-17 | Low | `MapExit.PendingSpawn` is set but never consumed. | `Npc.cs` | M4-08 |
 | R-18 | Low | OnGUI screens are placeholder quality. | `World/*`, `DuelDebugView` | M3, M5-09 |
 | R-19 | Low | System strings (id < 10000) are not loaded; prompts show `[system string N]`. | `CdbCardSource.Describe` | load `strings.conf` |
+| R-20 | Med | The overworld and its dialogue/shop/duel wiring are **written but never run**. | `Overworld/*` | M1-01 in the 2022.3 project; observe a walk, a talk, a buy and a duel |
+| R-21 | Med | A dialogue paused by `duel:` never resumes: the duel replaces the screen, so the `after_duel` line is skipped. | `OverworldScreen.StartDuel` | keep the pending dialogue node in `OverworldState` and replay it on return (M5-07) |
+| R-22 | Low | Overworld interaction is keyboard-only; clicking an NPC does nothing. | `OverworldScreen` | add a pointer path or an `EventTrigger` on the NPC images |
+| R-23 | Low | District textures are cached for the whole session (~15 MB each). | `MapArt.Cache` | acceptable for two districts; unload on demand if more are added |
 
 ### Resolved
 - 2026-12-17 (Session 1): draw-masking read the card count as one byte instead of u32 at offset 2 → fixed.
@@ -438,6 +444,12 @@ Add every new dependency here with its license and where it is used.
 | 2026-12-17 | Immediate-mode GUI for all early screens. | No scene/prefab authoring possible in the sandbox; replaced in M3/M5. |
 | 2026-12-17 | Shops and opponents are JSON in `StreamingAssets`, not ScriptableObject assets. | Editable without Unity; `ShopInventory.FromJson` builds them at runtime. |
 | 2026-12-17 | Decks are auto-built from the collection until the deck editor exists (M6). | Unblocks the loop early. |
+| 2026-12-18 | The **overworld is the entry screen**: the bootstrapper opens the harbor, not the main menu. | The user asked that playing the game shows a top-down harbor rather than a menu. The menu stays reachable (Esc → Main Menu). |
+| 2026-12-18 | Districts are **ASCII tile grids painted into one texture** (`MapArt`), not Unity tilemaps. | No tilemap/sprite assets can be authored in the sandbox; one procedural texture keeps the district in a single draw call and needs no importer. |
+| 2026-12-18 | Overworld input uses the **legacy `UnityEngine.Input`** class (WASD/arrows, E, Esc, 1-4). | `activeInputHandler` is `Both`, so this works; an InputActionAsset was dropped (M4-06) until gamepad support is wanted. |
+| 2026-12-18 | District changes are an **in-place map swap with a fade**, not a scene load. | One scene, one bootstrapper; avoids scene authoring and the `World` duplicate problem. |
+| 2026-12-18 | The overworld shop uses `StreamingAssets/Sacred/shop.json` and the Sacred codex. | The WindBot `cards.cdb` is not shipped, so `Data/shops/harbor_stall.json` (YGOPro codes) cannot be resolved to names here. |
+| 2026-12-18 | Overworld duels start `SacredRpg` opponents (`ines`, `ro`) and return to the overworld afterwards. | The ocgcore/WindBot duel path is dormant (no `libocgcore`, no `cards.cdb`). |
 
 ---
 
@@ -447,7 +459,7 @@ Add every new dependency here with its license and where it is used.
 |---|---|---|---|---|---|---|
 | 1 | 2026-12-17 | Claude Sonnet 5.5 (cloud sandbox, no Unity) | Scaffold project: overworld, dialogue, shop, ocgcore bridge, WindBot host, duel prompts, state mirror, battle, world wiring | Created the whole repo (see §5.1): ~35–43 files, ~7.6k lines; sample data; README; this file. Fixed bugs listed under §9 Resolved. | JSON files parsed with Python. Message layouts read from ygopro-core / windbot source. Nothing compiled or executed. | **Everything runtime.** Start at M0/M1. Highest-risk items: R-02 (native struct layouts), R-08/R-09 (handshake), ZoneBit layout, MSG_START seat byte. |
 
-<!-- Next agent: add row 2 here BEFORE you start coding. -->
+| 2 | 2026-12-18 | Arena agent (Linux sandbox, no Unity) | Build a top-down harbor overworld that the game opens into, per the user's reference image and "overworld" answer | Added `Assets/Scripts/Overworld/` (`HarborMap.cs` ASCII districts + NPCs + exits + persisted position, `MapArt.cs` procedural district/character textures, `OverworldScreen.cs` viewport/camera/movement/dialogue/shop/pause). Added `Dialogue/old_ferryman.json` and `Dialogue/cranes_ro.json`. `GameBootstrapper` now opens `ShowOverworld()` on play and `StartSacredRpgDuel` can return to the overworld; `SaveData` gained `mapId`/`posX`/`posY`; the main-menu "Enter the Harbor" button opens the overworld. Added `.meta` files, README and this log. | All new C# parsed with tree-sitter (0 errors); both districts validated as 40×24 grids of known tile characters; every JSON file parsed; 71 `.meta` files with no duplicate GUIDs and none missing; all `game.*`, `UIFactory.*`, `SacredRpg.*`, `ShopService.*`, `SaveData.*` and `DialogueGraph.*` calls cross-checked against their definitions in the repo. | **Nothing compiled or run** — no Unity and no .NET SDK in the sandbox. Layout coordinates were computed by hand (panel children use panel-local units) and are the most likely thing to look wrong on first open. See R-20…R-23. |
 
 ---
 

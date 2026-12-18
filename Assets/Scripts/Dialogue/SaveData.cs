@@ -15,6 +15,11 @@ namespace NeonHarbor
         public List<uint> deck = new();
         public HashSet<string> flags = new();
 
+        // Overworld position, so a reload drops the player back where they were.
+        public string mapId = "";
+        public int posX;
+        public int posY;
+
         static string PathOnDisk => System.IO.Path.Combine(Application.persistentDataPath, "save.json");
 
         public bool HasFlag(string f) => flags.Contains(f);

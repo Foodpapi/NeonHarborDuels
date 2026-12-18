@@ -1,0 +1,34 @@
+{
+  "nodes": {
+    "start": {
+      "speaker": "Old Ferryman",
+      "text": "Forty years I have tied ropes on these docks. The water here remembers every ship that ever left.",
+      "choices": [
+        { "text": "Any advice for a new duelist?", "next": "advice" },
+        { "text": "What is over in Cranes Row?", "next": "cranes" },
+        { "text": "Take care of yourself.", "next": "bye" }
+      ]
+    },
+    "advice": {
+      "speaker": "Old Ferryman",
+      "text": "Ines sells cards at the stall in the plaza. Win a duel or two, earn coin, and do not sail into the cranes without a deck of forty.",
+      "next": "gift"
+    },
+    "gift": {
+      "speaker": "Old Ferryman",
+      "text": "Here. I found this in the tide and it is no use to an old man. Put it in your deck.",
+      "action": "give:15",
+      "next": "bye"
+    },
+    "cranes": {
+      "speaker": "Old Ferryman",
+      "text": "Follow the east road across the bridge. Ro the dockhand spars there for coin, but his machines hit harder than the ferry bell.",
+      "next": "bye"
+    },
+    "bye": {
+      "speaker": "Old Ferryman",
+      "text": "Mind the gaps between the planks. The harbor is patient, but it is not kind.",
+      "next": null
+    }
+  }
+}

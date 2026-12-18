@@ -3,6 +3,7 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 using NeonHarbor;
+using NeonHarbor.Overworld;
 using NeonHarborDuels.Core;
 using NeonHarborDuels.UI;
 using NeonHarbor.Sacred;
@@ -82,7 +83,7 @@ namespace NeonHarborDuels.Bootstrap
             uiRect.offsetMax = Vector2.zero;
 
             Log($"bootstrapped v{Config.Version} · {Cards.Count} cards loaded.");
-            ShowMainMenu();
+            ShowOverworld();
         }
 
         // ---------------------------------------------------------------- screens
@@ -120,6 +121,15 @@ namespace NeonHarborDuels.Bootstrap
             Log("sacred duel started.");
         }
 
+        /// <summary>The harbor overworld: the game opens here.</summary>
+        public void ShowOverworld()
+        {
+            SacredRpg.Boot();
+            ShowScreen("Overworld", new Color(0.03f, 0.06f, 0.09f, 1f),
+                screenRoot => new OverworldScreen(this, screenRoot));
+            Log("overworld shown.");
+        }
+
         /// <summary>Sacred RPG hub: roster, shop, deck editor and save.</summary>
         public void ShowSacredRpg()
         {
@@ -131,6 +141,12 @@ namespace NeonHarborDuels.Bootstrap
 
         /// <summary>Starts an RPG duel against one opponent, then applies the reward and returns to the hub.</summary>
         public void StartSacredRpgDuel(SacredOpponent opp)
+        {
+            StartSacredRpgDuel(opp, null);
+        }
+
+        /// <summary>Same as above, but returns to <paramref name="after"/> instead of the RPG hub.</summary>
+        public void StartSacredRpgDuel(SacredOpponent opp, Action after)
         {
             if (opp == null) return;
             SacredRpg.Boot();
@@ -153,7 +169,8 @@ namespace NeonHarborDuels.Bootstrap
                             save.SetFlag(SacredRpg.WinFlag(opp));
                             save.Save();
                         }
-                        ShowSacredRpg();
+                        if (after != null) after();
+                        else ShowSacredRpg();
                     }));
             Log("sacred rpg duel vs " + opp.displayName + ".");
         }
