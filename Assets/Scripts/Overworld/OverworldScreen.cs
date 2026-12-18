@@ -347,7 +347,8 @@ namespace NeonHarbor.Overworld
                 {
                     if (Input.GetKeyDown(NumberKeys[i])) { Choose(i); return; }
                 }
-                if (Input.GetKeyDown(KeyCode.E) || Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.Return))
+                // E / Space only: Return is the uGUI "submit" key and would re-click a focused choice.
+                if (Input.GetKeyDown(KeyCode.E) || Input.GetKeyDown(KeyCode.Space))
                 {
                     if (node != null && (node.choices == null || node.choices.Count == 0)) Advance();
                 }
