@@ -11,11 +11,53 @@ namespace NeonHarbor.Sacred
         public class Entry
         {
             public int number;
-            public string name, category, description, stats;
+            public string name, category, description, stats, image;
+            public bool scriptFound;
             public CardDef card;
         }
         class Data { public List<Entry> entries; }
         static List<Entry> entries;
+        static readonly Dictionary<int,string> paths=new Dictionary<int,string>();
+        static readonly Dictionary<int,Texture2D> art=new Dictionary<int,Texture2D>();
+        static readonly Queue<int> order=new Queue<int>();
+        static string CollectionFolder()
+        {
+            string root=Path.GetDirectoryName(Application.dataPath);
+            foreach(string name in new[] { "Assets", "Assests" })
+            {
+                string dir=Path.Combine(root,name,"Cards");
+                if(Directory.Exists(dir)) return dir;
+            }
+            return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile),
+                "Downloads","yugioh-cards-staging");
+        }
+
+        public static Texture2D Picture(int number)
+        {
+            if (!paths.TryGetValue(number,out var file)) return null;
+            if (art.TryGetValue(number,out var cached)) return cached;
+            Texture2D tex=null;
+            try
+            {
+                var info=new FileInfo(file);
+                if(info.Exists && info.Length>0 && info.Length<=16000000)
+                {
+                    tex=new Texture2D(2,2,TextureFormat.RGBA32,false);
+                    if(!ImageConversion.LoadImage(tex,File.ReadAllBytes(file),true))
+                    { Destroy(tex); tex=null; }
+                }
+            }
+            catch(Exception ex) { if(tex!=null) Destroy(tex); tex=null; Debug.LogWarning(ex.Message); }
+            if(order.Count>=32)
+            {
+                int old=order.Dequeue();
+                if(art[old]!=null) Destroy(art[old]);
+                art.Remove(old);
+            }
+            order.Enqueue(number);
+            art[number]=tex;
+            return tex;
+        }
         static readonly HashSet<int> playable = new HashSet<int>();
         public static bool Available(int id) => playable.Contains(id);
         public static List<Entry> Read()
@@ -23,6 +65,9 @@ namespace NeonHarbor.Sacred
             if (entries != null) return entries;
             entries = new List<Entry>();
             string path = Path.Combine(Application.streamingAssetsPath,"Sacred","local-library.json");
+            string folder=CollectionFolder();
+            string external=Path.Combine(folder,"local-library.json");
+            if(File.Exists(external)) path=external;
             if (!File.Exists(path)) return entries;
             try
             {
@@ -32,10 +77,17 @@ namespace NeonHarbor.Sacred
                     if (row == null || string.IsNullOrWhiteSpace(row.name)) continue;
                     if (row.card != null && (row.card.id < 1000000001 || !row.card.IsNormalMonster ||
                         row.card.effect != null || row.card.IsPendulum || !playable.Add(row.card.id))) row.card = null;
+                    if(path==external && !string.IsNullOrEmpty(row.image))
+                    {
+                        string full=Path.GetFullPath(Path.Combine(folder,row.image));
+                        if(full.StartsWith(Path.GetFullPath(folder)+Path.DirectorySeparatorChar,StringComparison.Ordinal) &&
+                           int.TryParse(Path.GetFileNameWithoutExtension(full),out int imageId) && imageId==row.number)
+                            paths[row.number]=full;
+                    }
                     entries.Add(row);
                 }
             }
-            catch (Exception ex) { entries.Clear(); playable.Clear(); Debug.LogError(ex.Message); }
+            catch (Exception ex) { entries.Clear(); playable.Clear(); paths.Clear(); Debug.LogError(ex.Message); }
             return entries;
         }
 
@@ -147,7 +199,11 @@ namespace NeonHarbor.Sacred
                 var c=selected.card;
                 GUILayout.Label(selected.name+"   #"+selected.number);
                 GUILayout.Label(selected.category+"   "+selected.stats);
+                var picture=(c==null || Available(c.id)) ? Picture(selected.number) : null;
+                if(picture!=null)
+                    GUILayout.Label(picture,GUILayout.Width(200),GUILayout.Height(200f*picture.height/picture.width));
                 GUILayout.Label(selected.description??"");
+                if(selected.scriptFound) GUILayout.Label("Local Lua file found. Script execution unavailable.");
                 if(c==null) GUILayout.Label("Catalogue only. This card's rules are unavailable.");
                 else
                 {
