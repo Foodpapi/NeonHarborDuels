@@ -148,6 +148,11 @@ namespace NeonHarborDuels.Bootstrap
         /// <summary>Same as above, but returns to <paramref name="after"/> instead of the RPG hub.</summary>
         public void StartSacredRpgDuel(SacredOpponent opp, Action after)
         {
+            StartCampaignDuel(opp, won => { if (after != null) after(); else ShowSacredRpg(); });
+        }
+
+        public void StartCampaignDuel(SacredOpponent opp, Action<bool> after)
+        {
             if (opp == null) return;
             SacredRpg.Boot();
 
@@ -169,8 +174,7 @@ namespace NeonHarborDuels.Bootstrap
                             save.SetFlag(SacredRpg.WinFlag(opp));
                             save.Save();
                         }
-                        if (after != null) after();
-                        else ShowSacredRpg();
+                        after(win);
                     }));
             Log("sacred rpg duel vs " + opp.displayName + ".");
         }
@@ -321,3 +325,4 @@ namespace NeonHarborDuels.Bootstrap
         }
     }
 }
+

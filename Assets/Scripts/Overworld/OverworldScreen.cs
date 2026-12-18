@@ -85,6 +85,8 @@ namespace NeonHarbor.Overworld
         DialogueGraph graph;
         DialogueGraph.Node node;
         Action pendingResume;
+        readonly LocalLibrary library;
+        static string returnSpeaker;
 
         Coroutine tick;
 
@@ -103,6 +105,13 @@ namespace NeonHarbor.Overworld
             OverworldState.EnsureLoaded();
             LoadMap(OverworldState.MapId, OverworldState.X, OverworldState.Y);
 
+            library = root.gameObject.AddComponent<LocalLibrary>();
+            if (!string.IsNullOrEmpty(returnSpeaker))
+            {
+                string id = returnSpeaker;
+                returnSpeaker = null;
+                OpenConversation(id);
+            }
             tick = game.StartCoroutine(Tick());
         }
 
@@ -237,7 +246,7 @@ namespace NeonHarbor.Overworld
 
             foreach (var spawn in map.npcs)
             {
-                var texture = CharacterTexture(spawn.color);
+                var texture = Resources.Load<Texture2D>("Sprites/Actors/" + spawn.id) ?? CharacterTexture(spawn.color);
                 var image = CreateRaw(worldRoot, "Npc_" + spawn.id, texture,
                     new Vector2(CharacterSize, CharacterSize),
                     new Vector2(spawn.x * TilePx + TilePx * 0.5f, spawn.y * TilePx + TilePx * 0.5f) - new Vector2(CharacterSize * 0.5f, CharacterSize * 0.5f));
@@ -246,7 +255,7 @@ namespace NeonHarbor.Overworld
                 npcs.Add(new NpcView { id = spawn.id, name = spawn.name, x = spawn.x, y = spawn.y, image = image });
             }
 
-            playerImage = CreateRaw(worldRoot, "Player", CharacterTexture(new Color(0.35f, 0.75f, 1f)),
+            playerImage = CreateRaw(worldRoot, "Player", Resources.Load<Texture2D>("Sprites/Actors/player") ?? CharacterTexture(new Color(0.35f, 0.75f, 1f)),
                 new Vector2(CharacterSize, CharacterSize), Vector2.zero);
 
             int px = Mathf.Clamp(spawnX, 0, map.width - 1);
@@ -315,6 +324,8 @@ namespace NeonHarbor.Overworld
         {
             while (true)
             {
+                if (!UiBusy && Input.GetKeyDown(KeyCode.F8)) library.Toggle();
+                if (LocalLibrary.Open) { yield return null; continue; }
                 HandleInput();
                 if (!UiBusy) UpdateMovement(Time.deltaTime);
                 UpdateVisuals();
@@ -451,10 +462,15 @@ namespace NeonHarbor.Overworld
             var npc = FindInteraction();
             if (npc == null) return;
 
-            string json = ReadText("Dialogue", npcNameToDialogue(npc.id));
+            OpenConversation(npc.id);
+        }
+
+        void OpenConversation(string id)
+        {
+            string json = ReadText("Dialogue", npcNameToDialogue(id));
             if (json == null)
             {
-                Debug.LogWarning("[Overworld] no dialogue for " + npc.name);
+                Debug.LogWarning("[Overworld] no dialogue for " + id);
                 return;
             }
             graph = DialogueGraph.Parse(json);
@@ -705,7 +721,11 @@ namespace NeonHarbor.Overworld
                 return;
             }
             CloseDialogue();
-            game.StartSacredRpgDuel(opp, () => game.ShowOverworld());
+            game.StartCampaignDuel(opp, won =>
+            {
+                returnSpeaker = won ? opponentId : null;
+                game.ShowOverworld();
+            });
         }
 
         // ---------------------------------------------------------------- pause / save
@@ -727,7 +747,7 @@ namespace NeonHarbor.Overworld
         void RefreshQuest()
         {
             var s = SaveData.Current;
-            hintText.text = "E Talk   Esc Menu   |   " + (
+            hintText.text = "F8 Deck   E Talk   |   " + (
                 !s.HasFlag("beat_ines") ? "Meet Ines at Ferry Landing" :
                 !s.HasFlag("beat_ro") ? "Find Ro on Cranes Row" :
                 !s.HasFlag("beat_sable") ? "Find Sable in Market Arcade" :

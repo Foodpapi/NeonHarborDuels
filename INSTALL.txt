@@ -1,6 +1,23 @@
+HARBOR LIBRARY — cumulative Unity patch for Foodpapi/NeonHarborDuels
+Base arena/ecceb364-neonharborduels commit 4af7292b49b46bcb00763fead88853ae15e8bd8f
+Merge the archive into a copy of that project. Retain existing .meta files and tests. No prior patch required. Back up your save before testing. Do not overwrite newer unrelated edits.
+Open Assets/Scenes/Main.unity in Unity 2022.3.55f1. Press Play. F8 when walking opens a searchable deck draft. Save deck commits changes. Cancel or F8 discards them.
+No imported files are required for the 42 built-in cards.
+Optional: with Play Mode stopped and Python 3.8+ installed, drag your local cards.cdb or JSON export onto ImportCards.bat, or run:
+  py -3 ImportCards.py "C:/path/cards.cdb" "C:/path/additional.json"
+JSON accepts arrays or data/cards arrays with numeric id, name, type, desc, race, attribute, level, atk, def. One run replaces the local catalogue. Supply all sources together. First ID wins. Reopen Unity after importing. Keep generated local-library.json private. Restore missing imports before saving an old deck.
+Only supported non-alias Normal and Normal Tuner monsters with fixed stats are deck-ready (three virtual copies). Other imports are read-only. No imported art, scripts or official banlists. Single deck only. No commercial database bundled.
+Validation: python TestImport.py, python check.py (Pillow), python validate.py. Run PlayMode tests including LocalDeckTests on your PC. Unity checks pending.
+
 LAST CROSSING — Unity source patch
 Base: Foodpapi/NeonHarborDuels branch arena/ecceb364-neonharborduels
 Back up local changes. Merge Assets into the project root, replacing matching files. Keep existing .meta files. Unity generates missing metadata. Replace CONTEXT_LOG.MD if unchanged.
 Open Assets/Scenes/Main.unity in Unity 2022.3.55f1. Press Play.
-WASD or arrows to move, E to talk, number keys for choices, Esc for menu. Talk again after victories. Cross at row 12. Existing roster wins count.
+WASD or arrows to move, E to talk, number keys for choices, Esc for menu. Victory reopens the opponent conversation. Cross at row 12. Existing roster wins count.
 This patch uses the branch's custom card rules, art and saves. It requires the base project. No Unity compile or gameplay test was available.
+NIGHT WATCH / cumulative patch including Last Crossing
+Merge this archive directly over the arena/ecceb364-neonharborduels branch. Keep the base project's .meta files. No prior patch required.
+Unity Editor: Neon Harbor > Check duel rules runs the included smoke test. It uses temporary duels without touching saves.
+New games include Beacon Pilot and Breakwater Relay. Existing decks are preserved. Add the gifted cards from your collection. Play Harbor Oracle and Beacon Pilot into open outside spell slots, then press Pendulum and choose level 4-7 monsters. Extra Deck > Breakwater Relay uses two face-up monsters.
+Known scope: custom 42-card rules subset. Fixed extra zone per side and a single LINK-2 arrow pattern. Fusion still uses the project's simplified material procedure. Automated discards, targeting and tributes, partial response windows, AI and effects. No native ocgcore, full TCG card library, banlist, side decking or online play. Overworld actors are static. Card 25 and 26 use harbor scenery details. Existing card imagery and map tiles retained.
+Validation: python check.py (Pillow), python validate.py. Unity compile, editor tests and play mode not run in this environment.

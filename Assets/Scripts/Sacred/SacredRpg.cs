@@ -65,10 +65,20 @@ namespace NeonHarbor.Sacred
         public static void EnsureSave()
         {
             var save = SaveData.Current;
-            if (save.deck != null && save.deck.Count > 0) return;
+            if (save.deck != null && save.deck.Count > 0)
+            {
+                if (!save.HasFlag("beacon_pack"))
+                {
+                    save.AddCard(25u, 2);
+                    save.AddCard(26u, 1);
+                    save.SetFlag("beacon_pack");
+                    save.Save();
+                }
+                return;
+            }
+            save.SetFlag("beacon_pack");
 
-            save.money = 500;
-            save.collection.Clear();
+            // Preserve currency and purchases when an old save has an empty deck.
             save.deck.Clear();
             foreach (int id in SacredDecks.PlayerMain)
             {
@@ -87,6 +97,7 @@ namespace NeonHarbor.Sacred
 
         public static int Owned(int id)
         {
+            if (LocalLibrary.Available(id)) return 3;
             var owned = SaveData.Current.collection;
             if (owned == null) return 0;
             owned.TryGetValue((uint)id, out var n);
@@ -232,3 +243,4 @@ namespace NeonHarbor.Sacred
         }
     }
 }
+

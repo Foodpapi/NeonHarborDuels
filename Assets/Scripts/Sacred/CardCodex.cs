@@ -8,7 +8,7 @@ namespace NeonHarbor.Sacred
 {
     public enum CardType { Monster, Spell, Trap }
 
-    public enum MonsterKind { Normal, Effect, Tuner, Ritual, Fusion, Synchro, Xyz, Pendulum }
+    public enum MonsterKind { Normal, Effect, Tuner, Ritual, Fusion, Synchro, Xyz, Pendulum, Link }
     public enum SpellKind { Normal, QuickPlay, Continuous, Equip, Field, Ritual }
     public enum TrapKind { Normal, Continuous, Counter }
 
@@ -85,7 +85,8 @@ namespace NeonHarbor.Sacred
         public bool IsSpell => type == CardType.Spell;
         public bool IsTrap => type == CardType.Trap;
 
-        public bool IsExtraDeck => IsMonster && (RawKind == "Fusion" || RawKind == "Synchro" || RawKind == "Xyz" || RawKind == "Ritual");
+        public bool IsExtraDeck => IsMonster && (RawKind == "Fusion" || RawKind == "Synchro" || RawKind == "Xyz" || IsLink);
+        public bool IsLink => IsMonster && RawKind == "Link";
         public bool IsFusion => IsMonster && RawKind == "Fusion";
         public bool IsSynchro => IsMonster && RawKind == "Synchro";
         public bool IsXyz => IsMonster && RawKind == "Xyz";
@@ -136,11 +137,11 @@ namespace NeonHarbor.Sacred
             string path = Path.Combine(Application.streamingAssetsPath, "Sacred", "cards.json");
             try
             {
-                if (File.Exists(path)) return LoadJson(File.ReadAllText(path));
+                if (File.Exists(path)) return WithLocal(LoadJson(File.ReadAllText(path)));
 
                 // Editor fallback: streamingAssetsPath can be relative to the project root.
                 string editorPath = Path.Combine(Application.dataPath, "StreamingAssets", "Sacred", "cards.json");
-                if (File.Exists(editorPath)) return LoadJson(File.ReadAllText(editorPath));
+                if (File.Exists(editorPath)) return WithLocal(LoadJson(File.ReadAllText(editorPath)));
 
                 Debug.LogWarning("[Sacred] cards.json not found at " + path + " - using built-in codex.");
             }
@@ -149,6 +150,19 @@ namespace NeonHarbor.Sacred
                 Debug.LogError("[Sacred] failed to load cards.json: " + e.Message);
             }
             return CreateDefault();
+        }
+
+        static CardCodex WithLocal(CardCodex db)
+        {
+            foreach (var item in LocalLibrary.Read())
+            {
+                var c=item.card;
+                if (c==null || db._byId.ContainsKey(c.id)) continue;
+                db._byId.Add(c.id,c);
+                if (!db._byName.ContainsKey(c.name)) db._byName.Add(c.name,c);
+                db._list.Add(c);
+            }
+            return db;
         }
 
         public sealed class CodexRoot { public List<CardDef> cards; }
@@ -175,3 +189,4 @@ namespace NeonHarbor.Sacred
         }
     }
 }
+

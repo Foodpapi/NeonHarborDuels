@@ -3,7 +3,7 @@ using System.Collections.Generic;
 namespace NeonHarbor.Sacred
 {
     /// <summary>
-    /// Deck lists for the Sacred Cards duel mode. Main decks are 40 cards and extra decks are 4 cards,
+    /// Deck lists for the Sacred Cards duel mode. Main decks are 40-60 cards and extra decks are 4 cards,
     /// matching the modern (Master Rule 5) limits used by the engine.
     /// </summary>
     public static class SacredDecks
@@ -14,7 +14,7 @@ namespace NeonHarbor.Sacred
             16, 16,            // Neon Sprite (Tuner)
             21, 21,            // Harbor Oracle (Pendulum)
             15, 15, 15,        // Abyss Fish
-            24, 24,            // Deep Current
+            25, 25,            // Beacon Pilot
             22, 22,            // Reef Turtle
             6, 6,              // Chrome Kraken
             7, 7,              // Harbor Siren
@@ -38,7 +38,7 @@ namespace NeonHarbor.Sacred
             52,                 // Floodgate
         };
 
-        public static readonly int[] PlayerExtra = new[] { 17, 18, 19, 20 };
+        public static readonly int[] PlayerExtra = new[] { 17, 18, 19, 26 };
 
         /// <summary>AI deck: a DARK/Dragon build with a ritual monster and its own extra deck.</summary>
         public static readonly int[] AiMain = new[]
@@ -51,7 +51,7 @@ namespace NeonHarbor.Sacred
             13, 13,            // Cargo Golem
             5, 5,              // Signal Wolf
             16, 16,            // Neon Sprite
-            21, 21,            // Harbor Oracle
+            21, 21, 25,        // Harbor Oracle and Beacon Pilot
             20,                // Lantern Deity
             33,                // Lantern Rite
             30, 30,            // Harbor Bolt
@@ -68,9 +68,10 @@ namespace NeonHarbor.Sacred
             52,                 // Floodgate
         };
 
-        public static readonly int[] AiExtra = new[] { 17, 18, 19, 20 };
+        public static readonly int[] AiExtra = new[] { 17, 18, 19, 26 };
 
         public static int PlayerMainCount => PlayerMain.Length;
         public static int AiMainCount => AiMain.Length;
     }
 }
+

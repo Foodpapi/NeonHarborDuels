@@ -30,12 +30,7 @@ namespace NeonHarbor.Sacred
             _notes.Clear();
             int side = _side;
 
-            // 0. The turn starts in the standby phase; summons and spells need Main 1.
-            _queue.Add(en =>
-            {
-                if (en.Phase == Phase.Draw || en.Phase == Phase.Standby) en.AdvancePhase();
-            });
-
+            _queue.Add(en => { if (en.Phase == Phase.Draw) en.AdvancePhase(); if (en.Phase == Phase.Standby) en.AdvancePhase(); });
             // 1. Activate useful normal/quick-play spells in hand.
             for (int i = 0; i < e.Sides[side].Hand.Count; i++)
             {
@@ -66,7 +61,26 @@ namespace NeonHarbor.Sacred
                 if (best >= 0)
                 {
                     var d = hand[best].Def;
-                    en.NormalSummon(side, best, d.atk < 1000);
+                    if (d.atk < 1000) en.SetMonster(side,best); else en.NormalSummon(side,best,false);
+                }
+            });
+
+            _queue.Add(en =>
+            {
+                var f = en.Sides[side];
+                for (int i=f.Hand.Count-1; i>=0; i--)
+                {
+                    var d=f.Hand[i].Def;
+                    if (d.IsTrap || (d.IsSpell && d.RawKind=="QuickPlay")) en.SetSpellTrap(side,i);
+                }
+                for (int z=0; z<DuelEngine.MonsterSlots; z++)
+                {
+                    var m=f.Monsters[z];
+                    if (m==null || m.SummonedThisTurn) continue;
+                    if (m.Set && en.Sides[1-side].MonsterCount==0) en.FlipSummon(side,z);
+                    else if (m.DefensePosition && en.ChangePositionWouldWork(side,z) &&
+                        (m.Def.atk>m.Def.def || en.Sides[1-side].MonsterCount==0)) en.ChangePosition(side,z);
+                    if (en.Pending!=null || en.GameOver) break;
                 }
             });
 
@@ -94,10 +108,10 @@ namespace NeonHarbor.Sacred
                 }
             });
 
-            // 5. Battle with every available monster (which needs the battle phase first).
+            _queue.Add(en => { if (en.Phase == Phase.Main1) en.AdvancePhase(); });
+            // 5. Battle with every available monster.
             _queue.Add(en =>
             {
-                if (en.Phase == Phase.Main1) en.AdvancePhase();
                 if (en.Phase != Phase.Battle) return;
                 for (int z = 0; z < DuelEngine.MonsterSlots; z++)
                 {
@@ -131,6 +145,14 @@ namespace NeonHarbor.Sacred
             var available = new List<int>();
             for (int i = 0; i < DuelEngine.MonsterSlots; i++) if (mons[i] != null) available.Add(i);
 
+            if (d.IsLink)
+            {
+                available.RemoveAll(z => !mons[z].FaceUp);
+                available.Sort((a,b) => mons[a].Def.atk.CompareTo(mons[b].Def.atk));
+                if (available.Count >= 2 && mons[available[1]].Def.atk < d.atk)
+                    return new[] {available[0], available[1]};
+                return null;
+            }
             if (d.IsFusion)
             {
                 if (d.materials == null || d.materials.Count == 0) return available.Count > 0 ? new[] { available[0] } : null;
@@ -178,7 +200,8 @@ namespace NeonHarbor.Sacred
 
         static List<int> PickSum(List<KeyValuePair<int, int>> candidates, int target)
         {
-            if (target <= 0) return new List<int>();
+            if (target <= 0) return null;
+            foreach (var pair in candidates) if (pair.Value == target) return new List<int> { pair.Key };
             for (int i = 0; i < candidates.Count; i++)
                 for (int j = i + 1; j < candidates.Count; j++)
                     if (candidates[i].Value + candidates[j].Value == target)
@@ -200,3 +223,4 @@ namespace NeonHarbor.Sacred
         public bool HasActions => _queue.Count > 0;
     }
 }
+

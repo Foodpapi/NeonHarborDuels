@@ -78,17 +78,17 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 | M2 | Duel engine correctness | 22 | 0 | 11 | 11 | A full duel completes, both sides, no stalls |
 | M3 | Real duel UI | 14 | 0 | 0 | 14 | Duel is playable with mouse, art, animation |
 | M4 | Overworld core | 14 | 0 | 5 | 9 | Walk between 2+ maps with collisions |
-| M5 | Dialogue & NPCs | 12 | 0 | 6 | 6 | NPC conversations drive shop, duel, flags |
-| M6 | Collection, shop, deck editor | 13 | 0 | 5 | 8 | Buy → build deck → duel loop |
+| M5 | Dialogue & NPCs | 12 | 0 | 7 | 5 | NPC conversations drive shop, duel, flags |
+| M6 | Collection, shop, deck editor | 13 | 0 | 8 | 5 | Buy → build deck → duel loop |
 | M7 | Content: city, story, opponents | 16 | 0 | 7 | 9 | Content-complete vertical slice |
-| M8 | Save, settings, audio, polish | 12 | 0 | 2 | 10 | Quit/resume without loss |
+| M8 | Save, settings, audio, polish | 12 | 0 | 3 | 9 | Quit/resume without loss |
 | M9 | QA, tests, packaging, licensing | 12 | 0 | 0 | 12 | Release candidate |
 
 **Honest state of the codebase (2026-12-18, Session 5):** the Unity project **compiles cleanly in Unity 2022.3.55f1** (batchmode import, 0 errors) and a 34-test PlayMode suite passes in Unity: district grids and connectivity, all campaign graphs and both broadcast endings, save JSON round-trip, Ines' stall purchase, district travel, duel-screen start, generated art loading, and AI-vs-AI duels on the Sacred engine. The ocgcore/WindBot path in `Assets/Scripts/Duel/` is still **dormant and unverified** - it needs the native library and card data. Nobody has played the game by hand yet; UI layout, feel and difficulty still need a human.
 
 **Session 2 note (2026-12-18).** The repository is no longer on the Session-1 plan: it is a clean **Unity 2022.3.55f1 LTS** project (built-in RP, code-only uGUI) and the ocgcore/WindBot duel path is dormant because `libocgcore`, `cards.cdb` and the Lua scripts are not shipped. Duels run on a hand-written Master Rule 5 engine plus a JSON codex (`Assets/Scripts/Sacred/`), with a progression layer on top (`SacredRpg`). The overworld added this session is code-drawn (`Assets/Scripts/Overworld/`) and is now the entry screen. All of it is still unverified.
 
-**Next action:** Have a person play Last Crossing from a fresh save in Unity and judge the layout and both broadcasts (the graph logic itself is now covered by `CampaignGraphTests`). Next engineering work: fix R-21 (dialogue after a duel is lost), grant starter cards (M6-05), add the save-version field (M8-04), and give the AI card-setting/positioning smarts (R-24). The old M0/M1 ocgcore items stay dormant until the native pieces exist.
+**Next action:** Run all PlayMode tests including LocalDeckTests and Neon Harbor > Check duel rules. Exercise F8 draft/save/cancel, post-victory return and protected saves on a copy. Session 5 baseline follows. Have a person play Last Crossing from a fresh save in Unity and judge the layout and both broadcasts (the graph logic itself is now covered by `CampaignGraphTests`). Next engineering work: fix R-21 (dialogue after a duel is lost), grant starter cards (M6-05), add the save-version field (M8-04), and give the AI card-setting/positioning smarts (R-24). The old M0/M1 ocgcore items stay dormant until the native pieces exist.
 
 ---
 
@@ -158,6 +158,10 @@ Overworld  (GridPlayerController, Npc, MapExit)
 - **Save:** `Application.persistentDataPath/save.json` via Newtonsoft (`money`, `collection{code:count}`, `deck`, `flags`). `Dictionary<uint,int>` and `HashSet<string>` round-trip is **untested**.
 
 ---
+
+### Session 6 local card workflow
+ImportCards.py reads local CDB/JSON into StreamingAssets/Sacred/local-library.json. IDs use a billion offset. Catalogue entries are searchable; only supported normal and normal tuner records go into CardCodex. F8 in OverworldScreen opens LocalLibrary. One draft, saved via SaveData.deck. Built-in and imported cards share the editor. Save format v1 reads unversioned data; SaveData.PathOverride retained.
+Night Watch carried forward: custom engine, new art, Link-2, Pendulum, corrected opening/overlay mechanics. Fixed assigned extra zones, simplified targets, fusion and chains remain.
 
 ## 6. Reference sources (verify here, do not guess)
 
@@ -327,7 +331,7 @@ Engine/host/state, verified by real duels.
 - [~] **M5-04** OnGUI `DialogueUI`.
 - [~] **M5-05** Sample NPC (`harbor_vendor.json`).
 - [~] **M5-06** `requiresFlag`/`elseNext` branching.
-- [ ] **M5-07** Fix post-duel text logic (persistent `beat_<id>` flag shows win text after a later loss). Use a transient `last_duel_result` value or per-duel flags (R-05).
+- [~] **M5-07** Fix post-duel text logic (persistent `beat_<id>` flag shows win text after a later loss). Use a transient `last_duel_result` value or per-duel flags (R-05).
 - [ ] **M5-08** Add more conditions: `requiresItem`, `requiresMoney`, `requiresNotFlag`, comparisons.
 - [ ] **M5-09** Typewriter text, skip, portraits, speaker name box (uGUI).
 - [ ] **M5-10** Localization-ready strings (string table keys instead of inline text).
@@ -340,9 +344,9 @@ Engine/host/state, verified by real duels.
 - [~] **M6-03** `ShopUI` (OnGUI) with card names from the cdb.
 - [~] **M6-04** `DeckBuilder.FromCollection` (3-copy cap, 40–60 main, ≤ 15 extra).
 - [~] **M6-05** (partial) Starter flow — **missing:** nothing grants the player any cards, so the first duel will always say "need 40 cards". Add a starter-set grant (e.g. dialogue `give:` or a "starter deck" action).
-- [ ] **M6-06** Real deck editor: collection browser, search/filter (type, attribute, level, text), add/remove, save multiple decks.
-- [ ] **M6-07** Deck validation: copy limits, banlist (optional LFLIST), min/max sizes, extra deck rules. Show errors in the editor.
-- [ ] **M6-08** Persist the chosen deck (`SaveData.deck`) and make duels use it (currently ignored).
+- [~] **M6-06** Real deck editor: collection browser, search/filter (type, attribute, level, text), add/remove, save multiple decks.
+- [~] **M6-07** Deck validation: copy limits, banlist (optional LFLIST), min/max sizes, extra deck rules. Show errors in the editor.
+- [~] **M6-08** Persist the chosen deck (`SaveData.deck`) and make duels use it (currently ignored).
 - [ ] **M6-09** Booster packs/random rewards with seeded RNG and a pack-opening screen.
 - [ ] **M6-10** Shop restock/stock persistence across sessions (stock is currently in-memory only).
 - [ ] **M6-11** Card info popup in the shop (full effect text, art).
@@ -371,7 +375,7 @@ Engine/host/state, verified by real duels.
 - [~] **M8-01** Save write on shop/duel completion (`SaveData.Save`).
 - [ ] **M8-02** Title screen: New Game / Continue / Settings / Quit; multiple save slots.
 - [ ] **M8-03** Save position + map, not just inventory/flags.
-- [ ] **M8-04** Verify `Dictionary<uint,int>` and `HashSet<string>` JSON round-trip (R-06); add a save-version field + migration. *Note 2026-12-18:* the round-trip is now verified by `SaveSerializationTests` (passes in Unity); the save-version field and migration are still missing.
+- [~] **M8-04** Verify `Dictionary<uint,int>` and `HashSet<string>` JSON round-trip (R-06); add a save-version field + migration. *Note 2026-12-18:* the round-trip is now verified by `SaveSerializationTests` (passes in Unity); the save-version field and migration are still missing.
 - [ ] **M8-05** Settings: volume, resolution, fullscreen, text speed, duel animation speed, key rebinding.
 - [ ] **M8-06** Audio manager: music crossfade, SFX bus, duel cues.
 - [ ] **M8-07** Autosave and crash-safe writes (write temp, then replace).
@@ -437,6 +441,8 @@ Engine/host/state, verified by real duels.
 
 Last Crossing risk: shared roster wins can bypass story gates. Verify quest HUD fit and duel returns in Unity.
 
+Session 6 supersedes R-11/R-12 for SacredRpg: Boot already seeds a deck and BuildMainDeck reads it. Empty decks now keep purchases. R-21: reopen current graph on a win only. R-24: phase changes retained, setting and position choices added. M6-06 single active deck only. M6-07 no banlist. M8-04 v1 migration written. All require Unity verification. Older issue descriptions above are historical.
+
 ## 10. Third-party components and licenses
 
 | Component | Use | License | Status |
@@ -478,6 +484,8 @@ Add every new dependency here with its license and where it is used.
 
 2026-12-18: Prioritize original story over M0. Reuse the existing custom duel engine and original art.
 
+2026-12-18: Rebased source patch onto 4af7292. Keep the native path dormant. Use local data only, no Lua execution.
+
 ## 12. Session log (append only — newest at the bottom)
 
 | # | Date | Agent / model | Goal | What changed | Verified (and how) | NOT verified / handoff |
@@ -491,6 +499,8 @@ Add every new dependency here with its license and where it is used.
 
 | 4 | 2026-12-18 | Codex | Connect the four districts with an original campaign | Two new districts, HUD, five graphs | Static route and graph checks only | Unity unavailable |
 | 5 | 2026-12-18 | SubQ Savant 1.4 (OpenCode, Windows PC, Unity 2022.3.55f1 installed) | Compile the project for real and verify the Last Crossing campaign in automated PlayMode tests; fix what fails | Added `Assets/Tests/PlayMode/` (`NeonHarbor.Tests.asmdef` + 5 test files covering maps, campaign graphs, save JSON, shop/overworld integration and AI-vs-AI duels). Fixed `DuelAi.Plan` to advance phases. Added a test-only `SaveData.PathOverride` so test runs write `save.test.json`, never the player's save. README gained a Tests section. | Unity 2022.3.55f1 batchmode: project imported with **0 compile errors**; **34/34 PlayMode tests pass** on the final two runs (`-runTests -testPlatform PlayMode`, results at `%TEMP%\opencode\test_results2.xml` / `test_results3.xml`). The first run failed the soak test with "the AI never declared an attack in any duel" (0 attacks), which the DuelAi fix resolved. The user's `save.json` md5 was unchanged after the final run. | Manual play, on-screen layout/feel, a full duel driven through the UI, save-version migration (M8-04), and R-21 (dialogue after a duel). |
+
+| 6 | 2026-12-18 | Codex | Integrate Night Watch and local deck editor on 4af7292, address R-21 and save migration | F8, importer, save v1, win return, AI and four PlayMode tests | TestImport.py (20,001 synthetic unique entries), check.py, validate.py passed | Unity unavailable |
 
 ## 13. Quick reference
 

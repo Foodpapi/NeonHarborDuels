@@ -178,23 +178,51 @@ namespace NeonHarbor.Sacred
         {
             const float slotW = 150f, slotH = 96f, gap = 16f;
             float rowWidth = 5f * slotW + 4f * gap;
-            float x0 = -rowWidth * 0.5f;
+            float x0 = (slotW - rowWidth) * 0.5f;
 
             for (int i = 0; i < DuelEngine.MonsterSlots; i++)
             {
-                float x = x0 + i * (slotW + gap);
-                oppMonsterButtons.Add(MakeSlot("OppMonster" + i, new Vector2(slotW, slotH), new Vector2(x, 300f), () => OnOppMonsterClicked(i)));
-                playerMonsterButtons.Add(MakeSlot("PlayerMonster" + i, new Vector2(slotW, slotH), new Vector2(x, -300f), () => OnPlayerMonsterClicked(i)));
+                int z = i;
+                float x = x0 + (i == 5 ? 1 : i) * (slotW + gap);
+                oppMonsterButtons.Add(MakeSlot("OppMonster" + i, new Vector2(slotW, slotH), new Vector2(-x, i == 5 ? 0f : 300f), () => OnOppMonsterClicked(z)));
+                playerMonsterButtons.Add(MakeSlot("PlayerMonster" + i, new Vector2(slotW, slotH), new Vector2(x, i == 5 ? 0f : -300f), () => OnPlayerMonsterClicked(z)));
             }
             for (int i = 0; i < DuelEngine.SpellSlots; i++)
             {
-                float x = x0 + i * (slotW + gap);
-                oppSpellButtons.Add(MakeSlot("OppSpell" + i, new Vector2(slotW, 78f), new Vector2(x, 200f), () => { }));
-                playerSpellButtons.Add(MakeSlot("PlayerSpell" + i, new Vector2(slotW, 78f), new Vector2(x, -200f), () => OnPlayerSpellClicked(i)));
+                int z = i;
+                float x = x0 + (i == 5 ? 1 : i) * (slotW + gap);
+                oppSpellButtons.Add(MakeSlot("OppSpell" + i, new Vector2(slotW, 78f), new Vector2(-x, 200f), () => { }));
+                playerSpellButtons.Add(MakeSlot("PlayerSpell" + i, new Vector2(slotW, 78f), new Vector2(x, -200f), () => OnPlayerSpellClicked(z)));
             }
 
-            MakeSlot("OppPendulum", new Vector2(90f, 78f), new Vector2(x0 - 110f, 200f), () => { });
-            MakeSlot("PlayerPendulum", new Vector2(90f, 78f), new Vector2(x0 - 110f, -200f), () => { });
+            MakeButton("Swing", "Pendulum", new Vector2(190f,50f), new Vector2(-830f,-105f),
+                () => ShowSwing(new List<DuelCard>()));
+        }
+
+        void ShowSwing(List<DuelCard> selected)
+        {
+            var field = engine.Sides[Human];
+            var pool = new List<DuelCard>(field.Extra);
+            pool.AddRange(field.Hand);
+            var labels = new List<string> { "Pendulum  /  Select monsters between your scales" };
+            var actions = new List<Action> { null };
+            foreach (var c in pool)
+            {
+                if (!engine.CanSwing(Human,c)) continue;
+                labels.Add((selected.Contains(c) ? "[+] " : "") + c.Def.name + (field.Extra.Contains(c) ? " (Extra)" : ""));
+                actions.Add(() => {
+                    if (!selected.Remove(c)) selected.Add(c);
+                    ShowSwing(selected);
+                });
+            }
+            if (selected.Count > 0)
+            {
+                labels.Add("Summon " + selected.Count);
+                actions.Add(() => engine.Swing(Human,selected));
+            }
+            labels.Add(labels.Count == 1 ? "No eligible monsters / Close" : "Cancel");
+            actions.Add(null);
+            ShowContext(labels,actions);
         }
 
         Button MakeSlot(string name, Vector2 size, Vector2 pos, Action onClick)
@@ -207,7 +235,11 @@ namespace NeonHarbor.Sacred
 
         Button MakeButton(string name, string label, Vector2 size, Vector2 pos, Action onClick)
         {
-            return UIFactory.CreateButton(root, name, label, size, pos, onClick);
+            Transform parent = root;
+            if (name.StartsWith("Prompt")) parent = promptPanel.transform;
+            if (name.StartsWith("Context") || name.StartsWith("Mat") || name == "SummonExtra" || name == "CancelExtra")
+                parent = contextPanel.transform;
+            return UIFactory.CreateButton(parent, name, label, size, pos, onClick);
         }
 
         /// <summary>Paints the generated harbor backdrop behind every widget on the duel screen.</summary>
@@ -377,7 +409,7 @@ namespace NeonHarbor.Sacred
                 var m = opp.Monsters[i];
                 if (m == null) continue;
                 int z = i;
-                labels.Add(m.Def.name + " (" + engine.EffectiveAtk(Ai, m) + "/" + engine.EffectiveDef(Ai, m) + ")");
+                labels.Add(m.Set ? "Set monster / zone " + (z+1) : m.Def.name + " (" + engine.EffectiveAtk(Ai, m) + "/" + engine.EffectiveDef(Ai, m) + ")");
                 actions.Add(() => { engine.DeclareAttack(Human, fromZone, z); });
             }
             labels.Add("Cancel");
@@ -432,14 +464,13 @@ namespace NeonHarbor.Sacred
                 {
                     labels.Add("Summon (ATK)");
                     actions.Add(() => engine.NormalSummon(Human, handIndex, false));
-                    labels.Add("Summon (DEF)");
-                    actions.Add(() => engine.NormalSummon(Human, handIndex, true));
+
                     labels.Add("Set");
                     actions.Add(() => engine.SetMonster(Human, handIndex));
                 }
                 if (card.Def.IsPendulum && card.Def.pendulumEffect != null)
                 {
-                    labels.Add("Pendulum");
+                    labels.Add("Set scale " + card.Def.pendulumScale);
                     actions.Add(() => engine.ActivatePendulum(Human, handIndex));
                 }
             }
@@ -479,6 +510,7 @@ namespace NeonHarbor.Sacred
             {
                 int idx = i;
                 var d = extra[i].Def;
+                if (d.IsPendulum) continue;
                 labels.Add(d.name + "  ·  " + DescribeExtraRequirement(d));
                 actions.Add(() => { extraIndex = idx; pickedMaterials.Clear(); ShowMaterialPicker(); });
             }
@@ -489,6 +521,7 @@ namespace NeonHarbor.Sacred
 
         string DescribeExtraRequirement(CardDef d)
         {
+            if (d.IsLink) return "LINK-2 / 2 face-up";
             if (d.IsFusion) return "Fusion: " + string.Join(" + ", d.materials != null ? d.materials : new List<string>());
             if (d.IsSynchro) return "Synchro: 1 Tuner + levels totalling " + d.level;
             if (d.IsXyz) return "Xyz: 2 level " + d.level + " monsters";
@@ -510,7 +543,7 @@ namespace NeonHarbor.Sacred
                 int z = zones[i];
                 var m = engine.Sides[Human].Monsters[z];
                 string label = m.Def.name + "  Lv" + m.LevelOrRank + "  " + engine.EffectiveAtk(Human, m) + "/" + engine.EffectiveDef(Human, m);
-                var btn = MakeButton("Mat" + z, label, new Vector2(320f, 44f), new Vector2(0f, 20f - i * 50f), () =>
+                var btn = MakeButton("Mat" + z, label, new Vector2(320f, 44f), new Vector2(0f, 104f - i * 50f), () =>
                 {
                     if (pickedMaterials.Contains(z)) pickedMaterials.Remove(z); else pickedMaterials.Add(z);
                     ShowMaterialPicker();
@@ -526,7 +559,7 @@ namespace NeonHarbor.Sacred
             {
                 var materialArray = new int[pickedMaterials.Count];
                 pickedMaterials.CopyTo(materialArray);
-                engine.SummonFromExtra(Human, extraIndex, materialArray);
+                if (!engine.SummonFromExtra(Human, extraIndex, materialArray)) OnLog("Check materials and free zones.");
                 HideContext();
                 Refresh();
             });
@@ -549,7 +582,7 @@ namespace NeonHarbor.Sacred
                     continue;
                 }
                 int index = i;
-                var btn = MakeButton("Context" + i, labels[i], new Vector2(280f, 48f), new Vector2(0f, 40f - (index - 1) * 52f), () =>
+                var btn = MakeButton("Context" + i, labels[i], new Vector2(280f, 48f), new Vector2(labels.Count > 9 ? ((index-1)/8 - 0.5f)*340f : 0f, 175f - ((index - 1)%8) * 52f), () =>
                 {
                     var a = actions[index];
                     HideContext();
@@ -628,7 +661,7 @@ namespace NeonHarbor.Sacred
             RenderField(Ai, oppMonsterButtons, oppSpellButtons, showBacks: true);
             RenderHand();
 
-            logText.text = string.Join("\n", logLines.Count == 0 ? new[] { "Duel start." } : logLines);
+            logText.text = logLines.Count == 0 ? "Duel start." : string.Join("\n", logLines.GetRange(Math.Max(0,logLines.Count-14), Math.Min(14,logLines.Count)));
 
             if (engine.Pending != shownPrompt)
             {
@@ -682,9 +715,12 @@ namespace NeonHarbor.Sacred
             if (c.Set || (!c.FaceUp && side == Ai)) return "?";
             if (isMonster)
             {
+                if (c.Def.IsLink) return c.Def.name + "\nLINK-2  " + engine.EffectiveAtk(side,c);
+                if (c.Def.IsXyz) return c.Def.name + "\n" + (c.DefensePosition ? "DEF " + engine.EffectiveDef(side,c) : "ATK " + engine.EffectiveAtk(side,c)) + "  [" + c.Materials + "]";
                 string pos = c.DefensePosition ? "DEF" : "ATK";
                 return c.Def.name + "\n" + pos + " " + engine.EffectiveAtk(side, c) + "/" + engine.EffectiveDef(side, c);
             }
+            if (c.Def.IsPendulum) return c.Def.name + "\nScale " + c.Def.pendulumScale;
             string kind = c.Def.IsTrap ? "Trap" : c.Def.RawKind;
             return c.Def.name + "\n" + kind;
         }
@@ -718,7 +754,7 @@ namespace NeonHarbor.Sacred
                 btn.gameObject.SetActive(i < hand.Count);
                 if (i >= hand.Count) continue;
                 btn.GetComponent<RectTransform>().anchoredPosition =
-                    new Vector2(-(hand.Count - 1) * 71f + i * 142f, -450f);
+                    new Vector2((i - (hand.Count - 1) * 0.5f) * Mathf.Min(142f, 900f / Mathf.Max(1, hand.Count-1)), -450f);
                 var c = hand[i];
                 string stats = c.Def.IsMonster
                     ? c.Def.level + "★ " + c.Def.atk + "/" + c.Def.def
@@ -763,3 +799,4 @@ namespace NeonHarbor.Sacred
         }
     }
 }
+

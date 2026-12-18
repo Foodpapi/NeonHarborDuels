@@ -10,6 +10,9 @@ namespace NeonHarbor
     {
         public static SaveData Current { get; private set; } = Load();
 
+        public const int CurrentVersion = 1;
+        public int version = CurrentVersion;
+        [JsonIgnore] public bool ReadOnly { get; private set; }
         public int money = 500;
         public Dictionary<uint, int> collection = new();
         public List<uint> deck = new();
@@ -43,13 +46,34 @@ namespace NeonHarbor
             return true;
         }
 
-        public void Save() => File.WriteAllText(PathOnDisk, JsonConvert.SerializeObject(this));
+        public void Save()
+        {
+            if (ReadOnly) { Debug.LogWarning("Save protected: unsupported or damaged data."); return; }
+            string path=PathOnDisk;
+            File.WriteAllText(path+".tmp",JsonConvert.SerializeObject(this));
+            if (File.Exists(path)) File.Replace(path+".tmp",path,path+".bak");
+            else File.Move(path+".tmp",path);
+        }
+
+        public static SaveData FromJson(string json)
+        {
+            var obj=Newtonsoft.Json.Linq.JObject.Parse(json);
+            int v=(int?)obj["version"] ?? 0;
+            if (v<0 || v>CurrentVersion) throw new InvalidDataException("Unsupported save version "+v);
+            var data=obj.ToObject<SaveData>();
+            data.collection ??= new Dictionary<uint,int>();
+            data.deck ??= new List<uint>();
+            data.flags ??= new HashSet<string>();
+            data.version=CurrentVersion;
+            return data;
+        }
 
         static SaveData Load()
         {
-            try { if (File.Exists(PathOnDisk)) return JsonConvert.DeserializeObject<SaveData>(File.ReadAllText(PathOnDisk)); }
-            catch { /* corrupt save: start fresh */ }
+            try { if (File.Exists(PathOnDisk)) return FromJson(File.ReadAllText(PathOnDisk)); }
+            catch (System.Exception ex) { Debug.LogWarning(ex.Message); return new SaveData { ReadOnly=true }; }
             return new SaveData();
         }
     }
 }
+
