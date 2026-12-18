@@ -1,0 +1,81 @@
+using System.Collections.Generic;
+using System.IO;
+using Newtonsoft.Json;
+using UnityEngine;
+
+namespace NeonHarbor
+{
+    /// <summary>Everything persisted between sessions: money, card collection, deck, story flags.</summary>
+    public class SaveData
+    {
+        public static SaveData Current { get; private set; } = Load();
+
+        public const int CurrentVersion = 1;
+        public int version = CurrentVersion;
+        [JsonIgnore] public bool ReadOnly { get; private set; }
+        public int crownStep;
+        public int simMachine, simPoints;
+        public int money = 500;
+        public Dictionary<uint, int> collection = new();
+        public List<uint> deck = new();
+        public HashSet<string> flags = new();
+
+        // Overworld position, so a reload drops the player back where they were.
+        public string mapId = "";
+        public int posX;
+        public int posY;
+
+        /// <summary>Test hook: when set, Save() writes here instead of the player's real save file.</summary>
+        public static string PathOverride;
+
+        static string PathOnDisk => string.IsNullOrEmpty(PathOverride)
+            ? System.IO.Path.Combine(Application.persistentDataPath, "save.json")
+            : PathOverride;
+
+        public bool HasFlag(string f) => flags.Contains(f);
+        public void SetFlag(string f) => flags.Add(f);
+
+        public void AddCard(uint code, int n)
+        {
+            collection.TryGetValue(code, out var have);
+            collection[code] = have + n;
+        }
+
+        public bool TrySpend(int amount)
+        {
+            if (money < amount) return false;
+            money -= amount;
+            return true;
+        }
+
+        public void Save()
+        {
+            if (ReadOnly) { Debug.LogWarning("Save protected: unsupported or damaged data."); return; }
+            string path=PathOnDisk;
+            File.WriteAllText(path+".tmp",JsonConvert.SerializeObject(this));
+            if (File.Exists(path)) File.Replace(path+".tmp",path,path+".bak");
+            else File.Move(path+".tmp",path);
+        }
+
+        public static SaveData FromJson(string json)
+        {
+            var obj=Newtonsoft.Json.Linq.JObject.Parse(json);
+            int v=(int?)obj["version"] ?? 0;
+            if (v<0 || v>CurrentVersion) throw new InvalidDataException("Unsupported save version "+v);
+            var data=obj.ToObject<SaveData>();
+            data.collection ??= new Dictionary<uint,int>();
+            data.deck ??= new List<uint>();
+            data.flags ??= new HashSet<string>();
+            data.version=CurrentVersion;
+            return data;
+        }
+
+        static SaveData Load()
+        {
+            try { if (File.Exists(PathOnDisk)) return FromJson(File.ReadAllText(PathOnDisk)); }
+            catch (System.Exception ex) { Debug.LogWarning(ex.Message); return new SaveData { ReadOnly=true }; }
+            return new SaveData();
+        }
+    }
+}
+

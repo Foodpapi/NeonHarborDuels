@@ -1,0 +1,551 @@
+# CONTEXT_LOG.MD — Neon Harbor Duels
+
+> **READ THIS FILE FIRST, IN FULL, AT THE START OF EVERY SESSION. UPDATE IT BEFORE YOU STOP.**
+> It is the single source of truth for what this project is, what is done, what is only *claimed* done, and what to do next.
+> It must make sense to any agent or human, regardless of which AI model or tool they use.
+
+---
+
+## 0. Agent protocol (mandatory)
+
+### 0.1 Start of session
+1. Read this whole file. Then read `README.md` for setup steps.
+2. Read **§3 Status dashboard** and **§9 Known issues**, then pick the **first unchecked item in the lowest-numbered unfinished milestone** (§8) unless the user says otherwise.
+3. Append a new row to **§12 Session log** with the date, your agent/model name, and your intended goal. Do this *before* writing code.
+4. If the user's request conflicts with this file, follow the user, then record the change in **§11 Decision log**.
+
+### 0.2 During the session
+- Work one milestone item at a time. Do not mark an item done because the code *exists*; mark it per the status legend below.
+- Never invent byte layouts, API signatures, card codes, or file formats. Verify against the reference sources in §6 and cite where you checked (file + function) in the item's note or the decision log.
+- Keep changes small and compilable. If you cannot compile or run (no Unity/.NET), say so in the session log and keep the item at `[~]`.
+- Do not add content copied from any commercial game (see §2.3). Placeholder and original content only.
+
+### 0.3 End of session (do all of these)
+1. Update every checklist item you touched, using the legend.
+2. Update §3 (dashboard counts and "Next action").
+3. Add new bugs/risks to §9; move fixed ones to the "Resolved" list with the date.
+4. Finish your §12 session-log row: what changed, what was verified (and how), what was *not* verified.
+5. If you changed architecture, file layout, protocols or data formats, update §5 and/or §7.
+6. Never delete history. Strike through or move to "Resolved"; do not rewrite old log rows.
+
+### 0.4 Status legend
+| Mark | Meaning |
+|------|---------|
+| `[ ]` | Not started |
+| `[~]` | **Written but unverified** — code/data exists, has *not* been compiled and/or run and observed working |
+| `[x]` | **Done and verified** — compiled AND observed working (state how in the note, e.g. "ran DuelConsoleTest, bot took a turn") |
+| `[!]` | Blocked — add the blocker in the note |
+| `[-]` | Dropped on purpose — add the reason in the Decision log |
+
+Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read the code and it looks right" does not.
+
+---
+
+## 1. One-paragraph summary
+
+**Neon Harbor Duels** is an original single-player 2D top-down card-duel RPG built in **Unity 6 LTS (6000.0, 2D URP)**. The player walks around a small harbor city, talks to characters, buys cards at shops, builds a deck from their collection, and duels NPCs. Duel rules are enforced by EDOPro's open-source **`ocgcore`** (native library, API v11). AI opponents are an **unmodified WindBot** that connects to a tiny local YGOPro-protocol host that the game runs on `127.0.0.1`. The city, characters, story, text and art are original and are to be authored for this project.
+
+---
+
+## 2. Vision, scope and rules of engagement
+
+### 2.1 Target experience
+- Walk → talk → shop → build deck → duel → earn money/cards → unlock more of the city. A complete loop in 30–60 minutes of play for the first release.
+- Offline, single player, Windows first (the reference setup uses a Windows Unity install and a Windows WindBot build). Other platforms are stretch goals.
+
+### 2.2 In scope (v1.0)
+- One city hub (≥ 4 districts/maps), ≥ 8 NPCs, ≥ 5 duelable opponents with distinct WindBot decks, 2 shops, a deck editor, save/load, a story flag system, a complete duel UI with card images (user-supplied), basic audio.
+
+### 2.3 Legal and content rules (non-negotiable)
+- **This is an original game.** It is *not* a copy or port of any commercial game's map, dialogue, characters, art or music. Do not recreate a specific commercial game's overworld, scripts, character designs, or text. If asked to, make an original instead.
+- Card game data (`cards.cdb`, card Lua scripts, card images) come from the **user's own** installs of open-source projects (ProjectIgnis / EDOPro). Do not commit them to this repo and do not paste them into docs. Card *codes* in sample data are references into the user's database.
+- Licenses to respect before distribution: `ocgcore` is **AGPL-3.0**; WindBot and ProjectIgnis card scripts have their own licenses; `SQLite.cs` (sqlite-net) is MIT. Record any new third-party code in §10.
+- Do not copy copyrighted text (lyrics, book passages, etc.) into dialogue or docs.
+
+### 2.4 Out of scope for v1.0
+- Online play / matchmaking, rated play, replays, mobile builds, Workshop/mod tools.
+
+---
+
+## 3. Status dashboard (UPDATE EVERY SESSION)
+
+**Last updated:** 2026-12-18 by SubQ Savant 1.4, Session 5 (first real Unity run + automated tests).
+
+| Milestone | Title | Items | `[x]` | `[~]` | `[ ]` | Gate |
+|---|---|---|---|---|---|---|
+| M0 | Toolchain & environment | 11 | 0 | 0 | 11 | Unity opens project; all native pieces present |
+| M1 | First compile & smoke test | 10 | 1 | 0 | 9 | Bot takes a turn in `DuelConsoleTest` |
+| M2 | Duel engine correctness | 22 | 0 | 11 | 11 | A full duel completes, both sides, no stalls |
+| M3 | Real duel UI | 14 | 0 | 0 | 14 | Duel is playable with mouse, art, animation |
+| M4 | Overworld core | 14 | 0 | 5 | 9 | Walk between 2+ maps with collisions |
+| M5 | Dialogue & NPCs | 12 | 0 | 7 | 5 | NPC conversations drive shop, duel, flags |
+| M6 | Collection, shop, deck editor | 13 | 0 | 8 | 5 | Buy → build deck → duel loop |
+| M7 | Content: city, story, opponents | 16 | 0 | 7 | 9 | Content-complete vertical slice |
+| M8 | Save, settings, audio, polish | 12 | 0 | 3 | 9 | Quit/resume without loss |
+| M9 | QA, tests, packaging, licensing | 12 | 0 | 0 | 12 | Release candidate |
+
+**Honest state of the codebase (2026-12-18, Session 5):** the Unity project **compiles cleanly in Unity 2022.3.55f1** (batchmode import, 0 errors) and a 34-test PlayMode suite passes in Unity: district grids and connectivity, all campaign graphs and both broadcast endings, save JSON round-trip, Ines' stall purchase, district travel, duel-screen start, generated art loading, and AI-vs-AI duels on the Sacred engine. The ocgcore/WindBot path in `Assets/Scripts/Duel/` is still **dormant and unverified** - it needs the native library and card data. Nobody has played the game by hand yet; UI layout, feel and difficulty still need a human.
+
+**Session 2 note (2026-12-18).** The repository is no longer on the Session-1 plan: it is a clean **Unity 2022.3.55f1 LTS** project (built-in RP, code-only uGUI) and the ocgcore/WindBot duel path is dormant because `libocgcore`, `cards.cdb` and the Lua scripts are not shipped. Duels run on a hand-written Master Rule 5 engine plus a JSON codex (`Assets/Scripts/Sacred/`), with a progression layer on top (`SacredRpg`). The overworld added this session is code-drawn (`Assets/Scripts/Overworld/`) and is now the entry screen. All of it is still unverified.
+
+**Next action:** Verify M after admissions, deck loan versus F8 deck, DP purchase, six clears and Sorn gate in PlayMode. Run Unity 2022.3.55f1 PlayMode including CrownTests, check keyboard/mouse, F8, travel, victory/withdraw, save reload and ending. Prior work: Put local data in Assets/Cards and run ImportCards.bat without arguments on Windows, then check F8 art and hand images.  Run all PlayMode tests including LocalDeckTests and Neon Harbor > Check duel rules. Exercise F8 draft/save/cancel, post-victory return and protected saves on a copy. Session 5 baseline follows. Have a person play Last Crossing from a fresh save in Unity and judge the layout and both broadcasts (the graph logic itself is now covered by `CampaignGraphTests`). Next engineering work: fix R-21 (dialogue after a duel is lost), grant starter cards (M6-05), add the save-version field (M8-04), and give the AI card-setting/positioning smarts (R-24). The old M0/M1 ocgcore items stay dormant until the native pieces exist.
+
+---
+
+## 4. Environment & prerequisites
+
+| Item | Where / how | Status |
+|---|---|---|
+| Unity 6 LTS (6000.0.x), 2D URP | `C:\Program Files\Unity` on the user's PC (not reachable from the cloud sandbox) | user-side |
+| `ocgcore` shared library (API v11) | Build from `edo9300/ygopro-core`, name it `ocgcore` (`ocgcore.dll` / `libocgcore.so`), place in `Assets/Plugins/x86_64/` | not built |
+| WindBot build | Build `ProjectIgnis/windbot`; copy to `Assets/StreamingAssets/WindBot/` with `Decks/`, `bots.json`, `cards.cdb`, native `sqlite3` | not built |
+| Card scripts | `ProjectIgnis/CardScripts` (`c<code>.lua`, `constant.lua`, `utility.lua`, …); point `DuelDebugView.scriptsFolder` at it | not fetched |
+| `cards.cdb` | In the WindBot folder (`StreamingAssets/WindBot/cards.cdb`) | not placed |
+| Native SQLite | `sqlite3.dll` in `Assets/Plugins/x86_64/` (WindBot ships one) | not placed |
+| .NET / Unity compile | Needed to mark anything `[x]` | not available in the authoring sandbox |
+
+Cloud sandbox note: the agent sandbox used in Session 1 is Linux with no Unity. Reference repos were cloned to `/home/claude/ref/ygopro-core` and `/home/claude/ref/windbot` (shallow). They may not exist in a new session — re-clone (`git clone --depth 1`) from GitHub when you need to verify a layout.
+
+---
+
+## 5. Architecture
+
+```
+Overworld  (GridPlayerController, Npc, MapExit)
+  └─ Dialogue (DialogueRunner + JSON graphs)   actions: shop:<id> duel:<id> flag:<n> give:<code>
+       ├─ Shop   (ShopInventory JSON -> ShopService)  + SaveData (money, collection, flags)
+       └─ Duel   (WorldController.StartDuel -> DeckBuilder -> DuelDebugView.Begin -> DuelSession)
+                     DuelSession
+                       ├─ OcgDuel             P/Invoke over ocgcore (OcgNative)
+                       ├─ YgoProLoopbackHost  127.0.0.1 YGOPro-protocol host: human = seat 0, WindBot = seat 1
+                       └─ WindBotLauncher     spawns WindBot.exe -> connects to the host
+```
+
+### 5.1 File map (all under `Assets/Scripts/` unless noted)
+| File | Responsibility |
+|---|---|
+| `NeonHarbor.asmdef` | One assembly, `allowUnsafeCode`, refs InputSystem + Newtonsoft |
+| `Duel/OcgNative.cs` | Native structs + `DllImport`s for ocgcore v11 |
+| `Duel/OcgDuel.cs` | Safe wrapper: create duel, add cards, process, drain messages, set response; `ICardSource`, `IScriptSource` |
+| `Duel/YgoProLoopbackHost.cs` | TCP host, lobby handshake with WindBot, duel loop, hidden-info masking (draws only), human/bot response routing |
+| `Duel/WindBotLauncher.cs` | Starts `WindBot.exe` with Name/Deck/Host/Port args |
+| `Duel/DuelSession.cs` | Glue for one duel + events (Message, Prompt, Finished, Failed) |
+| `Duel/DuelProtocol.cs` | Message ids; parsers for idle/battle commands and prompts; reply builders |
+| `Duel/DuelState.cs` | Client mirror of visible duel: LP, turn/phase, lists, slot-based fields, last attack |
+| `Duel/DuelDebugView.cs` | OnGUI duel screen; launchable via `Begin(...)`; handles all prompts listed in §7.3 |
+| `Duel/DuelConsoleTest.cs` | Smoke test MonoBehaviour: ends turn, declines the rest |
+| `Data/CdbCardSource.cs` | `ICardSource` over `cards.cdb` (+ `Name()`, `Describe()`) |
+| `Data/FolderScriptSource.cs` | `IScriptSource` over a folder of Lua |
+| `ThirdParty/SQLite.cs` | sqlite-net single file (MIT) |
+| `Overworld/GridPlayerController.cs`, `Npc.cs` | Tile movement, interact, NPC, `MapExit` |
+| `Dialogue/DialogueRunner.cs`, `SaveData.cs` | Graph runner (pausable), persistent save model |
+| `Shop/ShopService.cs` | `ShopInventory` (JSON-loadable), buy/sell rules |
+| `World/WorldController.cs` | Auto-boots world services; routes `shop:`/`duel:` actions; `DeckBuilder` |
+| `World/DialogueUI.cs`, `ShopUI.cs` | OnGUI dialogue box, shop screen, notice box |
+| `Tests/PlayMode/` | Unity Test Framework suite: maps, campaign graphs, save JSON, overworld integration, AI-vs-AI duel soak (`NeonHarbor.Tests.asmdef`, excluded from builds by `UNITY_INCLUDE_TESTS`) |
+| `StreamingAssets/Dialogue/*.json` | Dialogue graphs |
+| `StreamingAssets/Data/opponents.json`, `shops/*.json` | Opponent and shop data |
+
+### 5.2 Threading model (important)
+- `OcgDuel` is **not thread-safe**. It is created and driven entirely on the host's background thread (`YgoProLoopbackHost.Run`).
+- Duel events (`Message`, `Prompt`, `Finished`, `Failed`) fire on that thread. The UI must queue them and apply on the main thread (`DuelDebugView` does this with a lock + queues).
+- `DuelSession.Dispose()` is called from the main thread while the duel thread may still be running → **race risk** (see §9, R-03).
+
+### 5.3 Data formats
+- **Dialogue JSON:** `{ "nodes": { "<id>": { speaker, text, next, action, requiresFlag, elseNext, choices:[{text,next,action}] } } }`. Actions that return "paused" (`shop:`, `duel:`) hold the dialogue until `DialogueRunner.Resume()`.
+- **Shop JSON:** `{ "shopId", "entries":[{ cardCode, price, stock(-1 = unlimited), requiresFlag }] }`.
+- **Opponents JSON:** `{ "<id>": { displayName, windBotDeck, rewardMoney, rewardCards[], winFlag } }`.
+- **Save:** `Application.persistentDataPath/save.json` via Newtonsoft (`money`, `collection{code:count}`, `deck`, `flags`). `Dictionary<uint,int>` and `HashSet<string>` round-trip is **untested**.
+
+---
+
+### Session 6 local card workflow
+ImportCards.py reads local CDB/JSON into StreamingAssets/Sacred/local-library.json. IDs use a billion offset. Catalogue entries are searchable; only supported normal and normal tuner records go into CardCodex. F8 in OverworldScreen opens LocalLibrary. One draft, saved via SaveData.deck. Built-in and imported cards share the editor. Save format v1 reads unversioned data; SaveData.PathOverride retained.
+Night Watch carried forward: custom engine, new art, Link-2, Pendulum, corrected opening/overlay mechanics. Fixed assigned extra zones, simplified targets, fusion and chains remain.
+
+### Crown of Memory • Session 9
+GameBootstrapper.ShowCrown opens CrownCampaign on a transparent screen. Resources/Crown/Route.txt columns: map index, actor key, first/last Story.txt line inclusive (one-based), feet x/y in 1280×720 coordinates, action, objective. Rivals.txt is JSON keyed by actor, with boss reserved for final Sorn. Keep row order stable for saved crownStep. Nine keepsakes and one-time prizes use crown.* flags. Card inventory, deck and credits are shared with Last Crossing. Map positions and existing flags are independent.
+Run python CheckCrown.py with Pillow. PlayMode coverage is pending. No new native dependencies.
+
+## 6. Reference sources (verify here, do not guess)
+
+| Topic | Where to check |
+|---|---|
+| ocgcore C API, structs | `ygopro-core/ocgapi.h`, `ocgapi_types.h` (API v11) |
+| Message ids, flags, races, attributes | `ocgapi_constants.h` |
+| Prompt layouts and **reply parsing** | `playerop.cpp` (`field::process(SelectXxx)`) |
+| Message writers (move, draw, attack, swap, pos change) | `operations.cpp`, `field.cpp`, `processor.cpp` |
+| `loc_info` wire format (10 bytes: u8 con, u8 loc, u32 seq, u32 pos) | `duel.cpp` / `ocgapi_types.h` |
+| WindBot lobby/handshake, packet framing, message enums | `windbot/Game/GameClient.cs`, `GameBehavior.cs`, `GamePacketFactory.cs`, `YGOSharp.Network/Enums/*` |
+| Card DB schema | `cards.cdb` tables `datas`, `texts` |
+
+Core buffer framing: `OCG_DuelGetMessage` returns repeated `[u32 size][size bytes]`, first byte of each = message id.
+Network framing (host↔WindBot): `[u16 LE length][u8 id][payload]`, length includes the id byte.
+
+---
+
+## 7. Game design
+
+### 7.1 World (placeholders — replace with authored content, keep originals)
+- **Setting:** Neon Harbor, a rain-lit port city. Districts (v1.0 target): *Ferry Landing* (start, shop), *Cranes Row*, *Market Arcade*, *Old Lighthouse* (final area). Names are placeholders and may change; log renames in §11.
+- **Tone:** light, brisk, slightly noir. Short dialogue (≤ 3 lines per beat).
+- **Characters in sample data:** *Ines* (vendor and first opponent). All others TBD in M7.
+
+### 7.2 Core loop and progression
+1. Start with 500 money and an empty collection (first-time flow must grant or sell a starter set — see M6-05).
+2. Buy/sell cards, build a ≥ 40-card deck (`DeckBuilder` currently auto-builds from the collection; a real editor is M6).
+3. Duel NPCs → money, cards, flags that open shops/areas.
+4. Final opponent in the Old Lighthouse ends v1.0.
+
+Economy (initial values, tune in M7): sell price = ½ shop price (50 if unlisted); duel rewards 300–1500 money; locked stock gated by flags.
+
+### 7.3 Duel rules and prompt coverage
+Rules: ocgcore with `DuelModeMr5` flag set (Master Rule 5 bits from `ocgapi_constants.h`), 8000 LP, 5-card hand, 1 draw/turn. Human always seat 0 and goes first (no rock-paper-scissors yet).
+
+| Prompt / message | Parsed | UI | Notes |
+|---|---|---|---|
+| Idle command (11) | `[~]` | `[~]` | reply `(index<<16)|kind` |
+| Battle command (10) | `[~]` | `[~]` | attacker seq is **u8** |
+| Yes/No (13), Effect Yes/No (12) | `[~]` | `[~]` | reply int32 0/1 |
+| Option (14) | `[~]` | `[~]` | reply index |
+| Position (19) | `[~]` | `[~]` | reply position bit |
+| Select card (15) | `[~]` | `[~]` | reply `int32 0, u32 n, u32 idx…` |
+| Select chain (16) | `[~]` | `[~]` | reply index or -1 |
+| Select place/disfield (18, 24) | `[~]` | `[~]` | reply 3 bytes per zone; bit layout in `Prompt.ZoneBit` — **check first** |
+| Select tribute (20) | `[~]` | `[~]` | sum of release params ≥ min |
+| Announce race/attribute/number (140/141/143) | `[~]` | `[~]` | bitmask / bitmask / index |
+| Select unselect card (26) | `[~]` | `[~]` | reply `int32 1, int32 idx` |
+| Select sum (23) | `[ ]` | `[ ]` | auto-declined (-1) — **can stall** |
+| Select counter (22) | `[ ]` | `[ ]` | auto-declined |
+| Sort card/chain (25, 21) | `[ ]` | `[ ]` | auto-declined |
+| Announce card (142) | `[ ]` | `[ ]` | auto-declined |
+| Rock-paper-scissors (132) | `[ ]` | `[ ]` | host skips it |
+| MSG_RETRY (1) | `[ ]` | `[ ]` | not surfaced to the player |
+
+### 7.4 UI direction
+- v1.0: replace OnGUI screens with uGUI or UI Toolkit; card images are loaded from a user-provided folder; 16:9, gamepad + mouse + keyboard.
+- Duel screen layout: opponent field top, player bottom, hand along the bottom edge, graveyard/banished/deck piles at the sides, chain/log panel on the right, phase bar, LP bars.
+
+---
+
+### Last Crossing
+Ines hears a stranded ferry. Ro uncovers a missing bell. Sable identifies a hidden wreck. Voss yields the beacon. The ferryman witnesses the consequences.
+Districts run west to east on row 12, connected both ways. NPC tiles below.
+
+| Victory / flag | Unlock |
+|---|---|
+| beat_ines (Landing 14,9) | Ro (Cranes Row 12,16) |
+| beat_ro | Sable (Market 20,10) |
+| beat_sable | Voss (Beacon 20,10) |
+| beat_voss | Speak again to choose broadcast |
+| public_log | Public ending variant |
+| signal_sent | Ferryman (Landing 10,19) |
+| homecoming | Postgame |
+
+## 8. Milestones and checklists
+
+Each item: `ID` — description — **Done when** (acceptance). Current marks reflect Session 1.
+
+### M0 — Toolchain & environment
+- [ ] **M0-01** Install/verify Unity 6000.0 LTS with 2D + URP modules. *Done when:* Unity Hub lists it; a blank 2D URP project runs.
+- [ ] **M0-02** Open `NeonHarborDuels/` as a project. *Done when:* Unity imports without package-resolution errors (check `Packages/manifest.json` versions resolve; fix versions if not).
+- [ ] **M0-03** Build `ocgcore` v11 as a shared lib named `ocgcore` for Windows x64. *Done when:* `ocgcore.dll` exists and exports `OCG_GetVersion`, `OCG_CreateDuel`, etc. (`dumpbin /exports`).
+- [ ] **M0-04** Copy it to `Assets/Plugins/x86_64/` and set the import settings (x86_64, Windows, Editor). *Done when:* Unity shows no plugin-load warning.
+- [ ] **M0-05** Build WindBot; copy to `StreamingAssets/WindBot/` with `Decks/`, `bots.json`. *Done when:* `WindBot.exe` runs standalone and prints usage/connect errors, not missing-file errors.
+- [ ] **M0-06** Place `cards.cdb` in `StreamingAssets/WindBot/`. *Done when:* opening it in a SQLite browser shows `datas` and `texts`.
+- [ ] **M0-07** Place native `sqlite3.dll` in `Assets/Plugins/x86_64/`. *Done when:* `new CdbCardSource(path)` opens without `DllNotFoundException`.
+- [ ] **M0-08** Fetch ProjectIgnis card scripts to a local folder. *Done when:* `c46986414.lua`-style files and `constant.lua`, `utility.lua` exist; `DuelDebugView.scriptsFolder` points to them.
+- [ ] **M0-09** Create a test scene with an empty GameObject carrying `DuelConsoleTest` (or `DuelDebugView` with `autoStart` on). *Done when:* scene saved.
+- [ ] **M0-10** Confirm WindBot arg names match `WindBotLauncher` (`Name`, `Deck`, `Host`, `Port`, `Version`, `DbPath`, `AssetPath`). *Done when:* checked against `windbot/Program.cs`/`WindBotInfo`; fix launcher if different. *(Unverified in Session 1.)*
+- [ ] **M0-11** Add a `.gitignore` (Library/, Temp/, Logs/, UserSettings/, *.csproj, *.sln, native card data) and init git. *Done when:* clean `git status` after first import.
+
+### M1 — First compile & smoke test
+- [x] **M1-01** Fix all compile errors on first open. *Done when:* Console shows 0 errors. Log fixes in §12. *Verified 2026-12-18 (Session 5): Unity 2022.3.55f1 batchmode imported the project with 0 compile errors. The only fixes this session were in the new test assembly's asmdef (Newtonsoft and a missing namespace).*
+- [ ] **M1-02** Verify `OcgNative` struct layouts and callback signatures against `ocgapi.h` / `ocgapi_types.h` (field order, `OCG_DuelOptions`, `OCG_CardData`, reader/script/log/done callbacks, `OCG_NewCardInfo`, return types). *Done when:* each struct checked line by line; note any change in §11. *(Written from memory of the header in Session 1 — high risk.)*
+- [ ] **M1-03** Verify `OCG_GetVersion` returns major 11 from the built library. *Done when:* `OcgDuel.Create` passes the version check.
+- [ ] **M1-04** Verify the host handshake constants and `HostInfo` layout (`ServerHandshake`, field order/padding) against `GameBehavior.cs`. *Done when:* WindBot proceeds past `JoinGame` instead of disconnecting.
+- [ ] **M1-05** Confirm WindBot connects and sends `UpdateDeck`. *Done when:* host log shows deck parsed; deck count matches the bot deck file.
+- [ ] **M1-06** Confirm `MSG_START` seat handling (host sends byte `1` for seat 1). *Done when:* WindBot's own log shows it knows it is second; verify against `GameBehavior` `MSG_START` handling.
+- [ ] **M1-07** Run `DuelConsoleTest`: duel starts, messages log, human ends turn, bot acts. *Done when:* console shows bot-originated messages (summon/set/draw) over ≥ 2 turns. **Gate for M1.**
+- [ ] **M1-08** Add structured logging (host, core log handler, WindBot stdout) to a file under `persistentDataPath/logs/`. *Done when:* a failed duel produces a readable log.
+- [ ] **M1-09** Surface `OcgDuel.Log` (Lua errors) in the Unity console with the failing script name. *Done when:* a deliberately broken script shows a clear error.
+- [ ] **M1-10** Record the first real console log in §12 and update §3.
+
+### M2 — Duel engine correctness
+Engine/host/state, verified by real duels.
+- [~] **M2-01** `OcgDuel` wrapper (create, add card, start, process, drain, respond, dispose). *Note:* written Session 1.
+- [~] **M2-02** `YgoProLoopbackHost` lobby + duel loop + bot reader thread.
+- [~] **M2-03** Extra-deck split by card type (`ExtraTypes` mask) for WindBot's deck.
+- [~] **M2-04** Hidden-info masking for `MSG_DRAW` (count is **u32 at offset 2**, entries from offset 6).
+- [~] **M2-05** `IdleCommand`/`BattleCommand` parsers + replies.
+- [~] **M2-06** Prompt parsers: yes/no, effect yes/no, option, position, card, chain, place, tribute, announce×3, unselect.
+- [~] **M2-07** `DuelState`: LP, turn, phase, lists, slot fields, overlays, pos change, swap, last attack.
+- [~] **M2-08** `CdbCardSource` (stats, setcodes, pendulum scales, link marker) + names/descriptions.
+- [ ] **M2-09** Verify card-data mapping against core expectations (level encoding, `def` as link marker, setcode packing). *Done when:* a Link/Pendulum/Xyz monster summons correctly in a test duel.
+- [ ] **M2-10** Implement `MSG_SELECT_SUM` (Synchro/Ritual materials) from `playerop.cpp` + reply format. *Done when:* a Synchro Summon completes.
+- [ ] **M2-11** Implement `MSG_SELECT_COUNTER`. 
+- [ ] **M2-12** Implement sort-card / sort-chain prompts (or send the default order and document).
+- [ ] **M2-13** Implement announce-card (type a card name; filter by opcodes).
+- [ ] **M2-14** Surface `MSG_RETRY` to the UI and re-ask the same prompt instead of silently looping.
+- [ ] **M2-15** Rock-paper-scissors / first-player choice (or document "human first" as a design decision).
+- [ ] **M2-16** Mask *all* hidden information sent to the bot and to the human UI (hand moves, set cards, shuffles, face-down monsters, deck reveals) per the YGOPro server's rules.
+- [ ] **M2-17** Handle WindBot crash/disconnect and core exceptions: show an error, end the duel cleanly, no frozen UI.
+- [ ] **M2-18** Fix the dispose race between the main thread and the duel thread (see R-03).
+- [ ] **M2-19** Full-duel soak test: 20 duels vs. 3 different bot decks, zero stalls. *Gate for M2.*
+- [~] **M2-20** Mirror more events in `DuelState` (battle results, counters, equips, chain links, shuffle).
+- [~] **M2-21** `DuelConsoleTest` harness (auto-end-turn).
+- [~] **M2-22** `DuelSession` events wiring.
+
+### M3 — Real duel UI (replace `DuelDebugView` OnGUI)
+- [ ] **M3-01** Choose uGUI vs UI Toolkit; record in §11.
+- [ ] **M3-02** Duel scene/prefab layout (fields, hand, piles, LP, phase bar).
+- [ ] **M3-03** Card view prefab: face-up/down, ATK/DEF orientation, overlay count, counters.
+- [ ] **M3-04** Card image loader from a user folder (`<code>.jpg`), with a fallback frame + text.
+- [ ] **M3-05** Hand interaction: hover zoom, click to open the action menu (summon/set/activate).
+- [ ] **M3-06** Replace button lists for all prompts in §7.3 with in-world selection (click zones/cards).
+- [ ] **M3-07** Card detail panel (name, stats, effect text from `texts`).
+- [ ] **M3-08** Chain UI: chain stack display, "chain?" prompt that does not flood on every event.
+- [ ] **M3-09** Animations: draw, summon, set, flip, attack, destroy, LP change (keep skippable).
+- [ ] **M3-10** Battle UI: attack arrow, target choice, damage numbers.
+- [ ] **M3-11** Log/history panel with readable lines for each message.
+- [ ] **M3-12** Gamepad + keyboard navigation and focus.
+- [ ] **M3-13** Result screen: win/lose/draw, rewards, continue.
+- [ ] **M3-14** Performance pass: no per-frame allocations from OnGUI-era code. *Gate:* a full duel is playable with the mouse alone.
+
+### M4 — Overworld core
+- [~] **M4-01** Tile-by-tile movement + interact (`GridPlayerController`, new Input System actions required). *Note 2026-12-18:* a code-driven controller (`OverworldScreen`) now moves the player smoothly with collision and an interact key; it uses the legacy `Input` class, not an InputActionAsset (see §11).
+- [~] **M4-02** `Npc` component (talk via dialogue JSON). *Note 2026-12-18:* NPCs are spawned from the map data and talk through the dialogue JSONs.
+- [~] **M4-03** `MapExit` scene transition + `PendingSpawn` (spawn placement **not implemented** — see M4-05). *Note 2026-12-18:* district changes are an in-place map swap with a fade, not a scene load; spawn points are explicit per exit.
+- [~] **M4-04** Auto-boot `WorldController` in every scene. *Note 2026-12-18:* unchanged; the new overworld screen does not use `WorldController` (its ocgcore/WindBot duel path is dormant).
+- [~] **M4-05** (partial) Input lock while dialogue/shop/duel is open. *Note 2026-12-18:* movement is locked while dialogue, the shop, the pause menu or a fade is open.
+- [-] **M4-06** Create InputActionAsset (Move, Interact, Cancel, Menu); bind to the controller. *Dropped for now:* the overworld uses `UnityEngine.Input` (activeInputHandler is `Both`). Revisit if gamepad support is wanted.
+- [-] **M4-07** Tilemap authoring conventions (layers: Ground, Decor, Solid, Above; collider setup). *Dropped for now:* districts are ASCII tile grids painted into a texture (see §11).
+- [~] **M4-08** Spawn-point component + apply `MapExit.PendingSpawn` on scene load. *Note 2026-12-18:* the player's district and tile are persisted in `SaveData` (`mapId`, `posX`, `posY`).
+- [~] **M4-09** Camera follow with bounds (Cinemachine 2D or custom). *Note 2026-12-18:* custom follow clamped to the district bounds.
+- [ ] **M4-10** Player/NPC sprite animation (4-direction walk, idle). *Still to do.*
+- [~] **M4-11** NPC patrol/facing; interact prompt icon. *Note 2026-12-18:* the interact prompt ("E Talk to …") exists; no patrol or facing yet.
+- [~] **M4-12** Scene loader with fade + persistent services (no duplicate `World` object on reload). *Note 2026-12-18:* a fade exists; there is no scene reload.
+- [~] **M4-13** Pause/menu screen (resume, save, settings, quit). *Note 2026-12-18:* Esc opens resume / save / collection / main menu / quit. No settings yet.
+- [~] **M4-14** Build the first two maps: Ferry Landing + Cranes Row. *Gate:* walk between them with collisions and return. *Note 2026-12-18:* both districts are authored (40×24 tiles) and linked by the east road; **not yet observed in play**.
+
+### M5 — Dialogue & NPCs
+- [~] **M5-01** `DialogueGraph` JSON + `DialogueRunner` with flags and conditional nodes.
+- [~] **M5-02** Pausing actions (`shop:`, `duel:`) with `Resume()`.
+- [~] **M5-03** `flag:` and `give:` actions.
+- [~] **M5-04** OnGUI `DialogueUI`.
+- [~] **M5-05** Sample NPC (`harbor_vendor.json`).
+- [~] **M5-06** `requiresFlag`/`elseNext` branching.
+- [~] **M5-07** Fix post-duel text logic (persistent `beat_<id>` flag shows win text after a later loss). Use a transient `last_duel_result` value or per-duel flags (R-05).
+- [ ] **M5-08** Add more conditions: `requiresItem`, `requiresMoney`, `requiresNotFlag`, comparisons.
+- [ ] **M5-09** Typewriter text, skip, portraits, speaker name box (uGUI).
+- [ ] **M5-10** Localization-ready strings (string table keys instead of inline text).
+- [ ] **M5-11** Dialogue validator tool: checks dangling `next`, unreachable nodes, unknown actions, missing flags.
+- [ ] **M5-12** Cutscene commands: move NPC, fade, wait, set camera. *Gate:* a scripted intro plays.
+
+### M6 — Collection, shop, deck editor
+- [~] **M6-01** `SaveData` (money, collection, flags) + JSON persistence.
+- [~] **M6-02** `ShopService` buy/sell with stock and flag gating.
+- [~] **M6-03** `ShopUI` (OnGUI) with card names from the cdb.
+- [~] **M6-04** `DeckBuilder.FromCollection` (3-copy cap, 40–60 main, ≤ 15 extra).
+- [~] **M6-05** (partial) Starter flow — **missing:** nothing grants the player any cards, so the first duel will always say "need 40 cards". Add a starter-set grant (e.g. dialogue `give:` or a "starter deck" action).
+- [~] **M6-06** Real deck editor: collection browser, search/filter (type, attribute, level, text), add/remove, save multiple decks.
+- [~] **M6-07** Deck validation: copy limits, banlist (optional LFLIST), min/max sizes, extra deck rules. Show errors in the editor.
+- [~] **M6-08** Persist the chosen deck (`SaveData.deck`) and make duels use it (currently ignored).
+- [ ] **M6-09** Booster packs/random rewards with seeded RNG and a pack-opening screen.
+- [ ] **M6-10** Shop restock/stock persistence across sessions (stock is currently in-memory only).
+- [ ] **M6-11** Card info popup in the shop (full effect text, art).
+- [ ] **M6-12** Collection screen (owned/total, rarity-free by design unless added).
+- [ ] **M6-13** Economy balancing pass with spreadsheet; log values in §11. *Gate:* new save → buy → deck → win → upgrade works end to end.
+
+### M7 — Content: city, story, opponents
+- [~] **M7-01** Story outline (≤ 1 page): premise, 5 beats, final opponent. Original characters only.
+- [ ] **M7-02** Character bible: name, role, look, voice, deck archetype.
+- [~] **M7-03** Map plans for 4 districts (graph of exits, NPC placements).
+- [~] **M7-04** Build maps 3–4 (Market Arcade, Old Lighthouse).
+- [ ] **M7-05** Author ≥ 8 NPC dialogue graphs (idle, quest, post-duel).
+- [~] **M7-06** Opponent #1 data (`ines`) — sample only.
+- [ ] **M7-07** Opponents #2–#5: pick WindBot decks that exist in the user's WindBot build; record the deck file names.
+- [ ] **M7-08** Per-opponent difficulty tuning (WindBot `Hand`/`Dialog`/deck choice; optional LP handicap).
+- [~] **M7-09** Story flags map (table of flags → what they unlock) in this file.
+- [ ] **M7-10** Quests/side tasks (≥ 3).
+- [ ] **M7-11** Original art direction doc (palette, sprite size, tile size).
+- [ ] **M7-12** Original sprites/tilesets/portraits (placeholder acceptable; tracked).
+- [ ] **M7-13** Original music/SFX plan; list required cues.
+- [ ] **M7-14** Tutorial opponent + guided first duel.
+- [~] **M7-15** Final opponent + ending scene.
+- [~] **M7-16** Sample shop (`harbor_stall.json`) — confirm each card code exists in the user's cdb.
+
+### M8 — Save, settings, audio, polish
+- [~] **M8-01** Save write on shop/duel completion (`SaveData.Save`).
+- [ ] **M8-02** Title screen: New Game / Continue / Settings / Quit; multiple save slots.
+- [ ] **M8-03** Save position + map, not just inventory/flags.
+- [~] **M8-04** Verify `Dictionary<uint,int>` and `HashSet<string>` JSON round-trip (R-06); add a save-version field + migration. *Note 2026-12-18:* the round-trip is now verified by `SaveSerializationTests` (passes in Unity); the save-version field and migration are still missing.
+- [ ] **M8-05** Settings: volume, resolution, fullscreen, text speed, duel animation speed, key rebinding.
+- [ ] **M8-06** Audio manager: music crossfade, SFX bus, duel cues.
+- [ ] **M8-07** Autosave and crash-safe writes (write temp, then replace).
+- [~] **M8-08** Error-reporting path for failed duels (see M2-17) — partly exists as `Failed` event.
+- [ ] **M8-09** Loading screens and async scene loads.
+- [ ] **M8-10** Accessibility: font scaling, colorblind-safe zone highlights, controller-only play.
+- [ ] **M8-11** Screen shake/particles/juice pass (optional).
+- [ ] **M8-12** Credits screen with all third-party licenses (§10).
+
+### M9 — QA, tests, packaging, licensing
+- [ ] **M9-01** EditMode tests: `DuelProtocol` parsers against captured real message bytes (record real logs from M1/M2 as fixtures).
+- [ ] **M9-02** EditMode tests: `DuelState.Apply` sequences (draw, summon, set, flip, swap, overlay).
+- [ ] **M9-03** EditMode tests: `ShopService`, `SaveData`, `DeckBuilder`, dialogue validator.
+- [ ] **M9-04** PlayMode smoke test: boot → talk → buy → duel → save. *Note 2026-12-18:* `OverworldIntegrationTests` now boots the harbor, talks to Ines, buys a card, opens the duel screen and crosses into Cranes Row (passes). Completing a duel through the UI and the save leg are still open.
+- [ ] **M9-05** Duel soak/regression bot-vs-bot or scripted-human run in CI-like batch mode.
+- [ ] **M9-06** Windows standalone build (IL2CPP or Mono); verify native plugin paths and StreamingAssets (WindBot + cdb + scripts) in the build.
+- [ ] **M9-07** Verify the WindBot child process is always killed on quit/crash (no zombie processes).
+- [ ] **M9-08** Antivirus/SmartScreen notes for the bundled executables.
+- [ ] **M9-09** License audit: AGPL-3.0 implications of distributing `ocgcore`; source-offer plan; WindBot and card-script licenses; asset licenses. Record in §10.
+- [ ] **M9-10** Performance targets: 60 fps in duel and overworld on a mid-range PC; memory budget.
+- [ ] **M9-11** Bug bash and fix list; update §9.
+- [ ] **M9-12** Release candidate tag, changelog, README final.
+
+---
+
+## 9. Known issues and risks (keep current)
+
+| ID | Severity | Issue | Where | Plan |
+|---|---|---|---|---|
+| R-02 | **High** | `OcgNative` layouts/signatures were written without re-checking the header in-session; wrong layout = crash or silent garbage. | `OcgNative.cs` | M1-02 |
+| R-03 | High | Dispose race: main thread disposes `OcgDuel`/host while the duel thread may be inside the core. | `DuelSession.Dispose`, `YgoProLoopbackHost` | M2-18 (stop flag + join the thread, then destroy the duel on that thread) |
+| R-04 | High | Auto-declining sum/counter/sort/announce-card prompts (-1) can cause infinite `MSG_RETRY` loops or stalls. | `DuelDebugView.Update` | M2-10..13, M2-14 |
+| R-05 | Med | `beat_<id>` flag persists; later losses show the win line. | `harbor_vendor.json`, `WorldController` | M5-07 |
+| R-07 | Med | Only `MSG_DRAW` is masked; other messages leak hidden info to the bot (e.g. face-down cards, hand moves). | `YgoProLoopbackHost.MaskForPlayer` | M2-16 |
+| R-08 | Med | `ServerHandshake` constant and `HostInfo` layout were written from reading WindBot; unconfirmed in a live handshake. | `YgoProLoopbackHost` | M1-04 |
+| R-09 | Med | `MSG_START` seat byte for the bot is a best reading of WindBot's logic. | `SendGameMsgToBot` | M1-06 |
+| R-10 | Med | `WindBotLauncher` argument names not re-verified. | `WindBotLauncher.cs` | M0-10 |
+| R-11 | Med | No starter cards are granted, so the first duel is blocked by the 40-card rule. | `DeckBuilder`, dialogue | M6-05 |
+| R-12 | Low | `SaveData.deck` is never used. | `SaveData`, `DeckBuilder` | M6-08 |
+| R-13 | Low | Shop stock tracking is in-memory only. | `ShopService` | M6-10 |
+| R-14 | Low | `ParseDeck` ignores the side deck. | `YgoProLoopbackHost.ParseDeck` | M2 |
+| R-15 | Low | Sample card codes in `harbor_stall.json` unverified against the user's cdb. | data | M7-16 |
+| R-16 | Low | `OcgDuel.ReadCard` allocates a new setcode buffer on every call (freed only on dispose). | `OcgDuel.cs` | cache per code |
+| R-17 | Low | `MapExit.PendingSpawn` is set but never consumed. | `Npc.cs` | M4-08 |
+| R-18 | Low | OnGUI screens are placeholder quality. | `World/*`, `DuelDebugView` | M3, M5-09 |
+| R-19 | Low | System strings (id < 10000) are not loaded; prompts show `[system string N]`. | `CdbCardSource.Describe` | load `strings.conf` |
+| R-20 | Low | The overworld wiring now runs in automated tests (dialogue, shop, district swap, duel-screen start), but real walking/collision and the on-screen layout have never been observed. | `Overworld/*` | have a person play in Unity; log layout issues |
+| R-21 | Med | A dialogue paused by `duel:` never resumes: the duel replaces the screen, so the `after_duel` line is skipped. | `OverworldScreen.StartDuel` | keep the pending dialogue node in `OverworldState` and replay it on return (M5-07) |
+| R-22 | Low | Overworld interaction is keyboard-only; clicking an NPC does nothing. | `OverworldScreen` | add a pointer path or an `EventTrigger` on the NPC images |
+| R-23 | Low | District textures are cached for the whole session (~15 MB each). | `MapArt.Cache` | acceptable for two districts; unload on demand if more are added |
+| R-24 | Low | The AI now walks its phases and plays cards, but it never sets monsters/spells face-down, never changes battle positions and only chains traps on the duel screen's simple "use a trap" policy. | `DuelAi.cs`, `SacredDuelScreen.ChooseAiResponse` | improve in a later AI pass; difficulty tuning |
+
+### Resolved
+- 2026-12-17 (Session 1): draw-masking read the card count as one byte instead of u32 at offset 2 → fixed.
+- 2026-12-17 (Session 1): `DuelState` treated monster/spell zones as shifting lists instead of fixed slots → rewritten.
+- 2026-12-17 (Session 1): host never started the bot-response reader thread; extra-deck cards from WindBot's deck went into the main deck → fixed.
+- 2026-12-17 (Session 1): claim that attack-target selection was a separate missing prompt was wrong — the core uses the normal select-card prompt, already handled.
+- 2026-12-18 (Session 5): R-01 "nothing compiled or run" → the project compiles in Unity 2022.3.55f1 with 0 errors and the PlayMode suite runs (see §12 row 5).
+- 2026-12-18 (Session 5): R-06 save JSON round-trip for `Dictionary<uint,int>`, `HashSet<string>` and `List<uint>` → verified by `SaveSerializationTests` (passes in Unity). The save-version field + migration remain in M8-04.
+- 2026-12-18 (Session 5): `DuelAi.Plan` never advanced phases, so the AI stayed in Standby, never summoned or attacked and lost only by deck-out (found by `DuelEngineSoakTests`). It now advances Standby→Main1 and Main1→Battle like a player; the soak test sees real attacks and LP-damage wins.
+
+---
+
+Last Crossing risk: shared roster wins can bypass story gates. Verify quest HUD fit and duel returns in Unity.
+
+Session 6 supersedes R-11/R-12 for SacredRpg: Boot already seeds a deck and BuildMainDeck reads it. Empty decks now keep purchases. R-21: reopen current graph on a win only. R-24: phase changes retained, setting and position choices added. M6-06 single active deck only. M6-07 no banlist. M8-04 v1 migration written. All require Unity verification. Older issue descriptions above are historical.
+
+## 10. Third-party components and licenses
+
+| Component | Use | License | Status |
+|---|---|---|---|
+| `ocgcore` (edo9300/ygopro-core) | duel rules (native) | AGPL-3.0 | built by user; audit in M9-09 |
+| WindBot (ProjectIgnis/windbot) | AI opponents (child process) | check repo | audit in M9-09 |
+| ProjectIgnis CardScripts / `cards.cdb` | card behavior/data | check repo | user-supplied, not committed |
+| sqlite-net `SQLite.cs` | cdb reading | MIT | vendored in `ThirdParty/` |
+| Newtonsoft.Json (Unity package) | JSON | MIT | via `Packages/manifest.json` |
+| Unity packages (URP, Input System, 2D, uGUI) | engine | Unity terms | via manifest |
+
+Add every new dependency here with its license and where it is used.
+
+---
+
+## 11. Decision log (append only)
+
+| Date | Decision | Reason / evidence |
+|---|---|---|
+| 2026-12-17 | Make an **original game** (name, characters, text, art), not a copy of any commercial title. | Content/IP safety; user chose original placeholder content. |
+| 2026-12-17 | WindBot connects via a **local loopback YGOPro-protocol host**; WindBot stays unmodified. | WindBot speaks the network protocol and does not call ocgcore directly; user chose this option. |
+| 2026-12-17 | Unity **6 LTS, 2D URP**. | User choice. |
+| 2026-12-17 | Human is seat 0 and goes first; no RPS for now. | Simplicity; revisit in M2-15. |
+| 2026-12-17 | Immediate-mode GUI for all early screens. | No scene/prefab authoring possible in the sandbox; replaced in M3/M5. |
+| 2026-12-17 | Shops and opponents are JSON in `StreamingAssets`, not ScriptableObject assets. | Editable without Unity; `ShopInventory.FromJson` builds them at runtime. |
+| 2026-12-17 | Decks are auto-built from the collection until the deck editor exists (M6). | Unblocks the loop early. |
+| 2026-12-18 | The **overworld is the entry screen**: the bootstrapper opens the harbor, not the main menu. | The user asked that playing the game shows a top-down harbor rather than a menu. The menu stays reachable (Esc → Main Menu). |
+| 2026-12-18 | Districts are **ASCII tile grids painted into one texture** (`MapArt`), not Unity tilemaps. | No tilemap/sprite assets can be authored in the sandbox; one procedural texture keeps the district in a single draw call and needs no importer. |
+| 2026-12-18 | Overworld input uses the **legacy `UnityEngine.Input`** class (WASD/arrows, E, Esc, 1-4). | `activeInputHandler` is `Both`, so this works; an InputActionAsset was dropped (M4-06) until gamepad support is wanted. |
+| 2026-12-18 | District changes are an **in-place map swap with a fade**, not a scene load. | One scene, one bootstrapper; avoids scene authoring and the `World` duplicate problem. |
+| 2026-12-18 | The overworld shop uses `StreamingAssets/Sacred/shop.json` and the Sacred codex. | The WindBot `cards.cdb` is not shipped, so `Data/shops/harbor_stall.json` (YGOPro codes) cannot be resolved to names here. |
+| 2026-12-18 | Overworld duels start `SacredRpg` opponents (`ines`, `ro`) and return to the overworld afterwards. | The ocgcore/WindBot duel path is dormant (no `libocgcore`, no `cards.cdb`). |
+| 2026-12-18 | **No ripped sprites.** The user pointed at spriters-resource.com (Konami/Nintendo GBA rips); the art was instead **generated from code into original PNGs** (`Assets/Resources/Sprites`) and loaded by `SpriteLibrary`. | §14.5 forbids copyrighted third-party content, the repo is public, and the sandbox cannot fetch the image files anyway. Generated art is original by construction. |
+| 2026-12-18 | Art is wired into the **duel field backdrop, both duelist portraits, hand card art, the overworld dialogue speaker portrait and the RPG roster portraits**. | Makes the generated art visible on the screens the player actually sees, without changing the existing layout logic. |
+| 2026-12-18 | Verification is **automated with Unity Test Framework PlayMode tests** (`Assets/Tests/PlayMode`) instead of manual play. | The agent cannot see the screen, but this machine has Unity 2022.3.55f1, so the real engine can boot the game and assert on it. Layout and feel still need a human. |
+| 2026-12-18 | `DuelAi` **owns phase advancement** (Standby→Main1, then Main1→Battle) inside its planned queue. | The duel screen never advanced phases for the AI, so every AI summon/spell/attack was rejected by the phase checks. The queue mirrors the human's Next Phase button. |
+
+---
+
+2026-12-18: Prioritize original story over M0. Reuse the existing custom duel engine and original art.
+
+2026-12-18: Rebased source patch onto 4af7292. Keep the native path dormant. Use local data only, no Lua execution.
+
+## 12. Session log (append only — newest at the bottom)
+
+| # | Date | Agent / model | Goal | What changed | Verified (and how) | NOT verified / handoff |
+|---|---|---|---|---|---|---|
+| 1 | 2026-12-17 | Claude Sonnet 5.5 (cloud sandbox, no Unity) | Scaffold project: overworld, dialogue, shop, ocgcore bridge, WindBot host, duel prompts, state mirror, battle, world wiring | Created the whole repo (see §5.1): ~35–43 files, ~7.6k lines; sample data; README; this file. Fixed bugs listed under §9 Resolved. | JSON files parsed with Python. Message layouts read from ygopro-core / windbot source. Nothing compiled or executed. | **Everything runtime.** Start at M0/M1. Highest-risk items: R-02 (native struct layouts), R-08/R-09 (handshake), ZoneBit layout, MSG_START seat byte. |
+
+| 2 | 2026-12-18 | Arena agent (Linux sandbox, no Unity) | Build a top-down harbor overworld that the game opens into, per the user's reference image and "overworld" answer | Added `Assets/Scripts/Overworld/` (`HarborMap.cs` ASCII districts + NPCs + exits + persisted position, `MapArt.cs` procedural district/character textures, `OverworldScreen.cs` viewport/camera/movement/dialogue/shop/pause). Added `Dialogue/old_ferryman.json` and `Dialogue/cranes_ro.json`. `GameBootstrapper` now opens `ShowOverworld()` on play and `StartSacredRpgDuel` can return to the overworld; `SaveData` gained `mapId`/`posX`/`posY`; the main-menu "Enter the Harbor" button opens the overworld. Added `.meta` files, README and this log. | All new C# parsed with tree-sitter (0 errors); both districts validated as 40×24 grids of known tile characters; every JSON file parsed; 71 `.meta` files with no duplicate GUIDs and none missing; all `game.*`, `UIFactory.*`, `SacredRpg.*`, `ShopService.*`, `SaveData.*` and `DialogueGraph.*` calls cross-checked against their definitions in the repo. | **Nothing compiled or run** — no Unity and no .NET SDK in the sandbox. Layout coordinates were computed by hand (panel children use panel-local units) and are the most likely thing to look wrong on first open. See R-20…R-23. |
+| 3 | 2026-12-18 | Arena agent (Linux sandbox, no Unity) | Replace the flat-colour UI with real art, after the user asked for sprites from a ripped-sprite site | Generated **original** PNGs with a Python/Pillow script: 6 portraits (192²), 40 card arts (128²) and a 1600×900 duel-field backdrop, under `Assets/Resources/Sprites`. Added `Assets/Scripts/UI/SpriteLibrary.cs` (`Resources.Load` + cache, null-safe). Wired art into `SacredDuelScreen` (field backdrop, opponent/player portraits, card art in the hand), `OverworldScreen` (dialogue speaker portrait, dialogue box re-laid out) and `SacredRpgScreen` (roster portraits). README and this log updated. | All touched C# parsed with tree-sitter (0 errors); every PNG opened and checked for size/colour count; `SpriteLibrary` calls cross-checked; `CardDef.id` confirmed. | **Nothing compiled or run.** Unity must import the new PNGs and generate their `.meta` files on first open; `SpriteLibrary` returns null until then, and the UI falls back to flat colour. Portrait keys and dialogue speaker names are matched by substring. |
+
+---
+
+| 4 | 2026-12-18 | Codex | Connect the four districts with an original campaign | Two new districts, HUD, five graphs | Static route and graph checks only | Unity unavailable |
+| 5 | 2026-12-18 | SubQ Savant 1.4 (OpenCode, Windows PC, Unity 2022.3.55f1 installed) | Compile the project for real and verify the Last Crossing campaign in automated PlayMode tests; fix what fails | Added `Assets/Tests/PlayMode/` (`NeonHarbor.Tests.asmdef` + 5 test files covering maps, campaign graphs, save JSON, shop/overworld integration and AI-vs-AI duels). Fixed `DuelAi.Plan` to advance phases. Added a test-only `SaveData.PathOverride` so test runs write `save.test.json`, never the player's save. README gained a Tests section. | Unity 2022.3.55f1 batchmode: project imported with **0 compile errors**; **34/34 PlayMode tests pass** on the final two runs (`-runTests -testPlatform PlayMode`, results at `%TEMP%\opencode\test_results2.xml` / `test_results3.xml`). The first run failed the soak test with "the AI never declared an attack in any duel" (0 attacks), which the DuelAi fix resolved. The user's `save.json` md5 was unchanged after the final run. | Manual play, on-screen layout/feel, a full duel driven through the UI, save-version migration (M8-04), and R-21 (dialogue after a duel). |
+
+| 6 | 2026-12-18 | Codex | Integrate Night Watch and local deck editor on 4af7292, address R-21 and save migration | F8, importer, save v1, win return, AI and four PlayMode tests | TestImport.py (20,001 synthetic unique entries), check.py, validate.py passed | Unity unavailable |
+
+| 7 | 2026-12-18 | Codex | External staging directory | ImportCards.py defaults to Downloads/yugioh-cards-staging. F8 and hand art read ID images. Lua presence only. | TestImport.py, check.py, validate.py passed | Windows files and Unity unavailable |
+
+| 8 | 2026-12-18 | Codex | Project-relative import | ImportCards.bat scans Assets/Cards, then Assests/Cards, then Downloads staging. Unity reads the matched local-library.json and ID images. | TestImport.py including both folder names and failure recovery, check.py and validate.py passed | Unity, real collection and Lua execution unverified |
+
+| 9 | 2026-12-18 | Codex | Make Crown of Memory the default campaign | 9 rooms, 39 encounters, 13 duels, journal, collectibles, shop, save progress, rematches, Concordance rule, legacy menu | CheckCrown.py, check.py and validate.py passed | Unity compilation, PlayMode, balance and presentation unverified |
+
+| 10 | 2026-12-18 | Codex | Six simulation machines, deck selection and Sorn gate | Original episodes under Crown/Episodes.txt, zero-based crown.sim.* completion flags, simPoints and simMachine. Keep episode order stable. No prologue duel with Sorn. | CheckCrown.py and check.py passed. SimulationTests added but not run | Unity unavailable |
+
+## 13. Quick reference
+
+### 13.1 Message ids used (from `ocgapi_constants.h`)
+`1 RETRY` · `4 START` · `5 WIN` · `10 SELECT_BATTLECMD` · `11 SELECT_IDLECMD` · `12 SELECT_EFFECTYN` · `13 SELECT_YESNO` · `14 SELECT_OPTION` · `15 SELECT_CARD` · `16 SELECT_CHAIN` · `18 SELECT_PLACE` · `19 SELECT_POSITION` · `20 SELECT_TRIBUTE` · `21 SORT_CHAIN` · `22 SELECT_COUNTER` · `23 SELECT_SUM` · `24 SELECT_DISFIELD` · `25 SORT_CARD` · `26 SELECT_UNSELECT_CARD` · `40 NEW_TURN` · `41 NEW_PHASE` · `50 MOVE` · `53 POS_CHANGE` · `55 SWAP` · `90 DRAW` · `91 DAMAGE` · `92 RECOVER` · `100 PAY_LPCOST` · `110 ATTACK` · `132 ROCK_PAPER_SCISSORS` · `140 ANNOUNCE_RACE` · `141 ANNOUNCE_ATTRIB` · `142 ANNOUNCE_CARD` · `143 ANNOUNCE_NUMBER`.
+Re-verify any id before relying on it; update this list if you correct one.
+
+### 13.2 Reply formats implemented
+- Idle: `int32 (index<<16)|kind` — 0 summon, 1 spsummon, 2 reposition, 3 mset, 4 sset, 5 activate, 6 to battle, 7 to end, 8 shuffle.
+- Battle: `int32 (index<<16)|kind` — 0 activate, 1 attack, 2 to main 2, 3 to end.
+- Yes/no: `int32 0|1`. Option/chain: `int32 index` (chain: `-1` = don't chain).
+- Position: `int32` of one position bit (1 FaceUpAtk, 2 FaceDownAtk, 4 FaceUpDef, 8 FaceDownDef).
+- Select card / tribute: `int32 0, u32 count, u32 index…`.
+- Unselect: `int32 1, int32 index` (indexes selectable first, then already-selected); `int32 -1` = finish/cancel.
+- Place: 3 bytes per zone `(player, location bit, sequence)`.
+- Announce race: `u64` mask. Attribute: `u32` mask. Number: `int32` index.
+
+### 13.3 Zone-flag bits for place prompts
+Own monsters bits 0–6, own spell/trap 8–15, opponent monsters 16–22, opponent spell/trap 24–31; a set bit = **unavailable**. (`Prompt.ZoneBit`.) Verify in M1/M2.
+
+### 13.4 Useful commands
+```
+git clone --depth 1 https://github.com/edo9300/ygopro-core.git
+git clone --depth 1 https://github.com/ProjectIgnis/windbot.git
+grep -n "MSG_SELECT_<NAME>" -A40 ygopro-core/playerop.cpp     # prompt layout + reply parsing
+grep -n "new_message(MSG_<NAME>)" -A10 ygopro-core/*.cpp      # message writers
+```
+
+---
+
+## 14. Definition of done for any checklist item
+1. Code compiles with zero errors and no new warnings you can fix.
+2. The behavior was **observed** (Play mode, a log, or a test), and the note says how.
+3. Edge cases listed in the item's "Done when" are covered or filed in §9.
+4. This file is updated (item mark, §3, §9, §12).
+5. No copyrighted third-party content was added; new dependencies are in §10.

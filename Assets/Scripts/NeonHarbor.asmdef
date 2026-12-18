@@ -1,0 +1,10 @@
+{
+  "name": "NeonHarbor",
+  "rootNamespace": "NeonHarbor",
+  "references": [
+    "Unity.InputSystem",
+    "Unity.Newtonsoft.Json"
+  ],
+  "allowUnsafeCode": true,
+  "autoReferenced": true
+}

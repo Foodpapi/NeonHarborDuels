@@ -1,0 +1,26 @@
+{
+  "shopId": "sacred_stall",
+  "entries": [
+    { "cardCode": 15, "price": 100, "stock": -1, "requiresFlag": "" },
+    { "cardCode": 24, "price": 120, "stock": -1, "requiresFlag": "" },
+    { "cardCode": 7,  "price": 150, "stock": -1, "requiresFlag": "" },
+    { "cardCode": 14, "price": 150, "stock": -1, "requiresFlag": "" },
+    { "cardCode": 22, "price": 150, "stock": -1, "requiresFlag": "" },
+    { "cardCode": 32, "price": 180, "stock": -1, "requiresFlag": "" },
+    { "cardCode": 30, "price": 200, "stock": -1, "requiresFlag": "" },
+    { "cardCode": 31, "price": 200, "stock": -1, "requiresFlag": "" },
+    { "cardCode": 34, "price": 200, "stock": -1, "requiresFlag": "" },
+    { "cardCode": 36, "price": 250, "stock": -1, "requiresFlag": "" },
+    { "cardCode": 35, "price": 250, "stock": -1, "requiresFlag": "" },
+    { "cardCode": 53, "price": 250, "stock": 3,  "requiresFlag": "" },
+    { "cardCode": 10, "price": 400, "stock": 3,  "requiresFlag": "" },
+    { "cardCode": 11, "price": 400, "stock": 3,  "requiresFlag": "" },
+    { "cardCode": 33, "price": 300, "stock": -1, "requiresFlag": "" },
+    { "cardCode": 20, "price": 450, "stock": 2,  "requiresFlag": "" },
+    { "cardCode": 40, "price": 350, "stock": 2,  "requiresFlag": "" },
+    { "cardCode": 1,  "price": 600, "stock": 2,  "requiresFlag": "" },
+    { "cardCode": 17, "price": 500, "stock": 2,  "requiresFlag": "beat_ines" },
+    { "cardCode": 18, "price": 500, "stock": 2,  "requiresFlag": "beat_ro" },
+    { "cardCode": 19, "price": 500, "stock": 2,  "requiresFlag": "beat_sable" }
+  ]
+}

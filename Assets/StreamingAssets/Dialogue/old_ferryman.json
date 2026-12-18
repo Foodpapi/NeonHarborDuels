@@ -1,0 +1,41 @@
+{
+  "nodes": {
+    "start": {
+      "speaker": "Old Ferryman",
+      "text": "First boat leaves at dawn. You ride free for life.",
+      "next": null,
+      "requiresFlag": "homecoming",
+      "elseNext": "arrival"
+    },
+    "arrival": {
+      "speaker": "Old Ferryman",
+      "text": "Ines runs down the pier. A woman in a soaked red coat grabs her in both arms. For once, the entire dock is quiet.",
+      "next": "public",
+      "requiresFlag": "signal_sent",
+      "elseNext": "before"
+    },
+    "before": {
+      "speaker": "Old Ferryman",
+      "text": "The last boat is circling. Start with Ines at the stall. The four watch stations run east along the main road. Come back when you see the light.",
+      "next": null
+    },
+    "public": {
+      "speaker": "Old Ferryman",
+      "text": "At sunrise, every radio plays the order again. Voss turns himself in. The families finally know where to lay their flowers.",
+      "next": "end",
+      "requiresFlag": "public_log",
+      "elseNext": "private"
+    },
+    "private": {
+      "speaker": "Old Ferryman",
+      "text": "At sunrise Voss hands you the only copy of the log. He asks you to come with him when he visits the families.",
+      "next": "end"
+    },
+    "end": {
+      "speaker": "Old Ferryman",
+      "text": "LAST CROSSING   /   THE END\nThe first passenger on the morning boat is a boy with a deck in his pocket. He wants to know who holds the watch.",
+      "next": null,
+      "action": "flag:homecoming"
+    }
+  }
+}

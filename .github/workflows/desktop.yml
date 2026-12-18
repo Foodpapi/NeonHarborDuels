@@ -1,0 +1,54 @@
+name: Desktop Build
+
+on:
+  push:
+    branches:
+      - main
+      - "arena/**"
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  buildDesktop:
+    name: Build Windows desktop player
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+          fetch-depth: 0
+
+      - name: Cache Library
+        uses: actions/cache@v4
+        with:
+          path: Library
+          key: Library-2022.3.55f1-${{ hashFiles('Assets/**', 'Packages/**', 'ProjectSettings/**') }}
+          restore-keys: |
+            Library-2022.3.55f1-
+
+      # Compiles every assembly in Assets/Scripts (including Assets/Scripts/Sacred)
+      # and fails the workflow on any CSxxxx error.
+      - name: Build StandaloneWindows64
+        uses: game-ci/unity-builder@v4
+        env:
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+        with:
+          unityVersion: 2022.3.55f1
+          targetPlatform: StandaloneWindows64
+          buildName: NeonHarborDuels
+          version: 0.1.0
+          allowBuildWithErrors: false
+          verbose: true
+
+      - name: Upload build
+        uses: actions/upload-artifact@v4
+        with:
+          name: NeonHarborDuels-Windows
+          path: build
+          if-no-files-found: warn
+          retention-days: 14

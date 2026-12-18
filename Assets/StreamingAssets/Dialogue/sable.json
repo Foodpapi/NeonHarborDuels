@@ -1,0 +1,45 @@
+{
+  "nodes": {
+    "start": {
+      "speaker": "Sable",
+      "text": "The old route runs over a wreck. Voss kept the beacon dark to protect the ferry, then erased the warning to hide who sank the ship. Take the log east to Old Lighthouse.",
+      "next": null,
+      "requiresFlag": "beat_sable",
+      "elseNext": "challenge",
+      "choices": [
+        {
+          "text": "Duel Sable",
+          "next": null,
+          "action": "duel:sable"
+        },
+        {
+          "text": "Leave",
+          "next": null
+        }
+      ]
+    },
+    "challenge": {
+      "speaker": "Sable",
+      "text": "Three bells means the channel has moved. Voss buried the last one. My deck seals the original log. Break the seal and listen.",
+      "next": null,
+      "requiresFlag": "beat_ro",
+      "elseNext": "locked",
+      "choices": [
+        {
+          "text": "Duel Sable",
+          "next": null,
+          "action": "duel:sable"
+        },
+        {
+          "text": "Leave",
+          "next": null
+        }
+      ]
+    },
+    "locked": {
+      "speaker": "Sable",
+      "text": "Get the recording from Ro on Cranes Row, west of the arcade.",
+      "next": null
+    }
+  }
+}

@@ -1,0 +1,221 @@
+# Crown of Memory
+
+Open Assets/Scenes/Main.unity in Unity 2022.3.55f1 and press Play. The campaign opens in Providence. Follow ! markers and search for gold + signs. Move with WASD, arrow keys or click a destination. E interacts, 1/2 select a response, F8 opens the deck, J opens the journal, and Esc opens travel, practice, card exchange and Last Crossing. Use the Last Crossing pause menu to return.
+
+Story progress saves at encounter boundaries. Deck, inventory and credits carry between campaigns. The final opponent stays at 1 LP until you return three memories on separate player turns with the Return memory button during a Main Phase. CheckCrown.py verifies routes, roster and decks; run Unity PlayMode tests separately.
+
+## Elysium machines
+
+Finish admissions (Gia's timestamp puzzle), then press M in the field. Pick any of six machines. Each has five original Crown episodes. Clear the highlighted match or replay earlier matches. Story deck loans a preset for the duel, My deck uses your saved cards. F8 edits your deck. The arcade awards 100 DP per first win, 250 for the last match on each machine and 25 per replay win. Exchange 50 DP per card in the machine menu. Machine results persist separately from story credits. Return to Nico and finish the main story to challenge Sorn after all 30 victories. Existing postgame saves retain their epilogue, but Sorn rematches also require the six clears.
+
+## Legacy project notes
+
+# Neon Harbor Duels
+
+A neon-drenched harbor card duel, built as a clean **Unity 2022.3.55f1 LTS** project.
+
+## Requirements
+
+- Unity Editor **2022.3.55f1** (LTS) — the version is pinned in
+  `ProjectSettings/ProjectVersion.txt`.
+- No external assets or services are required. The built-in render pipeline is used and
+  every UI element is generated in code, so the project runs with an empty asset folder.
+
+## Run the game
+
+1. Open the repository root as a Unity project (Unity Hub → Add → select this folder).
+2. Wait for the package resolver to finish (packages come from `Packages/manifest.json`).
+3. Open `Assets/Scenes/Main.unity`.
+4. Press **Play**.
+
+The scene contains a single `GameBootstrapper` GameObject. On play it:
+
+- creates the camera, light, canvas, and event system if they are missing;
+- builds the card database (10 starter cards);
+- builds the main menu and waits for input.
+
+The game opens straight into the harbor overworld; the main menu is reachable from the pause
+screen (**Esc** → Main Menu).
+
+### Harbor overworld
+
+Press **Play** and you are standing in **Ferry Landing**, a rain-lit port district drawn top-down.
+Everything is generated in code — no tilemap, sprite or scene assets are required.
+
+- Two authored districts, **Ferry Landing** and **Cranes Row**, connected by the east road.
+- Smooth tile movement (WASD / arrow keys) with collision, a camera that follows the player, and a
+  fade when you cross a district border.
+- Three NPCs with dialogue: **Ines** (stall vendor — shop and duel), **Old Ferryman** (lore, and a
+  card if you ask) and **Dockhand Ro** (Cranes Row — duel). Choices are clicked or picked with
+  **1-4**; **E** advances.
+- The stall reuses `ShopService` and the Sacred codex, so cards you buy are the cards you duel with.
+- **Esc** opens the pause menu (resume, save, collection, main menu, quit). The player's district
+  and tile are persisted in `SaveData`, so quitting and reloading drops you back where you were.
+
+| File | Purpose |
+| --- | --- |
+| `Assets/Scripts/Overworld/HarborMap.cs` | Tile types, ASCII-authored districts, NPCs, exits, persisted position. |
+| `Assets/Scripts/Overworld/MapArt.cs` | Paints a district into a texture (water, sand, grass, stone, planks, roofs, props). |
+| `Assets/Scripts/Overworld/OverworldScreen.cs` | The overworld screen: viewport, camera, movement, dialogue, shop, pause menu. |
+| `Assets/StreamingAssets/Dialogue/old_ferryman.json` | Old Ferryman dialogue. |
+| `Assets/StreamingAssets/Dialogue/cranes_ro.json` | Dockhand Ro dialogue. |
+
+#### Art
+
+All art is **original and generated from code** — the project ships no third-party or ripped
+assets. `Assets/Resources/Sprites/` holds the PNGs, loaded at runtime by
+`Assets/Scripts/UI/SpriteLibrary.cs` (`Resources.Load` with a cache; if art is missing the UI
+falls back to flat colour).
+
+| Folder | Contents |
+| --- | --- |
+| `Portraits/` | Six 192×192 busts: `ines`, `ro`, `sable`, `voss`, `ferryman`, `player`. |
+| `Cards/` | Forty 128×128 card arts, one per Sacred card id (`card_<id>.png`). |
+| `Duel/field.png` | 1600×900 harbor-dusk backdrop for the duel screen. |
+
+The art appears on the duel field and both duelists, in the card hand, beside each dialogue
+speaker, and next to every opponent in the RPG roster. Keep the file names and `SpriteLibrary`
+picks up replacements automatically.
+
+### Main menu
+
+| Button | Action |
+| --- | --- |
+| **Enter the Harbor** | Opens the top-down harbor overworld. |
+| **Sacred Duel (Modern Rules)** | Starts a Sacred Cards duel with Master Rule 5 mechanics against the AI. |
+| **Collection** | Shows every card in the database. |
+| **Quit** | Stops play mode (editor) or quits the build. |
+
+### Duel
+
+- Click a card in your hand to play it (costs mana, deals its attack to the opponent).
+- **End Turn** passes to the opponent, who deals damage, then starts your next turn with
+  one more maximum mana.
+- Reduce the Harbor Warden to 0 HP to win.
+
+### Sacred Cards duel (modern rules)
+
+The **Sacred Duel** button launches a self-contained recreation of *Yu-Gi-Oh! The Sacred Cards*
+using modern **Master Rule 5** mechanics. It does not depend on the EDOPro/ocgcore bindings in
+`Assets/Scripts/Duel/` (those need a native `libocgcore` and a `cards.cdb`, which are not shipped);
+it runs on a hand-written C# engine plus a JSON card codex.
+
+Implemented rules:
+
+- 8000 LP, 6-card opening hand (the first turn does not draw), one draw per turn after that,
+  40–60 card main deck, 4-card extra deck.
+- 5 monster zones and 5 spell/trap zones per player, plus 2 pendulum scales.
+- Draw → Standby → Main 1 → Battle → Main 2 → End phase flow.
+- One normal summon/set per turn, tributes for level 5+ and level 7+ monsters.
+- Special summons: ritual (with ritual spell), fusion, synchro (Tuner + level total), Xyz (materials of equal level).
+- Normal, quick-play, continuous, equip, field and ritual spells; normal, continuous and counter traps.
+- Spell-speed chains with a response prompt, negation, and trap triggers on attack/destruction.
+- Battle with attack/defense positions, flip summons, piercing damage, and direct attacks.
+- Greedy AI opponent that activates spells, summons, extra-deck summons, attacks and responds to chains.
+
+| File | Purpose |
+| --- | --- |
+| `Assets/StreamingAssets/Sacred/cards.json` | 40-card codex (monsters, spells, traps, effects). |
+| `Assets/Scripts/Sacred/CardCodex.cs` | Card types, effect schema, JSON loader. |
+| `Assets/Scripts/Sacred/DuelEngine.cs` | Master Rule 5 engine: zones, turns, summons, chains, battle. |
+| `Assets/Scripts/Sacred/DuelAi.cs` | Greedy AI that plans and steps through its turn. |
+| `Assets/Scripts/Sacred/SacredDecks.cs` | Player and AI deck lists. |
+| `Assets/Scripts/Sacred/SacredDuelScreen.cs` | Playable duel screen (zones, hand, log, prompts). |
+| `Assets/Scripts/Sacred/SacredRpg.cs` | RPG mode data: opponents, shop, deck builder, rewards. |
+| `Assets/Scripts/Sacred/SacredRpgScreen.cs` | RPG hub (roster, money, beaten counter). |
+| `Assets/Scripts/Sacred/SacredShopScreen.cs` | RPG shop (buy and sell against the collection). |
+| `Assets/Scripts/Sacred/SacredDeckScreen.cs` | RPG deck editor (main/extra limits, 3 copies). |
+| `Assets/StreamingAssets/Sacred/opponents.json` | RPG opponent roster and their decks/rewards. |
+| `Assets/StreamingAssets/Sacred/shop.json` | RPG shop stock, prices and flag-locked cards. |
+
+### Sacred Cards RPG mode
+
+The **Sacred RPG** button opens a progression layer on top of the same duel engine. It uses the
+existing save system (`SaveData`: money, collection, deck, flags), the existing shop service
+(`ShopService`) and the same card codex.
+
+- Four opponents (`ines`, `ro`, `sable`, `voss`) with their own decks and escalating rewards;
+  each win sets a flag, and the boss unlocks the strongest extra-deck cards in the shop.
+- The shop sells cards into the collection and buys back at half price; some stock is limited and
+  some cards are unlocked by beating an opponent.
+- The deck editor pages through the whole codex, respects 40–60 main / 15 extra and 3 copies, and
+  shows owned and deck counts. The deck is persisted in `SaveData`, so the standalone duel and
+  the RPG mode share it.
+- A duel from the RPG mode plays with the player's saved deck against the opponent's deck and
+  returns to the hub with the reward applied.
+
+## Tests
+
+`Assets/Tests/PlayMode` (`NeonHarbor.Tests`) is a Unity Test Framework suite covering the
+Sacred duel engine, the Last Crossing dialogue graphs and both broadcast endings, the four
+harbor districts (grid size, connectivity, NPC/exit placement), save JSON round-trips, and the
+overworld/shop/duel-screen wiring.
+
+- In the editor: **Window → General → Test Runner**, switch to **Play Mode**, then **Run All**.
+- From the command line:
+
+```bash
+"<path-to-Unity>/Unity" -batchmode -projectPath . \
+  -runTests -testPlatform PlayMode \
+  -testResults results.xml -logFile tests.log
+```
+
+The tests boot the real game, but they redirect saves to `save.test.json`, so a test run never
+touches your `save.json`.
+
+## Project layout
+
+```
+Assets/
+  Scenes/Main.unity          Main scene: camera, light, and the bootstrapper
+  Scripts/
+    Bootstrap/GameBootstrapper.cs   Entry point: services, screens, game flow
+    Core/GameConfig.cs              Tunable duel rules
+    Core/CardDefinition.cs          Card data model
+    Core/CardDatabase.cs            Card registry + built-in starter set
+    Core/GameState.cs               Runtime duel state
+    UI/UIFactory.cs                 Code-only uGUI builders + IGameScreen
+    UI/MainMenuUI.cs                Title screen
+    UI/CollectionUI.cs              Card browser
+    UI/DuelUI.cs                    Playable duel screen
+    UI/CardView.cs                  Single card widget
+    UI/SpriteLibrary.cs             Loads the generated PNG art from Resources
+    Sacred/                     Master Rule 5 duel mode (engine, AI, codex, screen)
+    Overworld/                  Top-down harbor (map data, procedural art, screen)
+  Resources/Sprites/          Original generated art (portraits, card art, duel backdrop)
+  StreamingAssets/Sacred/
+    cards.json                  Sacred Cards card codex (40 cards)
+    opponents.json              RPG mode opponents, decks and rewards
+    shop.json                   RPG mode shop stock and prices
+  StreamingAssets/Dialogue/
+    harbor_vendor.json          Ines (shop + duel)
+    old_ferryman.json           Old Ferryman (lore + a card)
+    cranes_ro.json              Dockhand Ro (Cranes Row duel)
+  Scripts/Duel/                   EDOPro/ocgcore client (dormant; needs native binaries)
+Packages/manifest.json       2022.3-compatible package versions
+ProjectSettings/             Editor/version and player settings for 2022.3.55f1
+```
+
+## Extending
+
+- Add cards by creating a **Neon Harbor Duels → Card** asset, or append entries to
+  `CardDatabase.BuildStarterSet()`.
+- Tune starting health, mana, hand size, and deck size in `GameConfig`
+  (the bootstrapper creates a default instance at runtime).
+
+## Version compatibility
+
+The project is pinned to Unity 2022.3.55f1. Package versions in
+`Packages/manifest.json` are the ones shipped with the 2022.3 LTS registry
+(`com.unity.textmeshpro 3.0.7`, `com.unity.timeline 1.7.6`,
+`com.unity.visualscripting 1.9.4`, `com.unity.collab-proxy 2.7.1`,
+`com.unity.inputsystem 1.7.0`, `com.unity.nuget.newtonsoft-json 3.2.1`, and the
+`com.unity.modules.*` 1.0.0 set).
+
+**Active Input Handling** is set to **Both** (`activeInputHandler: 2`) so the
+legacy `StandaloneInputModule` used by the code-built uGUI and the new Input
+System (`GridPlayerController`) work side by side. Changing it requires an
+editor restart.
+
+`Assets/Scripts/NeonHarbor.asmdef` references the `Unity.InputSystem` and
+`Unity.Newtonsoft.Json` assemblies; both packages must stay in the manifest.

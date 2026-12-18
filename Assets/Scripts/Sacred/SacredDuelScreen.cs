@@ -1,0 +1,817 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+using NeonHarborDuels.Bootstrap;
+using NeonHarborDuels.UI;
+
+namespace NeonHarbor.Sacred
+{
+    /// <summary>
+    /// Playable Sacred Cards duel screen: modern rules engine on one side, a greedy AI on the other.
+    /// The screen owns the engine, renders zones/hand/log, and routes human input back into the engine.
+    /// </summary>
+    public sealed class SacredDuelScreen : IGameScreen
+    {
+        const int Human = 0;
+        const int Ai = 1;
+
+        readonly GameBootstrapper game;
+        readonly Transform root;
+        readonly CardCodex codex;
+        readonly DuelEngine engine;
+        readonly DuelAi ai;
+
+        readonly int[] playerMain, playerExtra, aiMain, aiExtra;
+        readonly string opponentName;
+        readonly string menuLabel;
+        readonly bool isRpg;
+        Action<bool> onEnd;
+        bool endFired;
+
+        readonly Text phaseText;
+        readonly Text turnText;
+        readonly Text logText;
+        readonly Text playerLpText;
+        readonly Text oppLpText;
+        readonly Text playerDeckText;
+        readonly Text oppDeckText;
+        readonly Text resultText;
+        readonly Button releaseButton;
+        readonly Button nextPhaseButton;
+        readonly Button menuButton;
+        readonly Button extraDeckButton;
+        readonly Button resultButton;
+        readonly RawImage oppPortrait;
+        readonly RawImage playerPortrait;
+
+        readonly GameObject handPanel;
+        readonly GameObject contextPanel;
+        readonly GameObject promptPanel;
+        readonly GameObject logPanel;
+
+        readonly List<Button> playerMonsterButtons = new List<Button>();
+        readonly List<Button> playerSpellButtons = new List<Button>();
+        readonly List<Button> oppMonsterButtons = new List<Button>();
+        readonly List<Button> oppSpellButtons = new List<Button>();
+        readonly List<Button> handButtons = new List<Button>();
+        readonly List<RawImage> handArt = new List<RawImage>();
+        readonly List<Text> contextLabels = new List<Text>();
+        readonly List<Button> contextButtons = new List<Button>();
+        readonly List<Text> promptLabels = new List<Text>();
+        readonly List<Button> promptButtons = new List<Button>();
+
+        readonly List<string> logLines = new List<string>();
+
+        int selectedHand = -1;
+        int attackFromZone = -1;
+        bool aiPlanned;
+        bool loopStarted;
+        bool shutdown;
+        Coroutine loop;
+        DuelPrompt shownPrompt;
+        int extraIndex = -1;
+        readonly HashSet<int> pickedMaterials = new HashSet<int>();
+
+        public SacredDuelScreen(GameBootstrapper game, Transform root)
+            : this(game, root, SacredDecks.PlayerMain, SacredDecks.PlayerExtra,
+                   SacredDecks.AiMain, SacredDecks.AiExtra, "Opponent", "Main Menu", null)
+        {
+        }
+
+        /// <summary>
+        /// Creates a duel. The RPG mode passes its own deck lists, an opponent name, a menu label and an
+        /// end callback; the standalone mode uses the default decks.
+        /// </summary>
+        public SacredDuelScreen(GameBootstrapper game, Transform root, int[] playerMain, int[] playerExtra,
+            int[] aiMain, int[] aiExtra, string opponentName, string menuLabel, Action<bool> onEnd, string actor = null, bool concordance = false, string avatar = null)
+        {
+            this.game = game;
+            this.root = root;
+            this.playerMain = playerMain != null ? playerMain : SacredDecks.PlayerMain;
+            this.playerExtra = playerExtra != null ? playerExtra : SacredDecks.PlayerExtra;
+            this.aiMain = aiMain != null ? aiMain : SacredDecks.AiMain;
+            this.aiExtra = aiExtra != null ? aiExtra : SacredDecks.AiExtra;
+            this.opponentName = string.IsNullOrEmpty(opponentName) ? "Opponent" : opponentName;
+            this.menuLabel = string.IsNullOrEmpty(menuLabel) ? "Main Menu" : menuLabel;
+            this.onEnd = onEnd;
+            isRpg = onEnd != null;
+
+            // Original harbor backdrop plus the two duelists' portraits.
+            CreateFieldArt();
+            oppPortrait = CreateRaw(root, "OppPortrait", actor == null ? SpriteLibrary.Portrait(PortraitKey(this.opponentName)) : Resources.Load<Texture2D>("Crown/Actors/"+actor),
+                new Vector2(110f, 110f), new Vector2(-830f, 360f));
+            playerPortrait = CreateRaw(root, "PlayerPortrait", actor == null ? SpriteLibrary.Portrait("player") : Resources.Load<Texture2D>("Crown/Actors/"+(avatar ?? "nico")),
+                new Vector2(110f, 110f), new Vector2(-830f, -360f));
+
+            codex = CardCodex.Load();
+            engine = new DuelEngine(codex, seed: (int)DateTime.Now.Millisecond);
+            ai = new DuelAi(Ai, seed: (int)DateTime.Now.Millisecond + 7);
+
+            engine.LoadDeck(Human, this.playerMain, this.playerExtra);
+            engine.LoadDeck(Ai, this.aiMain, this.aiExtra);
+            engine.Log += OnLog;
+            engine.Changed += Refresh;
+            engine.Prompt += _ => Refresh();
+
+            phaseText = UIFactory.CreateLabel(root, "Phase", "", 30, new Color(0.95f, 0.95f, 1f),
+                TextAnchor.MiddleCenter, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f),
+                new Vector2(-220f, -90f), new Vector2(220f, -40f));
+            turnText = UIFactory.CreateLabel(root, "Turn", "", 22, new Color(0.6f, 0.75f, 0.95f),
+                TextAnchor.MiddleCenter, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f),
+                new Vector2(-220f, -140f), new Vector2(220f, -95f));
+
+            // Left column: portrait on the outside, LP / deck counts just to its right.
+            playerLpText = UIFactory.CreateLabel(root, "PlayerLp", "", 34, new Color(0.4f, 1f, 0.7f),
+                TextAnchor.MiddleLeft, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
+                new Vector2(-760f, -475f), new Vector2(-440f, -425f));
+            oppLpText = UIFactory.CreateLabel(root, "OppLp", "", 34, new Color(1f, 0.55f, 0.55f),
+                TextAnchor.MiddleLeft, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
+                new Vector2(-760f, 425f), new Vector2(-440f, 475f));
+            playerDeckText = UIFactory.CreateLabel(root, "PlayerDeck", "", 20, new Color(0.8f, 0.85f, 0.95f),
+                TextAnchor.MiddleLeft, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
+                new Vector2(-760f, -415f), new Vector2(-440f, -375f));
+            oppDeckText = UIFactory.CreateLabel(root, "OppDeck", "", 20, new Color(0.8f, 0.85f, 0.95f),
+                TextAnchor.MiddleLeft, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
+                new Vector2(-760f, 375f), new Vector2(-440f, 415f));
+
+            nextPhaseButton = MakeButton("NextPhase", "Next Phase", new Vector2(220f, 60f), new Vector2(620f, -40f), () => OnNextPhase());
+            menuButton = MakeButton("Menu", menuLabel, new Vector2(180f, 50f), new Vector2(830f, -40f),
+                () => { if (isRpg) Finish(); else game.ShowMainMenu(); });
+            extraDeckButton = MakeButton("ExtraDeck", "Extra Deck", new Vector2(190f, 50f), new Vector2(-830f, -40f), () => ShowExtraList());
+
+            logPanel = UIFactory.CreatePanel(root, "LogPanel", new Color(0.02f, 0.04f, 0.08f, 0.9f),
+                new Vector2(0.78f, 0.1f), new Vector2(0.995f, 0.55f), Vector2.zero, Vector2.zero);
+            logText = UIFactory.CreateLabel(logPanel.transform, "LogText", "", 18, new Color(0.85f, 0.9f, 1f),
+                TextAnchor.UpperLeft, Vector2.zero, Vector2.one, new Vector2(12f, 12f), new Vector2(-12f, -12f));
+
+            handPanel = UIFactory.CreatePanel(root, "HandPanel", new Color(0.03f, 0.05f, 0.1f, 0.75f),
+                new Vector2(0.02f, 0.02f), new Vector2(0.75f, 0.16f), Vector2.zero, Vector2.zero);
+
+            BuildField();
+            RenderHand();
+
+            contextPanel = UIFactory.CreatePanel(root, "ContextPanel", new Color(0.06f, 0.1f, 0.18f, 0.98f),
+                new Vector2(0.22f, 0.2f), new Vector2(0.78f, 0.8f), Vector2.zero, Vector2.zero);
+            contextPanel.SetActive(false);
+
+            promptPanel = UIFactory.CreatePanel(root, "PromptPanel", new Color(0.1f, 0.06f, 0.14f, 0.98f),
+                new Vector2(0.25f, 0.3f), new Vector2(0.75f, 0.7f), Vector2.zero, Vector2.zero);
+            promptPanel.SetActive(false);
+
+            resultText = UIFactory.CreateLabel(root, "Result", "", 40, Color.white,
+                TextAnchor.MiddleCenter, new Vector2(0.25f, 0.4f), new Vector2(0.75f, 0.6f),
+                Vector2.zero, Vector2.zero);
+            resultText.gameObject.SetActive(false);
+            resultButton = MakeButton("Continue", "Continue", new Vector2(280f, 64f), new Vector2(0f, -130f),
+                () => { if (isRpg) Finish(); else game.ShowMainMenu(); });
+            resultButton.gameObject.SetActive(false);
+
+            if (concordance)
+            {
+                engine.BeginConcordance();
+                releaseButton = MakeButton("Return", "Return memory", new Vector2(290f,64f),
+                    new Vector2(-745f,80f), engine.ReleaseMemory);
+            }
+            engine.Start();
+            StartLoop();
+            Refresh();
+        }
+
+        // ------------------------------------------------------------ construction
+
+        void BuildField()
+        {
+            const float slotW = 150f, slotH = 96f, gap = 16f;
+            float rowWidth = 5f * slotW + 4f * gap;
+            float x0 = (slotW - rowWidth) * 0.5f;
+
+            for (int i = 0; i < DuelEngine.MonsterSlots; i++)
+            {
+                int z = i;
+                float x = x0 + (i == 5 ? 1 : i) * (slotW + gap);
+                oppMonsterButtons.Add(MakeSlot("OppMonster" + i, new Vector2(slotW, slotH), new Vector2(-x, i == 5 ? 0f : 300f), () => OnOppMonsterClicked(z)));
+                playerMonsterButtons.Add(MakeSlot("PlayerMonster" + i, new Vector2(slotW, slotH), new Vector2(x, i == 5 ? 0f : -300f), () => OnPlayerMonsterClicked(z)));
+            }
+            for (int i = 0; i < DuelEngine.SpellSlots; i++)
+            {
+                int z = i;
+                float x = x0 + (i == 5 ? 1 : i) * (slotW + gap);
+                oppSpellButtons.Add(MakeSlot("OppSpell" + i, new Vector2(slotW, 78f), new Vector2(-x, 200f), () => { }));
+                playerSpellButtons.Add(MakeSlot("PlayerSpell" + i, new Vector2(slotW, 78f), new Vector2(x, -200f), () => OnPlayerSpellClicked(z)));
+            }
+
+            MakeButton("Swing", "Pendulum", new Vector2(190f,50f), new Vector2(-830f,-105f),
+                () => ShowSwing(new List<DuelCard>()));
+        }
+
+        void ShowSwing(List<DuelCard> selected)
+        {
+            var field = engine.Sides[Human];
+            var pool = new List<DuelCard>(field.Extra);
+            pool.AddRange(field.Hand);
+            var labels = new List<string> { "Pendulum  /  Select monsters between your scales" };
+            var actions = new List<Action> { null };
+            foreach (var c in pool)
+            {
+                if (!engine.CanSwing(Human,c)) continue;
+                labels.Add((selected.Contains(c) ? "[+] " : "") + c.Def.name + (field.Extra.Contains(c) ? " (Extra)" : ""));
+                actions.Add(() => {
+                    if (!selected.Remove(c)) selected.Add(c);
+                    ShowSwing(selected);
+                });
+            }
+            if (selected.Count > 0)
+            {
+                labels.Add("Summon " + selected.Count);
+                actions.Add(() => engine.Swing(Human,selected));
+            }
+            labels.Add(labels.Count == 1 ? "No eligible monsters / Close" : "Cancel");
+            actions.Add(null);
+            ShowContext(labels,actions);
+        }
+
+        Button MakeSlot(string name, Vector2 size, Vector2 pos, Action onClick)
+        {
+            var button = UIFactory.CreateButton(root, name, "", size, pos, onClick);
+            var label = button.GetComponentInChildren<Text>();
+            if (label != null) label.fontSize = 16;
+            return button;
+        }
+
+        Button MakeButton(string name, string label, Vector2 size, Vector2 pos, Action onClick)
+        {
+            Transform parent = root;
+            if (name.StartsWith("Prompt")) parent = promptPanel.transform;
+            if (name.StartsWith("Context") || name.StartsWith("Mat") || name == "SummonExtra" || name == "CancelExtra")
+                parent = contextPanel.transform;
+            return UIFactory.CreateButton(parent, name, label, size, pos, onClick);
+        }
+
+        /// <summary>Paints the generated harbor backdrop behind every widget on the duel screen.</summary>
+        void CreateFieldArt()
+        {
+            var go = new GameObject("FieldArt", typeof(RectTransform), typeof(RawImage));
+            go.transform.SetParent(root, false);
+            go.transform.SetAsFirstSibling();
+
+            RectTransform rect = go.GetComponent<RectTransform>();
+            rect.anchorMin = Vector2.zero;
+            rect.anchorMax = Vector2.one;
+            rect.offsetMin = Vector2.zero;
+            rect.offsetMax = Vector2.zero;
+
+            RawImage raw = go.GetComponent<RawImage>();
+            raw.texture = SpriteLibrary.Field();
+            raw.color = new Color(1f, 1f, 1f, 0.55f);
+            raw.raycastTarget = false;
+        }
+
+        /// <summary>Centred <see cref="RawImage"/> used for the portraits and the card art.</summary>
+        RawImage CreateRaw(Transform parent, string name, Texture2D texture, Vector2 size, Vector2 pos)
+        {
+            var go = new GameObject(name, typeof(RectTransform), typeof(RawImage));
+            go.transform.SetParent(parent, false);
+
+            RectTransform rect = go.GetComponent<RectTransform>();
+            rect.anchorMin = new Vector2(0.5f, 0.5f);
+            rect.anchorMax = new Vector2(0.5f, 0.5f);
+            rect.pivot = new Vector2(0.5f, 0.5f);
+            rect.sizeDelta = size;
+            rect.anchoredPosition = pos;
+
+            RawImage raw = go.GetComponent<RawImage>();
+            raw.texture = texture;
+            raw.raycastTarget = false;
+            return raw;
+        }
+
+        /// <summary>Maps a display name onto a generated portrait key.</summary>
+        internal static string PortraitKey(string name)
+        {
+            if (string.IsNullOrEmpty(name)) return "player";
+            if (name.IndexOf("Ines", StringComparison.OrdinalIgnoreCase) >= 0) return "ines";
+            if (name.IndexOf("Ferryman", StringComparison.OrdinalIgnoreCase) >= 0) return "ferryman";
+            if (name.IndexOf("Sable", StringComparison.OrdinalIgnoreCase) >= 0) return "sable";
+            if (name.IndexOf("Voss", StringComparison.OrdinalIgnoreCase) >= 0) return "voss";
+            if (name.IndexOf("Ro", StringComparison.OrdinalIgnoreCase) >= 0) return "ro";
+            return "player";
+        }
+
+        Text MakeText(Transform parent, string name, string text, int size, Color color, Vector2 anchorMin, Vector2 anchorMax, Vector2 offsetMin, Vector2 offsetMax)
+        {
+            return UIFactory.CreateLabel(parent, name, text, size, color, TextAnchor.MiddleCenter, anchorMin, anchorMax, offsetMin, offsetMax);
+        }
+
+        void StartLoop()
+        {
+            if (loopStarted) return;
+            loopStarted = true;
+            loop = game.StartCoroutine(RunLoop());
+        }
+
+        IEnumerator RunLoop()
+        {
+            var wait = new WaitForSeconds(0.5f);
+            while (true)
+            {
+                Drive();
+                Refresh();
+                yield return wait;
+            }
+        }
+
+        void Drive()
+        {
+            if (shutdown || engine.GameOver) return;
+
+            if (engine.Pending != null)
+            {
+                if (engine.Pending.Player == Ai)
+                {
+                    engine.ResolvePrompt(ChooseAiResponse());
+                }
+                return;
+            }
+
+            if (engine.TurnPlayer == Ai)
+            {
+                if (!aiPlanned) { ai.Plan(engine); aiPlanned = true; }
+                if (!ai.Step(engine)) { ai.Plan(engine); ai.Step(engine); }
+            }
+            else
+            {
+                aiPlanned = false;
+            }
+        }
+
+        int ChooseAiResponse()
+        {
+            var p = engine.Pending;
+            if (p == null || p.Options.Count == 0) return -1;
+            // Use a trap or quick-play if it is available, otherwise pass.
+            for (int i = 0; i < p.Options.Count; i++)
+            {
+                var c = p.Options[i].Card;
+                if (c != null && c.Def.IsTrap) return i;
+            }
+            return -1;
+        }
+
+        // ------------------------------------------------------------ input
+
+        void OnNextPhase()
+        {
+            if (engine.GameOver) return;
+            if (engine.Pending != null) { engine.ResolvePrompt(-1); return; }
+            engine.AdvancePhase();
+            Refresh();
+        }
+
+        void OnPlayerMonsterClicked(int zone)
+        {
+            if (engine.GameOver || engine.Pending != null || engine.TurnPlayer != Human) return;
+            var card = engine.Sides[Human].Monsters[zone];
+            if (card == null) return;
+
+            if (engine.Phase == Phase.Battle)
+            {
+                attackFromZone = zone;
+                ShowAttackTargets(zone);
+                return;
+            }
+
+            ShowMonsterActions(zone, card);
+        }
+
+        void OnPlayerSpellClicked(int zone)
+        {
+            if (engine.GameOver || engine.Pending != null || engine.TurnPlayer != Human) return;
+            var card = engine.Sides[Human].Spells[zone];
+            if (card == null) return;
+            ShowSpellActions(zone, card);
+        }
+
+        void OnOppMonsterClicked(int zone)
+        {
+            if (attackFromZone >= 0 && engine.Phase == Phase.Battle)
+            {
+                int from = attackFromZone;
+                attackFromZone = -1;
+                HideContext();
+                engine.DeclareAttack(Human, from, zone);
+                Refresh();
+            }
+        }
+
+        void ShowAttackTargets(int fromZone)
+        {
+            var opp = engine.Sides[Ai];
+            var labels = new List<string> { "Choose an attack target" };
+            var actions = new List<Action> { null };
+            if (opp.MonsterCount == 0) { labels.Add("Direct attack"); actions.Add(() => { engine.DeclareAttack(Human, fromZone, -1); }); }
+            for (int i = 0; i < DuelEngine.MonsterSlots; i++)
+            {
+                var m = opp.Monsters[i];
+                if (m == null) continue;
+                int z = i;
+                labels.Add(m.Set ? "Set monster / zone " + (z+1) : m.Def.name + " (" + engine.EffectiveAtk(Ai, m) + "/" + engine.EffectiveDef(Ai, m) + ")");
+                actions.Add(() => { engine.DeclareAttack(Human, fromZone, z); });
+            }
+            labels.Add("Cancel");
+            actions.Add(null);
+            ShowContext(labels, actions);
+        }
+
+        void ShowMonsterActions(int zone, DuelCard card)
+        {
+            var labels = new List<string> { card.Def.name };
+            var actions = new List<Action> { null };
+
+            if (card.Set)
+            {
+                labels.Add("Flip summon");
+                actions.Add(() => engine.FlipSummon(Human, zone));
+            }
+            else if (engine.ChangePositionWouldWork(Human, zone))
+            {
+                labels.Add(card.DefensePosition ? "To attack position" : "To defense position");
+                actions.Add(() => engine.ChangePosition(Human, zone));
+            }
+            labels.Add("Cancel");
+            actions.Add(null);
+            ShowContext(labels, actions);
+        }
+
+        void ShowSpellActions(int zone, DuelCard card)
+        {
+            var labels = new List<string> { card.Def.name };
+            var actions = new List<Action> { null };
+
+            if (!card.Def.IsTrap && engine.CanActivateFromHand(Human, card))
+            {
+                labels.Add("Activate");
+                actions.Add(() => engine.ActivateSetCard(Human, zone));
+            }
+            labels.Add("Cancel");
+            actions.Add(null);
+            ShowContext(labels, actions);
+        }
+
+        void ShowHandActions(int handIndex)
+        {
+            var card = engine.Sides[Human].Hand[handIndex];
+            var labels = new List<string> { card.Def.name };
+            var actions = new List<Action> { null };
+
+            if (card.Def.IsMonster)
+            {
+                if (engine.CanNormalSummon(Human, card))
+                {
+                    labels.Add("Summon (ATK)");
+                    actions.Add(() => engine.NormalSummon(Human, handIndex, false));
+
+                    labels.Add("Set");
+                    actions.Add(() => engine.SetMonster(Human, handIndex));
+                }
+                if (card.Def.IsPendulum && card.Def.pendulumEffect != null)
+                {
+                    labels.Add("Set scale " + card.Def.pendulumScale);
+                    actions.Add(() => engine.ActivatePendulum(Human, handIndex));
+                }
+            }
+            else if (card.Def.IsSpell)
+            {
+                if (engine.CanActivateFromHand(Human, card))
+                {
+                    labels.Add("Activate");
+                    actions.Add(() => engine.ActivateSpell(Human, handIndex));
+                }
+                if (card.Def.RawKind != "Field")
+                {
+                    labels.Add("Set");
+                    actions.Add(() => engine.SetSpellTrap(Human, handIndex));
+                }
+            }
+            else if (card.Def.IsTrap)
+            {
+                labels.Add("Set trap");
+                actions.Add(() => engine.SetSpellTrap(Human, handIndex));
+            }
+
+            labels.Add("Cancel");
+            actions.Add(null);
+            ShowContext(labels, actions);
+        }
+
+        void ShowExtraList()
+        {
+            if (engine.GameOver || engine.Pending != null || engine.TurnPlayer != Human) return;
+            if (engine.Phase != Phase.Main1 && engine.Phase != Phase.Main2) return;
+
+            var extra = engine.Sides[Human].Extra;
+            var labels = new List<string> { "Extra Deck (" + extra.Count + ")" };
+            var actions = new List<Action> { null };
+            for (int i = 0; i < extra.Count; i++)
+            {
+                int idx = i;
+                var d = extra[i].Def;
+                if (d.IsPendulum) continue;
+                labels.Add(d.name + "  ·  " + DescribeExtraRequirement(d));
+                actions.Add(() => { extraIndex = idx; pickedMaterials.Clear(); ShowMaterialPicker(); });
+            }
+            labels.Add("Cancel");
+            actions.Add(null);
+            ShowContext(labels, actions);
+        }
+
+        string DescribeExtraRequirement(CardDef d)
+        {
+            if (d.IsLink) return "LINK-2 / 2 face-up";
+            if (d.IsFusion) return "Fusion: " + string.Join(" + ", d.materials != null ? d.materials : new List<string>());
+            if (d.IsSynchro) return "Synchro: 1 Tuner + levels totalling " + d.level;
+            if (d.IsXyz) return "Xyz: 2 level " + d.level + " monsters";
+            return d.RawKind;
+        }
+
+        void ShowMaterialPicker()
+        {
+            ClearChildren(contextPanel.transform, contextLabels, contextButtons);
+            var card = engine.Sides[Human].Extra[extraIndex];
+            var title = MakeText(contextPanel.transform, "MaterialTitle",
+                card.Def.name + " — " + DescribeExtraRequirement(card.Def), 20, new Color(0.95f, 0.95f, 1f),
+                new Vector2(0f, 1f), new Vector2(1f, 1f), new Vector2(16f, -60f), new Vector2(-16f, -16f));
+            contextLabels.Add(title);
+
+            var zones = new List<int>(engine.OwnMonsterZones(Human));
+            for (int i = 0; i < zones.Count; i++)
+            {
+                int z = zones[i];
+                var m = engine.Sides[Human].Monsters[z];
+                string label = m.Def.name + "  Lv" + m.LevelOrRank + "  " + engine.EffectiveAtk(Human, m) + "/" + engine.EffectiveDef(Human, m);
+                var btn = MakeButton("Mat" + z, label, new Vector2(320f, 44f), new Vector2(0f, 104f - i * 50f), () =>
+                {
+                    if (pickedMaterials.Contains(z)) pickedMaterials.Remove(z); else pickedMaterials.Add(z);
+                    ShowMaterialPicker();
+                });
+                btn.GetComponent<Image>().color = pickedMaterials.Contains(z)
+                    ? new Color(0.2f, 0.55f, 0.35f, 1f)
+                    : new Color(0.08f, 0.13f, 0.22f, 0.96f);
+                contextButtons.Add(btn);
+            }
+
+            var summon = MakeButton("SummonExtra", "Summon (" + pickedMaterials.Count + " chosen)", new Vector2(320f, 50f),
+                new Vector2(0f, -250f), () =>
+            {
+                var materialArray = new int[pickedMaterials.Count];
+                pickedMaterials.CopyTo(materialArray);
+                if (!engine.SummonFromExtra(Human, extraIndex, materialArray)) OnLog("Check materials and free zones.");
+                HideContext();
+                Refresh();
+            });
+            contextButtons.Add(summon);
+            var cancel = MakeButton("CancelExtra", "Cancel", new Vector2(320f, 44f), new Vector2(0f, -306f), () => HideContext());
+            contextButtons.Add(cancel);
+            contextPanel.SetActive(true);
+        }
+
+        void ShowContext(List<string> labels, List<Action> actions)
+        {
+            ClearChildren(contextPanel.transform, contextLabels, contextButtons);
+            for (int i = 0; i < labels.Count; i++)
+            {
+                if (i == 0)
+                {
+                    var t = MakeText(contextPanel.transform, "ContextTitle", labels[i], 22, new Color(0.95f, 0.95f, 1f),
+                        new Vector2(0f, 1f), new Vector2(1f, 1f), new Vector2(16f, -60f), new Vector2(-16f, -16f));
+                    contextLabels.Add(t);
+                    continue;
+                }
+                int index = i;
+                var btn = MakeButton("Context" + i, labels[i], new Vector2(280f, 48f), new Vector2(labels.Count > 9 ? ((index-1)/8 - 0.5f)*340f : 0f, 175f - ((index - 1)%8) * 52f), () =>
+                {
+                    var a = actions[index];
+                    HideContext();
+                    if (a != null) a();
+                    Refresh();
+                });
+                contextButtons.Add(btn);
+            }
+            contextPanel.SetActive(true);
+        }
+
+        void HideContext()
+        {
+            attackFromZone = -1;
+            contextPanel.SetActive(false);
+            ClearChildren(contextPanel.transform, contextLabels, contextButtons);
+        }
+
+        void RebuildPrompt(DuelPrompt prompt)
+        {
+            ClearChildren(promptPanel.transform, promptLabels, promptButtons);
+            if (prompt == null)
+            {
+                promptPanel.SetActive(false);
+                return;
+            }
+
+            var title = MakeText(promptPanel.transform, "PromptTitle",
+                prompt.Player == Human ? "Respond to the chain" : "Opponent is responding...", 24, new Color(1f, 0.9f, 0.6f),
+                new Vector2(0f, 1f), new Vector2(1f, 1f), new Vector2(16f, -60f), new Vector2(-16f, -16f));
+            promptLabels.Add(title);
+
+            for (int i = 0; i < prompt.Options.Count; i++)
+            {
+                int index = i;
+                var btn = MakeButton("PromptOption" + i, prompt.Options[i].Label, new Vector2(320f, 48f),
+                    new Vector2(0f, 40f - index * 52f), () => { engine.ResolvePrompt(index); Refresh(); });
+                promptButtons.Add(btn);
+            }
+            var pass = MakeButton("PromptPass", prompt.Player == Human ? "Pass" : "Opponent passes", new Vector2(320f, 48f),
+                new Vector2(0f, 40f - prompt.Options.Count * 52f), () => { engine.ResolvePrompt(-1); Refresh(); });
+            promptButtons.Add(pass);
+            promptPanel.SetActive(prompt.Player == Human);
+        }
+
+        static void ClearChildren(Transform parent, List<Text> labels, List<Button> buttons)
+        {
+            for (int i = parent.childCount - 1; i >= 0; i--)
+                UnityEngine.Object.Destroy(parent.GetChild(i).gameObject);
+            labels.Clear();
+            buttons.Clear();
+        }
+
+        // ------------------------------------------------------------ rendering
+
+        void OnLog(string message)
+        {
+            logLines.Add(message);
+            if (logLines.Count > 40) logLines.RemoveAt(0);
+        }
+
+        void Refresh()
+        {
+            if (shutdown || engine == null) return;
+
+            if (releaseButton != null)
+            {
+                releaseButton.interactable = engine.CanRelease;
+                releaseButton.GetComponentInChildren<Text>().text = engine.CaptiveMemories == 0 ?
+                    "All memories free" : "Return memory  /  " + engine.CaptiveMemories + " left";
+            }
+            phaseText.text = "Phase: " + engine.Phase;
+            turnText.text = engine.GameOver
+                ? (engine.Winner == Human ? "You win!" : "You lose")
+                : $"Turn {engine.TurnNumber} · {(engine.TurnPlayer == Human ? "your turn" : "opponent's turn")}";
+            playerLpText.text = "You: " + engine.Sides[Human].LP + " LP";
+            oppLpText.text = opponentName + ": " + engine.Sides[Ai].LP + " LP";
+            playerDeckText.text = "Deck " + engine.Sides[Human].Deck.Count + " · Grave " + engine.Sides[Human].Grave.Count + " · Extra " + engine.Sides[Human].Extra.Count;
+            oppDeckText.text = "Deck " + engine.Sides[Ai].Deck.Count + " · Grave " + engine.Sides[Ai].Grave.Count + " · Extra " + engine.Sides[Ai].Extra.Count;
+
+            RenderField(Human, playerMonsterButtons, playerSpellButtons, showBacks: true);
+            RenderField(Ai, oppMonsterButtons, oppSpellButtons, showBacks: true);
+            RenderHand();
+
+            logText.text = logLines.Count == 0 ? "Duel start." : string.Join("\n", logLines.GetRange(Math.Max(0,logLines.Count-14), Math.Min(14,logLines.Count)));
+
+            if (engine.Pending != shownPrompt)
+            {
+                shownPrompt = engine.Pending;
+                RebuildPrompt(engine.Pending);
+            }
+
+            if (engine.GameOver)
+            {
+                resultText.text = engine.Winner == Human ? "VICTORY" : "DEFEAT";
+                resultText.gameObject.SetActive(true);
+                resultButton.gameObject.SetActive(true);
+                nextPhaseButton.interactable = false;
+            }
+            else
+            {
+                resultText.gameObject.SetActive(false);
+                resultButton.gameObject.SetActive(false);
+                nextPhaseButton.interactable = engine.TurnPlayer == Human && engine.Pending == null;
+            }
+
+            bool mainPhase = engine.Phase == Phase.Main1 || engine.Phase == Phase.Main2;
+            extraDeckButton.interactable = engine.TurnPlayer == Human && !engine.GameOver && engine.Pending == null && mainPhase;
+            extraDeckButton.GetComponentInChildren<Text>().text = "Extra Deck (" + engine.Sides[Human].Extra.Count + ")";
+        }
+
+        void RenderField(int side, List<Button> monsterButtons, List<Button> spellButtons, bool showBacks)
+        {
+            var f = engine.Sides[side];
+            for (int i = 0; i < DuelEngine.MonsterSlots; i++)
+            {
+                var c = f.Monsters[i];
+                monsterButtons[i].GetComponentInChildren<Text>().text = DescribeCard(c, side, isMonster: true);
+                monsterButtons[i].GetComponent<Image>().color = c == null
+                    ? new Color(0.12f, 0.16f, 0.24f, 0.6f)
+                    : (c.Set ? new Color(0.25f, 0.2f, 0.35f, 0.9f) : new Color(0.16f, 0.28f, 0.42f, 0.95f));
+            }
+            for (int i = 0; i < DuelEngine.SpellSlots; i++)
+            {
+                var c = f.Spells[i];
+                spellButtons[i].GetComponentInChildren<Text>().text = DescribeCard(c, side, isMonster: false);
+                spellButtons[i].GetComponent<Image>().color = c == null
+                    ? new Color(0.10f, 0.2f, 0.18f, 0.6f)
+                    : (c.Set ? new Color(0.25f, 0.2f, 0.35f, 0.9f) : new Color(0.12f, 0.3f, 0.25f, 0.95f));
+            }
+        }
+
+        string DescribeCard(DuelCard c, int side, bool isMonster)
+        {
+            if (c == null) return "";
+            if (c.Set || (!c.FaceUp && side == Ai)) return "?";
+            if (isMonster)
+            {
+                if (c.Def.IsLink) return c.Def.name + "\nLINK-2  " + engine.EffectiveAtk(side,c);
+                if (c.Def.IsXyz) return c.Def.name + "\n" + (c.DefensePosition ? "DEF " + engine.EffectiveDef(side,c) : "ATK " + engine.EffectiveAtk(side,c)) + "  [" + c.Materials + "]";
+                string pos = c.DefensePosition ? "DEF" : "ATK";
+                return c.Def.name + "\n" + pos + " " + engine.EffectiveAtk(side, c) + "/" + engine.EffectiveDef(side, c);
+            }
+            if (c.Def.IsPendulum) return c.Def.name + "\nScale " + c.Def.pendulumScale;
+            string kind = c.Def.IsTrap ? "Trap" : c.Def.RawKind;
+            return c.Def.name + "\n" + kind;
+        }
+
+        void RenderHand()
+        {
+            var hand = engine.Sides[Human].Hand;
+            while (handButtons.Count < hand.Count)
+            {
+                int index = handButtons.Count;
+                int count = hand.Count;
+                var btn = MakeButton("Hand" + index, "", new Vector2(140f, 128f),
+                    new Vector2(-(count - 1) * 71f + index * 142f, -450f), () => OnHandClicked(index));
+
+                // Card art fills the top of the button; the name and stats sit below it.
+                Text label = btn.GetComponentInChildren<Text>();
+                if (label != null)
+                {
+                    RectTransform lr = label.rectTransform;
+                    lr.anchorMin = new Vector2(0f, 0f);
+                    lr.anchorMax = new Vector2(1f, 0.36f);
+                    lr.offsetMin = new Vector2(4f, 2f);
+                    lr.offsetMax = new Vector2(-4f, 0f);
+                }
+                handArt.Add(CreateRaw(btn.transform, "Art", null, new Vector2(132f, 84f), new Vector2(0f, 22f)));
+                handButtons.Add(btn);
+            }
+            for (int i = 0; i < handButtons.Count; i++)
+            {
+                var btn = handButtons[i];
+                btn.gameObject.SetActive(i < hand.Count);
+                if (i >= hand.Count) continue;
+                btn.GetComponent<RectTransform>().anchoredPosition =
+                    new Vector2((i - (hand.Count - 1) * 0.5f) * Mathf.Min(142f, 900f / Mathf.Max(1, hand.Count-1)), -450f);
+                var c = hand[i];
+                string stats = c.Def.IsMonster
+                    ? c.Def.level + "★ " + c.Def.atk + "/" + c.Def.def
+                    : (c.Def.IsTrap ? "Trap" : c.Def.RawKind);
+                btn.GetComponentInChildren<Text>().text = c.Def.name + "\n" + stats;
+                btn.GetComponentInChildren<Text>().fontSize = 13;
+                btn.interactable = engine.TurnPlayer == Human && !engine.GameOver && engine.Pending == null;
+
+                if (i < handArt.Count)
+                {
+                    Texture2D art = LocalLibrary.Available(c.Def.id)
+                        ? LocalLibrary.Picture(c.Def.id-1000000000) : SpriteLibrary.Card(c.Def.id);
+                    handArt[i].texture = art;
+                    handArt[i].enabled = art != null;
+                }
+            }
+        }
+
+        void OnHandClicked(int index)
+        {
+            if (engine.GameOver || engine.Pending != null || engine.TurnPlayer != Human) return;
+            if (index < 0 || index >= engine.Sides[Human].Hand.Count) return;
+            selectedHand = index;
+            ShowHandActions(index);
+        }
+
+        /// <summary>Returns the duel result to the caller exactly once.</summary>
+        public void Finish()
+        {
+            if (endFired) return;
+            endFired = true;
+            var cb = onEnd;
+            onEnd = null;
+            cb?.Invoke(engine.Winner == Human);
+        }
+
+        public void Shutdown()
+        {
+            shutdown = true;
+            if (loop != null) game.StopCoroutine(loop);
+            Finish();
+            engine.Log -= OnLog;
+            engine.Changed -= Refresh;
+        }
+    }
+}
+
