@@ -291,7 +291,7 @@ namespace NeonHarbor.Sacred
                 var fld = Sides[p];
                 var fs = fld.FieldSpell;
                 if (fs != null && fs.Def.effect != null && fs.Def.effect.action == EffectAction.FieldBoost &&
-                    p == side && RaceMatches(fs.Def.effect.race, c))
+                    p == side && RaceMatches(fs.Def.effect.race, c.Def))
                     delta += fs.Def.effect.value;
 
                 for (int i = 0; i < SpellSlots; i++)
@@ -300,7 +300,7 @@ namespace NeonHarbor.Sacred
                     if (s == null) continue;
                     var e = s.Def.effect;
                     if (e == null || e.trigger != EffectTrigger.Continuous) continue;
-                    if (e.action == EffectAction.FieldBoost && p == side && RaceMatches(e.race, c))
+                    if (e.action == EffectAction.FieldBoost && p == side && RaceMatches(e.race, c.Def))
                         delta += e.value;
                     else if (e.action == EffectAction.ReduceAtkAll && e.target == EffectTarget.AllOpponentMonsters && p != side)
                         delta -= e.value;
