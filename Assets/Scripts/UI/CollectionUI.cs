@@ -37,7 +37,7 @@ namespace NeonHarborDuels.UI
             const float rowStep = -290f;
             const int columns = 5;
 
-            var cards = game.Cards;
+            var cards = game.Cards.Cards;
             for (int i = 0; i < cards.Count; i++)
             {
                 int column = i % columns;
