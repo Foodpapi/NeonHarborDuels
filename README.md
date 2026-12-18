@@ -132,6 +132,25 @@ existing save system (`SaveData`: money, collection, deck, flags), the existing 
 - A duel from the RPG mode plays with the player's saved deck against the opponent's deck and
   returns to the hub with the reward applied.
 
+## Tests
+
+`Assets/Tests/PlayMode` (`NeonHarbor.Tests`) is a Unity Test Framework suite covering the
+Sacred duel engine, the Last Crossing dialogue graphs and both broadcast endings, the four
+harbor districts (grid size, connectivity, NPC/exit placement), save JSON round-trips, and the
+overworld/shop/duel-screen wiring.
+
+- In the editor: **Window → General → Test Runner**, switch to **Play Mode**, then **Run All**.
+- From the command line:
+
+```bash
+"<path-to-Unity>/Unity" -batchmode -projectPath . \
+  -runTests -testPlatform PlayMode \
+  -testResults results.xml -logFile tests.log
+```
+
+The tests boot the real game, but they redirect saves to `save.test.json`, so a test run never
+touches your `save.json`.
+
 ## Project layout
 
 ```

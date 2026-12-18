@@ -69,12 +69,12 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 ## 3. Status dashboard (UPDATE EVERY SESSION)
 
-**Last updated:** 2026-12-18 by the Arena agent, Session 2 (overworld).
+**Last updated:** 2026-12-18 by SubQ Savant 1.4, Session 5 (first real Unity run + automated tests).
 
 | Milestone | Title | Items | `[x]` | `[~]` | `[ ]` | Gate |
 |---|---|---|---|---|---|---|
 | M0 | Toolchain & environment | 11 | 0 | 0 | 11 | Unity opens project; all native pieces present |
-| M1 | First compile & smoke test | 10 | 0 | 0 | 10 | Bot takes a turn in `DuelConsoleTest` |
+| M1 | First compile & smoke test | 10 | 1 | 0 | 9 | Bot takes a turn in `DuelConsoleTest` |
 | M2 | Duel engine correctness | 22 | 0 | 11 | 11 | A full duel completes, both sides, no stalls |
 | M3 | Real duel UI | 14 | 0 | 0 | 14 | Duel is playable with mouse, art, animation |
 | M4 | Overworld core | 14 | 0 | 5 | 9 | Walk between 2+ maps with collisions |
@@ -84,11 +84,11 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 | M8 | Save, settings, audio, polish | 12 | 0 | 2 | 10 | Quit/resume without loss |
 | M9 | QA, tests, packaging, licensing | 12 | 0 | 0 | 12 | Release candidate |
 
-**Honest state of the codebase:** ~7,600 lines of C# + sample JSON, **written entirely without Unity or a .NET SDK, never compiled, never run.** Expect compile errors on first open. Every layout in `DuelProtocol.cs` / `DuelState.cs` / `YgoProLoopbackHost.cs` was read from the ocgcore / WindBot source but has **not** been checked against a live duel.
+**Honest state of the codebase (2026-12-18, Session 5):** the Unity project **compiles cleanly in Unity 2022.3.55f1** (batchmode import, 0 errors) and a 34-test PlayMode suite passes in Unity: district grids and connectivity, all campaign graphs and both broadcast endings, save JSON round-trip, Ines' stall purchase, district travel, duel-screen start, generated art loading, and AI-vs-AI duels on the Sacred engine. The ocgcore/WindBot path in `Assets/Scripts/Duel/` is still **dormant and unverified** - it needs the native library and card data. Nobody has played the game by hand yet; UI layout, feel and difficulty still need a human.
 
 **Session 2 note (2026-12-18).** The repository is no longer on the Session-1 plan: it is a clean **Unity 2022.3.55f1 LTS** project (built-in RP, code-only uGUI) and the ocgcore/WindBot duel path is dormant because `libocgcore`, `cards.cdb` and the Lua scripts are not shipped. Duels run on a hand-written Master Rule 5 engine plus a JSON codex (`Assets/Scripts/Sacred/`), with a progression layer on top (`SacredRpg`). The overworld added this session is code-drawn (`Assets/Scripts/Overworld/`) and is now the entry screen. All of it is still unverified.
 
-**Next action:** Play Last Crossing from a fresh save and test both broadcasts. Then open the 2022.3.55f1 project, fix any compile errors, then **walk the harbor**, talk to Ines, buy a card, and duel — paste the console log into §12. Then M0/M1 in §8.
+**Next action:** Have a person play Last Crossing from a fresh save in Unity and judge the layout and both broadcasts (the graph logic itself is now covered by `CampaignGraphTests`). Next engineering work: fix R-21 (dialogue after a duel is lost), grant starter cards (M6-05), add the save-version field (M8-04), and give the AI card-setting/positioning smarts (R-24). The old M0/M1 ocgcore items stay dormant until the native pieces exist.
 
 ---
 
@@ -142,6 +142,7 @@ Overworld  (GridPlayerController, Npc, MapExit)
 | `Shop/ShopService.cs` | `ShopInventory` (JSON-loadable), buy/sell rules |
 | `World/WorldController.cs` | Auto-boots world services; routes `shop:`/`duel:` actions; `DeckBuilder` |
 | `World/DialogueUI.cs`, `ShopUI.cs` | OnGUI dialogue box, shop screen, notice box |
+| `Tests/PlayMode/` | Unity Test Framework suite: maps, campaign graphs, save JSON, overworld integration, AI-vs-AI duel soak (`NeonHarbor.Tests.asmdef`, excluded from builds by `UNITY_INCLUDE_TESTS`) |
 | `StreamingAssets/Dialogue/*.json` | Dialogue graphs |
 | `StreamingAssets/Data/opponents.json`, `shops/*.json` | Opponent and shop data |
 
@@ -251,7 +252,7 @@ Each item: `ID` — description — **Done when** (acceptance). Current marks re
 - [ ] **M0-11** Add a `.gitignore` (Library/, Temp/, Logs/, UserSettings/, *.csproj, *.sln, native card data) and init git. *Done when:* clean `git status` after first import.
 
 ### M1 — First compile & smoke test
-- [ ] **M1-01** Fix all compile errors on first open. *Done when:* Console shows 0 errors. Log fixes in §12.
+- [x] **M1-01** Fix all compile errors on first open. *Done when:* Console shows 0 errors. Log fixes in §12. *Verified 2026-12-18 (Session 5): Unity 2022.3.55f1 batchmode imported the project with 0 compile errors. The only fixes this session were in the new test assembly's asmdef (Newtonsoft and a missing namespace).*
 - [ ] **M1-02** Verify `OcgNative` struct layouts and callback signatures against `ocgapi.h` / `ocgapi_types.h` (field order, `OCG_DuelOptions`, `OCG_CardData`, reader/script/log/done callbacks, `OCG_NewCardInfo`, return types). *Done when:* each struct checked line by line; note any change in §11. *(Written from memory of the header in Session 1 — high risk.)*
 - [ ] **M1-03** Verify `OCG_GetVersion` returns major 11 from the built library. *Done when:* `OcgDuel.Create` passes the version check.
 - [ ] **M1-04** Verify the host handshake constants and `HostInfo` layout (`ServerHandshake`, field order/padding) against `GameBehavior.cs`. *Done when:* WindBot proceeds past `JoinGame` instead of disconnecting.
@@ -370,7 +371,7 @@ Engine/host/state, verified by real duels.
 - [~] **M8-01** Save write on shop/duel completion (`SaveData.Save`).
 - [ ] **M8-02** Title screen: New Game / Continue / Settings / Quit; multiple save slots.
 - [ ] **M8-03** Save position + map, not just inventory/flags.
-- [ ] **M8-04** Verify `Dictionary<uint,int>` and `HashSet<string>` JSON round-trip (R-06); add a save-version field + migration.
+- [ ] **M8-04** Verify `Dictionary<uint,int>` and `HashSet<string>` JSON round-trip (R-06); add a save-version field + migration. *Note 2026-12-18:* the round-trip is now verified by `SaveSerializationTests` (passes in Unity); the save-version field and migration are still missing.
 - [ ] **M8-05** Settings: volume, resolution, fullscreen, text speed, duel animation speed, key rebinding.
 - [ ] **M8-06** Audio manager: music crossfade, SFX bus, duel cues.
 - [ ] **M8-07** Autosave and crash-safe writes (write temp, then replace).
@@ -384,7 +385,7 @@ Engine/host/state, verified by real duels.
 - [ ] **M9-01** EditMode tests: `DuelProtocol` parsers against captured real message bytes (record real logs from M1/M2 as fixtures).
 - [ ] **M9-02** EditMode tests: `DuelState.Apply` sequences (draw, summon, set, flip, swap, overlay).
 - [ ] **M9-03** EditMode tests: `ShopService`, `SaveData`, `DeckBuilder`, dialogue validator.
-- [ ] **M9-04** PlayMode smoke test: boot → talk → buy → duel → save.
+- [ ] **M9-04** PlayMode smoke test: boot → talk → buy → duel → save. *Note 2026-12-18:* `OverworldIntegrationTests` now boots the harbor, talks to Ines, buys a card, opens the duel screen and crosses into Cranes Row (passes). Completing a duel through the UI and the save leg are still open.
 - [ ] **M9-05** Duel soak/regression bot-vs-bot or scripted-human run in CI-like batch mode.
 - [ ] **M9-06** Windows standalone build (IL2CPP or Mono); verify native plugin paths and StreamingAssets (WindBot + cdb + scripts) in the build.
 - [ ] **M9-07** Verify the WindBot child process is always killed on quit/crash (no zombie processes).
@@ -400,12 +401,10 @@ Engine/host/state, verified by real duels.
 
 | ID | Severity | Issue | Where | Plan |
 |---|---|---|---|---|
-| R-01 | **High** | **Nothing has been compiled or run.** Expect compile errors. | whole repo | M1-01 |
 | R-02 | **High** | `OcgNative` layouts/signatures were written without re-checking the header in-session; wrong layout = crash or silent garbage. | `OcgNative.cs` | M1-02 |
 | R-03 | High | Dispose race: main thread disposes `OcgDuel`/host while the duel thread may be inside the core. | `DuelSession.Dispose`, `YgoProLoopbackHost` | M2-18 (stop flag + join the thread, then destroy the duel on that thread) |
 | R-04 | High | Auto-declining sum/counter/sort/announce-card prompts (-1) can cause infinite `MSG_RETRY` loops or stalls. | `DuelDebugView.Update` | M2-10..13, M2-14 |
 | R-05 | Med | `beat_<id>` flag persists; later losses show the win line. | `harbor_vendor.json`, `WorldController` | M5-07 |
-| R-06 | Med | `SaveData` JSON round-trip for `Dictionary<uint,int>`/`HashSet<string>` untested; corrupt save silently resets progress. | `SaveData.cs` | M8-04 |
 | R-07 | Med | Only `MSG_DRAW` is masked; other messages leak hidden info to the bot (e.g. face-down cards, hand moves). | `YgoProLoopbackHost.MaskForPlayer` | M2-16 |
 | R-08 | Med | `ServerHandshake` constant and `HostInfo` layout were written from reading WindBot; unconfirmed in a live handshake. | `YgoProLoopbackHost` | M1-04 |
 | R-09 | Med | `MSG_START` seat byte for the bot is a best reading of WindBot's logic. | `SendGameMsgToBot` | M1-06 |
@@ -419,16 +418,20 @@ Engine/host/state, verified by real duels.
 | R-17 | Low | `MapExit.PendingSpawn` is set but never consumed. | `Npc.cs` | M4-08 |
 | R-18 | Low | OnGUI screens are placeholder quality. | `World/*`, `DuelDebugView` | M3, M5-09 |
 | R-19 | Low | System strings (id < 10000) are not loaded; prompts show `[system string N]`. | `CdbCardSource.Describe` | load `strings.conf` |
-| R-20 | Med | The overworld and its dialogue/shop/duel wiring are **written but never run**. | `Overworld/*` | M1-01 in the 2022.3 project; observe a walk, a talk, a buy and a duel |
+| R-20 | Low | The overworld wiring now runs in automated tests (dialogue, shop, district swap, duel-screen start), but real walking/collision and the on-screen layout have never been observed. | `Overworld/*` | have a person play in Unity; log layout issues |
 | R-21 | Med | A dialogue paused by `duel:` never resumes: the duel replaces the screen, so the `after_duel` line is skipped. | `OverworldScreen.StartDuel` | keep the pending dialogue node in `OverworldState` and replay it on return (M5-07) |
 | R-22 | Low | Overworld interaction is keyboard-only; clicking an NPC does nothing. | `OverworldScreen` | add a pointer path or an `EventTrigger` on the NPC images |
 | R-23 | Low | District textures are cached for the whole session (~15 MB each). | `MapArt.Cache` | acceptable for two districts; unload on demand if more are added |
+| R-24 | Low | The AI now walks its phases and plays cards, but it never sets monsters/spells face-down, never changes battle positions and only chains traps on the duel screen's simple "use a trap" policy. | `DuelAi.cs`, `SacredDuelScreen.ChooseAiResponse` | improve in a later AI pass; difficulty tuning |
 
 ### Resolved
 - 2026-12-17 (Session 1): draw-masking read the card count as one byte instead of u32 at offset 2 → fixed.
 - 2026-12-17 (Session 1): `DuelState` treated monster/spell zones as shifting lists instead of fixed slots → rewritten.
 - 2026-12-17 (Session 1): host never started the bot-response reader thread; extra-deck cards from WindBot's deck went into the main deck → fixed.
 - 2026-12-17 (Session 1): claim that attack-target selection was a separate missing prompt was wrong — the core uses the normal select-card prompt, already handled.
+- 2026-12-18 (Session 5): R-01 "nothing compiled or run" → the project compiles in Unity 2022.3.55f1 with 0 errors and the PlayMode suite runs (see §12 row 5).
+- 2026-12-18 (Session 5): R-06 save JSON round-trip for `Dictionary<uint,int>`, `HashSet<string>` and `List<uint>` → verified by `SaveSerializationTests` (passes in Unity). The save-version field + migration remain in M8-04.
+- 2026-12-18 (Session 5): `DuelAi.Plan` never advanced phases, so the AI stayed in Standby, never summoned or attacked and lost only by deck-out (found by `DuelEngineSoakTests`). It now advances Standby→Main1 and Main1→Battle like a player; the soak test sees real attacks and LP-damage wins.
 
 ---
 
@@ -468,6 +471,8 @@ Add every new dependency here with its license and where it is used.
 | 2026-12-18 | Overworld duels start `SacredRpg` opponents (`ines`, `ro`) and return to the overworld afterwards. | The ocgcore/WindBot duel path is dormant (no `libocgcore`, no `cards.cdb`). |
 | 2026-12-18 | **No ripped sprites.** The user pointed at spriters-resource.com (Konami/Nintendo GBA rips); the art was instead **generated from code into original PNGs** (`Assets/Resources/Sprites`) and loaded by `SpriteLibrary`. | §14.5 forbids copyrighted third-party content, the repo is public, and the sandbox cannot fetch the image files anyway. Generated art is original by construction. |
 | 2026-12-18 | Art is wired into the **duel field backdrop, both duelist portraits, hand card art, the overworld dialogue speaker portrait and the RPG roster portraits**. | Makes the generated art visible on the screens the player actually sees, without changing the existing layout logic. |
+| 2026-12-18 | Verification is **automated with Unity Test Framework PlayMode tests** (`Assets/Tests/PlayMode`) instead of manual play. | The agent cannot see the screen, but this machine has Unity 2022.3.55f1, so the real engine can boot the game and assert on it. Layout and feel still need a human. |
+| 2026-12-18 | `DuelAi` **owns phase advancement** (Standby→Main1, then Main1→Battle) inside its planned queue. | The duel screen never advanced phases for the AI, so every AI summon/spell/attack was rejected by the phase checks. The queue mirrors the human's Next Phase button. |
 
 ---
 
@@ -485,6 +490,7 @@ Add every new dependency here with its license and where it is used.
 ---
 
 | 4 | 2026-12-18 | Codex | Connect the four districts with an original campaign | Two new districts, HUD, five graphs | Static route and graph checks only | Unity unavailable |
+| 5 | 2026-12-18 | SubQ Savant 1.4 (OpenCode, Windows PC, Unity 2022.3.55f1 installed) | Compile the project for real and verify the Last Crossing campaign in automated PlayMode tests; fix what fails | Added `Assets/Tests/PlayMode/` (`NeonHarbor.Tests.asmdef` + 5 test files covering maps, campaign graphs, save JSON, shop/overworld integration and AI-vs-AI duels). Fixed `DuelAi.Plan` to advance phases. Added a test-only `SaveData.PathOverride` so test runs write `save.test.json`, never the player's save. README gained a Tests section. | Unity 2022.3.55f1 batchmode: project imported with **0 compile errors**; **34/34 PlayMode tests pass** on the final two runs (`-runTests -testPlatform PlayMode`, results at `%TEMP%\opencode\test_results2.xml` / `test_results3.xml`). The first run failed the soak test with "the AI never declared an attack in any duel" (0 attacks), which the DuelAi fix resolved. The user's `save.json` md5 was unchanged after the final run. | Manual play, on-screen layout/feel, a full duel driven through the UI, save-version migration (M8-04), and R-21 (dialogue after a duel). |
 
 ## 13. Quick reference
 

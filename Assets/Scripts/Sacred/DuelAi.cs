@@ -30,6 +30,12 @@ namespace NeonHarbor.Sacred
             _notes.Clear();
             int side = _side;
 
+            // 0. The turn starts in the standby phase; summons and spells need Main 1.
+            _queue.Add(en =>
+            {
+                if (en.Phase == Phase.Draw || en.Phase == Phase.Standby) en.AdvancePhase();
+            });
+
             // 1. Activate useful normal/quick-play spells in hand.
             for (int i = 0; i < e.Sides[side].Hand.Count; i++)
             {
@@ -88,9 +94,10 @@ namespace NeonHarbor.Sacred
                 }
             });
 
-            // 5. Battle with every available monster.
+            // 5. Battle with every available monster (which needs the battle phase first).
             _queue.Add(en =>
             {
+                if (en.Phase == Phase.Main1) en.AdvancePhase();
                 if (en.Phase != Phase.Battle) return;
                 for (int z = 0; z < DuelEngine.MonsterSlots; z++)
                 {

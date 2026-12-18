@@ -20,7 +20,12 @@ namespace NeonHarbor
         public int posX;
         public int posY;
 
-        static string PathOnDisk => System.IO.Path.Combine(Application.persistentDataPath, "save.json");
+        /// <summary>Test hook: when set, Save() writes here instead of the player's real save file.</summary>
+        public static string PathOverride;
+
+        static string PathOnDisk => string.IsNullOrEmpty(PathOverride)
+            ? System.IO.Path.Combine(Application.persistentDataPath, "save.json")
+            : PathOverride;
 
         public bool HasFlag(string f) => flags.Contains(f);
         public void SetFlag(string f) => flags.Add(f);
