@@ -432,7 +432,9 @@ namespace NeonHarbor.Sacred
             var summon = MakeButton("SummonExtra", "Summon (" + pickedMaterials.Count + " chosen)", new Vector2(320f, 50f),
                 new Vector2(0f, -250f), () =>
             {
-                engine.SummonFromExtra(Human, extraIndex, pickedMaterials.ToArray());
+                var materialArray = new int[pickedMaterials.Count];
+                pickedMaterials.CopyTo(materialArray);
+                engine.SummonFromExtra(Human, extraIndex, materialArray);
                 HideContext();
                 Refresh();
             });
