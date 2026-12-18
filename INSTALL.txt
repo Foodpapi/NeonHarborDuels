@@ -1,0 +1,6 @@
+LAST CROSSING — Unity source patch
+Base: Foodpapi/NeonHarborDuels branch arena/ecceb364-neonharborduels
+Back up local changes. Merge Assets into the project root, replacing matching files. Keep existing .meta files. Unity generates missing metadata. Replace CONTEXT_LOG.MD if unchanged.
+Open Assets/Scenes/Main.unity in Unity 2022.3.55f1. Press Play.
+WASD or arrows to move, E to talk, number keys for choices, Esc for menu. Talk again after victories. Cross at row 12. Existing roster wins count.
+This patch uses the branch's custom card rules, art and saves. It requires the base project. No Unity compile or gameplay test was available.

@@ -2,22 +2,47 @@
   "nodes": {
     "start": {
       "speaker": "Ines",
-      "text": "Fresh packs off the night ferry. Looking to trade, or just warming up your deck?",
+      "text": "Take my key. Follow the road east to Cranes Row. Ro was on the radio when the light went out. Ask him about the bell.",
+      "next": null,
+      "requiresFlag": "beat_ines",
+      "elseNext": "challenge",
       "choices": [
-        { "text": "Show me what you've got.", "next": "shop_done", "action": "shop:harbor_stall" },
-        { "text": "I want a duel.", "next": "after_duel", "action": "duel:ines" },
-        { "text": "Just passing through.", "next": "bye" }
+        {
+          "text": "Browse the stall",
+          "next": null,
+          "action": "shop:harbor_stall"
+        },
+        {
+          "text": "Duel Ines",
+          "next": null,
+          "action": "duel:ines"
+        },
+        {
+          "text": "Leave",
+          "next": null
+        }
       ]
     },
-    "shop_done": { "speaker": "Ines", "text": "Come back any time.", "next": null },
-    "after_duel": {
+    "challenge": {
       "speaker": "Ines",
-      "text": "Good game. Come back when your deck has grown.",
-      "requiresFlag": "beat_ines",
-      "elseNext": "lost_duel",
-      "next": null
-    },
-    "lost_duel": { "speaker": "Ines", "text": "Not today. Tune your deck and try again.", "next": null },
-    "bye": { "speaker": "Ines", "text": "Mind the cranes on your way out.", "next": null }
+      "text": "My sister is on the midnight ferry. I can see her cabin light, but the beacon is dark. Win my station key and you can challenge the crew who shut it down.",
+      "next": null,
+      "choices": [
+        {
+          "text": "Browse the stall",
+          "next": null,
+          "action": "shop:harbor_stall"
+        },
+        {
+          "text": "Duel Ines",
+          "next": null,
+          "action": "duel:ines"
+        },
+        {
+          "text": "Leave",
+          "next": null
+        }
+      ]
+    }
   }
 }

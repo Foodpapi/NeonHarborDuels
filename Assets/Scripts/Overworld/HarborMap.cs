@@ -265,8 +265,88 @@ namespace NeonHarbor.Overworld
 
             map.exits.Add(new ExitZone { x = 1, y = 12, targetMap = "ferry_landing", spawnX = 36, spawnY = 12 });
 
+            map.exits.Add(new ExitZone { x = 38, y = 12, targetMap = "market", spawnX = 2, spawnY = 12 });
             map.startX = 2;
             map.startY = 12;
+            return map;
+        }
+
+        public static HarborMap Market()
+        {
+            var map = FromAscii("market", "Market Arcade", new string[]
+            {
+                "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+                "~GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG~",
+                "~GGGGGGGGGGGGGGG#########GGGGGGGGGGGGGG~",
+                "~GGGGGGGGGGGGGGGL#######LGGGGGGGGGGGGGG~",
+                "~GGTRRRRRGTRRRRR########TRRRRRGTRRRRRGG~",
+                "~GGGRRRRRGGRRRRR#########RRRRRGGRRRRRGG~",
+                "~GGGRRRRRGGRRRRR#########RRRRRGGRRRRRGG~",
+                "~GGGcccccGGccccc#########cccccGGcccccGG~",
+                "~GGGGG:GGGGGG:GGL#######LGG:GGGGGG:GGGG~",
+                "~GGGGGGGGGGGGGGG#########GGGGGGGGGGGGGG~",
+                "~GGGGGGGGGGGGGGG#########GGGGGGGGGGGGGG~",
+                "~G==============#########=============G~",
+                "~B==============#########=============B~",
+                "~B==============#########=============B~",
+                "~G==============#########=============G~",
+                "~GGGGGGGGGGGGGGG#########GGGGGGGGGGGGGG~",
+                "~GGTRRRRRGTRRRRR########TRRRRRGTRRRRRGG~",
+                "~GGGRRRRRGGRRRRRL#######LRRRRRGGRRRRRGG~",
+                "~GGGRRRRRGGRRRRR#########RRRRRGGRRRRRGG~",
+                "~GGGcccccGGccccc#########cccccGGcccccGG~",
+                "~GGGGG:GGGGGG:GGL#######LGG:GGGGGG:GGGG~",
+                "~GGGGGGGGGGGGGGG#########GGGGGGGGGGGGGG~",
+                "~GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG~",
+                "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+            });
+            map.startX = 2;
+            map.startY = 12;
+            map.npcs.Add(new NpcSpawn {
+                id = "sable", name = "Sable", role = "Signal reader",
+                x = 20, y = 10, dialogue = "sable", color = new Color(0.8f, 0.4f, 0.9f)
+            });
+            map.exits.Add(new ExitZone { x = 1, y = 12, targetMap = "cranes_row", spawnX = 37, spawnY = 12 });
+            map.exits.Add(new ExitZone { x = 38, y = 12, targetMap = "beacon", spawnX = 2, spawnY = 12 });
+            return map;
+        }
+
+        public static HarborMap Beacon()
+        {
+            var map = FromAscii("beacon", "Old Lighthouse", new string[]
+            {
+                "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+                "~......................................~",
+                "~......................................~",
+                "~.........SSSSSRRRRRRRRRRRSSSS.........~",
+                "~.........SSSSSRRRRRRRRRRRSSSS.........~",
+                "~.........SL####WWWLLLWWW###LS.........~",
+                "~.........SS####WWWLLLWWW###SS.........~",
+                "~.........SS####WWW:::WWW###SS.........~",
+                "~.........SS#######:::######SS.........~",
+                "~.........SS################SS.........~",
+                "~.........SL################LS.........~",
+                "~.........SS################SS.........~",
+                "~BBBBBBBBBSS################SS.........~",
+                "~BBBBBBBBBSS################SS.........~",
+                "~.........SS################SS.........~",
+                "~.........SL################LS.........~",
+                "~.........SS################SS.........~",
+                "~.........SS################SS.........~",
+                "~.........SS#####DDDDDDD####SS.........~",
+                "~.........SLSSSSSDDDDDDDSSSSLS.........~",
+                "~.........SSSSSSSDDDDDDDSSSSSS.........~",
+                "~................DDDDDDD...............~",
+                "~................DDDDDDD...............~",
+                "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+            });
+            map.startX = 2;
+            map.startY = 12;
+            map.npcs.Add(new NpcSpawn {
+                id = "voss", name = "Harbor Master Voss", role = "Keeper",
+                x = 20, y = 10, dialogue = "voss", color = new Color(0.3f, 0.8f, 0.8f)
+            });
+            map.exits.Add(new ExitZone { x = 1, y = 12, targetMap = "market", spawnX = 37, spawnY = 12 });
             return map;
         }
 
@@ -274,6 +354,8 @@ namespace NeonHarbor.Overworld
         {
             { "ferry_landing", FerryLanding },
             { "cranes_row", CranesRow },
+            { "market", Market },
+            { "beacon", Beacon },
         };
 
         public static bool TryGet(string id, out HarborMap map)

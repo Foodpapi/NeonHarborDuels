@@ -1,0 +1,69 @@
+{
+  "nodes": {
+    "start": {
+      "speaker": "Harbor Master Voss",
+      "text": "The ferry is safe. The watch is yours.",
+      "next": null,
+      "requiresFlag": "signal_sent",
+      "elseNext": "decision",
+      "choices": [
+        {
+          "text": "Duel Harbor Master Voss",
+          "next": null,
+          "action": "duel:voss"
+        },
+        {
+          "text": "Leave",
+          "next": null
+        }
+      ]
+    },
+    "challenge": {
+      "speaker": "Harbor Master Voss",
+      "text": "I ordered that freighter out in a storm. My son was aboard. I killed the light because it points at his wreck. If you want the transmitter, win the watch.",
+      "next": null,
+      "requiresFlag": "beat_sable",
+      "elseNext": "locked",
+      "choices": [
+        {
+          "text": "Duel Harbor Master Voss",
+          "next": null,
+          "action": "duel:voss"
+        },
+        {
+          "text": "Leave",
+          "next": null
+        }
+      ]
+    },
+    "locked": {
+      "speaker": "Harbor Master Voss",
+      "text": "Sable holds the signal log in Market Arcade. Follow the bridge west.",
+      "next": null
+    },
+    "decision": {
+      "speaker": "Harbor Master Voss",
+      "text": "Aim the lamp at the new channel. There’s enough battery to broadcast the log too. Will you let the whole harbor hear my order?",
+      "next": null,
+      "requiresFlag": "beat_voss",
+      "elseNext": "challenge",
+      "choices": [
+        {
+          "text": "Transmit the full recording",
+          "next": "beam",
+          "action": "flag:public_log"
+        },
+        {
+          "text": "Guide the ferry. Keep the log private.",
+          "next": "beam"
+        }
+      ]
+    },
+    "beam": {
+      "speaker": "Harbor Master Voss",
+      "text": "The beam swings north. A horn sounds once, then twice. A third note rises over the roofs. Go west to the old ferryman on the landing pier.",
+      "next": null,
+      "action": "flag:signal_sent"
+    }
+  }
+}

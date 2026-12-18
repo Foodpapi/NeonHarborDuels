@@ -80,7 +80,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 | M4 | Overworld core | 14 | 0 | 5 | 9 | Walk between 2+ maps with collisions |
 | M5 | Dialogue & NPCs | 12 | 0 | 6 | 6 | NPC conversations drive shop, duel, flags |
 | M6 | Collection, shop, deck editor | 13 | 0 | 5 | 8 | Buy → build deck → duel loop |
-| M7 | Content: city, story, opponents | 16 | 0 | 2 | 14 | Content-complete vertical slice |
+| M7 | Content: city, story, opponents | 16 | 0 | 7 | 9 | Content-complete vertical slice |
 | M8 | Save, settings, audio, polish | 12 | 0 | 2 | 10 | Quit/resume without loss |
 | M9 | QA, tests, packaging, licensing | 12 | 0 | 0 | 12 | Release candidate |
 
@@ -88,7 +88,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 **Session 2 note (2026-12-18).** The repository is no longer on the Session-1 plan: it is a clean **Unity 2022.3.55f1 LTS** project (built-in RP, code-only uGUI) and the ocgcore/WindBot duel path is dormant because `libocgcore`, `cards.cdb` and the Lua scripts are not shipped. Duels run on a hand-written Master Rule 5 engine plus a JSON codex (`Assets/Scripts/Sacred/`), with a progression layer on top (`SacredRpg`). The overworld added this session is code-drawn (`Assets/Scripts/Overworld/`) and is now the entry screen. All of it is still unverified.
 
-**Next action:** open the 2022.3.55f1 project, fix any compile errors, then **walk the harbor**, talk to Ines, buy a card, and duel — paste the console log into §12. Then M0/M1 in §8.
+**Next action:** Play Last Crossing from a fresh save and test both broadcasts. Then open the 2022.3.55f1 project, fix any compile errors, then **walk the harbor**, talk to Ines, buy a card, and duel — paste the console log into §12. Then M0/M1 in §8.
 
 ---
 
@@ -219,6 +219,20 @@ Rules: ocgcore with `DuelModeMr5` flag set (Master Rule 5 bits from `ocgapi_cons
 
 ---
 
+### Last Crossing
+Ines hears a stranded ferry. Ro uncovers a missing bell. Sable identifies a hidden wreck. Voss yields the beacon. The ferryman witnesses the consequences.
+Districts run west to east on row 12, connected both ways. NPC tiles below.
+
+| Victory / flag | Unlock |
+|---|---|
+| beat_ines (Landing 14,9) | Ro (Cranes Row 12,16) |
+| beat_ro | Sable (Market 20,10) |
+| beat_sable | Voss (Beacon 20,10) |
+| beat_voss | Speak again to choose broadcast |
+| public_log | Public ending variant |
+| signal_sent | Ferryman (Landing 10,19) |
+| homecoming | Postgame |
+
 ## 8. Milestones and checklists
 
 Each item: `ID` — description — **Done when** (acceptance). Current marks reflect Session 1.
@@ -335,21 +349,21 @@ Engine/host/state, verified by real duels.
 - [ ] **M6-13** Economy balancing pass with spreadsheet; log values in §11. *Gate:* new save → buy → deck → win → upgrade works end to end.
 
 ### M7 — Content: city, story, opponents
-- [ ] **M7-01** Story outline (≤ 1 page): premise, 5 beats, final opponent. Original characters only.
+- [~] **M7-01** Story outline (≤ 1 page): premise, 5 beats, final opponent. Original characters only.
 - [ ] **M7-02** Character bible: name, role, look, voice, deck archetype.
-- [ ] **M7-03** Map plans for 4 districts (graph of exits, NPC placements).
-- [ ] **M7-04** Build maps 3–4 (Market Arcade, Old Lighthouse).
+- [~] **M7-03** Map plans for 4 districts (graph of exits, NPC placements).
+- [~] **M7-04** Build maps 3–4 (Market Arcade, Old Lighthouse).
 - [ ] **M7-05** Author ≥ 8 NPC dialogue graphs (idle, quest, post-duel).
 - [~] **M7-06** Opponent #1 data (`ines`) — sample only.
 - [ ] **M7-07** Opponents #2–#5: pick WindBot decks that exist in the user's WindBot build; record the deck file names.
 - [ ] **M7-08** Per-opponent difficulty tuning (WindBot `Hand`/`Dialog`/deck choice; optional LP handicap).
-- [ ] **M7-09** Story flags map (table of flags → what they unlock) in this file.
+- [~] **M7-09** Story flags map (table of flags → what they unlock) in this file.
 - [ ] **M7-10** Quests/side tasks (≥ 3).
 - [ ] **M7-11** Original art direction doc (palette, sprite size, tile size).
 - [ ] **M7-12** Original sprites/tilesets/portraits (placeholder acceptable; tracked).
 - [ ] **M7-13** Original music/SFX plan; list required cues.
 - [ ] **M7-14** Tutorial opponent + guided first duel.
-- [ ] **M7-15** Final opponent + ending scene.
+- [~] **M7-15** Final opponent + ending scene.
 - [~] **M7-16** Sample shop (`harbor_stall.json`) — confirm each card code exists in the user's cdb.
 
 ### M8 — Save, settings, audio, polish
@@ -418,6 +432,8 @@ Engine/host/state, verified by real duels.
 
 ---
 
+Last Crossing risk: shared roster wins can bypass story gates. Verify quest HUD fit and duel returns in Unity.
+
 ## 10. Third-party components and licenses
 
 | Component | Use | License | Status |
@@ -455,6 +471,8 @@ Add every new dependency here with its license and where it is used.
 
 ---
 
+2026-12-18: Prioritize original story over M0. Reuse the existing custom duel engine and original art.
+
 ## 12. Session log (append only — newest at the bottom)
 
 | # | Date | Agent / model | Goal | What changed | Verified (and how) | NOT verified / handoff |
@@ -465,6 +483,8 @@ Add every new dependency here with its license and where it is used.
 | 3 | 2026-12-18 | Arena agent (Linux sandbox, no Unity) | Replace the flat-colour UI with real art, after the user asked for sprites from a ripped-sprite site | Generated **original** PNGs with a Python/Pillow script: 6 portraits (192²), 40 card arts (128²) and a 1600×900 duel-field backdrop, under `Assets/Resources/Sprites`. Added `Assets/Scripts/UI/SpriteLibrary.cs` (`Resources.Load` + cache, null-safe). Wired art into `SacredDuelScreen` (field backdrop, opponent/player portraits, card art in the hand), `OverworldScreen` (dialogue speaker portrait, dialogue box re-laid out) and `SacredRpgScreen` (roster portraits). README and this log updated. | All touched C# parsed with tree-sitter (0 errors); every PNG opened and checked for size/colour count; `SpriteLibrary` calls cross-checked; `CardDef.id` confirmed. | **Nothing compiled or run.** Unity must import the new PNGs and generate their `.meta` files on first open; `SpriteLibrary` returns null until then, and the UI falls back to flat colour. Portrait keys and dialogue speaker names are matched by substring. |
 
 ---
+
+| 4 | 2026-12-18 | Codex | Connect the four districts with an original campaign | Two new districts, HUD, five graphs | Static route and graph checks only | Unity unavailable |
 
 ## 13. Quick reference
 

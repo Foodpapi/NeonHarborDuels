@@ -264,6 +264,7 @@ namespace NeonHarbor.Overworld
             OverworldState.HasPosition = true;
 
             districtText.text = map.displayName;
+            RefreshQuest();
             RefreshMoney();
         }
 
@@ -490,7 +491,7 @@ namespace NeonHarbor.Overworld
             if (!string.IsNullOrEmpty(node.action))
             {
                 var parts = node.action.Split(':');
-                if (parts.Length == 2 && parts[0] == "flag") SaveData.Current.SetFlag(parts[1]);
+                if (parts.Length == 2 && parts[0] == "flag") { SaveData.Current.SetFlag(parts[1]); SaveData.Current.Save(); RefreshQuest(); }
                 else if (parts.Length == 2 && parts[0] == "give")
                 {
                     SaveData.Current.AddCard(uint.Parse(parts[1]), 1);
@@ -543,7 +544,7 @@ namespace NeonHarbor.Overworld
             if (!string.IsNullOrEmpty(choice.action))
             {
                 var parts = choice.action.Split(':');
-                if (parts.Length == 2 && parts[0] == "flag") SaveData.Current.SetFlag(parts[1]);
+                if (parts.Length == 2 && parts[0] == "flag") { SaveData.Current.SetFlag(parts[1]); SaveData.Current.Save(); RefreshQuest(); }
                 else if (parts.Length == 2 && parts[0] == "give")
                 {
                     SaveData.Current.AddCard(uint.Parse(parts[1]), 1);
@@ -721,6 +722,19 @@ namespace NeonHarbor.Overworld
             OverworldState.Y = Mathf.FloorToInt(playerCenter.y / TilePx);
             OverworldState.Save();
             SaveData.Current.Save();
+        }
+
+        void RefreshQuest()
+        {
+            var s = SaveData.Current;
+            hintText.text = "E Talk   Esc Menu   |   " + (
+                !s.HasFlag("beat_ines") ? "Meet Ines at Ferry Landing" :
+                !s.HasFlag("beat_ro") ? "Find Ro on Cranes Row" :
+                !s.HasFlag("beat_sable") ? "Find Sable in Market Arcade" :
+                !s.HasFlag("beat_voss") ? "Face Voss at Old Lighthouse" :
+                !s.HasFlag("signal_sent") ? "Speak to Voss at the lighthouse" :
+                !s.HasFlag("homecoming") ? "Return to the ferryman at the landing" :
+                "Last Crossing complete");
         }
 
         void RefreshMoney()
