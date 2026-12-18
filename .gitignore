@@ -71,3 +71,9 @@ crashlytics-build.properties
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
 .vscode
+
+# Local card collection and Unity folder metadata
+/Assets/Cards/
+/Assets/Cards.meta
+/Assests/Cards/
+/Assests/Cards.meta
