@@ -23,3 +23,40 @@ with tempfile.TemporaryDirectory() as tmp:
  else:raise AssertionError()
  assert out.read_bytes()==before
  print('Import checks passed')
+from ImportCards import discover
+with tempfile.TemporaryDirectory() as tmp:
+ folder=Path(tmp)/'Downloads'/'yugioh-cards-staging'
+ for sub in ('pics','script/official','db'): (folder/sub).mkdir(parents=True)
+ (folder/'pics/00123.JPG').touch()
+ (folder/'script/official/c123.lua').touch()
+ (folder/'db/cards.json').write_text(json.dumps([dict(id=123,type='Effect Monster',name='Test')]))
+ paths,art,scripts=discover(folder)
+ build(paths,folder/'local-library.json',art,scripts)
+ row=json.loads((folder/'local-library.json').read_text())['entries'][0]
+ assert row['image']=='pics/00123.JPG' and row['scriptFound'] and row['card'] is None
+ assert discover(folder)[0]==paths
+ print('External staging checks passed')
+
+# Exercise the actual no-argument Windows launcher entry point from a different cwd.
+import subprocess, sys, shutil
+with tempfile.TemporaryDirectory() as tmp:
+ root=Path(tmp)/'project with spaces'
+ root.mkdir()
+ tool=root/'ImportCards.py'
+ shutil.copyfile(Path(__file__).with_name('ImportCards.py'),tool)
+ for name in ['Assests','Assets']:
+    folder=root/name/'Cards'
+    (folder/'pics').mkdir(parents=True)
+    (folder/'pics/123.png').touch()
+    (folder/'cards.json').write_text(json.dumps([dict(id=123,name=name,type='Normal Monster',race='Warrior',attribute='LIGHT',atk=900,level=4,**{'def':800})]))
+    subprocess.run([sys.executable,str(tool)],check=True,cwd=tmp)
+    dest=folder/'local-library.json'
+    card=json.loads(dest.read_text())['entries'][0]
+    assert card['name']==name and card['image']=='pics/123.png'
+    assert card['card']['id']==1000000123
+    before=dest.read_bytes()
+    (folder/'cards.json').write_text('invalid')
+    assert subprocess.run([sys.executable,str(tool)],cwd=tmp,capture_output=True).returncode!=0
+    assert dest.read_bytes()==before
+ assert not (root/'Assets/StreamingAssets/Sacred/local-library.json').exists()
+ print('Both project locations and failure recovery passed')
