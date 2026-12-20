@@ -159,7 +159,7 @@ namespace NeonHarbor.Crown
             }
             Beat near=null;float dist=110;
             foreach(var b in beats)if(Visible(b)&&Vector2.Distance(player,b.pos)<dist){near=b;dist=Vector2.Distance(player,b.pos);}
-            if(near==null){Say("Move closer to a character or the gold memory marker. Use J for your journal.");return;}
+            if(near==null){Say(room==0 ? "Move closer to a character. Use J for keepsake hints." : "Move closer to a character or the gold memory marker. Use J for your journal.");return;}
             if(near==Current&&!Done){
                 if(Current.action=="boss" && Locked){mode=Mode.Machines;return;}
                 line=near.start;mode=Mode.Talk;return;}
@@ -250,7 +250,7 @@ namespace NeonHarbor.Crown
                     Text((focus?"!  ":"")+Name(b),b.pos.x-103,b.pos.y-148,206,31,16,focus?gold:ice,true);
                 }
             }
-            if(!Save.HasFlag(Flag(room))){
+            if(room!=0 && !Save.HasFlag(Flag(room))){
                 Panel(clue.x-31,clue.y-32,62,42);
                 Text("+",clue.x-30,clue.y-34,60,44,31,gold,true);
             }
@@ -324,7 +324,7 @@ namespace NeonHarbor.Crown
                 case Mode.Journal:
                     Panel(86,100,1108,573);
                     Text("Family archive    /    "+Found+" of 9",120,115,1030,50,26,gold);
-                    for(int i=0;i<9;i++) Text(Save.HasFlag(Flag(i))?keepsakes[i]+"   /   "+clues[i]:places[i]+"   /   Find the gold +",120,175+i*44,1030,43,18,Save.HasFlag(Flag(i))?Color.white:ice);
+                    for(int i=0;i<9;i++) Text(Save.HasFlag(Flag(i))?keepsakes[i]+"   /   "+clues[i]:places[i]+(i==0?"   /   Search the lower left of the room":"   /   Find the gold +"),120,175+i*44,1030,43,18,Save.HasFlag(Flag(i))?Color.white:ice);
                     if(Btn("Close",470,601,340))mode=Mode.Field;
                     break;
                 case Mode.Travel:

@@ -69,7 +69,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 ## 3. Status dashboard (UPDATE EVERY SESSION)
 
-**Last updated:** 2026-12-19 by Codex, Session 19 (Nico walk cycle, pending Unity verification).
+**Last updated:** 2026-12-19 by Codex, Session 20 (hand alignment and first room marker).
 
 | Milestone | Title | Items | `[x]` | `[~]` | `[ ]` | Gate |
 |---|---|---|---|---|---|---|
@@ -538,6 +538,8 @@ Add every new dependency here with its license and where it is used.
 | 18 | 2026-12-19 | Codex | Make Pegasus Nico’s starter and retire the shortcut | Seed the 50-card list once, migrate untouched starters, preserve edited decks, route personal Pegasus decks through ocgcore. Story loans remain separate. | Static list and routing checks plus check.py, validate.py, CheckCrown.py and TestImport.py passed. Three PlayMode cases added. | Unity unavailable. Native campaign uses BE2025 and requires memories returned before victory against Sorn. |
 
 | 19 | 2026-12-19 | Codex | Nico directional walk sheet and animation | NicoWalk child with 8 legacy clips sampled by actual distance. Mirrored side profile and corrected front step. Optional editable clips via Neon Harbor menu. | check.py, validate.py, CheckCrown.py and nine-frame geometry passed. Six PlayMode cases added. | Unity unavailable. Verify walk cadence and stance transitions in Play Mode. |
+
+| 20 | 2026-12-19 | Codex | Straighten native hands and hide the first room marker | Fixed horizontal rows, first keepsake now hinted in journal | Geometry checks for 1–60 cards, check.py, validate.py and CheckCrown.py passed | Unity unavailable |
 
 ## 13. Quick reference
 

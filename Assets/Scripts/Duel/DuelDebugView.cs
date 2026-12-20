@@ -303,18 +303,13 @@ namespace NeonHarbor.Duel
                 Caption(new Rect(px,py+39,340,50),"LP   "+_state.LifePoints[p],35,Color.white);
                 Caption(new Rect(px,py+92,340,28),$"HAND   {_state.Zone(p,(byte)OcgDuel.LocHand).Count}",17,accent);
                 var hand = _state.Zone(p,(byte)OcgDuel.LocHand);
-                float step = Mathf.Min(116,620f/Mathf.Max(1,hand.Count-1));
+                // Keep both rows inside the margins between the HUD and the spell zones.
+                const float width=100f, height=142f;
+                float step = Mathf.Min(106f,636f/Mathf.Max(1,hand.Count-1));
+                float left = 745f - (width + step*(hand.Count-1))*.5f;
+                float handY = own ? 1080f-height-4f : 4f;
                 for (int i=0;i<hand.Count;i++)
-                {
-                    float pos = i-(hand.Count-1)*.5f;
-                    float x = 745+step*pos;
-                    float bend = Mathf.Abs(pos*step)*.065f;
-                    float y = own ? 914+bend : -9-bend;
-                    var matrix = GUI.matrix;
-                    GUIUtility.RotateAroundPivot(dir*pos*step*.026f,new Vector2(x,y+78));
-                    DrawCard(new Rect(x-55,y,110,156),hand[i],!own);
-                    GUI.matrix = matrix;
-                }
+                    DrawCard(new Rect(left+i*step,handY,width,height),hand[i],!own);
                 for (int i=0;i<5;i++)
                 {
                     float x = 745+dir*(i-2)*176;
