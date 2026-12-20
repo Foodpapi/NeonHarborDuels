@@ -18,6 +18,8 @@ namespace NeonHarbor.Sacred
         public int rewardMoney;
         public int[] rewardCards = new int[0];
         public string winFlag;
+        /// <summary>Optional real-rules deck (.ydk) used when this opponent is fought on the ocgcore path.</summary>
+        public string nativeDeck;
     }
 
     /// <summary>

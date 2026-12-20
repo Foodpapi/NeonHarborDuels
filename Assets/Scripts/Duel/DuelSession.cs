@@ -26,12 +26,12 @@ namespace NeonHarbor.Duel
             _host = new YgoProLoopbackHost(_duel, cards, () => playerDeck, humanFirst: humanFirst);
         }
 
-        public void Start(string botName, string botDeck)
+        public void Start(string botName, string botDeck, string botDeckFile = null)
         {
             int port = _host.Listen();
             _host.RunAsync();
             var dir = LocalDuelPaths.WindBotDir;
-            _bot.Start(dir, botName, botDeck, port, LocalDuelPaths.CardsCdb);
+            _bot.Start(dir, botName, botDeck, port, LocalDuelPaths.CardsCdb, botDeckFile);
         }
 
         public void Respond(byte[] response) => _host.SubmitHumanResponse(response);

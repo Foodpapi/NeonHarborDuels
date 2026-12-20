@@ -69,6 +69,8 @@ namespace NeonHarbor.Duel
                 case Msg.Draw: ApplyDraw(r); break;
                 case Msg.Move: ApplyMove(r); break;
                 case Msg.Set: ApplySet(r); break;
+                case Msg.FlipSummoning: ApplyFlip(r); break;
+                case Msg.FlipSummoned: break; // ocgcore sends this one with no payload; the flip arrives as FLIPSUMMONING
                 case Msg.PosChange: ApplyPosChange(r); break;
                 case Msg.Swap: ApplySwap(r); break;
                 case Msg.Attack: LastAttacker = new LocInfo(r); LastTarget = new LocInfo(r); HasAttack = true; break;
@@ -100,6 +102,18 @@ namespace NeonHarbor.Duel
             if (code != 0) card.Code = code;
             card.Position = (at.Position & 0xA) != 0 ? at.Position :
                 (at.Location == OcgDuel.LocMzone ? 8u : 2u);
+        }
+
+        // MSG_FLIPSUMMONING: the core flips the monster in place (no MSG_MOVE or MSG_POS_CHANGE is
+        // sent), so the mirror has to apply the new face-up position itself.
+        void ApplyFlip(BinaryReader r)
+        {
+            uint code = r.ReadUInt32();
+            var at = new LocInfo(r);
+            if (at.Controller > 1 || !IsSlot(at.Location) || !SlotInRange(at.Location, at.Sequence)) return;
+            ref var card = ref Slot(at.Controller, at.Location, at.Sequence);
+            if (code != 0) card.Code = code;
+            card.Position = at.Position != 0 ? at.Position : 1u; // default: face-up attack
         }
 
         void ApplyMove(BinaryReader r)

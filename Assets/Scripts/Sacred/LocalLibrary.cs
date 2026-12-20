@@ -297,7 +297,8 @@ namespace NeonHarbor.Sacred
                 Print(new Rect(245,425,572,85),"No matches. Try All or clear your search.",20,0xffffff,true);
             }
             if(Button(new Rect(30,835,156,43),"Previous",page>0))Turn(-1);
-            Print(new Rect(197,835,665,43),$"Spread {page+1} / {Pages}     •     {matches.Count:N0} cards",18,0xbac7d7,true);
+            Print(new Rect(197,835,410,43),$"Spread {page+1} / {Pages}     •     {matches.Count:N0} cards",18,0xbac7d7,true);
+            if(DeckDebugAccess.Enabled && Button(new Rect(614,835,252,43),"Debug .ydk: "+DeckDebugAccess.SelectedDeckName)) DeckDebugAccess.CycleDeck(); // DEBUG: cycles Assets/Decks/*.ydk for the next native duel
             if(Button(new Rect(873,835,156,43),"Next",page+1<Pages))Turn(1);
             var ev=Event.current;
             if(ev.type==EventType.ScrollWheel && ev.mousePosition.x<1042 && ev.delta.y!=0)

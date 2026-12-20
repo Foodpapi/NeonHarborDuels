@@ -77,7 +77,7 @@ namespace NeonHarbor.Crown
             var row=episodes[i];
             var template=rivals[row[1]];
             var enemy=new SacredOpponent{
-                id="simulation_"+i, displayName=row[2], mainDeck=template.mainDeck, extraDeck=template.extraDeck
+                id="simulation_"+i, displayName=row[2], mainDeck=template.mainDeck, extraDeck=template.extraDeck, nativeDeck=template.nativeDeck
             };
             var preset=personal?null:rivals[presets[Machine]];
             game.StartCampaignDuel(enemy,won=>{

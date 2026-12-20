@@ -121,19 +121,29 @@ namespace NeonHarbor.Tests
         [UnityTest]
         public IEnumerator DuelChoiceStartsTheDuelScreen()
         {
-            var screen = Field<OverworldScreen>(boot, "currentScreen");
-            SetField(screen, "playerCenter", new Vector2(15 * 64 + 32, 9 * 64 + 32));
-            Invoke(screen, "Interact");
-            yield return null;
+            var savedDeck = new List<uint>(SaveData.Current.deck);
+            // Force the Sacred duel screen: a pure Pegasus/local deck is routed to the native overlay instead.
+            SaveData.Current.deck = new List<uint> { 1u, 2u, 3u };
+            try
+            {
+                var screen = Field<OverworldScreen>(boot, "currentScreen");
+                SetField(screen, "playerCenter", new Vector2(15 * 64 + 32, 9 * 64 + 32));
+                Invoke(screen, "Interact");
+                yield return null;
 
-            screen.Choose(1); // Duel Ines
-            yield return null;
-            yield return null;
+                screen.Choose(1); // Duel Ines
+                yield return null;
+                yield return null;
 
-            var duel = Field<object>(boot, "currentScreen");
-            Assert.IsNotNull(duel, "the duel screen should replace the overworld");
-            Assert.AreEqual("SacredDuelScreen", duel.GetType().Name);
-            Assert.IsNotNull(Field<DuelEngine>(duel, "engine"), "the duel engine should be running");
+                var duel = Field<object>(boot, "currentScreen");
+                Assert.IsNotNull(duel, "the duel screen should replace the overworld");
+                Assert.AreEqual("SacredDuelScreen", duel.GetType().Name);
+                Assert.IsNotNull(Field<DuelEngine>(duel, "engine"), "the duel engine should be running");
+            }
+            finally
+            {
+                SaveData.Current.deck = savedDeck;
+            }
         }
 
         [Test]

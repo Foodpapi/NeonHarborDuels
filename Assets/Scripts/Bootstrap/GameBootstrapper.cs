@@ -1,4 +1,5 @@
 using System;
+using System.IO;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
@@ -125,6 +126,23 @@ namespace NeonHarborDuels.Bootstrap
             Log("new game started.");
         }
 
+        /// <summary>Resolves a native deck path from data files: absolute, project root, Assets or StreamingAssets.</summary>
+        static string ResolveNativeDeck(string path)
+        {
+            if (string.IsNullOrEmpty(path)) return null;
+            if (File.Exists(path)) return Path.GetFullPath(path);
+            string root = Path.GetDirectoryName(Application.dataPath) ?? Application.dataPath;
+            foreach (var candidate in new[]
+            {
+                Path.Combine(root, path),
+                Path.Combine(Application.dataPath, path),
+                Path.Combine(Application.streamingAssetsPath, path),
+            })
+                if (File.Exists(candidate)) return Path.GetFullPath(candidate);
+            Debug.LogWarning("[NeonHarborDuels] native deck not found: " + path);
+            return null;
+        }
+
         public void ShowCollection()
         {
             ShowScreen("Collection", new Color(0.02f, 0.03f, 0.07f, 0.96f),
@@ -200,7 +218,18 @@ namespace NeonHarborDuels.Bootstrap
                 after(win);
             }
 
-            if (loan == null && NicoStarter.TryNative(SaveData.Current.deck,out var codes))
+            string nativeOpponent = ResolveNativeDeck(opp.nativeDeck);
+            uint[] codes = Array.Empty<uint>();
+            bool playerNative = loan == null && NicoStarter.TryNative(SaveData.Current.deck, out codes);
+            bool nativeDuel = loan == null && (playerNative || nativeOpponent != null);
+            if (nativeDuel && !playerNative)
+            {
+                // The opponent has a real-rules deck: duel natively, using the starter if the
+                // player's own deck is not made of native-compatible cards.
+                if (DeckListFile.TryLoadStarterDeckPegasus(out var starter, out _)) codes = starter;
+                else nativeDuel = false;
+            }
+            if (nativeDuel)
             {
                 var duel = FindObjectOfType<DuelDebugView>();
                 if (duel == null) { Debug.LogError("Missing campaign duel view."); Complete(false); return; }
@@ -214,7 +243,10 @@ namespace NeonHarborDuels.Bootstrap
                     if (currentScreenObject != null) currentScreenObject.SetActive(true);
                     Complete(winner == 0);
                 }
-                try { duel.Begin(codes,Array.Empty<uint>(),opp.displayName,"BE2025",Return,concordance); }
+                // A generic executor ("Test" = DoEverythingExecutor) plays any deck list; the
+                // archetype-specific ones only act on the cards they know.
+                string botExecutor = nativeOpponent != null ? "Test" : "BE2025";
+                try { duel.Begin(codes,Array.Empty<uint>(),opp.displayName,botExecutor,Return,concordance,nativeOpponent); }
                 catch (Exception e) { Debug.LogException(e); Return(-1); }
                 return;
             }

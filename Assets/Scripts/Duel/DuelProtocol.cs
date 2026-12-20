@@ -8,7 +8,7 @@ namespace NeonHarbor.Duel
     public static class Msg
     {
         public const byte Start = 4, Win = 5, SelectBattleCmd = 10, SelectIdleCmd = 11, Attack = 110, NewTurn = 40, NewPhase = 41, Move = 50,
-                          PosChange = 53, Set = 54, Swap = 55, Draw = 90, Damage = 91, Recover = 92, PayLpCost = 100;
+                          PosChange = 53, Set = 54, Swap = 55, FlipSummoning = 64, FlipSummoned = 65, Draw = 90, Damage = 91, Recover = 92, PayLpCost = 100;
     }
 
     public readonly struct LocInfo
@@ -140,6 +140,9 @@ namespace NeonHarbor.Duel
         public byte AnnounceCount; public ulong AnnounceAvailable; // AnnounceRace/Attribute: how many to pick, bitmask of choices
         public List<CardRef> Unselect = new(); public bool Finishable; // SelectUnselect: cards already chosen (clicking removes them)
         public List<int> ReleaseParams = new();           // SelectTribute: how many tributes each card counts for
+
+        /// <summary>True when the only possible reply is "don't chain": an optional chain prompt with no chainable cards.</summary>
+        public bool CanOnlyPass => Kind == PromptKind.SelectChain && !Forced && Cards.Count == 0;
 
         static CardRef ReadCard(BinaryReader r)
         {

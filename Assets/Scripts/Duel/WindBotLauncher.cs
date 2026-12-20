@@ -13,13 +13,15 @@ namespace NeonHarbor.Duel
     {
         Process _proc;
 
-        public void Start(string windBotDir, string botName, string deckName, int port, string dbPath)
+        public void Start(string windBotDir, string botName, string deckName, int port, string dbPath, string deckFile = null)
         {
             var exe = Path.Combine(windBotDir, "WindBot.exe");
             if (!File.Exists(exe)) throw new FileNotFoundException("WindBot.exe not found", exe);
 
             var args = $"Name=\"{botName}\" Deck=\"{deckName}\" Host=127.0.0.1 Port={port} " +
                        $"Version=0 DbPath=\"{dbPath}\" AssetPath=\"{windBotDir}\"";
+            // A specific .ydk (absolute path) overrides the executor's own deck list.
+            if (!string.IsNullOrEmpty(deckFile)) args += $" DeckFile=\"{deckFile}\"";
             var psi = new ProcessStartInfo(exe, args)
             {
                 WorkingDirectory = windBotDir,

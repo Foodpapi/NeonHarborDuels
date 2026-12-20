@@ -2,6 +2,7 @@ using System;
 using UnityEngine;
 using UnityEngine.UI;
 using NeonHarbor;
+using NeonHarbor.DebugTools;
 using NeonHarborDuels.Bootstrap;
 
 namespace NeonHarborDuels.UI
@@ -43,8 +44,13 @@ namespace NeonHarborDuels.UI
             Button("CollectionButton", "Collection", 0f, -230f, () => game.ShowCollection());
             Button("QuitButton", "Quit", 0f, -312f, () => game.Quit());
 
-            Label("Footer", "Unity 2022.3.55f1 LTS  ·  built-in render pipeline", 18,
-                new Color(0.45f, 0.55f, 0.70f), TextAnchor.MiddleCenter, 0f, -480f, 40f, 1000f);
+            // In the debug scene this replaces the footer with the .ydk deck picker used by native duels.
+            if (DeckDebugAccess.Enabled)
+                Button("DebugDeckButton", "Debug deck: " + DeckDebugAccess.SelectedDeckName + "   (click to cycle)", 0f, -480f,
+                    () => { DeckDebugAccess.CycleDeck(); game.ShowMainMenu(); });
+            else
+                Label("Footer", "Unity 2022.3.55f1 LTS  ·  built-in render pipeline", 18,
+                    new Color(0.45f, 0.55f, 0.70f), TextAnchor.MiddleCenter, 0f, -480f, 40f, 1000f);
         }
 
         // A single click should never wipe a save, so the first click only arms the button.

@@ -203,7 +203,7 @@ namespace NeonHarbor.Crown
             string key="crown.duel."+step;
             bool reward=!practice&&!Save.HasFlag(key);
             var opponent=new SacredOpponent {
-                id="crown_"+b.id,displayName=Name(b),mainDeck=template.mainDeck,extraDeck=template.extraDeck,
+                id="crown_"+b.id,displayName=Name(b),mainDeck=template.mainDeck,extraDeck=template.extraDeck,nativeDeck=template.nativeDeck,
                 winFlag=key,rewardMoney=reward?(boss?800:200):0,rewardCards=reward?new[]{prize}:new int[0]
             };
             game.StartCampaignDuel(opponent,won=>{

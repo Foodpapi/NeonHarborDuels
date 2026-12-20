@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using NeonHarbor.DebugTools;
 using UnityEngine;
 
 namespace NeonHarbor.Duel
@@ -41,7 +42,7 @@ namespace NeonHarbor.Duel
         void Start() { if (autoStart && !IsRunning) Begin(playerMain, playerExtra, botName, botDeck, null); }
 
         /// <summary>Starts a duel. onFinished(winner) runs on the main thread: 0 you, 1 bot, 2 draw.</summary>
-        public void Begin(uint[] main, uint[] extra, string opponentName, string opponentDeck, System.Action<int> onFinished, bool concordance = false)
+        public void Begin(uint[] main, uint[] extra, string opponentName, string opponentDeck, System.Action<int> onFinished, bool concordance = false, string opponentDeckFile = null)
         {
             if (IsRunning) throw new System.InvalidOperationException("A duel is already running.");
             _state = new DuelState();
@@ -53,6 +54,8 @@ namespace NeonHarbor.Duel
             Sacred.LocalLibrary.Read();
             _onFinished = onFinished;
             _finishedWinner = -2; _failure = null;
+            // Debug scene: an explicitly picked .ydk overrides the player's deck.
+            DeckDebugAccess.ApplyOverride(ref main, ref extra);
             // Default to the Starter Deck: Pegasus preset when no deck is supplied.
             if ((main == null || main.Length == 0) && DeckListFile.TryLoadStarterDeckPegasus(out var starterMain, out var starterExtra))
             {
@@ -61,11 +64,11 @@ namespace NeonHarbor.Duel
             }
             _selected=null;
             _opening=new OpeningThrow();
-            _launch=first=>Launch(main,extra,opponentName,opponentDeck,first);
+            _launch=first=>Launch(main,extra,opponentName,opponentDeck,first,opponentDeckFile);
             enabled=true;
         }
 
-        void Launch(uint[] main,uint[] extra,string opponentName,string opponentDeck,bool first)
+        void Launch(uint[] main,uint[] extra,string opponentName,string opponentDeck,bool first,string opponentDeckFile)
         {
             _human=first ? 0 : 1;
             _cards = new CdbCardSource(LocalDuelPaths.CardsCdb);
@@ -77,7 +80,7 @@ namespace NeonHarbor.Duel
             _session.Prompt += p => { lock (_lock) _prompts.Enqueue(p); };
             _session.Failed += e => { lock (_lock) { _failure = e; _finishedWinner = -1; } };
             _session.Finished += w => { lock (_lock) { _status = w == 0 ? "You win" : w == 1 ? "Bot wins" : "Draw"; _finishedWinner = w; } };
-            try { _session.Start(opponentName, opponentDeck); }
+            try { _session.Start(opponentName, opponentDeck, opponentDeckFile); }
             catch
             {
                 _session.Dispose(); _session = null;
@@ -107,7 +110,12 @@ namespace NeonHarbor.Duel
                     _picked.Clear();
                     if (msg[0] == Msg.SelectIdleCmd) { _idle = IdleCommand.Parse(msg, out _); _status = "Your move"; }
                     else if (msg[0] == Msg.SelectBattleCmd) { _battle = BattleCommand.Parse(msg, out _); _status = "Battle Phase"; }
-                    else if ((_prompt = Prompt.Parse(msg)) != null) _status = "Choose";
+                    else if ((_prompt = Prompt.Parse(msg)) != null)
+                    {
+                        // Nothing to chain: pass automatically instead of showing a lone "Don't chain".
+                        if (_prompt.CanOnlyPass) { _prompt = null; _autoPass = true; }
+                        else _status = "Choose";
+                    }
                     else _undecoded = msg;
                 }
             }
@@ -138,7 +146,19 @@ namespace NeonHarbor.Duel
                 _undecoded = null;
                 _session.Respond(Prompt.Cancel);
             }
+
+            if (_autoPass)
+            {
+                _autoPass = false;
+                if (_session != null)
+                {
+                    _status = "Passed";
+                    _session.Respond(Prompt.Cancel);
+                }
+            }
         }
+
+        bool _autoPass;
 
         System.Exception _failure;
         float _finishAt = -1f;

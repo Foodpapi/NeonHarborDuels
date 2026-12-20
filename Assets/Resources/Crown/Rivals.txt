@@ -1,5 +1,6 @@
 {
   "gia": {
+    "nativeDeck": "Assets/Decks/Starter deck Tea Gardner.ydk",
     "mainDeck": [
       4,
       15,

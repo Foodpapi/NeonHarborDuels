@@ -6,6 +6,7 @@ using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.TestTools;
 using NeonHarbor.Duel;
+using NeonHarbor.DebugTools;
 
 namespace NeonHarbor.Tests
 {
@@ -232,6 +233,88 @@ namespace NeonHarbor.Tests
                 Assert.IsNull(source.Load("absent.lua"));
             }
             finally { Directory.Delete(root,true); }
+        }
+
+        [Test]
+        public void FlipSummonMessageTurnsTheCardFaceUp()
+        {
+            var state = new DuelState();
+            state.Apply(Message(w =>
+            {
+                w.Write((byte)Msg.Move);
+                w.Write(1234u);                                                 // code
+                w.Write((byte)0); w.Write((byte)OcgDuel.LocHand); w.Write(0u); w.Write(0u);   // from hand
+                w.Write((byte)0); w.Write((byte)OcgDuel.LocMzone); w.Write(0u); w.Write(8u);  // set in MZONE 0
+            }));
+            Assert.IsTrue(state.Monster(0,0).FaceDown, "a set monster should start face-down");
+
+            state.Apply(Message(w =>
+            {
+                w.Write((byte)Msg.FlipSummoning);
+                w.Write(1234u);
+                w.Write((byte)0); w.Write((byte)OcgDuel.LocMzone); w.Write(0u); w.Write(1u); // face-up attack
+            }));
+            Assert.IsFalse(state.Monster(0,0).FaceDown, "a flip summon must turn the card face-up in the mirror");
+            Assert.AreEqual(1u,state.Monster(0,0).Position);
+        }
+
+        [Test]
+        public void OptionalChainWithNoCardsAutoPasses()
+        {
+            var empty = Message(w =>
+            {
+                w.Write((byte)16);        // MSG_SELECT_CHAIN
+                w.Write((byte)0);         // player
+                w.Write((byte)0);         // spe_count
+                w.Write((byte)0);         // forced = false
+                w.Write(0u); w.Write(0u);  // timing hints
+                w.Write(0u);              // zero chainable cards
+            });
+            var p = Prompt.Parse(empty);
+            Assert.IsNotNull(p);
+            Assert.IsTrue(p.CanOnlyPass, "an optional chain prompt with no cards should auto-pass");
+
+            var forced = (byte[])empty.Clone();
+            forced[3] = 1; // forced flag
+            Assert.IsFalse(Prompt.Parse(forced).CanOnlyPass, "a forced chain prompt must still be answered");
+
+            var withCard = Message(w =>
+            {
+                w.Write((byte)16);
+                w.Write((byte)0); w.Write((byte)0); w.Write((byte)0);
+                w.Write(0u); w.Write(0u);
+                w.Write(1u);                 // one chainable card
+                w.Write(1234u);              // code
+                w.Write((byte)0); w.Write((byte)OcgDuel.LocMzone); w.Write(0u); w.Write(0u); // location
+                w.Write(0ul);                // description
+                w.Write((byte)0);            // client mode
+            });
+            Assert.IsFalse(Prompt.Parse(withCard).CanOnlyPass, "a real chain option must still be shown");
+        }
+
+        [Test]
+        public void DebugDeckPickerCyclesYdkFiles()
+        {
+            string saved = DeckDebugAccess.SelectedDeckFile;
+            try
+            {
+                var files = DeckDebugAccess.AvailableDecks();
+                if (files.Count == 0) Assert.Ignore("no .ydk files in Assets/Decks");
+                DeckDebugAccess.SelectedDeckFile = null;
+                Assert.AreNotEqual("(none)", DeckDebugAccess.CycleDeck(), "the first click should pick a deck");
+                for (int i = 1; i < files.Count; i++) DeckDebugAccess.CycleDeck();
+                Assert.AreEqual("(none)", DeckDebugAccess.SelectedDeckName, "cycling past the last deck clears the selection");
+            }
+            finally { DeckDebugAccess.SelectedDeckFile = saved; }
+        }
+
+        static byte[] Message(Action<BinaryWriter> write)
+        {
+            using var ms = new MemoryStream();
+            using var w = new BinaryWriter(ms);
+            write(w);
+            w.Flush();
+            return ms.ToArray();
         }
 
         // Deliberately dumb policy: pass with the human side, accept only mandatory choices.

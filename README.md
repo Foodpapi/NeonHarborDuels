@@ -42,6 +42,8 @@ Open Assets/Scenes/MainDebug.unity for Grant +1 and Grant +3. Both permanently a
 
 Debug removal: remove the debug scene, Debug folder, BinderTests, and the DEBUG access hooks in LocalLibrary. Keep the regular ownership and deck validation checks.
 
+Debug also lets you load any `.ydk` in Assets/Decks as your deck: cycle the picker at the bottom of the F8 binder (or on the main menu in place of the footer). The selection replaces your deck for the next real-rules ocgcore duel.
+
 The game opens in Providence. Last Crossing is accessible from the pause menu.
 
 ### Harbor overworld

@@ -17,6 +17,17 @@ namespace NeonHarbor.Duel
         public static string ScriptsDir => Resolve("CardScripts", "CardScripts");
         public static string CardsCdb => Path.Combine(WindBotDir, "cards.cdb");
 
+        /// <summary>Assets/Decks (or StreamingAssets/Decks in a build).</summary>
+        public static string DecksDir
+        {
+            get
+            {
+                string assets = Path.Combine(ProjectRoot, "Assets", "Decks");
+                if (Directory.Exists(assets)) return assets;
+                return Path.Combine(Application.streamingAssetsPath, "Decks");
+            }
+        }
+
         static string Resolve(string localName, string streamingName)
         {
             string local = Path.Combine(ProjectRoot, "Local", localName);
