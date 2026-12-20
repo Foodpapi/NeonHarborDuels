@@ -34,6 +34,19 @@ The scene contains a single `GameBootstrapper` GameObject. On play it:
 - builds the card database (10 starter cards);
 - builds the main menu and waits for input.
 
+### Debug scene (card granting)
+
+`Assets/Scenes/MainDebug.unity` is a copy of `Main.unity` plus a `DeckDebugMode` component. It plays
+exactly like the normal game, except the **F8 deck editor** can grant any card: every card is
+addable up to 3 copies ("Add copy" grants the missing copies to your collection), the "Owned"
+filter shows everything, and an extra **Grant 3 copies to collection (debug)** button appears for
+the selected card.
+
+The feature is deliberately isolated for easy removal: debug code lives in
+`Assets/Scripts/Debug/`, the scene is `MainDebug.unity`, and the hooks in `LocalLibrary.cs` are
+marked with `DEBUG:` comments. Delete the scene and the `Debug` folder and remove those marked
+lines to strip it. `Main.unity` never contains the debug component, so normal play is unaffected.
+
 The game opens straight into the harbor overworld; the main menu is reachable from the pause
 screen (**Esc** → Main Menu).
 

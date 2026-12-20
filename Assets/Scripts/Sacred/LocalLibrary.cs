@@ -3,6 +3,7 @@ using System.IO;
 using System.Collections.Generic;
 using Newtonsoft.Json;
 using UnityEngine;
+using NeonHarbor.DebugTools;
 
 namespace NeonHarbor.Sacred
 {
@@ -120,7 +121,7 @@ namespace NeonHarbor.Sacred
             matches.Clear();
             foreach(var e in pool)
             {
-                if(mode==1 && (e.card==null || SacredRpg.Owned(e.card.id)==0)) continue;
+                if(mode==1 && (e.card==null || (SacredRpg.Owned(e.card.id)==0 && !DeckDebugAccess.Enabled))) continue; // DEBUG: debug scene treats every card as owned
                 if(mode==2 && (e.card==null || Count(e.card)==0)) continue;
                 string search=e.name+" "+e.number+" "+e.category+" "+e.stats+" "+e.description;
                 if(query.Length==0 || search.IndexOf(query,StringComparison.OrdinalIgnoreCase)>=0) matches.Add(e);
@@ -154,7 +155,7 @@ namespace NeonHarbor.Sacred
             var db=SacredRpg.Codex;
             int extra=draft.FindAll(x=>db.Get((int)x)?.IsExtraDeck==true).Count;
             GUILayout.BeginHorizontal();
-            GUILayout.Label($"DECK    Main {draft.Count-extra}   Extra {extra}");
+            GUILayout.Label($"DECK    Main {draft.Count-extra}   Extra {extra}"+(DeckDebugAccess.Enabled?"    [DEBUG] grant any card":"")); // DEBUG
             if(GUILayout.Button("Save deck"))
             {
                 error=SaveData.Current.ReadOnly ? "Save is protected. Check your save version." : Validate(draft,db,SacredRpg.Owned);
@@ -208,9 +209,13 @@ namespace NeonHarbor.Sacred
                 else
                 {
                     int count=Count(c),owned=SacredRpg.Owned(c.id);
-                    GUILayout.Label($"In deck {count}   Available {owned}");
-                    GUI.enabled=count<Math.Min(3,owned);
-                    if(GUILayout.Button("Add copy")){ draft.Add((uint)c.id);error=""; }
+                    GUILayout.Label(DeckDebugAccess.Enabled?$"In deck {count}   Available {owned}   (debug: unlimited)":$"In deck {count}   Available {owned}"); // DEBUG
+                    GUI.enabled=DeckDebugAccess.Enabled?count<3:count<Math.Min(3,owned); // DEBUG: no ownership limit in the debug scene
+                    if(GUILayout.Button("Add copy"))
+                    {
+                        if(DeckDebugAccess.Enabled) DeckDebugAccess.Grant(c.id,count+1-owned); // DEBUG: own what you add
+                        draft.Add((uint)c.id);error="";
+                    }
                     GUI.enabled=count>0;
                     if(GUILayout.Button("Remove copy"))
                     {
@@ -218,6 +223,10 @@ namespace NeonHarbor.Sacred
                         if(mode==2 && count==1) Filter();
                     }
                     GUI.enabled=true;
+                    if(DeckDebugAccess.Enabled && GUILayout.Button("Grant 3 copies to collection (debug)")) // DEBUG
+                    {
+                        DeckDebugAccess.Grant(c.id,3);error="";
+                    }
                 }
             }
             else GUILayout.Label("Select a card to inspect it. Changes apply only when saved.");

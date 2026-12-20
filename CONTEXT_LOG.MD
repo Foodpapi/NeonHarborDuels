@@ -69,7 +69,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 ## 3. Status dashboard (UPDATE EVERY SESSION)
 
-**Last updated:** 2026-12-18 by SubQ Savant 1.4, Session 5 (first real Unity run + automated tests).
+**Last updated:** 2026-12-19 by SubQ Savant 1.4, Session 11 (debug card-grant scene).
 
 | Milestone | Title | Items | `[x]` | `[~]` | `[ ]` | Gate |
 |---|---|---|---|---|---|---|
@@ -483,6 +483,7 @@ Add every new dependency here with its license and where it is used.
 | 2026-12-18 | Art is wired into the **duel field backdrop, both duelist portraits, hand card art, the overworld dialogue speaker portrait and the RPG roster portraits**. | Makes the generated art visible on the screens the player actually sees, without changing the existing layout logic. |
 | 2026-12-18 | Verification is **automated with Unity Test Framework PlayMode tests** (`Assets/Tests/PlayMode`) instead of manual play. | The agent cannot see the screen, but this machine has Unity 2022.3.55f1, so the real engine can boot the game and assert on it. Layout and feel still need a human. |
 | 2026-12-18 | `DuelAi` **owns phase advancement** (Standby→Main1, then Main1→Battle) inside its planned queue. | The duel screen never advanced phases for the AI, so every AI summon/spell/attack was rejected by the phase checks. The queue mirrors the human's Next Phase button. |
+| 2026-12-19 | Card-granting debug access lives in a **separate scene** `Assets/Scenes/MainDebug.unity` (a copy of Main plus a `DeckDebugMode` component) instead of Main. All debug code is in `Assets/Scripts/Debug/`, and the `LocalLibrary` hooks are marked `DEBUG:`. | The user asked for a debug way to grant any card from the F8 deck menu that is easy to remove once the game is complete. Keeping it out of Main means normal play is untouched; removal is deleting one scene + one folder and the marked lines. |
 
 ---
 
@@ -513,6 +514,8 @@ Add every new dependency here with its license and where it is used.
 | 9 | 2026-12-18 | Codex | Make Crown of Memory the default campaign | 9 rooms, 39 encounters, 13 duels, journal, collectibles, shop, save progress, rematches, Concordance rule, legacy menu | CheckCrown.py, check.py and validate.py passed | Unity compilation, PlayMode, balance and presentation unverified |
 
 | 10 | 2026-12-18 | Codex | Six simulation machines, deck selection and Sorn gate | Original episodes under Crown/Episodes.txt, zero-based crown.sim.* completion flags, simPoints and simMachine. Keep episode order stable. No prologue duel with Sorn. | CheckCrown.py and check.py passed. SimulationTests added but not run | Unity unavailable |
+
+| 11 | 2026-12-19 | SubQ Savant 1.4 (OpenCode, Windows PC, Unity 2022.3.55f1 installed) | Add a removable debug scene that can grant any card from the F8 deck menu | New `Assets/Scripts/Debug/` (`DeckDebugAccess` static switch + `DeckDebugMode` component) and `Assets/Scenes/MainDebug.unity` (exact copy of Main plus a "Deck Debug Mode" object). `LocalLibrary` hooks, each marked `DEBUG:`: every card addable to 3 copies, "Add copy" grants missing collection copies, extra "Grant 3 copies" button, Owned filter shows everything, header shows `[DEBUG]`. README documents the scene and removal steps. | The user's open Unity 2022.3.55f1 editor imported the new scripts and scene and recompiled with **no compile errors** (Editor.log: two synchronous recompiles, no `error CS`; MainDebug imported). Diff of Main vs MainDebug: only the appended debug object. | The F8 grant flow itself was not played (no PlayMode run of MainDebug). Manual check: open MainDebug, press Play, F8, add an unowned card, save, confirm it is in the collection. |
 
 ## 13. Quick reference
 
