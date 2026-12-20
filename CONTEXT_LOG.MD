@@ -69,7 +69,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 ## 3. Status dashboard (UPDATE EVERY SESSION)
 
-**Last updated:** 2026-12-19 by Codex, Session 20 (hand alignment and first room marker).
+**Last updated:** 2026-12-19 by Codex, Session 21 (card commands, opening throw and shutdown).
 
 | Milestone | Title | Items | `[x]` | `[~]` | `[ ]` | Gate |
 |---|---|---|---|---|---|---|
@@ -414,7 +414,7 @@ Engine/host/state, verified by real duels.
 | R-COURT | Medium | Sun Court layouts await Play Mode validation | DuelDebugView and SacredDuelScreen | Check zone clicks, hover previews, card concealment and scaling. |
 | R-13 | High | Built-in card changes await Unity compilation and PlayMode verification. Imported effect scripts remain catalogue-only. Some targets are automatically chosen and triggered effects can still resolve inside an existing chain. | Sacred/DuelEngine.cs | Run CardEffectTests, verify prompts and integrate a validated script runtime separately. |
 | R-02 | **High** | `OcgNative` layouts/signatures were written without re-checking the header in-session; wrong layout = crash or silent garbage. | `OcgNative.cs` | M1-02 |
-| R-03 | High | Dispose race: main thread disposes `OcgDuel`/host while the duel thread may be inside the core. | `DuelSession.Dispose`, `YgoProLoopbackHost` | M2-18 (stop flag + join the thread, then destroy the duel on that thread) |
+| R-03 | High | Shutdown now joins both workers before native disposal. Test Play Mode stop while waiting and during native processing. | `DuelSession.Dispose`, `YgoProLoopbackHost` | M2-18 pending runtime verification |
 | R-04 | High | Auto-declining sum/counter/sort/announce-card prompts (-1) can cause infinite `MSG_RETRY` loops or stalls. | `DuelDebugView.Update` | M2-10..13, M2-14 |
 | R-05 | Med | `beat_<id>` flag persists; later losses show the win line. | `harbor_vendor.json`, `WorldController` | M5-07 |
 | R-07 | Med | Only `MSG_DRAW` is masked; other messages leak hidden info to the bot (e.g. face-down cards, hand moves). | `YgoProLoopbackHost.MaskForPlayer` | M2-16 |
@@ -540,6 +540,8 @@ Add every new dependency here with its license and where it is used.
 | 19 | 2026-12-19 | Codex | Nico directional walk sheet and animation | NicoWalk child with 8 legacy clips sampled by actual distance. Mirrored side profile and corrected front step. Optional editable clips via Neon Harbor menu. | check.py, validate.py, CheckCrown.py and nine-frame geometry passed. Six PlayMode cases added. | Unity unavailable. Verify walk cadence and stance transitions in Play Mode. |
 
 | 20 | 2026-12-19 | Codex | Straighten native hands and hide the first room marker | Fixed horizontal rows, first keepsake now hinted in journal | Geometry checks for 1–60 cards, check.py, validate.py and CheckCrown.py passed | Unity unavailable |
+
+| 21 | 2026-12-19 | Codex | Card commands, opening throw and clean shutdown | Seat-aware WindBot sessions, slot-based actions, card text, both opening flows and completed queue handling | Project checks passed. Added PlayMode coverage for both seats, throw results, matching and shutdown. | Unity and WindBot unavailable here. Verify Play Mode teardown and both seats locally. |
 
 ## 13. Quick reference
 

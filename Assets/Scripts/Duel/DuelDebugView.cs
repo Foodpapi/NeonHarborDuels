@@ -44,7 +44,7 @@ namespace NeonHarbor.Duel
         /// <summary>Starts a duel. onFinished(winner) runs on the main thread: 0 you, 1 bot, 2 draw.</summary>
         public void Begin(uint[] main, uint[] extra, string opponentName, string opponentDeck, System.Action<int> onFinished, bool concordance = false)
         {
-            if (_session != null) throw new System.InvalidOperationException("A duel is already running.");
+            if (IsRunning) throw new System.InvalidOperationException("A duel is already running.");
             _state = new DuelState();
             _idle = null; _battle = null; _prompt = null; _undecoded = null;
             _incoming.Clear(); _prompts.Clear(); _zones.Clear(); _picked.Clear();
@@ -60,9 +60,18 @@ namespace NeonHarbor.Duel
                 main = starterMain;
                 extra = starterExtra;
             }
+            _selected=null;
+            _opening=new OpeningThrow();
+            _launch=first=>Launch(main,extra,opponentName,opponentDeck,first);
+            enabled=true;
+        }
+
+        void Launch(uint[] main,uint[] extra,string opponentName,string opponentDeck,bool first)
+        {
+            _human=first ? 0 : 1;
             _cards = new CdbCardSource(LocalDuelPaths.CardsCdb);
             var scripts = new FolderScriptSource(scriptsFolder, Path.Combine(scriptsFolder, "official"));
-            _session = new DuelSession(_cards, scripts, (main, extra));
+            _session = new DuelSession(_cards, scripts, (main, extra),first);
 
             // Events arrive on the duel thread; queue them and apply on the main thread in Update().
             _session.Message += m => { lock (_lock) _incoming.Add(m); };
@@ -74,21 +83,22 @@ namespace NeonHarbor.Duel
             {
                 _session.Dispose(); _session = null;
                 _cards.Dispose(); _cards = null;
-                _onFinished = null;
                 throw;
             }
             enabled = true;
         }
 
         /// <summary>Public so the world can show the duel's card names when it needs them.</summary>
-        public bool IsRunning => _session != null;
+        public bool IsRunning => _opening != null || _session != null;
 
         bool Busy => _idle != null || _battle != null || _prompt != null;
 
         void Update()
         {
+            if (_session==null) return;
             lock (_lock)
             {
+                if (_incoming.Count>0 || _prompts.Count>0) _selected=null;
                 foreach (var m in _incoming) _state.Apply(m);
                 _incoming.Clear();
 
@@ -104,11 +114,12 @@ namespace NeonHarbor.Duel
             }
 
             int done; lock (_lock) done = _finishedWinner;
-            if (done > -2 && _session != null && _prompts.Count == 0 && !Busy)
+            if (done > -2 && _session != null)
             {
                 // Show the result for a moment, then hand control back to the world (-1 = error).
                 _finishAt = _finishAt < 0 ? Time.unscaledTime + 2f : _finishAt;
                 if (Time.unscaledTime >= _finishAt) EndDuel(done);
+                return;
             }
 
             if (_undecoded != null)
@@ -137,6 +148,7 @@ namespace NeonHarbor.Duel
         {
             _idle = null; _battle = null; _prompt = null; _picked.Clear(); _zones.Clear(); _announceMask = 0;
             _scroll = Vector2.zero;
+            _selected=null;
             _session.Respond(response);
         }
 
@@ -165,11 +177,152 @@ namespace NeonHarbor.Duel
             GUI.Label(r,text,_type);
         }
 
+        int _human;
+        OpeningThrow _opening;
+        System.Action<bool> _launch;
+        CardRef? _selected;
+        bool _checking;
+        Vector2 _detailsScroll;
+        string _text;
+        readonly List<(string label,byte[] reply)> _actions = new();
+
+        void DrawOpening()
+        {
+            Paint(new Rect(455,335,1010,410),Ink);
+            Paint(new Rect(455,335,1010,5),Gold);
+            Caption(new Rect(460,389,1000,66),"ROCK   /   PAPER   /   SCISSORS",38,Gold);
+            Caption(new Rect(460,465,1000,74),_opening.Result,26,Color.white);
+            if (_opening.Winner<0)
+            {
+                for (int i=0;i<3;i++)
+                    if (GUI.Button(new Rect(527+i*296,585,274,78),OpeningThrow.Hands[i]))
+                        _opening.Play(i);
+                return;
+            }
+            bool first;
+            if (_opening.Winner==0)
+            {
+                if (GUI.Button(new Rect(620,585,320,78),"Go first")) first=true;
+                else if (GUI.Button(new Rect(980,585,320,78),"Go second")) first=false;
+                else return;
+            }
+            else
+            {
+                if (!GUI.Button(new Rect(800,585,320,78),"Start duel")) return;
+                first=!_opening.BotFirst;
+            }
+            var launch=_launch;
+            _opening=null; _launch=null;
+            try { launch(first); }
+            catch (System.Exception e)
+            {
+                Debug.LogException(e);
+                EndDuel(-1);
+            }
+        }
+
+        public static bool SameSlot(CardRef a,CardRef b) =>
+            a.Controller==b.Controller && a.Location==b.Location && a.Sequence==b.Sequence &&
+            (a.Code==0 || b.Code==0 || a.Code==b.Code);
+
+        void CardClick(Rect rect,CardRef card)
+        {
+            var ev=Event.current;
+            if (_selected.HasValue || ev.type!=EventType.MouseDown || ev.button!=0 ||
+                !rect.Contains(ev.mousePosition) || _prompt?.Kind==PromptKind.SelectPlace) return;
+            ev.Use();
+            _selected=card;
+            _checking=false;
+            _actions.Clear();
+            _detailsScroll=Vector2.zero;
+            if (_idle!=null)
+                foreach (var o in _idle)
+                {
+                    if (!SameSlot(card,o.Card)) continue;
+                    string label=o.Kind switch {
+                        IdleKind.SetMonster => "Set monster", IdleKind.SetSpellTrap => "Set",
+                        IdleKind.Reposition => "Change position / Flip summon",
+                        IdleKind.SpecialSummon => "Special summon",
+                        IdleKind.Activate => "Activate  "+_cards.Describe(o.EffectDescription),
+                        _ => o.Kind.ToString()
+                    };
+                    _actions.Add((label,o.ToResponse()));
+                }
+            if (_battle!=null)
+                foreach (var o in _battle)
+                    if (SameSlot(card,o.Card))
+                        _actions.Add((o.Kind==BattleKind.Attack ? "Attack" :
+                            "Activate  "+_cards.Describe(o.EffectDescription),o.ToResponse()));
+            if (_prompt?.Kind==PromptKind.SelectCard || _prompt?.Kind==PromptKind.SelectTribute)
+            {
+                int choice=_prompt.Cards.FindIndex(c=>SameSlot(card,c));
+                if (choice>=0 && (_picked.Contains(choice) || _prompt.Kind==PromptKind.SelectTribute || _picked.Count<_prompt.Max))
+                    _actions.Add((_picked.Contains(choice) ? "Deselect" :
+                        _prompt.Kind==PromptKind.SelectTribute ? "Select tribute" : "Select card",null));
+            }
+            if (_prompt?.Kind==PromptKind.EffectYesNo && SameSlot(card,_prompt.Card))
+                _actions.Add(("Activate  "+_cards.Describe(_prompt.Description),Prompt.Int(1)));
+            if (_prompt?.Kind==PromptKind.SelectChain)
+                for (int i=0;i<_prompt.Cards.Count;i++)
+                    if (SameSlot(card,_prompt.Cards[i]))
+                        _actions.Add(("Chain  "+_cards.Describe(_prompt.Descriptions[i]),Prompt.Int(i)));
+        }
+
+        void DrawCardMenu(CardRef card)
+        {
+            Paint(new Rect(0,0,1920,1080),new Color(0,0,0,.58f));
+            Paint(new Rect(432,170,1056,740),Ink);
+            Paint(new Rect(432,170,1056,5),Gold);
+            Caption(new Rect(460,194,1000,76),Name(card.Code),30,Gold);
+            var art=Sacred.LocalLibrary.Picture((int)card.Code);
+            if (art) GUI.DrawTexture(new Rect(475,280,402,580),art,ScaleMode.ScaleToFit);
+            else Caption(new Rect(475,280,402,580),Name(card.Code),25,Color.white);
+            if (_checking)
+            {
+                var content=new GUIContent(_text);
+                float height=Mathf.Max(480,GUI.skin.label.CalcHeight(content,490));
+                _detailsScroll=GUI.BeginScrollView(new Rect(918,290,530,485),_detailsScroll,new Rect(0,0,495,height));
+                GUI.Label(new Rect(0,0,490,height),content);
+                GUI.EndScrollView();
+            }
+            else
+            {
+                if (GUI.Button(new Rect(918,290,525,62),"Check card"))
+                {
+                    _text=_cards.CardText(card.Code);
+                    _checking=true; _detailsScroll=Vector2.zero;
+                }
+                _detailsScroll=GUI.BeginScrollView(new Rect(918,366,530,400),_detailsScroll,
+                    new Rect(0,0,496,Mathf.Max(390,_actions.Count*82)));
+                byte[] reply=null;
+                for (int i=0;i<_actions.Count;i++)
+                    if (GUI.Button(new Rect(0,i*82,495,76),_actions[i].label))
+                    {
+                        reply=_actions[i].reply;
+                        if (reply==null)
+                        {
+                            int index=_prompt.Cards.FindIndex(c=>SameSlot(card,c));
+                            if (index>=0 && !_picked.Remove(index)) _picked.Add(index);
+                            _selected=null;
+                        }
+                    }
+                GUI.EndScrollView();
+                if (reply!=null) { Reply(reply); return; }
+            }
+            if (GUI.Button(new Rect(918,797,525,60),_checking ? "Back" : "Close") ||
+                (Event.current.type==EventType.KeyDown && Event.current.keyCode==KeyCode.Escape))
+            {
+                if (_checking) { _checking=false; _detailsScroll=Vector2.zero; }
+                else _selected=null;
+            }
+        }
+
         void OnGUI()
         {
-            if (_session == null) return;
+            if (!IsRunning) return;
             var matrix = GUI.matrix;
             var skin = GUI.skin;
+            bool priorEnabled=GUI.enabled;
             if (!_courtSkin)
             {
                 _courtSkin = Instantiate(skin);
@@ -189,10 +342,16 @@ namespace NeonHarbor.Duel
                 Paint(new Rect(0,0,Screen.width,Screen.height),Ink);
                 GUI.matrix = Matrix4x4.TRS(offset,Quaternion.identity,new Vector3(scale,scale,1));
                 if (SunCourt.Court) GUI.DrawTexture(new Rect(0,0,1490,1080),SunCourt.Court,ScaleMode.ScaleAndCrop);
+                if (_opening!=null) { DrawOpening(); return; }
                 _preview = 0;
+                if (_selected.HasValue) GUI.enabled=false;
                 DrawBoard();
+                if (_selected.HasValue && Event.current.isMouse && Event.current.mousePosition.x>=1490)
+                    Event.current.Use();
                 DrawCommands();
-                if (_preview != 0)
+                GUI.enabled=true;
+                if (_selected.HasValue) DrawCardMenu(_selected.Value);
+                else if (_preview != 0)
                 {
                     var art = Sacred.LocalLibrary.Picture((int)_preview);
                     float x = Event.current.mousePosition.x < 745 ? 1040 : 50;
@@ -201,7 +360,7 @@ namespace NeonHarbor.Duel
                     Caption(new Rect(x+8,art ? 740 : 450,374,60),Name(_preview),21,Gold);
                 }
             }
-            finally { GUI.skin = skin; GUI.matrix = matrix; }
+            finally { GUI.enabled=priorEnabled; GUI.skin = skin; GUI.matrix = matrix; }
         }
 
         string PhaseTitle() => _state.Phase switch
@@ -226,7 +385,7 @@ namespace NeonHarbor.Duel
             if (_memories > 0)
             {
                 GUILayout.Label("Return all memories before winning. One per turn.");
-                GUI.enabled = _idle != null && _state.TurnPlayer == 0 && _returnedOn != _state.TurnCount;
+                GUI.enabled = _idle != null && _state.TurnPlayer == _human && _returnedOn != _state.TurnCount;
                 if (GUILayout.Button("Return memory  /  "+_memories+" left"))
                 {
                     _returnedOn = _state.TurnCount;
@@ -256,7 +415,7 @@ namespace NeonHarbor.Duel
             }
         }
 
-        void Slot(float x,float y,FieldCard card,string label)
+        void Slot(float x,float y,FieldCard card,string label,int player,int seq,bool monster=false)
         {
             GUI.DrawTexture(new Rect(x-72,y-72,144,144),SunCourt.Stone);
             if (!card.Present)
@@ -264,6 +423,9 @@ namespace NeonHarbor.Duel
                 Caption(new Rect(x-64,y-17,128,34),label,17,new Color(.22f,.16f,.09f,.85f));
                 return;
             }
+            if (card.Code!=0 && (!card.FaceDown || player==_human))
+                CardClick(new Rect(x-72,y-72,144,144),new CardRef(card.Code,(byte)player,
+                    (byte)(monster ? OcgDuel.LocMzone : OcgDuel.LocSzone),(uint)seq));
             var old = GUI.matrix;
             if (card.Defense) GUIUtility.RotateAroundPivot(90,new Vector2(x,y));
             DrawCard(new Rect(x-48,y-68,96,136),card.Code,card.FaceDown);
@@ -276,7 +438,7 @@ namespace NeonHarbor.Duel
         {
             if (_prompt == null || _prompt.Kind != PromptKind.SelectPlace) return;
             byte seq = (byte)index;
-            if ((_prompt.PlaceBlocked & Prompt.ZoneBit(player==0,monster,seq)) != 0) return;
+            if ((_prompt.PlaceBlocked & Prompt.ZoneBit(player==_human,monster,seq)) != 0) return;
             byte loc = (byte)(monster ? OcgDuel.LocMzone : OcgDuel.LocSzone);
             var key = ((byte)player,loc,seq);
             bool selected = _zones.Contains(key);
@@ -293,7 +455,7 @@ namespace NeonHarbor.Duel
         {
             for (int p=1;p>=0;p--)
             {
-                bool own = p==0;
+                bool own = p==_human;
                 int dir = own ? 1 : -1;
                 float px = own ? 18 : 1132, py = own ? 933 : 17;
                 var accent = own ? Cyan : Gold;
@@ -309,16 +471,24 @@ namespace NeonHarbor.Duel
                 float left = 745f - (width + step*(hand.Count-1))*.5f;
                 float handY = own ? 1080f-height-4f : 4f;
                 for (int i=0;i<hand.Count;i++)
-                    DrawCard(new Rect(left+i*step,handY,width,height),hand[i],!own);
+                {
+                    var r=new Rect(left+i*step,handY,width,height);
+                    DrawCard(r,hand[i],!own);
+                    if (own && hand[i]!=0)
+                    {
+                        if (i<hand.Count-1) r.width=Mathf.Min(width,step);
+                        CardClick(r,new CardRef(hand[i],(byte)p,(byte)OcgDuel.LocHand,(uint)i));
+                    }
+                }
                 for (int i=0;i<5;i++)
                 {
                     float x = 745+dir*(i-2)*176;
-                    Slot(x,530+dir*150,_state.Monster(p,i),"M  "+i);
-                    Slot(x,530+dir*300,_state.Spell(p,i),"S  "+i);
+                    Slot(x,530+dir*150,_state.Monster(p,i),"M  "+i,p,i,true);
+                    Slot(x,530+dir*300,_state.Spell(p,i),"S  "+i,p,i);
                 }
-                Slot(745-dir*528,530+dir*150,_state.Spell(p,5),"FIELD  5");
+                Slot(745-dir*528,530+dir*150,_state.Spell(p,5),"FIELD  5",p,5);
                 for (int i=6;i<8;i++)
-                    Slot(745+dir*(i==6 ? -528 : 528),530+dir*300,_state.Spell(p,i),"P  "+i);
+                    Slot(745+dir*(i==6 ? -528 : 528),530+dir*300,_state.Spell(p,i),"P  "+i,p,i);
                 if (_prompt != null && _prompt.Kind == PromptKind.SelectPlace)
                 {
                     for (int i=0;i<5;i++)
@@ -338,13 +508,13 @@ namespace NeonHarbor.Duel
             }
             for (int i=0;i<2;i++)
             {
-                var c = _state.Monster(0,5+i);
-                var other = _state.Monster(1,6-i);
+                var c = _state.Monster(_human,5+i);
+                var other = _state.Monster(1-_human,6-i);
                 Slot(745+(i==0 ? -176 : 176),530,c.Present ? c : other,
-                    c.Present ? "YOU  "+(5+i) : other.Present ? "OPP  "+(6-i) : "EX  "+(5+i));
+                    c.Present ? "YOU  "+(5+i) : other.Present ? "OPP  "+(6-i) : "EX  "+(5+i),c.Present ? _human : 1-_human,c.Present ? 5+i : 6-i,true);
                 int controller = _prompt != null && _prompt.Kind == PromptKind.SelectPlace &&
                     (_prompt.PlaceBlocked & Prompt.ZoneBit(true,true,(byte)(5+i))) != 0 ? 1 : 0;
-                PlaceTarget(745+(i==0 ? -176 : 176),530,controller,true,controller==0 ? 5+i : 6-i);
+                PlaceTarget(745+(i==0 ? -176 : 176),530,controller==0 ? _human : 1-_human,true,controller==0 ? 5+i : 6-i);
             }
         }
 
@@ -493,7 +663,7 @@ namespace NeonHarbor.Duel
             for (byte side = 0; side < 2; side++)
             {
                 bool own = side == 0;
-                byte player = (byte)(own ? 0 : 1);
+                byte player = (byte)(own ? _human : 1-_human);
                 foreach (var monster in new[] { true, false })
                 {
                     GUILayout.BeginHorizontal();

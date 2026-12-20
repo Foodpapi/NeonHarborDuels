@@ -20,10 +20,10 @@ namespace NeonHarbor.Duel
         public event Action<int> Finished { add => _host.DuelFinished += value; remove => _host.DuelFinished -= value; }
         public event Action<Exception> Failed { add => _host.Failed += value; remove => _host.Failed -= value; }
 
-        public DuelSession(ICardSource cards, IScriptSource scripts, (uint[] main, uint[] extra) playerDeck)
+        public DuelSession(ICardSource cards, IScriptSource scripts, (uint[] main, uint[] extra) playerDeck, bool humanFirst = true)
         {
             _duel = new OcgDuel(cards, scripts);
-            _host = new YgoProLoopbackHost(_duel, cards, () => playerDeck);
+            _host = new YgoProLoopbackHost(_duel, cards, () => playerDeck, humanFirst: humanFirst);
         }
 
         public void Start(string botName, string botDeck)
@@ -38,8 +38,8 @@ namespace NeonHarbor.Duel
 
         public void Dispose()
         {
-            _bot.Dispose();
             _host.Dispose();
+            _bot.Dispose();
             _duel.Dispose();
         }
     }

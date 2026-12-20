@@ -27,7 +27,15 @@ namespace NeonHarbor.Tests
         Exception _error;
 
         [UnityTest, Timeout(150000)]
-        public IEnumerator DuelAgainstWindBotReachesAnEnd()
+        public IEnumerator DuelAgainstWindBotReachesAnEnd() => RunSession(true,false);
+
+        [UnityTest, Timeout(150000)]
+        public IEnumerator HumanGoingSecondReachesAnEnd() => RunSession(false,false);
+
+        [UnityTest, Timeout(150000)]
+        public IEnumerator StopWhileWaitingForHuman() => RunSession(true,true);
+
+        IEnumerator RunSession(bool humanFirst,bool stopOnPrompt)
         {
             string windbot = LocalDuelPaths.WindBotDir;
             string scripts = LocalDuelPaths.ScriptsDir;
@@ -37,16 +45,22 @@ namespace NeonHarbor.Tests
                 Assert.Ignore("Local ocgcore/WindBot pieces are not installed (see CONTEXT_LOG section 4).");
 
             _winner = -2; _promptSeen = false; _retries = 0; _error = null; _turn = 0;
-            // The human plays the same Starter Deck: Pegasus preset the main menu uses.
+            // The human plays the same Starter Deck: Pegasus preset Nico uses.
             Assert.IsTrue(DeckListFile.TryLoadStarterDeckPegasus(out var mainArray, out var extraArray), "the Pegasus preset should load");
             var main = new List<uint>(mainArray); var extra = new List<uint>(extraArray);
             Assert.GreaterOrEqual(main.Count, 40, "player deck should be legal");
 
             var cards = new CdbCardSource(cdb);
-            var session = new DuelSession(cards, new FolderScriptSource(scripts), (main.ToArray(), extra.ToArray()));
+            var session = new DuelSession(cards, new FolderScriptSource(scripts), (main.ToArray(), extra.ToArray()),humanFirst);
             session.Prompt += p =>
             {
+                if (p[1] != (humanFirst ? 0 : 1))
+                {
+                    _error = new InvalidOperationException("Prompt routed to wrong seat");
+                    return;
+                }
                 _promptSeen = true;
+                if (stopOnPrompt) return;
                 if (p[0] == 1) _retries++;
                 session.Respond(Respond(p));
             };
@@ -63,7 +77,8 @@ namespace NeonHarbor.Tests
             {
                 session.Start("Harbor Bot", BotDeck);
                 float deadline = Time.realtimeSinceStartup + 120f;
-                while (_winner == -2 && _error == null && Time.realtimeSinceStartup < deadline) yield return null;
+                while (_winner == -2 && _error == null && !(stopOnPrompt && _promptSeen) &&
+                    Time.realtimeSinceStartup < deadline) yield return null;
             }
             finally
             {
@@ -72,10 +87,48 @@ namespace NeonHarbor.Tests
             }
 
             Assert.IsNull(_error, "duel failed: " + _error);
+            if (stopOnPrompt)
+            {
+                Assert.IsTrue(_promptSeen);
+                Assert.DoesNotThrow(()=>session.Respond(Prompt.Cancel));
+                yield break;
+            }
             Assert.AreNotEqual(-2, _winner, "the duel did not finish (retries: " + _retries + ")");
             Assert.IsTrue(_promptSeen, "the human side never received a prompt");
             Assert.IsTrue(_winner == 0 || _winner == 1 || _winner == 2, "winner out of range: " + _winner);
             Debug.Log($"[OcgBridgeTests] duel finished. winner={_winner} retries={_retries}");
+        }
+
+        [Test]
+        public void AllOpeningThrows()
+        {
+            int[,] expected={{-1,1,0},{0,-1,1},{1,0,-1}};
+            for (int i=0;i<3;i++)
+                for (int j=0;j<3;j++)
+                    Assert.AreEqual(expected[i,j],OpeningThrow.Decide(i,j));
+        }
+
+        [Test]
+        public void MenuDistinguishesCopiesAndSeats()
+        {
+            var card=new CardRef(100,1,2,0);
+            Assert.True(DuelDebugView.SameSlot(card,card));
+            Assert.False(DuelDebugView.SameSlot(card,new CardRef(100,1,2,1)));
+            Assert.False(DuelDebugView.SameSlot(card,new CardRef(100,0,2,0)));
+            Assert.False(DuelDebugView.SameSlot(card,new CardRef(100,1,4,0)));
+        }
+
+        [Test]
+        public void ClosingBeforeBotJoinsDoesNotReportFailure()
+        {
+            Exception failure=null;
+            var host=new YgoProLoopbackHost(null,null,null);
+            host.Failed += error=>failure=error;
+            host.Listen();
+            host.RunAsync();
+            host.Dispose();
+            Assert.IsNull(failure);
+            Assert.DoesNotThrow(()=>host.SubmitHumanResponse(Prompt.Cancel));
         }
 
         [Test]
@@ -152,7 +205,7 @@ namespace NeonHarbor.Tests
                             {
                                 bool own = side == 0;
                                 if ((p.PlaceBlocked & Prompt.ZoneBit(own, monster == 1, seq)) != 0) continue;
-                                zones.Add(((byte)side, (byte)(monster == 1 ? OcgDuel.LocMzone : OcgDuel.LocSzone), seq));
+                                zones.Add(((byte)(p.Player ^ side), (byte)(monster == 1 ? OcgDuel.LocMzone : OcgDuel.LocSzone), seq));
                             }
                     return Prompt.Places(zones);
                 }

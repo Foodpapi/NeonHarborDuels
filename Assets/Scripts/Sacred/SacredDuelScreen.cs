@@ -164,7 +164,43 @@ namespace NeonHarbor.Sacred
                 releaseButton = MakeButton("Return", "Return memory", new Vector2(290f,64f),
                     new Vector2(-745f,80f), engine.ReleaseMemory);
             }
-            engine.Start();
+            openingShield=UIFactory.CreatePanel(root,"TurnOrder",new Color(0,0,0,.58f));
+            contextPanel.transform.SetAsLastSibling();
+            ShowOpening();
+        }
+
+        readonly GameObject openingShield;
+        readonly NeonHarbor.Duel.OpeningThrow opening=new NeonHarbor.Duel.OpeningThrow();
+        void ShowOpening()
+        {
+            var labels=new List<string>{"Rock / Paper / Scissors     "+opening.Result};
+            var actions=new List<Action>{null};
+            if (opening.Winner<0)
+            {
+                for (int i=0;i<3;i++)
+                {
+                    int choice=i;
+                    labels.Add(NeonHarbor.Duel.OpeningThrow.Hands[i]);
+                    actions.Add(()=> { opening.Play(choice); ShowOpening(); });
+                }
+            }
+            else if (opening.Winner==Human)
+            {
+                labels.Add("Go first"); actions.Add(()=>Deal(Human));
+                labels.Add("Go second"); actions.Add(()=>Deal(Ai));
+            }
+            else
+            {
+                labels.Add("Start duel"); actions.Add(()=>Deal(opening.BotFirst ? Ai : Human));
+            }
+            ShowContext(labels,actions);
+        }
+
+        void Deal(int first)
+        {
+            openingShield.SetActive(false);
+            contextPanel.transform.SetSiblingIndex(promptPanel.transform.GetSiblingIndex());
+            engine.Start(first);
             StartLoop();
             Refresh();
         }
@@ -188,7 +224,7 @@ namespace NeonHarbor.Sacred
             {
                 int z = i;
                 float x = x0 + (i == 5 ? 1 : i) * (slotW + gap);
-                oppSpellButtons.Add(MakeSlot("OppSpell" + i, new Vector2(slotW, slotH), new Vector2(-x, 290f), () => { }));
+                oppSpellButtons.Add(MakeSlot("OppSpell" + i, new Vector2(slotW, slotH), new Vector2(-x, 290f), () => InspectOpponent(engine.Sides[Ai].Spells[z])));
                 playerSpellButtons.Add(MakeSlot("PlayerSpell" + i, new Vector2(slotW, slotH), new Vector2(x, -290f), () => OnPlayerSpellClicked(z)));
             }
 
@@ -398,12 +434,7 @@ namespace NeonHarbor.Sacred
             var card = engine.Sides[Human].Monsters[zone];
             if (card == null) return;
 
-            if (engine.Phase == Phase.Battle)
-            {
-                attackFromZone = zone;
-                ShowAttackTargets(zone);
-                return;
-            }
+
 
             ShowMonsterActions(zone, card);
         }
@@ -418,6 +449,7 @@ namespace NeonHarbor.Sacred
 
         void OnOppMonsterClicked(int zone)
         {
+            if (attackFromZone<0) { InspectOpponent(engine.Sides[Ai].Monsters[zone]); return; }
             if (attackFromZone >= 0 && engine.Phase == Phase.Battle)
             {
                 int from = attackFromZone;
@@ -447,17 +479,41 @@ namespace NeonHarbor.Sacred
             ShowContext(labels, actions);
         }
 
+        void CheckCard(DuelCard card)
+        {
+            if (card==null) return;
+            ShowContext(new List<string>{card.Def.name,"Close"},new List<Action>{null,null});
+            var text=MakeText(contextPanel.transform,"Rules",card.Def.text ?? "",22,Color.white,
+                new Vector2(.09f,.12f),new Vector2(.91f,.64f),Vector2.zero,Vector2.zero);
+            text.alignment=TextAnchor.MiddleCenter;
+            text.horizontalOverflow=HorizontalWrapMode.Wrap;
+            text.resizeTextForBestFit=true;
+            contextLabels.Add(text);
+        }
+
+        void InspectOpponent(DuelCard card)
+        {
+            if (card!=null && card.FaceUp && !card.Set && engine.Pending==null && !engine.GameOver)
+                CheckCard(card);
+        }
+
         void ShowMonsterActions(int zone, DuelCard card)
         {
-            var labels = new List<string> { card.Def.name };
-            var actions = new List<Action> { null };
+            var labels = new List<string> { card.Def.name, "Check card" };
+            var actions = new List<Action> { null, ()=>CheckCard(card) };
 
+            if (engine.CanAttack(Human,zone))
+            {
+                labels.Add("Attack");
+                actions.Add(()=> { attackFromZone=zone; ShowAttackTargets(zone); });
+            }
             if (engine.CanActivateMonster(Human,zone))
             {
                 labels.Add("Activate effect");
                 actions.Add(() => engine.ActivateMonster(Human,zone));
             }
-            if (card.Set)
+            if (card.Set && !card.SummonedThisTurn && !card.PositionChangedThisTurn &&
+                (engine.Phase==Phase.Main1 || engine.Phase==Phase.Main2))
             {
                 labels.Add("Flip summon");
                 actions.Add(() => engine.FlipSummon(Human, zone));
@@ -474,8 +530,8 @@ namespace NeonHarbor.Sacred
 
         void ShowSpellActions(int zone, DuelCard card)
         {
-            var labels = new List<string> { card.Def.name };
-            var actions = new List<Action> { null };
+            var labels = new List<string> { card.Def.name, "Check card" };
+            var actions = new List<Action> { null, ()=>CheckCard(card) };
 
             if (engine.CanActivateSet(Human,zone))
             {
@@ -490,9 +546,11 @@ namespace NeonHarbor.Sacred
         void ShowHandActions(int handIndex)
         {
             var card = engine.Sides[Human].Hand[handIndex];
-            var labels = new List<string> { card.Def.name };
-            var actions = new List<Action> { null };
+            var labels = new List<string> { card.Def.name, "Check card" };
+            var actions = new List<Action> { null, ()=>CheckCard(card) };
 
+            bool main=engine.Phase==Phase.Main1 || engine.Phase==Phase.Main2;
+            bool room=engine.FirstFreeSpellZone(Human)>=0;
             if (card.Def.IsMonster)
             {
                 if (engine.CanNormalSummon(Human, card))
@@ -503,7 +561,7 @@ namespace NeonHarbor.Sacred
                     labels.Add("Set");
                     actions.Add(() => engine.SetMonster(Human, handIndex));
                 }
-                if (card.Def.IsPendulum && card.Def.pendulumEffect != null)
+                if (main && card.Def.IsPendulum && card.Def.pendulumEffect != null && (engine.Sides[Human].Spells[0]==null || engine.Sides[Human].Spells[4]==null))
                 {
                     labels.Add("Set scale " + card.Def.pendulumScale);
                     actions.Add(() => engine.ActivatePendulum(Human, handIndex));
@@ -516,13 +574,13 @@ namespace NeonHarbor.Sacred
                     labels.Add("Activate");
                     actions.Add(() => engine.ActivateSpell(Human, handIndex));
                 }
-                if (card.Def.RawKind != "Field")
+                if (main && room && card.Def.RawKind != "Field")
                 {
                     labels.Add("Set");
                     actions.Add(() => engine.SetSpellTrap(Human, handIndex));
                 }
             }
-            else if (card.Def.IsTrap)
+            else if (main && room && card.Def.IsTrap)
             {
                 labels.Add("Set trap");
                 actions.Add(() => engine.SetSpellTrap(Human, handIndex));

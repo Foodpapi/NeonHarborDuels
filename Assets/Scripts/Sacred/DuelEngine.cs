@@ -180,15 +180,18 @@ namespace NeonHarbor.Sacred
             }
         }
 
-        public void Start()
+        public void Start() => Start(0);
+
+        public void Start(int firstPlayer)
         {
+            if (firstPlayer<0 || firstPlayer>1) throw new ArgumentOutOfRangeException(nameof(firstPlayer));
             for (int s = 0; s < 2; s++)
             {
                 for (int i = 0; i < OpeningHand && Sides[s].Deck.Count > 0; i++) DrawCard(s, true);
                 foreach (var c in Sides[s].Hand) c.FaceUp = false;
             }
             TurnNumber = 0;
-            StartTurn(0);
+            StartTurn(firstPlayer);
         }
 
         void StartTurn(int side)

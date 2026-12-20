@@ -11,7 +11,7 @@ namespace NeonHarbor.Duel
 {
     /// <summary>
     /// A tiny single-room YGOPro-protocol host on 127.0.0.1. An unmodified WindBot joins it as player 1
-    /// while the local human is player 0 and talks to the core directly through this class.
+    /// in the lobby. Core seats are assigned separately based on the opening choice.
     ///
     /// Wire format (both directions): [u16 LE length][u8 message id][payload], length counts the id byte.
     /// Ids and the lobby sequence follow WindBot's GameBehavior (StocMessage / CtosMessage enums).
@@ -41,8 +41,9 @@ namespace NeonHarbor.Duel
         TcpListener _listener;
         TcpClient _bot;
         NetworkStream _stream;
-        Thread _thread;
-        volatile bool _stop;
+        Thread _thread, _reader;
+        readonly byte _humanSeat, _botSeat;
+        volatile bool _stop, _finished;
 
         readonly BlockingCollection<byte[]> _botResponses = new();
         readonly BlockingCollection<byte[]> _humanResponses = new();
@@ -57,8 +58,10 @@ namespace NeonHarbor.Duel
         public event Action<int> DuelFinished; // winning player (0 = human, 1 = bot, 2 = draw)
         public event Action<Exception> Failed;
 
-        public YgoProLoopbackHost(OcgDuel duel, ICardSource cards, Func<(uint[] main, uint[] extra)> humanDeck, ulong ruleFlags = OcgDuel.DuelModeMr5)
+        public YgoProLoopbackHost(OcgDuel duel, ICardSource cards, Func<(uint[] main, uint[] extra)> humanDeck, ulong ruleFlags = OcgDuel.DuelModeMr5, bool humanFirst = true)
         {
+            _humanSeat = (byte)(humanFirst ? 0 : 1);
+            _botSeat = (byte)(1-_humanSeat);
             _duel = duel; _cards = cards; _humanDeck = humanDeck; _ruleFlags = ruleFlags;
         }
 
@@ -77,13 +80,19 @@ namespace NeonHarbor.Duel
             _thread.Start();
         }
 
-        public void SubmitHumanResponse(byte[] response) => _humanResponses.Add(response);
+        public void SubmitHumanResponse(byte[] response)
+        {
+            if (_stop || _humanResponses.IsAddingCompleted) return;
+            try { _humanResponses.TryAdd(response); }
+            catch (InvalidOperationException) when (_stop || _humanResponses.IsAddingCompleted) { }
+        }
 
         void Run()
         {
             try
             {
                 _bot = _listener.AcceptTcpClient();
+                if (_stop) { _bot.Close(); return; }
                 _bot.NoDelay = true;
                 _stream = _bot.GetStream();
                 Lobby();
@@ -94,11 +103,11 @@ namespace NeonHarbor.Duel
                 _duel.Start();
                 // The core itself never emits MSG_START - in YGOPro the server synthesizes it.
                 // WindBot reads its seat, both LP values and the deck/extra counts from it.
-                HumanMessage?.Invoke(BuildStart(0));
-                SendToBot(StocGameMsg, BuildStart(1));
+                HumanMessage?.Invoke(BuildStart(_humanSeat));
+                SendToBot(StocGameMsg, BuildStart(_botSeat));
                 DuelLoop();
             }
-            catch (Exception e) when (!_stop) { Failed?.Invoke(e); }
+            catch (Exception e) { if (!_stop) Failed?.Invoke(e); }
         }
 
         // ---- lobby -------------------------------------------------------------------------
@@ -176,8 +185,8 @@ namespace NeonHarbor.Duel
         void LoadDecks()
         {
             var human = _humanDeck();
-            AddDeck(0, human.main, human.extra);
-            AddDeck(1, _botDeck.main, _botDeck.extra);
+            AddDeck(_humanSeat, human.main, human.extra);
+            AddDeck(_botSeat, _botDeck.main, _botDeck.extra);
             _humanMain = (uint)human.main.Length; _humanExtra = (uint)human.extra.Length;
             _botMain = (uint)_botDeck.main.Length; _botExtra = (uint)_botDeck.extra.Length;
         }
@@ -192,8 +201,11 @@ namespace NeonHarbor.Duel
             w.Write((byte)MsgStart);
             w.Write((byte)seat);          // receiver's seat; WindBot derives IsFirst from it
             w.Write(8000u); w.Write(8000u); // both starting LP
-            w.Write((ushort)_humanMain); w.Write((ushort)_humanExtra);
-            w.Write((ushort)_botMain);   w.Write((ushort)_botExtra);
+            for (int i=0;i<2;i++)
+            {
+                w.Write((ushort)(i==_humanSeat ? _humanMain : _botMain));
+                w.Write((ushort)(i==_humanSeat ? _humanExtra : _botExtra));
+            }
             return ms.ToArray();
         }
 
@@ -218,24 +230,26 @@ namespace NeonHarbor.Duel
                 foreach (var m in msgs)
                 {
                     int type = m[0];
-                    HumanMessage?.Invoke(MaskForPlayer(m, 0));
+                    HumanMessage?.Invoke(MaskForPlayer(m, _humanSeat));
                     // Prompt messages are addressed to one seat (player byte at index 1).
                     // WindBot answers every select message it receives, so never forward
                     // the human's prompts to it or its response queue desyncs.
                     bool select = SelectMessages.Contains(type);
-                    if (!select || m[1] == 1) SendGameMsgToBot(MaskForPlayer(m, 1));
+                    if (!select || m[1] == _botSeat) SendGameMsgToBot(MaskForPlayer(m, _botSeat));
 
-                    if (type == MsgWin) { Finish(m[1] > 1 ? 2 : m[1] == 0 ? 0 : 1); return; }
+                    if (type == MsgWin) { Finish(m[1] > 1 ? 2 : m[1] == _humanSeat ? 0 : 1); return; }
                     if (select) pending = m;
                 }
 
                 if (status == OcgNative.DuelStatus.End) { Finish(2); return; }
+                if (_stop) return;
                 if (pending == null) continue;
 
                 byte player = pending[1];
-                byte[] response;
-                if (player == 0) { HumanPrompt?.Invoke(pending); response = _humanResponses.Take(); }
-                else response = _botResponses.Take();
+                bool human = player == _humanSeat;
+                if (human) HumanPrompt?.Invoke(pending);
+                var queue = human ? _humanResponses : _botResponses;
+                if (!queue.TryTake(out var response,Timeout.Infinite) || _stop) return;
                 _duel.SetResponse(response);
             }
         }
@@ -260,12 +274,13 @@ namespace NeonHarbor.Duel
         void SendGameMsgToBot(byte[] msg)
         {
             // WindBot works out whether it is first from MSG_START; seat 1 means "second".
-            if (msg[0] == MsgStart) { msg = (byte[])msg.Clone(); msg[1] = 1; }
+            if (msg[0] == MsgStart) { msg = (byte[])msg.Clone(); msg[1] = _botSeat; }
             SendToBot(StocGameMsg, msg);
         }
 
         void Finish(int winner)
         {
+            _finished = true;
             SendToBot(StocDuelEnd);
             DuelFinished?.Invoke(winner);
         }
@@ -314,7 +329,7 @@ namespace NeonHarbor.Duel
         /// <summary>Starts the background reader that turns bot CtosResponse packets into core responses.</summary>
         public void StartBotReader()
         {
-            new Thread(() =>
+            _reader = new Thread(() =>
             {
                 try
                 {
@@ -324,17 +339,27 @@ namespace NeonHarbor.Duel
                         if (id == CtosResponse) _botResponses.Add(body);
                     }
                 }
-                catch { /* socket closed */ }
-            }) { IsBackground = true, Name = "BotReader" }.Start();
+                catch (Exception e)
+                {
+                    if (!_stop && !_botResponses.IsAddingCompleted)
+                        _botResponses.CompleteAdding();
+                    if (!_stop && !_humanResponses.IsAddingCompleted)
+                        _humanResponses.CompleteAdding();
+                    if (!_stop && !_finished) Failed?.Invoke(e);
+                }
+            }) { IsBackground = true, Name = "BotReader" };
+            _reader.Start();
         }
 
         public void Dispose()
         {
             _stop = true;
-            try { _listener?.Stop(); _bot?.Close(); } catch { }
-            // Unblock Take() on the duel thread so it can exit before the duel is destroyed.
-            try { _botResponses.CompleteAdding(); _humanResponses.CompleteAdding(); } catch { }
-            try { _thread?.Join(2000); } catch { }
+            _listener?.Stop();
+            _bot?.Close();
+            _humanResponses.CompleteAdding();
+            _botResponses.CompleteAdding();
+            if (_thread != null && _thread != Thread.CurrentThread) _thread.Join();
+            if (_reader != null && _reader != Thread.CurrentThread) _reader.Join();
         }
     }
 }

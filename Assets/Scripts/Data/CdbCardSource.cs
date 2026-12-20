@@ -94,6 +94,9 @@ namespace NeonHarbor.Duel
             return _db.ExecuteScalar<string>($"SELECT str{line} FROM texts WHERE id = ?", (long)code) ?? $"[{code}:{line}]";
         }
 
+        public string CardText(uint code) =>
+            _db.ExecuteScalar<string>("SELECT [desc] FROM texts WHERE id = ?", (long)code) ?? "";
+
         public void Dispose() => _db.Dispose();
     }
 }
