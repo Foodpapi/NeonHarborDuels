@@ -69,7 +69,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 ## 3. Status dashboard (UPDATE EVERY SESSION)
 
-**Last updated:** 2026-12-19 by Codex, Session 21 (card commands, opening throw and shutdown).
+**Last updated:** 2026-12-20 by Codex, Session 22 (set visibility and opening shuffle).
 
 | Milestone | Title | Items | `[x]` | `[~]` | `[ ]` | Gate |
 |---|---|---|---|---|---|---|
@@ -543,10 +543,12 @@ Add every new dependency here with its license and where it is used.
 
 | 21 | 2026-12-19 | Codex | Card commands, opening throw and clean shutdown | Seat-aware WindBot sessions, slot-based actions, card text, both opening flows and completed queue handling | Project checks passed. Added PlayMode coverage for both seats, throw results, matching and shutdown. | Unity and WindBot unavailable here. Verify Play Mode teardown and both seats locally. |
 
+| 22 | 2026-12-20 | Codex | Face-down visibility and fresh opening shuffles | Handle MSG_SET and flip codes, keep defense cards centered, shuffle both native main deck copies and refresh Sacred seeds. Protocol checked against edo9300/ygopro-core operations.cpp and ocgapi_constants.h. | check.py, validate.py, CheckCrown.py and TestImport.py passed. Six PlayMode cases added. | Unity unavailable. Check set rendering and opening hands locally. |
+
 ## 13. Quick reference
 
 ### 13.1 Message ids used (from `ocgapi_constants.h`)
-`1 RETRY` · `4 START` · `5 WIN` · `10 SELECT_BATTLECMD` · `11 SELECT_IDLECMD` · `12 SELECT_EFFECTYN` · `13 SELECT_YESNO` · `14 SELECT_OPTION` · `15 SELECT_CARD` · `16 SELECT_CHAIN` · `18 SELECT_PLACE` · `19 SELECT_POSITION` · `20 SELECT_TRIBUTE` · `21 SORT_CHAIN` · `22 SELECT_COUNTER` · `23 SELECT_SUM` · `24 SELECT_DISFIELD` · `25 SORT_CARD` · `26 SELECT_UNSELECT_CARD` · `40 NEW_TURN` · `41 NEW_PHASE` · `50 MOVE` · `53 POS_CHANGE` · `55 SWAP` · `90 DRAW` · `91 DAMAGE` · `92 RECOVER` · `100 PAY_LPCOST` · `110 ATTACK` · `132 ROCK_PAPER_SCISSORS` · `140 ANNOUNCE_RACE` · `141 ANNOUNCE_ATTRIB` · `142 ANNOUNCE_CARD` · `143 ANNOUNCE_NUMBER`.
+`1 RETRY` · `4 START` · `5 WIN` · `10 SELECT_BATTLECMD` · `11 SELECT_IDLECMD` · `12 SELECT_EFFECTYN` · `13 SELECT_YESNO` · `14 SELECT_OPTION` · `15 SELECT_CARD` · `16 SELECT_CHAIN` · `18 SELECT_PLACE` · `19 SELECT_POSITION` · `20 SELECT_TRIBUTE` · `21 SORT_CHAIN` · `22 SELECT_COUNTER` · `23 SELECT_SUM` · `24 SELECT_DISFIELD` · `25 SORT_CARD` · `26 SELECT_UNSELECT_CARD` · `40 NEW_TURN` · `41 NEW_PHASE` · `50 MOVE` · `53 POS_CHANGE` · `54 SET` · `55 SWAP` · `90 DRAW` · `91 DAMAGE` · `92 RECOVER` · `100 PAY_LPCOST` · `110 ATTACK` · `132 ROCK_PAPER_SCISSORS` · `140 ANNOUNCE_RACE` · `141 ANNOUNCE_ATTRIB` · `142 ANNOUNCE_CARD` · `143 ANNOUNCE_NUMBER`.
 Re-verify any id before relying on it; update this list if you correct one.
 
 ### 13.2 Reply formats implemented

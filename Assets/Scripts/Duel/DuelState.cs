@@ -68,6 +68,7 @@ namespace NeonHarbor.Duel
                 case Msg.Win: Winner = r.ReadByte(); break;
                 case Msg.Draw: ApplyDraw(r); break;
                 case Msg.Move: ApplyMove(r); break;
+                case Msg.Set: ApplySet(r); break;
                 case Msg.PosChange: ApplyPosChange(r); break;
                 case Msg.Swap: ApplySwap(r); break;
                 case Msg.Attack: LastAttacker = new LocInfo(r); LastTarget = new LocInfo(r); HasAttack = true; break;
@@ -87,6 +88,18 @@ namespace NeonHarbor.Duel
                 if (deck.Count > 0) deck.RemoveAt(deck.Count - 1);
                 hand.Add(code);
             }
+        }
+
+        // MSG_SET confirms the destination after MSG_MOVE. Never remove a second hand card.
+        void ApplySet(BinaryReader r)
+        {
+            uint code = r.ReadUInt32();
+            var at = new LocInfo(r);
+            if (at.Controller > 1 || !IsSlot(at.Location) || !SlotInRange(at.Location,at.Sequence)) return;
+            ref var card = ref Slot(at.Controller,at.Location,at.Sequence);
+            if (code != 0) card.Code = code;
+            card.Position = (at.Position & 0xA) != 0 ? at.Position :
+                (at.Location == OcgDuel.LocMzone ? 8u : 2u);
         }
 
         void ApplyMove(BinaryReader r)
@@ -138,11 +151,14 @@ namespace NeonHarbor.Duel
 
         void ApplyPosChange(BinaryReader r)
         {
-            r.ReadUInt32(); // code
+            uint code = r.ReadUInt32();
             byte con = r.ReadByte(), loc = r.ReadByte(), seq = r.ReadByte();
             r.ReadByte();   // previous position
             byte now = r.ReadByte();
-            if (IsSlot(loc) && SlotInRange(loc, seq)) Slot(con, loc, seq).Position = now;
+            if (con > 1 || !IsSlot(loc) || !SlotInRange(loc,seq)) return;
+            ref var card = ref Slot(con,loc,seq);
+            card.Position = now;
+            if (code != 0) card.Code = code;
         }
 
         void ApplySwap(BinaryReader r)

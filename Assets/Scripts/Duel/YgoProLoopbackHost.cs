@@ -185,8 +185,9 @@ namespace NeonHarbor.Duel
         void LoadDecks()
         {
             var human = _humanDeck();
-            AddDeck(_humanSeat, human.main, human.extra);
-            AddDeck(_botSeat, _botDeck.main, _botDeck.extra);
+            var random = OpeningShuffle.FreshRandom();
+            AddDeck(_humanSeat, OpeningShuffle.MainDeck(human.main,random), human.extra);
+            AddDeck(_botSeat, OpeningShuffle.MainDeck(_botDeck.main,random), _botDeck.extra);
             _humanMain = (uint)human.main.Length; _humanExtra = (uint)human.extra.Length;
             _botMain = (uint)_botDeck.main.Length; _botExtra = (uint)_botDeck.extra.Length;
         }

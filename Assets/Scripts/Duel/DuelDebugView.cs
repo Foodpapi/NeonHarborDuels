@@ -427,9 +427,17 @@ namespace NeonHarbor.Duel
                 CardClick(new Rect(x-72,y-72,144,144),new CardRef(card.Code,(byte)player,
                     (byte)(monster ? OcgDuel.LocMzone : OcgDuel.LocSzone),(uint)seq));
             var old = GUI.matrix;
-            if (card.Defense) GUIUtility.RotateAroundPivot(90,new Vector2(x,y));
-            DrawCard(new Rect(x-48,y-68,96,136),card.Code,card.FaceDown);
-            GUI.matrix = old;
+            // Rotate in board coordinates so the viewport scale and letterbox offset
+            // cannot move a defense card away from its socket.
+            if (monster && card.Defense)
+            {
+                var pivot = new Vector3(x,y,0);
+                GUI.matrix = old * Matrix4x4.TRS(pivot,Quaternion.Euler(0,0,90),Vector3.one)
+                    * Matrix4x4.Translate(-pivot);
+            }
+            try { DrawCard(new Rect(x-48,y-68,96,136),card.Code,card.FaceDown); }
+            finally { GUI.matrix = old; }
+            if (card.FaceDown) label = "SET  " + label;
             Paint(new Rect(x-55,y+46,110,24),Ink);
             Caption(new Rect(x-55,y+46,110,24),label+(card.Overlays>0 ? "  +"+card.Overlays : ""),15,Color.white);
         }

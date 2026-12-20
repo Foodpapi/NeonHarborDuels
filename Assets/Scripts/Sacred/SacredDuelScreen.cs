@@ -108,8 +108,8 @@ namespace NeonHarbor.Sacred
                 new Vector2(110f, 110f), new Vector2(-876f, -444f));
 
             codex = CardCodex.Load();
-            engine = new DuelEngine(codex, seed: (int)DateTime.Now.Millisecond);
-            ai = new DuelAi(Ai, seed: (int)DateTime.Now.Millisecond + 7);
+            engine = new DuelEngine(codex);
+            ai = new DuelAi(Ai, seed: Guid.NewGuid().GetHashCode());
 
             engine.LoadDeck(Human, this.playerMain, this.playerExtra);
             engine.LoadDeck(Ai, this.aiMain, this.aiExtra);
@@ -817,7 +817,7 @@ namespace NeonHarbor.Sacred
                 LocalLibrary.Available(c.Def.id) ? LocalLibrary.Picture(c.Def.id-1000000000) : SpriteLibrary.Card(c.Def.id);
             face.enabled = face.texture != null;
             face.rectTransform.localRotation = Quaternion.Euler(0,0,monster && c != null && c.DefensePosition ? 90 : 0);
-            label.text = hidden ? "" : DescribeCard(c,side,monster);
+            label.text = hidden ? "SET" : DescribeCard(c,side,monster);
             label.alignment = face.enabled ? TextAnchor.LowerCenter : TextAnchor.MiddleCenter;
             label.color = side==Human ? new Color(.72f,1f,1f) : new Color(1f,.87f,.62f);
         }

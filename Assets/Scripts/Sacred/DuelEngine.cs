@@ -152,7 +152,7 @@ namespace NeonHarbor.Sacred
         public DuelEngine(CardCodex codex, int seed = 0)
         {
             Codex = codex;
-            _rng = seed == 0 ? new System.Random() : new System.Random(seed);
+            _rng = seed == 0 ? NeonHarbor.Duel.OpeningShuffle.FreshRandom() : new System.Random(seed);
         }
 
         public CardCodex Codex { get; private set; }

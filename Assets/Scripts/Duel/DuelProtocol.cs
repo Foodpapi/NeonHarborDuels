@@ -8,7 +8,7 @@ namespace NeonHarbor.Duel
     public static class Msg
     {
         public const byte Start = 4, Win = 5, SelectBattleCmd = 10, SelectIdleCmd = 11, Attack = 110, NewTurn = 40, NewPhase = 41, Move = 50,
-                          PosChange = 53, Swap = 55, Draw = 90, Damage = 91, Recover = 92, PayLpCost = 100;
+                          PosChange = 53, Set = 54, Swap = 55, Draw = 90, Damage = 91, Recover = 92, PayLpCost = 100;
     }
 
     public readonly struct LocInfo
