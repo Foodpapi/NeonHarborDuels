@@ -246,6 +246,7 @@ namespace NeonHarbor.Duel
                 if (_stop) return;
                 if (pending == null) continue;
 
+                _duel.PublishHand(_humanSeat,HumanMessage);
                 _duel.PublishMonsterStats(HumanMessage);
                 byte player = pending[1];
                 bool human = player == _humanSeat;
@@ -256,20 +257,13 @@ namespace NeonHarbor.Duel
             }
         }
 
-        /// <summary>
-        /// Hide information the given seat must not see. Currently masks opposing draws; extend as you add
-        /// more hidden-information messages (shuffle hand, move to hand, etc).
-        /// </summary>
+        // Draw entries include position. Hand shuffle entries contain only codes.
         static byte[] MaskForPlayer(byte[] m, int seat)
         {
-            if (m[0] != MsgDraw || m[1] == seat) return m;
-            var copy = (byte[])m.Clone();
-            int count = BitConverter.ToInt32(copy, 2);      // MSG_DRAW: u8 player, u32 count, then (u32 code, u32 pos) each
-            for (int i = 0; i < count; i++)
-            {
-                int off = 6 + i * 8;
-                copy[off] = copy[off + 1] = copy[off + 2] = copy[off + 3] = 0;
-            }
+            if ((m[0]!=MsgDraw && m[0]!=Msg.ShuffleHand) || m.Length<6 || m[1]==seat) return m;
+            var copy=(byte[])m.Clone();
+            int stride=m[0]==MsgDraw ? 8 : 4;
+            for (int off=6;off+4<=copy.Length;off+=stride) Array.Clear(copy,off,4);
             return copy;
         }
 

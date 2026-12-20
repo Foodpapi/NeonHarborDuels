@@ -561,10 +561,12 @@ Add every new dependency here with its license and where it is used.
 
 | 29 | 2026-12-20 | Codex | Show piles, animated draws and combat stats | Both boards deal one card per flight, keep rival draws hidden, show Main, Extra (including Fusion), GY and banished stacks and label face-up monsters. Native stats refresh at core decision points with printed values as fallback. Test both seats, multi-draw, hidden banish, Link, defense position and ATK modifiers in Unity. Python checks passed. Unity unavailable here. |
 
+| 30 | 2026-12-20 | Codex | Keep discards aligned with the native hand | Handle MSG_SHUFFLE_HAND, reconcile the human hand from OCGCore before decisions and resolve stale hand slots by code for both animation and removal. Test Graceful Charity with Castle Walls and Gryphon Wing, duplicate copies and both seats. Unity verification pending. |
+
 ## 13. Quick reference
 
 ### 13.1 Message ids used (from `ocgapi_constants.h`)
-`1 RETRY` · `4 START` · `5 WIN` · `10 SELECT_BATTLECMD` · `11 SELECT_IDLECMD` · `12 SELECT_EFFECTYN` · `13 SELECT_YESNO` · `14 SELECT_OPTION` · `15 SELECT_CARD` · `16 SELECT_CHAIN` · `18 SELECT_PLACE` · `19 SELECT_POSITION` · `20 SELECT_TRIBUTE` · `21 SORT_CHAIN` · `22 SELECT_COUNTER` · `23 SELECT_SUM` · `24 SELECT_DISFIELD` · `25 SORT_CARD` · `26 SELECT_UNSELECT_CARD` · `40 NEW_TURN` · `41 NEW_PHASE` · `50 MOVE` · `53 POS_CHANGE` · `54 SET` · `55 SWAP` · `90 DRAW` · `91 DAMAGE` · `92 RECOVER` · `100 PAY_LPCOST` · `110 ATTACK` · `132 ROCK_PAPER_SCISSORS` · `140 ANNOUNCE_RACE` · `141 ANNOUNCE_ATTRIB` · `142 ANNOUNCE_CARD` · `143 ANNOUNCE_NUMBER`.
+`1 RETRY` · `4 START` · `5 WIN` · `33 SHUFFLE_HAND` · `10 SELECT_BATTLECMD` · `11 SELECT_IDLECMD` · `12 SELECT_EFFECTYN` · `13 SELECT_YESNO` · `14 SELECT_OPTION` · `15 SELECT_CARD` · `16 SELECT_CHAIN` · `18 SELECT_PLACE` · `19 SELECT_POSITION` · `20 SELECT_TRIBUTE` · `21 SORT_CHAIN` · `22 SELECT_COUNTER` · `23 SELECT_SUM` · `24 SELECT_DISFIELD` · `25 SORT_CARD` · `26 SELECT_UNSELECT_CARD` · `40 NEW_TURN` · `41 NEW_PHASE` · `50 MOVE` · `53 POS_CHANGE` · `54 SET` · `55 SWAP` · `90 DRAW` · `91 DAMAGE` · `92 RECOVER` · `100 PAY_LPCOST` · `110 ATTACK` · `132 ROCK_PAPER_SCISSORS` · `140 ANNOUNCE_RACE` · `141 ANNOUNCE_ATTRIB` · `142 ANNOUNCE_CARD` · `143 ANNOUNCE_NUMBER`.
 Re-verify any id before relying on it; update this list if you correct one.
 
 ### 13.2 Reply formats implemented

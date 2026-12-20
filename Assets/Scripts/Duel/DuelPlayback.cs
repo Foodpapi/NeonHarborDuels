@@ -102,7 +102,7 @@ namespace NeonHarbor.Duel
                 {
                     using var reader=new BinaryReader(new MemoryStream(m,1,m.Length-1));
                     uint code=reader.ReadUInt32();
-                    var from=new LocInfo(reader);
+                    var from=state.ResolveSource(new LocInfo(reader),code);
                     var to=new LocInfo(reader);
                     bool field=to.Location==OcgDuel.LocMzone || to.Location==OcgDuel.LocSzone;
                     bool pile=to.Location==OcgDuel.LocGrave || to.Location==OcgDuel.LocRemoved ||

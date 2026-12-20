@@ -149,6 +149,29 @@ namespace NeonHarbor.Duel
                 throw new InvalidDataException("ocgcore failed while adding card " + code + ": " + scriptError);
         }
 
+        // Queue the private hand after all moves in this batch. Never publish a partial
+        // snapshot or let a later core position overwrite a flight still on screen.
+        internal void PublishHand(byte seat,Action<byte[]> publish)
+        {
+            if (publish==null) return;
+            uint count=OcgNative.OCG_DuelQueryCount(_duel,seat,LocHand);
+            using var stream=new MemoryStream();
+            using var writer=new BinaryWriter(stream);
+            writer.Write(Msg.ShuffleHand);
+            writer.Write(seat);
+            writer.Write(count);
+            for (uint i=0;i<count;i++)
+            {
+                var query=new OcgNative.QueryInfo { flags=1, con=seat, loc=LocHand, seq=i };
+                var ptr=OcgNative.OCG_DuelQuery(_duel,out uint length,ref query);
+                // QUERY_CODE is a u16 length followed by the u32 flag and u32 card ID.
+                if (ptr==IntPtr.Zero || length<10 || Marshal.ReadInt16(ptr)!=8 ||
+                    Marshal.ReadInt32(ptr,2)!=1) return;
+                writer.Write(Marshal.ReadInt32(ptr,6));
+            }
+            publish(stream.ToArray());
+        }
+
         // Query on the duel thread while the core is waiting for a response.
         internal void PublishMonsterStats(Action<byte[]> publish)
         {

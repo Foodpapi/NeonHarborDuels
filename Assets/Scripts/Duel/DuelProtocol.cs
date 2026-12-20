@@ -7,14 +7,14 @@ namespace NeonHarbor.Duel
     /// <summary>Message ids and wire layouts, taken from ocgcore's ocgapi_constants.h / playerop.cpp / operations.cpp.</summary>
     public static class Msg
     {
-        public const byte Start = 4, Win = 5, SelectBattleCmd = 10, SelectIdleCmd = 11, Attack = 110, NewTurn = 40, NewPhase = 41, Move = 50,
+        public const byte Start = 4, Win = 5, SelectBattleCmd = 10, SelectIdleCmd = 11, Attack = 110, ShuffleHand = 33, NewTurn = 40, NewPhase = 41, Move = 50,
                           PosChange = 53, Set = 54, Swap = 55, FlipSummoning = 64, FlipSummoned = 65, Chaining = 70, Draw = 90, Damage = 91, Recover = 92, PayLpCost = 100;
     }
 
     public readonly struct LocInfo
     {
         public readonly byte Controller, Location; public readonly uint Sequence, Position;
-        public LocInfo(byte player,byte location,uint sequence) { Controller=player; Location=location; Sequence=sequence; Position=0; }
+        public LocInfo(byte player,byte location,uint sequence,uint position=0) { Controller=player; Location=location; Sequence=sequence; Position=position; }
         public LocInfo(BinaryReader r) { Controller = r.ReadByte(); Location = r.ReadByte(); Sequence = r.ReadUInt32(); Position = r.ReadUInt32(); }
     }
 

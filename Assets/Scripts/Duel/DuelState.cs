@@ -92,6 +92,15 @@ namespace NeonHarbor.Duel
                 case Msg.PayLpCost: LifePoints[r.ReadByte()] -= (int)r.ReadUInt32(); break;
                 case Msg.Recover: LifePoints[r.ReadByte()] += (int)r.ReadUInt32(); break;
                 case Msg.Win: Winner = r.ReadByte(); break;
+                case Msg.ShuffleHand:
+                    if (msg.Length<6 || msg[1]>1) return;
+                    byte owner=r.ReadByte();
+                    uint count=r.ReadUInt32();
+                    if (msg.Length-6!=4L*count) return;
+                    var hand=ListOf(owner,(byte)OcgDuel.LocHand);
+                    hand.Clear();
+                    for (int i=0;i<count;i++) hand.Add(r.ReadUInt32());
+                    break;
                 case Msg.Draw: ApplyDraw(r); break;
                 case Msg.Move: ApplyMove(r); break;
                 case Msg.Set: ApplySet(r); break;
@@ -142,10 +151,22 @@ namespace NeonHarbor.Duel
             card.Position = at.Position != 0 ? at.Position : 1u; // default: face-up attack
         }
 
+        // Playback and removal must agree even if a preceding discard compacted the hand.
+        // Prefer the exact sequence for duplicates. Hidden cards have no usable identity.
+        internal LocInfo ResolveSource(LocInfo from,uint code)
+        {
+            if (from.Location!=OcgDuel.LocHand || from.Controller>1 || code==0) return from;
+            var hand=Zone(from.Controller,from.Location);
+            if (from.Sequence<hand.Count && hand[(int)from.Sequence]==code) return from;
+            for (int i=0;i<hand.Count;i++)
+                if (hand[i]==code) return new LocInfo(from.Controller,from.Location,(uint)i,from.Position);
+            return from;
+        }
+
         void ApplyMove(BinaryReader r)
         {
             uint code = r.ReadUInt32();
-            var from = new LocInfo(r); var to = new LocInfo(r);
+            var from = ResolveSource(new LocInfo(r),code); var to = new LocInfo(r);
 
             // Overlay locations carry the host monster's slot, and the material index in the position field.
             bool fromOverlay = (from.Location & 0x80) != 0, toOverlay = (to.Location & 0x80) != 0;

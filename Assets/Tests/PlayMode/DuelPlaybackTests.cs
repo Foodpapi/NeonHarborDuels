@@ -131,6 +131,65 @@ namespace NeonHarbor.Tests
             CollectionAssert.AreEqual(new uint[]{99},state.Zone(1,16));
         }
 
+        static byte[] HandOrder(byte seat,params uint[] cards)
+        {
+            using var stream=new MemoryStream();
+            using var w=new BinaryWriter(stream);
+            w.Write(Msg.ShuffleHand); w.Write(seat); w.Write((uint)cards.Length);
+            foreach (uint code in cards) w.Write(code);
+            return stream.ToArray();
+        }
+
+        static byte[] Discard(byte seat,uint code,uint index,uint graveIndex)
+        {
+            using var stream=new MemoryStream();
+            using var w=new BinaryWriter(stream);
+            w.Write(Msg.Move); w.Write(code);
+            w.Write(seat); w.Write((byte)OcgDuel.LocHand); w.Write(index); w.Write(10u);
+            w.Write(seat); w.Write((byte)OcgDuel.LocGrave); w.Write(graveIndex); w.Write(1u);
+            return stream.ToArray();
+        }
+
+        [TestCase(0)]
+        [TestCase(1)]
+        public void GracefulCharityBothFlightsRemoveTheSelectedCards(int player)
+        {
+            byte seat=(byte)player;
+            const uint castleWalls=44209392, gryphonWing=55608151;
+            var state=new DuelState();
+            var clock=new DuelPlayback();
+            var queue=new Queue<byte[]>();
+            state.Apply(HandOrder(seat,11,castleWalls,22,gryphonWing,33));
+            queue.Enqueue(Discard(seat,castleWalls,1,0));
+            // The original fourth slot now holds a different card.
+            queue.Enqueue(Discard(seat,gryphonWing,3,1));
+            Assert.False(clock.Advance(state,queue,player,0));
+            Assert.AreEqual(1u,clock.From.Sequence);
+            Assert.False(clock.Advance(state,queue,player,.5f));
+            CollectionAssert.AreEqual(new uint[]{11,22,gryphonWing,33},state.Zone(seat,2));
+            Assert.False(clock.Advance(state,queue,player,.8f));
+            Assert.AreEqual(2u,clock.From.Sequence);
+            Assert.AreEqual(gryphonWing,clock.Code);
+            Assert.False(clock.Advance(state,queue,player,1.3f));
+            CollectionAssert.AreEqual(new uint[]{11,22,33},state.Zone(seat,2));
+            CollectionAssert.AreEqual(new uint[]{castleWalls,gryphonWing},state.Zone(seat,16));
+        }
+
+        [Test] public void HandSnapshotPreservesDuplicatesAndReplacesOnlyItsSeat()
+        {
+            var state=new DuelState();
+            state.Apply(HandOrder(1,0,0));
+            state.Apply(HandOrder(0,42,42,7));
+            state.Apply(HandOrder(0,42,7,42));
+            state.Apply(Discard(0,42,2,0));
+            CollectionAssert.AreEqual(new uint[]{42,7},state.Zone(0,2));
+            state.Apply(new byte[]{Msg.ShuffleHand,0,2,0,0,0,42,0,0,0});
+            Assert.AreEqual(2,state.Zone(0,2).Count);
+            state.Apply(HandOrder(0));
+            Assert.IsEmpty(state.Zone(0,2));
+            Assert.AreEqual(2,state.Zone(1,2).Count);
+        }
+
         [Test] public void SacredAiDoesNotSetMultipleTrapsInOneStep()
         {
             var db=Sacred.CardCodex.Load();
