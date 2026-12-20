@@ -77,3 +77,12 @@ crashlytics-build.properties
 /Assets/Cards.meta
 /Assests/Cards/
 /Assests/Cards.meta
+
+# Local ocgcore toolchain (built/downloaded, never committed - see CONTEXT_LOG §2.3)
+/Local/
+/Assets/Plugins/
+/Assets/Plugins.meta
+/Assets/StreamingAssets/WindBot/
+/Assets/StreamingAssets/WindBot.meta
+/Assets/StreamingAssets/CardScripts/
+/Assets/StreamingAssets/CardScripts.meta

@@ -1,5 +1,6 @@
 using NUnit.Framework;
 using NeonHarbor.Sacred;
+using System.Collections.Generic;
 using System.IO;
 using UnityEngine;
 
@@ -128,20 +129,20 @@ namespace NeonHarbor.Tests
             Assert.AreEqual(1,a.Deck.Count);
         }
 
-        [Test] public void DiscardResumesRemainingChain()
+        [Test] public void DiscardPromptPausesUntilResolved()
         {
-            b.Monsters[0] = Monster(18);
+            b.Monsters[0] = Monster(18); // Harbor Vanguard
             b.Hand.Add(Card(1));
             b.Deck.Add(Card(3));
-            Assert.True(Play(30));
-            duel.ResolvePrompt(0);
+            duel.TurnPlayer = 1;
+            duel.Phase = Phase.Main1;
+            Assert.True(duel.ActivateMonster(1,0)); // ignition effect, activated on its owner's turn
             Assert.AreEqual(PromptKind.SelectCard,duel.Pending.Kind);
-            duel.ResolvePrompt(-1);
-            Assert.AreEqual(8000,b.LP);
+            duel.ResolvePrompt(-1); // the discard is mandatory - it cannot be cancelled
+            Assert.AreEqual(PromptKind.SelectCard,duel.Pending.Kind);
             duel.ResolvePrompt(1);
             Assert.AreEqual(3,b.Grave[0].Def.id);
             Assert.AreEqual(1,b.Hand[0].Def.id);
-            Assert.AreEqual(7000,b.LP);
             Assert.IsNull(duel.Pending);
             Assert.Zero(duel.Chain.Count);
         }
@@ -276,6 +277,146 @@ namespace NeonHarbor.Tests
             a.Hand.Add(Card(12));
             Assert.True(duel.SpecialSummonFromHand(0,0,false));
             Assert.AreEqual(m.Def.atk-200,duel.EffectiveAtk(1,m));
+        }
+
+        [Test] public void SpriteRevivesLowLevelMonsterFromGrave()
+        {
+            a.Grave.Add(Card(8));   // Lantern Spirit, level 2
+            a.Grave.Add(Card(1));   // Harbor Dragon, level 7 - not eligible
+            a.Hand.Add(Card(16));   // Neon Sprite
+            Assert.True(duel.SpecialSummonFromHand(0,0,false));
+            Assert.AreEqual(2,a.MonsterCount);
+            Assert.AreEqual(8,a.Monsters[1].Def.id);
+            Assert.AreEqual(1,a.Grave.Count);
+        }
+
+        [Test] public void FusionSummonDestroysOpponentSpellTrap()
+        {
+            a.Monsters[0] = Monster(16); // Neon Sprite (material)
+            a.Monsters[1] = Monster(1);  // Harbor Dragon (material)
+            a.Extra.Add(Card(17));       // Neon Leviathan
+            b.Spells[0] = Set(50);
+            Assert.True(duel.SummonFromExtra(0,0,new[]{0,1}));
+            Assert.Zero(b.SpellCount);
+            Assert.AreEqual(1,b.Grave.Count);
+        }
+
+        [Test] public void LinkSummonUsesTwoFaceUpMaterials()
+        {
+            a.Monsters[0] = Monster(2);
+            a.Monsters[1] = Monster(15);
+            a.Extra.Add(Card(26)); // Breakwater Relay, LINK-2
+            Assert.True(duel.SummonFromExtra(0,0,new[]{0,1}));
+            Assert.AreEqual(26,a.Monsters[5].Def.id);
+            Assert.AreEqual(1,a.MonsterCount);
+        }
+
+        [Test] public void PendulumSummonTriggersOracleDraw()
+        {
+            a.Hand.Add(Card(21)); // Harbor Oracle, scale 3
+            a.Hand.Add(Card(25)); // Beacon Pilot, scale 8
+            Assert.True(duel.ActivatePendulum(0,0));
+            Assert.True(duel.ActivatePendulum(0,0));
+
+            var low = Card(15); // Abyss Fish, level 3 - not strictly between the scales
+            a.Hand.Add(low);
+            Assert.False(duel.CanSwing(0,low));
+            a.Hand.Remove(low);
+
+            var oracle = Card(21);
+            a.Hand.Add(oracle);
+            a.Deck.Add(Card(3));
+            int hand = a.Hand.Count;
+            Assert.True(duel.CanSwing(0,oracle));
+            Assert.True(duel.Swing(0,new List<DuelCard>{oracle}));
+            Assert.IsTrue(System.Array.IndexOf(a.Monsters,oracle) >= 0);
+            Assert.AreEqual(hand,a.Hand.Count); // pendulum summoned, then drew 1
+        }
+
+        [Test] public void PiercingBattleDealsDefenseDifference()
+        {
+            a.Monsters[0] = Monster(1); // 2500 ATK
+            a.Monsters[0].PiercingThisTurn = true;
+            b.Monsters[0] = Monster(3); // 2000 DEF
+            b.Monsters[0].Position = CardPosition.Defense;
+            duel.Phase = Phase.Battle;
+            Assert.True(duel.DeclareAttack(0,0,0));
+            Assert.Zero(b.MonsterCount);
+            Assert.AreEqual(7500,b.LP);
+            Assert.AreEqual(1,a.MonsterCount);
+        }
+
+        [Test] public void DirectAttackDealsDamage()
+        {
+            a.Monsters[0] = Monster(2); // 1800 ATK
+            duel.Phase = Phase.Battle;
+            Assert.True(duel.DeclareAttack(0,0,-1));
+            Assert.AreEqual(6200,b.LP);
+        }
+
+        [Test] public void TributeSummonUsesTwoMonsters()
+        {
+            a.Monsters[0] = Monster(3);
+            a.Monsters[1] = Monster(2);
+            a.Hand.Add(Card(1)); // Harbor Dragon, level 7 - two tributes
+            Assert.True(duel.NormalSummon(0,0,false));
+            Assert.AreEqual(1,a.MonsterCount);
+            Assert.AreEqual(1,a.Monsters[0].Def.id);
+            Assert.AreEqual(2,a.Grave.Count);
+        }
+
+        [Test] public void MonsterIgnitionEffectIsNotChainable()
+        {
+            a.Monsters[0] = Monster(18); // Harbor Vanguard
+            a.Deck.Add(Card(2));
+            a.Deck.Add(Card(3));
+            b.Hand.Add(Card(30)); // Harbor Bolt
+            duel.TurnPlayer = 1;
+            Assert.True(duel.ActivateSpell(1,0));
+            Assert.IsNull(duel.Pending);     // no chain window for the ignition effect
+            Assert.AreEqual(7000,a.LP);
+            Assert.Zero(a.Hand.Count);      // it never drew or discarded
+        }
+
+        [Test] public void TrapCannotActivateTheTurnItIsSet()
+        {
+            a.Monsters[0] = Monster(2);
+            b.Monsters[0] = Monster(1);
+            var ward = Set(50);
+            ward.SetOnTurn = duel.TurnNumber;
+            a.Spells[0] = ward;
+            duel.TurnPlayer = 1;
+            duel.Phase = Phase.Battle;
+            Assert.True(duel.DeclareAttack(1,0,0));
+            Assert.IsNull(duel.Pending); // the fresh trap is not offered
+            Assert.Zero(a.MonsterCount);
+        }
+
+        [Test] public void MonsterThatChangedPositionCannotAttack()
+        {
+            a.Monsters[0] = Monster(2);
+            a.Monsters[0].Position = CardPosition.Defense;
+            duel.Phase = Phase.Main1;
+            Assert.True(duel.ChangePosition(0,0));
+            duel.Phase = Phase.Battle;
+            Assert.False(duel.CanAttack(0,0));
+        }
+
+        [Test] public void EndPhaseHandLimitLetsYouChooseTheDiscard()
+        {
+            for (int i = 0; i < 7; i++) a.Hand.Add(Card(2));
+            b.Deck.Add(Card(3));
+            duel.TurnPlayer = 0;
+            duel.Phase = Phase.End;
+            duel.AdvancePhase();
+            Assert.AreEqual(PromptKind.HandLimit,duel.Pending.Kind);
+            Assert.AreEqual(7,duel.Pending.Options.Count);
+            var chosen = duel.Pending.Options[2].Card;
+            duel.ResolvePrompt(2);
+            Assert.AreEqual(6,a.Hand.Count);
+            Assert.IsTrue(a.Grave.Contains(chosen));
+            Assert.IsNull(duel.Pending);
+            Assert.AreEqual(1,duel.TurnPlayer);
         }
     }
 }

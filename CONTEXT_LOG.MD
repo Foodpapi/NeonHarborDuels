@@ -69,7 +69,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 ## 3. Status dashboard (UPDATE EVERY SESSION)
 
-**Last updated:** 2026-12-19 by Codex, Session 13 (built-in duel effects, pending Unity verification).
+**Last updated:** 2026-12-19 by SubQ Savant 1.4, Session 14 (ocgcore path wired + Sacred card audit).
 
 | Milestone | Title | Items | `[x]` | `[~]` | `[ ]` | Gate |
 |---|---|---|---|---|---|---|
@@ -88,7 +88,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 **Session 2 note (2026-12-18).** The repository is no longer on the Session-1 plan: it is a clean **Unity 2022.3.55f1 LTS** project (built-in RP, code-only uGUI) and the ocgcore/WindBot duel path is dormant because `libocgcore`, `cards.cdb` and the Lua scripts are not shipped. Duels run on a hand-written Master Rule 5 engine plus a JSON codex (`Assets/Scripts/Sacred/`), with a progression layer on top (`SacredRpg`). The overworld added this session is code-drawn (`Assets/Scripts/Overworld/`) and is now the entry screen. All of it is still unverified.
 
-**Next action:** Run BinderTests and verify F8 in MainDebug and Main with the local image collection. Check Grant +3, close and reopen, Owned and deck validity. Verify M after admissions, deck loan versus F8 deck, DP purchase, six clears and Sorn gate in PlayMode. Run Unity 2022.3.55f1 PlayMode including CrownTests, check keyboard/mouse, F8, travel, victory/withdraw, save reload and ending. Prior work: Put local data in Assets/Cards and run ImportCards.bat without arguments on Windows, then check F8 art and hand images.  Run all PlayMode tests including LocalDeckTests and Neon Harbor > Check duel rules. Exercise F8 draft/save/cancel, post-victory return and protected saves on a copy. Session 5 baseline follows. Have a person play Last Crossing from a fresh save in Unity and judge the layout and both broadcasts (the graph logic itself is now covered by `CampaignGraphTests`). Next engineering work: fix R-21 (dialogue after a duel is lost), grant starter cards (M6-05), add the save-version field (M8-04), and give the AI card-setting/positioning smarts (R-24). The old M0/M1 ocgcore items stay dormant until the native pieces exist.
+**Next action:** The ocgcore path is now live locally (`OcgBridgeTests` plays a full duel, 80/80 PlayMode tests pass); next is manual play of `DuelDebugView` in Unity and improving WindBot's showing. Run BinderTests and verify F8 in MainDebug and Main with the local image collection. Check Grant +3, close and reopen, Owned and deck validity. Verify M after admissions, deck loan versus F8 deck, DP purchase, six clears and Sorn gate in PlayMode. Run Unity 2022.3.55f1 PlayMode including CrownTests, check keyboard/mouse, F8, travel, victory/withdraw, save reload and ending. Prior work: Put local data in Assets/Cards and run ImportCards.bat without arguments on Windows, then check F8 art and hand images.  Run all PlayMode tests including LocalDeckTests and Neon Harbor > Check duel rules. Exercise F8 draft/save/cancel, post-victory return and protected saves on a copy. Session 5 baseline follows. Have a person play Last Crossing from a fresh save in Unity and judge the layout and both broadcasts (the graph logic itself is now covered by `CampaignGraphTests`). Next engineering work: fix R-21 (dialogue after a duel is lost), grant starter cards (M6-05), add the save-version field (M8-04), and give the AI card-setting/positioning smarts (R-24). The old M0/M1 ocgcore items are unblocked now that the native pieces are built locally.
 
 ---
 
@@ -97,12 +97,12 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 | Item | Where / how | Status |
 |---|---|---|
 | Unity 6 LTS (6000.0.x), 2D URP | `C:\Program Files\Unity` on the user's PC (not reachable from the cloud sandbox) | user-side |
-| `ocgcore` shared library (API v11) | Build from `edo9300/ygopro-core`, name it `ocgcore` (`ocgcore.dll` / `libocgcore.so`), place in `Assets/Plugins/x86_64/` | not built |
-| WindBot build | Build `ProjectIgnis/windbot`; copy to `Assets/StreamingAssets/WindBot/` with `Decks/`, `bots.json`, `cards.cdb`, native `sqlite3` | not built |
-| Card scripts | `ProjectIgnis/CardScripts` (`c<code>.lua`, `constant.lua`, `utility.lua`, …); point `DuelDebugView.scriptsFolder` at it | not fetched |
-| `cards.cdb` | In the WindBot folder (`StreamingAssets/WindBot/cards.cdb`) | not placed |
-| Native SQLite | `sqlite3.dll` in `Assets/Plugins/x86_64/` (WindBot ships one) | not placed |
-| .NET / Unity compile | Needed to mark anything `[x]` | not available in the authoring sandbox |
+| `ocgcore` shared library (API v11) | Built 2026-12-19 from `edo9300/ygopro-core` with meson + VS 2019 MSVC into `Assets/Plugins/x86_64/ocgcore.dll` (gitignored; source clone in `Local/ygopro-core`) | built locally |
+| WindBot build | Built 2026-12-19 from `ProjectIgnis/windbot` (MSBuild, x86) into `Assets/StreamingAssets/WindBot/` (gitignored; clone in `Local/windbot`) | built locally |
+| Card scripts | `ProjectIgnis/CardScripts` cloned into `Assets/StreamingAssets/CardScripts/` (gitignored) | fetched locally |
+| `cards.cdb` | `ProjectIgnis/BabelCDB` (`cards.cdb`, 14,798 cards) at `Assets/StreamingAssets/WindBot/cards.cdb` (gitignored) | placed locally |
+| Native SQLite | 64-bit `sqlite3.dll` in `Assets/Plugins/x86_64/` for the Unity editor; WindBot ships its own 32-bit copy (gitignored) | placed locally |
+| .NET / Unity compile | Unity 2022.3.55f1 installed on the user's PC; no standalone .NET SDK (only the runtime) | user-side |
 
 Cloud sandbox note: the agent sandbox used in Session 1 is Linux with no Unity. Reference repos were cloned to `/home/claude/ref/ygopro-core` and `/home/claude/ref/windbot` (shallow). They may not exist in a new session — re-clone (`git clone --depth 1`) from GitHub when you need to verify a layout.
 
@@ -485,6 +485,7 @@ Add every new dependency here with its license and where it is used.
 | 2026-12-18 | Verification is **automated with Unity Test Framework PlayMode tests** (`Assets/Tests/PlayMode`) instead of manual play. | The agent cannot see the screen, but this machine has Unity 2022.3.55f1, so the real engine can boot the game and assert on it. Layout and feel still need a human. |
 | 2026-12-18 | `DuelAi` **owns phase advancement** (Standby→Main1, then Main1→Battle) inside its planned queue. | The duel screen never advanced phases for the AI, so every AI summon/spell/attack was rejected by the phase checks. The queue mirrors the human's Next Phase button. |
 | 2026-12-19 | Card-granting debug access lives in a **separate scene** `Assets/Scenes/MainDebug.unity` (a copy of Main plus a `DeckDebugMode` component) instead of Main. All debug code is in `Assets/Scripts/Debug/`, and the `LocalLibrary` hooks are marked `DEBUG:`. | The user asked for a debug way to grant any card from the F8 deck menu that is easy to remove once the game is complete. Keeping it out of Main means normal play is untouched; removal is deleting one scene + one folder and the marked lines. |
+| 2026-12-19 | Full TCG/OCG card support goes through the **real `ocgcore`** (the `Duel/` bridge), not the hand-written Sacred engine. `ocgcore`, `cards.cdb`, card scripts and WindBot are built/downloaded locally into gitignored folders. | 13,000+ cards with bespoke rulings cannot be re-implemented reliably by hand; `ocgcore` plus ProjectIgnis scripts is the same stack EDOPro uses. The project rules require card data to stay out of the repo, so everything lives under ignored paths (`Local/`, `Assets/Plugins/`, `Assets/StreamingAssets/WindBot|CardScripts/`). |
 
 ---
 
@@ -521,6 +522,8 @@ Add every new dependency here with its license and where it is used.
 | 12 | 2026-12-19 | Codex | Debug grants and searchable binder | 32 pockets, stored vs borrowed copies, catalogue-only grants, namespaced IDs, protected saves, F8 during intro, scene lifecycle | Static binder checks, CheckCrown and TestImport passed; BinderTests added | Unity unavailable |
 
 | 13 | 2026-12-19 | Codex | Audit built-in effects | Chain negation, activation costs and conditions, monster actions, discard choice, trap timing, equip cleanup, AI and 24 PlayMode cases | Static review of 42 cards and 32 effect definitions. check.py, CheckCrown.py, validate.py and TestImport.py passed | Unity and C# compiler unavailable. Local card archive absent. See R-13. |
+
+| 14 | 2026-12-19 | SubQ Savant 1.4 (OpenCode, Windows PC, Unity 2022.3.55f1) | Audit every Sacred card effect and wire up the ocgcore path so the full TCG/OCG card pool can run | **Sacred fixes:** monster ignition effects are no longer offered as chain links; the hand quick-play chain filter is effect-specific; `ChangePosition` log fixed; the deck is shuffled after a search; a monster that changed position cannot attack; the end-phase hand limit now prompts for the discard; the soak test resolves mandatory discard prompts. CardEffectTests gained cases for Neon Sprite, Neon Leviathan, Breakwater Relay, pendulum summon + Oracle draw, piercing battle, direct attack, tribute summon, trap set-turn timing, ignition non-chainability, position-change attack lock and the hand-limit prompt; the art test now skips locally imported cards. **ocgcore:** built `ocgcore.dll` from edo9300/ygopro-core (meson + VS2019 MSVC) and WindBot from ProjectIgnis/windbot (MSBuild x86); `cards.cdb` from BabelCDB and scripts from CardScripts in gitignored folders; verified OcgNative/OcgDuel against `ocgapi.h`/`ocgapi_types.h`/`ocgapi_constants.h`; fixed prompt routing (a select message goes only to the seat it addresses), synthesized the missing `MSG_START` per seat, unblocked and joined the duel thread in Dispose, default scripts folder is StreamingAssets/CardScripts, WindBot console is captured to windbot.log; added `OcgBridgeTests`. | Unity 2022.3.55f1 PlayMode: **80/80 tests pass** (baseline before this session: 67/68). `OcgBridgeTests` plays a complete duel against WindBot to `MSG_WIN` with 0 retries (72 turns, bot decked out; the WindBot log shows deck load, summons, direct attacks and damage). Protocol ids/framing checked against WindBot's `StocMessage`/`CtosMessage`/`BinaryClient`, message layouts against ocgcore's `playerop.cpp`/`processor.cpp` writers. | Manual play of the duel UI; WindBot AI strength (it decked out against a passive human); individual card scripts are not exercised one by one. |
 
 ## 13. Quick reference
 

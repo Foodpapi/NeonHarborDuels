@@ -13,7 +13,7 @@ namespace NeonHarbor.Duel
     /// </summary>
     public class DuelDebugView : MonoBehaviour
     {
-        [SerializeField] string scriptsFolder = "C:/ProjectIgnis/script";
+        [SerializeField] string scriptsFolder = Path.Combine(Application.streamingAssetsPath, "CardScripts");
         [SerializeField] string botName = "Harbor Bot";
         [SerializeField] string botDeck = "Blue-Eyes";
         [SerializeField] uint[] playerMain;

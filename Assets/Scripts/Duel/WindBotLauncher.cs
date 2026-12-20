@@ -20,12 +20,29 @@ namespace NeonHarbor.Duel
 
             var args = $"Name=\"{botName}\" Deck=\"{deckName}\" Host=127.0.0.1 Port={port} " +
                        $"Version=0 DbPath=\"{dbPath}\" AssetPath=\"{windBotDir}\"";
-            _proc = Process.Start(new ProcessStartInfo(exe, args)
+            var psi = new ProcessStartInfo(exe, args)
             {
                 WorkingDirectory = windBotDir,
                 UseShellExecute = false,
                 CreateNoWindow = true,
-            });
+                RedirectStandardOutput = true,
+                RedirectStandardError = true,
+            };
+            _proc = Process.Start(psi);
+
+            // Keep the bot's console output on disk - it is the only window into its decisions.
+            string logPath = Path.Combine(windBotDir, "windbot.log");
+            try { File.WriteAllText(logPath, ""); } catch { }
+            _proc.OutputDataReceived += (s, e) => AppendLog(logPath, e.Data);
+            _proc.ErrorDataReceived += (s, e) => AppendLog(logPath, e.Data);
+            _proc.BeginOutputReadLine();
+            _proc.BeginErrorReadLine();
+        }
+
+        static void AppendLog(string path, string line)
+        {
+            if (line == null) return;
+            try { lock (typeof(WindBotLauncher)) File.AppendAllText(path, line + Environment.NewLine); } catch { }
         }
 
         public void Dispose()

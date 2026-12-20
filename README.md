@@ -156,7 +156,27 @@ existing save system (`SaveData`: money, collection, deck, flags), the existing 
 `Assets/Tests/PlayMode` (`NeonHarbor.Tests`) is a Unity Test Framework suite covering the
 Sacred duel engine, the Last Crossing dialogue graphs and both broadcast endings, the four
 harbor districts (grid size, connectivity, NPC/exit placement), save JSON round-trips, and the
-overworld/shop/duel-screen wiring.
+overworld/shop/duel-screen wiring. `OcgBridgeTests` also plays a full duel against WindBot on
+the real `ocgcore` and is skipped when the local native pieces are absent (see below).
+
+### ocgcore duel (full TCG/OCG card pool)
+
+`Assets/Scripts/Duel/` wraps EDOPro's open-source `ocgcore` (API v11) - the real rules engine
+used by EDOPro - so every card in the TCG/OCG is enforced by the same code that powers the real
+game. Card logic comes from the ProjectIgnis card scripts; none of it is stored in this repo.
+
+The native pieces are local-only and never committed (see `.gitignore`):
+
+| Path | Contents |
+| --- | --- |
+| `Assets/Plugins/x86_64/ocgcore.dll` | built from `edo9300/ygopro-core` (API v11) |
+| `Assets/Plugins/x86_64/sqlite3.dll` | 64-bit SQLite for the Unity editor |
+| `Assets/StreamingAssets/WindBot/` | `WindBot.exe`, `cards.cdb`, `Decks/`, `bots.json` |
+| `Assets/StreamingAssets/CardScripts/` | `ProjectIgnis/CardScripts` (`c<code>.lua`, `constant.lua`, ...) |
+
+Duels launched through `WorldController` (dialogue `duel:` actions) use this path, with WindBot
+as the opponent. `OcgBridgeTests` plays a complete duel against WindBot and asserts it reaches
+an end without retries.
 
 - In the editor: **Window → General → Test Runner**, switch to **Play Mode**, then **Run All**.
 - From the command line:

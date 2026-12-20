@@ -92,6 +92,10 @@ namespace NeonHarbor.Duel
                 LoadDecks();
                 SendToBot(StocDuelStart);
                 _duel.Start();
+                // The core itself never emits MSG_START - in YGOPro the server synthesizes it.
+                // WindBot reads its seat, both LP values and the deck/extra counts from it.
+                HumanMessage?.Invoke(BuildStart(0));
+                SendToBot(StocGameMsg, BuildStart(1));
                 DuelLoop();
             }
             catch (Exception e) when (!_stop) { Failed?.Invoke(e); }
@@ -174,6 +178,23 @@ namespace NeonHarbor.Duel
             var human = _humanDeck();
             AddDeck(0, human.main, human.extra);
             AddDeck(1, _botDeck.main, _botDeck.extra);
+            _humanMain = (uint)human.main.Length; _humanExtra = (uint)human.extra.Length;
+            _botMain = (uint)_botDeck.main.Length; _botExtra = (uint)_botDeck.extra.Length;
+        }
+
+        uint _humanMain, _humanExtra, _botMain, _botExtra;
+
+        /// <summary>MSG_START as the YGOPro server sends it: [id][seat][LP0][LP1][deck0][extra0][deck1][extra1].</summary>
+        byte[] BuildStart(int seat)
+        {
+            using var ms = new MemoryStream();
+            using var w = new BinaryWriter(ms);
+            w.Write((byte)MsgStart);
+            w.Write((byte)seat);          // receiver's seat; WindBot derives IsFirst from it
+            w.Write(8000u); w.Write(8000u); // both starting LP
+            w.Write((ushort)_humanMain); w.Write((ushort)_humanExtra);
+            w.Write((ushort)_botMain);   w.Write((ushort)_botExtra);
+            return ms.ToArray();
         }
 
         void AddDeck(byte team, uint[] main, uint[] extra)
@@ -198,10 +219,14 @@ namespace NeonHarbor.Duel
                 {
                     int type = m[0];
                     HumanMessage?.Invoke(MaskForPlayer(m, 0));
-                    SendGameMsgToBot(MaskForPlayer(m, 1));
+                    // Prompt messages are addressed to one seat (player byte at index 1).
+                    // WindBot answers every select message it receives, so never forward
+                    // the human's prompts to it or its response queue desyncs.
+                    bool select = SelectMessages.Contains(type);
+                    if (!select || m[1] == 1) SendGameMsgToBot(MaskForPlayer(m, 1));
 
                     if (type == MsgWin) { Finish(m[1] > 1 ? 2 : m[1] == 0 ? 0 : 1); return; }
-                    if (SelectMessages.Contains(type)) pending = m;
+                    if (select) pending = m;
                 }
 
                 if (status == OcgNative.DuelStatus.End) { Finish(2); return; }
@@ -307,6 +332,9 @@ namespace NeonHarbor.Duel
         {
             _stop = true;
             try { _listener?.Stop(); _bot?.Close(); } catch { }
+            // Unblock Take() on the duel thread so it can exit before the duel is destroyed.
+            try { _botResponses.CompleteAdding(); _humanResponses.CompleteAdding(); } catch { }
+            try { _thread?.Join(2000); } catch { }
         }
     }
 }

@@ -130,6 +130,8 @@ namespace NeonHarbor.Tests
         static int ChooseResponse(DuelPrompt prompt)
         {
             if (prompt == null || prompt.Options.Count == 0) return -1;
+            // Discard prompts (hand limit, draw-then-discard) are mandatory: always pick a card.
+            if (prompt.Kind == PromptKind.SelectCard || prompt.Kind == PromptKind.HandLimit) return 0;
             for (int i = 0; i < prompt.Options.Count; i++)
             {
                 var card = prompt.Options[i].Card;

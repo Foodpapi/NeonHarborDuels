@@ -12,7 +12,7 @@ namespace NeonHarbor
     /// </summary>
     public class DuelConsoleTest : MonoBehaviour
     {
-        [SerializeField] string scriptsFolder = "C:/ProjectIgnis/script";
+        [SerializeField] string scriptsFolder = Path.Combine(Application.streamingAssetsPath, "CardScripts");
         [SerializeField] string botName = "Harbor Bot";
         [SerializeField] string botDeck = "Blue-Eyes"; // any deck name that exists in WindBot's Decks folder
         [SerializeField] uint[] playerMain;           // card codes for the human deck

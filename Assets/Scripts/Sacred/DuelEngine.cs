@@ -8,7 +8,7 @@ namespace NeonHarbor.Sacred
 
     public enum CardPosition { Attack, Defense }
 
-    public enum PromptKind { Chain, SelectCard, SelectPosition, SelectTribute }
+    public enum PromptKind { Chain, SelectCard, SelectPosition, SelectTribute, HandLimit }
 
     /// <summary>A card in play. Mutable per-duel state lives here; static data lives on <see cref="CardDef"/>.</summary>
     public sealed class DuelCard
@@ -265,14 +265,7 @@ namespace NeonHarbor.Sacred
                 case Phase.Battle: Phase = Phase.Main2; break;
                 case Phase.Main2: Phase = Phase.End; break;
                 case Phase.End:
-                    var field = Sides[TurnPlayer];
-                    while (field.Hand.Count > MaxHand)
-                    {
-                        var discard = field.Hand[field.Hand.Count - 1];
-                        field.Hand.RemoveAt(field.Hand.Count - 1);
-                        field.Grave.Add(discard);
-                        Log?.Invoke("End phase discard: " + discard.Def.name);
-                    }
+                    if (Sides[TurnPlayer].Hand.Count > MaxHand) { PromptHandLimit(); return; }
                     StartTurn(1 - TurnPlayer); return;
             }
             Log?.Invoke("Phase: " + Phase);
@@ -284,6 +277,20 @@ namespace NeonHarbor.Sacred
             if (GameOver || AwaitingResponse) return;
             Phase = Phase.End;
             AdvancePhase();
+        }
+
+        /// <summary>End phase hand limit: the turn player picks each card over six to discard.</summary>
+        void PromptHandLimit()
+        {
+            var field = Sides[TurnPlayer];
+            Pending = new DuelPrompt { Kind = PromptKind.HandLimit, Player = TurnPlayer, Text = "Hand limit (6): choose a card to discard" };
+            foreach (var option in field.Hand)
+                Pending.Options.Add(new PromptOption { Card = option, Label = option.Def.name });
+            AwaitingResponse = true;
+            RespondingPlayer = TurnPlayer;
+            Log?.Invoke($"Player {TurnPlayer + 1} must discard down to {MaxHand} cards.");
+            Prompt?.Invoke(Pending);
+            Changed?.Invoke();
         }
 
         // ---------------------------------------------------------------- queries
@@ -705,7 +712,7 @@ namespace NeonHarbor.Sacred
             if (card.DefensePosition && card.SummonedThisTurn) return false;
             card.Position = card.DefensePosition ? CardPosition.Attack : CardPosition.Defense;
             card.PositionChangedThisTurn = true;
-            Log?.Invoke($"Player {side + 1} changes {card.Def.name} to {(card.DefensePosition ? "attack" : "defense")} position.");
+            Log?.Invoke($"Player {side + 1} changes {card.Def.name} to {(card.DefensePosition ? "defense" : "attack")} position.");
             Changed?.Invoke();
             return true;
         }
@@ -951,7 +958,9 @@ namespace NeonHarbor.Sacred
             for (int i = 0; i < f.Hand.Count; i++)
             {
                 var c = f.Hand[i];
-                if (side == TurnPlayer && FirstFreeSpellZone(side) >= 0 && f.MonsterCount > 0 && !Chain.Exists(l => l.Card == c) && c.Def.IsSpell && c.Def.RawKind == "QuickPlay" && c.Def.effect != null)
+                var he = c.Def.effect;
+                bool needsMonster = he != null && (he.action == EffectAction.BoostAtk || he.action == EffectAction.Pierce || he.action == EffectAction.Equip);
+                if (side == TurnPlayer && FirstFreeSpellZone(side) >= 0 && (!needsMonster || f.MonsterCount > 0) && !Chain.Exists(l => l.Card == c) && c.Def.IsSpell && c.Def.RawKind == "QuickPlay" && he != null)
                     list.Add(new PromptOption { Label = c.Def.name, Card = c, HandIndex = i, Effect = c.Def.effect });
             }
             for (int i = 0; i < SpellSlots; i++)
@@ -971,11 +980,8 @@ namespace NeonHarbor.Sacred
                                 || (c.Def.IsSpell && e.trigger == EffectTrigger.Quick);
                 if (chainable) list.Add(new PromptOption { Label = c.Def.name, Card = c, Zone = i, Effect = e });
             }
-            foreach (var m in OwnMonsters(side))
-            {
-                if (CanQuick(side,m))
-                    list.Add(new PromptOption { Label = m.Def.name + " (effect)", Card = m, Zone = ZoneOfMonster(side, m), Effect = m.Def.effect });
-            }
+            // Monster effects here are ignition effects ("Once per turn:"), activated from the
+            // monster menu on their controller's turn - not chainable like Quick Effects.
             if (Chain[Chain.Count-1].Card.Def.RawKind == "Counter")
                 list.RemoveAll(o => o.Card.Def.RawKind != "Counter");
             return list;
@@ -985,17 +991,22 @@ namespace NeonHarbor.Sacred
         {
             if (Pending == null) return;
             var p = Pending;
-            if (p.Kind == PromptKind.SelectCard && (choice < 0 || choice >= p.Options.Count)) return;
+            if ((p.Kind == PromptKind.SelectCard || p.Kind == PromptKind.HandLimit) && (choice < 0 || choice >= p.Options.Count)) return;
             Pending = null;
             AwaitingResponse = false;
             RespondingPlayer = -1;
 
-            if (p.Kind == PromptKind.SelectCard)
+            if (p.Kind == PromptKind.SelectCard || p.Kind == PromptKind.HandLimit)
             {
                 var f = Sides[p.Player];
                 var discard = p.Options[choice].Card;
                 if (f.Hand.Remove(discard)) f.Grave.Add(discard);
-                ResolveChain();
+                if (p.Kind == PromptKind.HandLimit)
+                {
+                    if (f.Hand.Count > MaxHand) PromptHandLimit();
+                    else StartTurn(1 - p.Player);
+                }
+                else ResolveChain();
                 return;
             }
             if (p.Kind != PromptKind.Chain) return;
@@ -1247,6 +1258,7 @@ namespace NeonHarbor.Sacred
                     f.Deck.RemoveAt(i);
                     c.FaceUp = false;
                     f.Hand.Add(c);
+                    Shuffle(f.Deck);
                     Log?.Invoke($"Player {side + 1} adds {c.Def.name} to hand.");
                     Changed?.Invoke();
                     return;
@@ -1360,7 +1372,7 @@ namespace NeonHarbor.Sacred
         {
             if (GameOver || AwaitingResponse || TurnPlayer != side || Phase != Phase.Battle) return false;
             var c = Sides[side].Monsters[zone];
-            return c != null && c.FaceUp && !c.DefensePosition && !c.AttackedThisTurn;
+            return c != null && c.FaceUp && !c.DefensePosition && !c.AttackedThisTurn && !c.PositionChangedThisTurn;
         }
 
         public bool DeclareAttack(int side, int zone, int targetZone)

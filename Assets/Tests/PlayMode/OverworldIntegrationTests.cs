@@ -143,7 +143,11 @@ namespace NeonHarbor.Tests
                 Assert.IsNotNull(SpriteLibrary.Portrait(key), "portrait " + key);
 
             foreach (var card in CardCodex.Load().All)
+            {
+                // Imported local cards use LocalLibrary.Picture art, not generated sprites.
+                if (LocalLibrary.Available(card.id)) continue;
                 Assert.IsNotNull(SpriteLibrary.Card(card.id), "card art " + card.id);
+            }
 
             Assert.IsNotNull(SpriteLibrary.Field(), "duel field backdrop");
         }

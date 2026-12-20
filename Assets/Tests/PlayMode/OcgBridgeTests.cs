@@ -1,0 +1,174 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using NUnit.Framework;
+using UnityEngine;
+using UnityEngine.TestTools;
+using NeonHarbor.Duel;
+
+namespace NeonHarbor.Tests
+{
+    /// <summary>
+    /// End-to-end smoke test of the ocgcore bridge against the real WindBot.
+    /// Skipped unless the local (never committed) native pieces are present:
+    ///   Assets/Plugins/x86_64/ocgcore.dll
+    ///   Assets/StreamingAssets/WindBot/  (WindBot.exe, cards.cdb, Decks/, ...)
+    ///   Assets/StreamingAssets/CardScripts/
+    /// </summary>
+    public class OcgBridgeTests
+    {
+        const string PlayerDeck = "AI_BE2025";  // .ydk file name for the human side
+        const string BotDeck = "BE2025";        // executor name WindBot registers for that deck
+
+        volatile int _winner = -2;
+        volatile bool _promptSeen;
+        volatile int _retries;
+        volatile int _turn;
+        Exception _error;
+
+        [UnityTest, Timeout(150000)]
+        public IEnumerator DuelAgainstWindBotReachesAnEnd()
+        {
+            string windbot = Path.Combine(Application.streamingAssetsPath, "WindBot");
+            string scripts = Path.Combine(Application.streamingAssetsPath, "CardScripts");
+            string cdb = Path.Combine(windbot, "cards.cdb");
+            string deckFile = Path.Combine(windbot, "Decks", PlayerDeck + ".ydk");
+            if (!File.Exists(Path.Combine(Application.dataPath, "Plugins/x86_64/ocgcore.dll")) || !File.Exists(cdb) ||
+                !Directory.Exists(scripts) || !File.Exists(deckFile) || !File.Exists(Path.Combine(windbot, "WindBot.exe")))
+                Assert.Ignore("Local ocgcore/WindBot pieces are not installed (see CONTEXT_LOG section 4).");
+
+            _winner = -2; _promptSeen = false; _retries = 0; _error = null;
+            var main = new List<uint>(); var extra = new List<uint>();
+            LoadYdk(deckFile, main, extra);
+            Assert.GreaterOrEqual(main.Count, 40, "player deck should be legal");
+
+            var cards = new CdbCardSource(cdb);
+            var session = new DuelSession(cards, new FolderScriptSource(scripts), (main.ToArray(), extra.ToArray()));
+            session.Prompt += p =>
+            {
+                _promptSeen = true;
+                if (p[0] == 1) _retries++;
+                session.Respond(Respond(p));
+            };
+            session.Message += m =>
+            {
+                if (m[0] == 1) _retries++;
+                if (m[0] == 5) Debug.Log($"[OcgBridgeTests] WIN winner={m[1]} reason={(m.Length > 2 ? m[2] : 0)} turns={_turn}");
+                if (m[0] == 40) _turn++;
+            };
+            session.Finished += w => _winner = w;
+            session.Failed += e => _error = e;
+
+            try
+            {
+                session.Start("Harbor Bot", BotDeck);
+                float deadline = Time.realtimeSinceStartup + 120f;
+                while (_winner == -2 && _error == null && Time.realtimeSinceStartup < deadline) yield return null;
+            }
+            finally
+            {
+                session.Dispose();
+                cards.Dispose();
+            }
+
+            Assert.IsNull(_error, "duel failed: " + _error);
+            Assert.AreNotEqual(-2, _winner, "the duel did not finish (retries: " + _retries + ")");
+            Assert.IsTrue(_promptSeen, "the human side never received a prompt");
+            Assert.IsTrue(_winner == 0 || _winner == 1 || _winner == 2, "winner out of range: " + _winner);
+            Debug.Log($"[OcgBridgeTests] duel finished. winner={_winner} retries={_retries}");
+        }
+
+        static void LoadYdk(string path, List<uint> main, List<uint> extra)
+        {
+            List<uint> cur = main;
+            foreach (var raw in File.ReadAllLines(path))
+            {
+                var line = raw.Trim();
+                if (line == "#extra") { cur = extra; continue; }
+                if (line == "!side") { cur = null; continue; }
+                if (line.Length == 0 || line.StartsWith("#") || line.StartsWith("!")) continue;
+                if (uint.TryParse(line, out var code)) cur?.Add(code);
+            }
+        }
+
+        // Deliberately dumb policy: pass with the human side, accept only mandatory choices.
+        static byte[] Respond(byte[] msg)
+        {
+            switch (msg[0])
+            {
+                case 11: // idle command
+                {
+                    var opts = IdleCommand.Parse(msg, out _);
+                    int toEnd = opts.FindIndex(o => o.Kind == IdleKind.ToEnd);
+                    return toEnd >= 0 ? opts[toEnd].ToResponse() : opts[opts.Count - 1].ToResponse();
+                }
+                case 10: // battle command
+                {
+                    var opts = BattleCommand.Parse(msg, out _);
+                    int toEnd = opts.FindIndex(o => o.Kind == BattleKind.ToEnd);
+                    return toEnd >= 0 ? opts[toEnd].ToResponse() : opts[opts.Count - 1].ToResponse();
+                }
+                case 21: case 25: // sort chain / sort card: keep the given order
+                {
+                    var r = new BinaryReader(new MemoryStream(msg));
+                    r.ReadByte(); r.ReadByte();
+                    uint n = r.ReadUInt32();
+                    var b = new byte[4 * n];
+                    for (int i = 0; i < n; i++) BitConverter.GetBytes((uint)i).CopyTo(b, 4 * i);
+                    return b;
+                }
+                case 132: return Prompt.Int(1); // rock-paper-scissors
+            }
+
+            var p = Prompt.Parse(msg);
+            if (p == null) return Prompt.Cancel;
+            switch (p.Kind)
+            {
+                case PromptKind.YesNo:
+                case PromptKind.EffectYesNo: return Prompt.Int(0);
+                case PromptKind.Option: return Prompt.Int(0);
+                case PromptKind.Position:
+                    for (int i = 0; i < 4; i++) if ((p.Positions & (1 << i)) != 0) return Prompt.Int(1 << i);
+                    return Prompt.Cancel;
+                case PromptKind.SelectCard:
+                case PromptKind.SelectTribute:
+                {
+                    var idx = new List<int>();
+                    if (p.Kind == PromptKind.SelectTribute)
+                    {
+                        int total = 0;
+                        for (int i = 0; i < p.Cards.Count && total < p.Min; i++) { idx.Add(i); total += p.ReleaseParams[i]; }
+                    }
+                    else for (int i = 0; i < p.Cards.Count && i < p.Min; i++) idx.Add(i);
+                    return Prompt.CardIndices(idx);
+                }
+                case PromptKind.SelectChain: return p.Forced ? Prompt.Int(0) : Prompt.Cancel;
+                case PromptKind.SelectPlace:
+                {
+                    var zones = new List<(byte, byte, byte)>();
+                    for (byte side = 0; side < 2 && zones.Count < p.PlaceCount; side++)
+                        for (int monster = 1; monster >= 0 && zones.Count < p.PlaceCount; monster--)
+                            for (byte seq = 0; seq < (monster == 1 ? 7 : 8) && zones.Count < p.PlaceCount; seq++)
+                            {
+                                bool own = side == 0;
+                                if ((p.PlaceBlocked & Prompt.ZoneBit(own, monster == 1, seq)) != 0) continue;
+                                zones.Add(((byte)side, (byte)(monster == 1 ? OcgDuel.LocMzone : OcgDuel.LocSzone), seq));
+                            }
+                    return Prompt.Places(zones);
+                }
+                case PromptKind.AnnounceRace: return Prompt.Mask64(FirstBit(p.AnnounceAvailable));
+                case PromptKind.AnnounceAttribute: return Prompt.Mask32((uint)FirstBit(p.AnnounceAvailable));
+                case PromptKind.AnnounceNumber: return Prompt.Int(0);
+                case PromptKind.SelectUnselect: return Prompt.Cancel;
+            }
+            return Prompt.Cancel;
+        }
+
+        static ulong FirstBit(ulong mask)
+        {
+            for (int i = 0; i < 64; i++) if ((mask & (1UL << i)) != 0) return 1UL << i;
+            return 0;
+        }
+    }
+}
