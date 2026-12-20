@@ -79,7 +79,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 | M3 | Real duel UI | 14 | 0 | 0 | 14 | Duel is playable with mouse, art, animation |
 | M4 | Overworld core | 14 | 0 | 5 | 9 | Walk between 2+ maps with collisions |
 | M5 | Dialogue & NPCs | 12 | 0 | 7 | 5 | NPC conversations drive shop, duel, flags |
-| M6 | Collection, shop, deck editor | 13 | 0 | 8 | 5 | Buy → build deck → duel loop |
+| M6 | Collection, shop, deck editor | 13 | 0 | 9 | 4 | Buy → build deck → duel loop |
 | M7 | Content: city, story, opponents | 16 | 0 | 7 | 9 | Content-complete vertical slice |
 | M8 | Save, settings, audio, polish | 12 | 0 | 3 | 9 | Quit/resume without loss |
 | M9 | QA, tests, packaging, licensing | 12 | 0 | 0 | 12 | Release candidate |
@@ -88,7 +88,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 **Session 2 note (2026-12-18).** The repository is no longer on the Session-1 plan: it is a clean **Unity 2022.3.55f1 LTS** project (built-in RP, code-only uGUI) and the ocgcore/WindBot duel path is dormant because `libocgcore`, `cards.cdb` and the Lua scripts are not shipped. Duels run on a hand-written Master Rule 5 engine plus a JSON codex (`Assets/Scripts/Sacred/`), with a progression layer on top (`SacredRpg`). The overworld added this session is code-drawn (`Assets/Scripts/Overworld/`) and is now the entry screen. All of it is still unverified.
 
-**Next action:** Verify M after admissions, deck loan versus F8 deck, DP purchase, six clears and Sorn gate in PlayMode. Run Unity 2022.3.55f1 PlayMode including CrownTests, check keyboard/mouse, F8, travel, victory/withdraw, save reload and ending. Prior work: Put local data in Assets/Cards and run ImportCards.bat without arguments on Windows, then check F8 art and hand images.  Run all PlayMode tests including LocalDeckTests and Neon Harbor > Check duel rules. Exercise F8 draft/save/cancel, post-victory return and protected saves on a copy. Session 5 baseline follows. Have a person play Last Crossing from a fresh save in Unity and judge the layout and both broadcasts (the graph logic itself is now covered by `CampaignGraphTests`). Next engineering work: fix R-21 (dialogue after a duel is lost), grant starter cards (M6-05), add the save-version field (M8-04), and give the AI card-setting/positioning smarts (R-24). The old M0/M1 ocgcore items stay dormant until the native pieces exist.
+**Next action:** Run BinderTests and verify F8 in MainDebug and Main with the local image collection. Check Grant +3, close and reopen, Owned and deck validity. Verify M after admissions, deck loan versus F8 deck, DP purchase, six clears and Sorn gate in PlayMode. Run Unity 2022.3.55f1 PlayMode including CrownTests, check keyboard/mouse, F8, travel, victory/withdraw, save reload and ending. Prior work: Put local data in Assets/Cards and run ImportCards.bat without arguments on Windows, then check F8 art and hand images.  Run all PlayMode tests including LocalDeckTests and Neon Harbor > Check duel rules. Exercise F8 draft/save/cancel, post-victory return and protected saves on a copy. Session 5 baseline follows. Have a person play Last Crossing from a fresh save in Unity and judge the layout and both broadcasts (the graph logic itself is now covered by `CampaignGraphTests`). Next engineering work: fix R-21 (dialogue after a duel is lost), grant starter cards (M6-05), add the save-version field (M8-04), and give the AI card-setting/positioning smarts (R-24). The old M0/M1 ocgcore items stay dormant until the native pieces exist.
 
 ---
 
@@ -354,7 +354,7 @@ Engine/host/state, verified by real duels.
 - [ ] **M6-09** Booster packs/random rewards with seeded RNG and a pack-opening screen.
 - [ ] **M6-10** Shop restock/stock persistence across sessions (stock is currently in-memory only).
 - [ ] **M6-11** Card info popup in the shop (full effect text, art).
-- [ ] **M6-12** Collection screen (owned/total, rarity-free by design unless added).
+- [~] **M6-12** Collection screen (owned/total, rarity-free by design unless added).
 - [ ] **M6-13** Economy balancing pass with spreadsheet; log values in §11. *Gate:* new save → buy → deck → win → upgrade works end to end.
 
 ### M7 — Content: city, story, opponents
@@ -516,6 +516,8 @@ Add every new dependency here with its license and where it is used.
 | 10 | 2026-12-18 | Codex | Six simulation machines, deck selection and Sorn gate | Original episodes under Crown/Episodes.txt, zero-based crown.sim.* completion flags, simPoints and simMachine. Keep episode order stable. No prologue duel with Sorn. | CheckCrown.py and check.py passed. SimulationTests added but not run | Unity unavailable |
 
 | 11 | 2026-12-19 | SubQ Savant 1.4 (OpenCode, Windows PC, Unity 2022.3.55f1 installed) | Add a removable debug scene that can grant any card from the F8 deck menu | New `Assets/Scripts/Debug/` (`DeckDebugAccess` static switch + `DeckDebugMode` component) and `Assets/Scenes/MainDebug.unity` (exact copy of Main plus a "Deck Debug Mode" object). `LocalLibrary` hooks, each marked `DEBUG:`: every card addable to 3 copies, "Add copy" grants missing collection copies, extra "Grant 3 copies" button, Owned filter shows everything, header shows `[DEBUG]`. README documents the scene and removal steps. | The user's open Unity 2022.3.55f1 editor imported the new scripts and scene and recompiled with **no compile errors** (Editor.log: two synchronous recompiles, no `error CS`; MainDebug imported). Diff of Main vs MainDebug: only the appended debug object. | The F8 grant flow itself was not played (no PlayMode run of MainDebug). Manual check: open MainDebug, press Play, F8, add an unowned card, save, confirm it is in the collection. |
+
+| 12 | 2026-12-19 | Codex | Debug grants and searchable binder | 32 pockets, stored vs borrowed copies, catalogue-only grants, namespaced IDs, protected saves, F8 during intro, scene lifecycle | Static binder checks, CheckCrown and TestImport passed; BinderTests added | Unity unavailable |
 
 ## 13. Quick reference
 

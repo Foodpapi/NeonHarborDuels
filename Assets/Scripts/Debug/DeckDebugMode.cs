@@ -8,7 +8,7 @@ namespace NeonHarbor.DebugTools
     /// </summary>
     public sealed class DeckDebugMode : MonoBehaviour
     {
-        private void Awake()
+        private void OnEnable()
         {
             DeckDebugAccess.Enabled = true;
             Debug.Log("[NeonHarborDuels] DECK DEBUG MODE ON - the F8 deck editor can grant any card.");
@@ -16,7 +16,7 @@ namespace NeonHarbor.DebugTools
 
         // Clear the static flag on exit so it cannot leak into the next play session
         // when the editor is set up without domain reload.
-        private void OnDestroy()
+        private void OnDisable()
         {
             DeckDebugAccess.Enabled = false;
         }

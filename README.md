@@ -34,21 +34,15 @@ The scene contains a single `GameBootstrapper` GameObject. On play it:
 - builds the card database (10 starter cards);
 - builds the main menu and waits for input.
 
-### Debug scene (card granting)
+### F8 binder and debug scene
 
-`Assets/Scenes/MainDebug.unity` is a copy of `Main.unity` plus a `DeckDebugMode` component. It plays
-exactly like the normal game, except the **F8 deck editor** can grant any card: every card is
-addable up to 3 copies ("Add copy" grants the missing copies to your collection), the "Owned"
-filter shows everything, and an extra **Grant 3 copies to collection (debug)** button appears for
-the selected card.
+Use F8 in Crown, including the opening message. Click any pocket to inspect a card. Scroll over the binder or use Page Up / Page Down to turn spreads. Search works across all pages. Owned means saved copies. Playable includes supported loan cards. D on a pocket is the draft count, × is the owned count. The collection and deck are separate.
 
-The feature is deliberately isolated for easy removal: debug code lives in
-`Assets/Scripts/Debug/`, the scene is `MainDebug.unity`, and the hooks in `LocalLibrary.cs` are
-marked with `DEBUG:` comments. Delete the scene and the `Debug` folder and remove those marked
-lines to strip it. `Main.unity` never contains the debug component, so normal play is unaffected.
+Open Assets/Scenes/MainDebug.unity for Grant +1 and Grant +3. Both permanently add to the shared save, even when you cancel the deck draft. Add to deck grants missing copies in debug. Save deck applies the normal copy and size limits. Catalogue-only cards may be collected but cannot be played without engine support. Main.unity has no grant controls.
 
-The game opens straight into the harbor overworld; the main menu is reachable from the pause
-screen (**Esc** → Main Menu).
+Debug removal: remove the debug scene, Debug folder, BinderTests, and the DEBUG access hooks in LocalLibrary. Keep the regular ownership and deck validation checks.
+
+The game opens in Providence. Last Crossing is accessible from the pause menu.
 
 ### Harbor overworld
 

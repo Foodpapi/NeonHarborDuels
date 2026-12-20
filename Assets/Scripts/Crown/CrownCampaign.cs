@@ -104,7 +104,7 @@ namespace NeonHarbor.Crown
         bool Visible(Beat b) => b.room==room && !(b.id=="king" && b.room==5 && Current.room>5);
         void Update()
         {
-            if(Input.GetKeyDown(KeyCode.F8) && (mode==Mode.Field || mode==Mode.Machines || mode==Mode.Episode)){walking=false;library.Toggle();return;}
+            if(Input.GetKeyDown(KeyCode.F8)){walking=false;library.Toggle();return;}
             if(LocalLibrary.Open) return;
             if(Connected && Input.GetKeyDown(KeyCode.M) && mode==Mode.Field){walking=false;mode=Mode.Machines;return;}
             if(Input.GetKeyDown(KeyCode.Escape))
