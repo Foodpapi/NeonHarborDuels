@@ -1,12 +1,11 @@
 using System.Collections.Generic;
 using System.IO;
-using System.Text;
 using UnityEngine;
 
 namespace NeonHarbor.Duel
 {
     /// <summary>
-    /// Minimal immediate-mode duel UI: LP, phase, your hand, and buttons for the idle command plus the common
+    /// Sun Court immediate-mode duel UI: LP, phase, your hand, and buttons for the idle command plus the common
     /// prompts (yes/no, effect yes/no, option, position, select card, chain). Prompts it cannot decode yet
     /// (sum, counter, sort, announce card) are declined with -1; the core may re-ask.
     /// A proper uGUI/UI Toolkit view replaces this later.
@@ -44,6 +43,8 @@ namespace NeonHarbor.Duel
         /// <summary>Starts a duel. onFinished(winner) runs on the main thread: 0 you, 1 bot, 2 draw.</summary>
         public void Begin(uint[] main, uint[] extra, string opponentName, string opponentDeck, System.Action<int> onFinished)
         {
+            _rival = string.IsNullOrEmpty(opponentName) ? "Opponent" : opponentName;
+            Sacred.LocalLibrary.Read();
             _onFinished = onFinished;
             _finishedWinner = -2;
             // Default to the Starter Deck: Pegasus preset when no deck is supplied.
@@ -121,52 +122,208 @@ namespace NeonHarbor.Duel
         void Reply(byte[] response)
         {
             _idle = null; _battle = null; _prompt = null; _picked.Clear(); _zones.Clear(); _announceMask = 0;
+            _scroll = Vector2.zero;
             _session.Respond(response);
+        }
+
+        Vector2 _scroll;
+        string _rival;
+        GUISkin _courtSkin;
+        GUIStyle _type;
+        uint _preview;
+
+        static readonly Color Ink = new Color32(9,20,29,241);
+        static readonly Color Gold = new Color32(247,206,134,255);
+        static readonly Color Cyan = new Color32(120,233,255,255);
+
+        static void Paint(Rect r, Color color)
+        {
+            var previous = GUI.color;
+            GUI.color = color;
+            GUI.DrawTexture(r,Texture2D.whiteTexture);
+            GUI.color = previous;
+        }
+
+        void Caption(Rect r, string text, int size, Color color)
+        {
+            _type.fontSize = size;
+            _type.normal.textColor = color;
+            GUI.Label(r,text,_type);
         }
 
         void OnGUI()
         {
             if (_session == null) return;
-            GUILayout.BeginArea(new Rect(10, 10, 760, Screen.height - 20));
-            GUILayout.Label($"{_status}   Turn {_state.TurnCount}  Phase 0x{_state.Phase:X}");
-            GUILayout.Label($"You {_state.LifePoints[0]} LP   |   Bot {_state.LifePoints[1]} LP");
+            var matrix = GUI.matrix;
+            var skin = GUI.skin;
+            if (!_courtSkin)
+            {
+                _courtSkin = Instantiate(skin);
+                _courtSkin.button.fontSize = 21;
+                _courtSkin.button.wordWrap = true;
+                _courtSkin.button.padding = new RectOffset(5,5,10,10);
+                _courtSkin.label.fontSize = _courtSkin.toggle.fontSize = 20;
+                _courtSkin.label.wordWrap = true;
+                _type = new GUIStyle(skin.label) { alignment = TextAnchor.MiddleCenter,
+                    fontStyle = FontStyle.Bold, wordWrap = true, clipping = TextClipping.Clip };
+            }
+            float scale = Mathf.Min(Screen.width/1920f,Screen.height/1080f);
+            var offset = new Vector3((Screen.width-1920*scale)/2,(Screen.height-1080*scale)/2,0);
+            try
+            {
+                GUI.skin = _courtSkin;
+                Paint(new Rect(0,0,Screen.width,Screen.height),Ink);
+                GUI.matrix = Matrix4x4.TRS(offset,Quaternion.identity,new Vector3(scale,scale,1));
+                if (SunCourt.Court) GUI.DrawTexture(new Rect(0,0,1490,1080),SunCourt.Court,ScaleMode.ScaleAndCrop);
+                _preview = 0;
+                DrawBoard();
+                DrawCommands();
+                if (_preview != 0)
+                {
+                    var art = Sacred.LocalLibrary.Picture((int)_preview);
+                    float x = Event.current.mousePosition.x < 745 ? 1040 : 50;
+                    Paint(new Rect(x,220,390,582),Ink);
+                    if (art) GUI.DrawTexture(new Rect(x+10,230,370,510),art,ScaleMode.ScaleToFit);
+                    Caption(new Rect(x+8,art ? 740 : 450,374,60),Name(_preview),21,Gold);
+                }
+            }
+            finally { GUI.skin = skin; GUI.matrix = matrix; }
+        }
 
-            var sb = new StringBuilder("Hand: ");
-            foreach (var c in _state.Zone(0, (byte)OcgDuel.LocHand)) sb.Append(Name(c)).Append(" | ");
-            GUILayout.Label(sb.ToString());
-            GUILayout.Label($"Bot hand: {_state.Zone(1, (byte)OcgDuel.LocHand).Count} cards");
-            DrawBoard();
+        string PhaseTitle() => _state.Phase switch
+        {
+            1 => "DRAW", 2 => "STANDBY", 4 => "MAIN  1", 8 => "BATTLE START",
+            16 => "BATTLE", 32 => "DAMAGE", 64 => "CALCULATION",
+            128 => "BATTLE", 256 => "MAIN  2", 512 => "END", _ => "DUEL"
+        };
 
-            if (_state.HasAttack) GUILayout.Label($"Last attack: slot {_state.LastAttacker.Sequence} -> {(_state.LastTarget.Location == 0 ? "direct" : "slot " + _state.LastTarget.Sequence)}");
+        void DrawCommands()
+        {
+            Paint(new Rect(1490,0,430,1080),Ink);
+            Paint(new Rect(1490,0,3,1080),Gold);
+            Caption(new Rect(1500,24,410,32),"S U N   C O U R T",20,Gold);
+            Caption(new Rect(1500,62,410,52),PhaseTitle(),35,Color.white);
+            Caption(new Rect(1500,115,410,35),$"TURN  {_state.TurnCount}    /    {_status}",19,Cyan);
+            Paint(new Rect(1520,166,370,2),Gold);
+            GUILayout.BeginArea(new Rect(1510,185,390,870));
+            _scroll = GUILayout.BeginScrollView(_scroll);
+            if (_state.HasAttack) GUILayout.Label($"Last attack: slot {_state.LastAttacker.Sequence} → {(_state.LastTarget.Location == 0 ? "direct" : "slot " + _state.LastTarget.Sequence)}");
             if (_idle != null) DrawIdle();
             else if (_battle != null) DrawBattle();
             else if (_prompt != null) DrawPrompt();
+            GUILayout.EndScrollView();
             GUILayout.EndArea();
         }
 
-        string Cell(FieldCard c)
+        void DrawCard(Rect r, uint code, bool hidden)
         {
-            if (!c.Present) return "-";
-            var n = c.FaceDown ? "(set)" : Name(c.Code);
-            if (n.Length > 11) n = n.Substring(0, 10) + "…";
-            return (c.Defense ? "[DEF] " : "") + n + (c.Overlays > 0 ? $" +{c.Overlays}" : "");
+            Paint(new Rect(r.x+4,r.y+6,r.width,r.height),new Color(0,0,0,.42f));
+            Paint(r,Gold);
+            var inner = new Rect(r.x+2,r.y+2,r.width-4,r.height-4);
+            var art = hidden || code == 0 ? null : Sacred.LocalLibrary.Picture((int)code);
+            if (hidden || code == 0) GUI.DrawTexture(inner,SunCourt.Back);
+            else
+            {
+                if (art) GUI.DrawTexture(inner,art);
+                else { Paint(inner,Ink); Caption(inner,Name(code),15,Color.white); }
+                if (r.Contains(Event.current.mousePosition)) _preview = code;
+            }
         }
 
-        // Opponent rows on top, you at the bottom. Slot numbers match the zone picker.
+        void Slot(float x,float y,FieldCard card,string label)
+        {
+            GUI.DrawTexture(new Rect(x-72,y-72,144,144),SunCourt.Stone);
+            if (!card.Present)
+            {
+                Caption(new Rect(x-64,y-17,128,34),label,17,new Color(.22f,.16f,.09f,.85f));
+                return;
+            }
+            var old = GUI.matrix;
+            if (card.Defense) GUIUtility.RotateAroundPivot(90,new Vector2(x,y));
+            DrawCard(new Rect(x-48,y-68,96,136),card.Code,card.FaceDown);
+            GUI.matrix = old;
+            Paint(new Rect(x-55,y+46,110,24),Ink);
+            Caption(new Rect(x-55,y+46,110,24),label+(card.Overlays>0 ? "  +"+card.Overlays : ""),15,Color.white);
+        }
+
+        void PlaceTarget(float x,float y,int player,bool monster,int index)
+        {
+            if (_prompt == null || _prompt.Kind != PromptKind.SelectPlace) return;
+            byte seq = (byte)index;
+            if ((_prompt.PlaceBlocked & Prompt.ZoneBit(player==0,monster,seq)) != 0) return;
+            byte loc = (byte)(monster ? OcgDuel.LocMzone : OcgDuel.LocSzone);
+            var key = ((byte)player,loc,seq);
+            bool selected = _zones.Contains(key);
+            var rect = new Rect(x-65,y-65,130,130);
+            Paint(rect,selected ? new Color(.05f,.86f,1,.55f) : new Color(.98f,.84f,.28f,.27f));
+            Paint(new Rect(x-47,y+31,94,28),Ink);
+            Caption(new Rect(x-47,y+31,94,28),selected ? "PICKED" : "SELECT",15,selected ? Cyan : Gold);
+            if (!GUI.Button(rect,GUIContent.none,GUIStyle.none)) return;
+            if (selected) _zones.Remove(key);
+            else if (_zones.Count < _prompt.PlaceCount) _zones.Add(key);
+        }
+
         void DrawBoard()
         {
-            foreach (int p in new[] { 1, 0 })
+            for (int p=1;p>=0;p--)
             {
-                foreach (var monster in p == 1 ? new[] { false, true } : new[] { true, false })
+                bool own = p==0;
+                int dir = own ? 1 : -1;
+                float px = own ? 18 : 1132, py = own ? 933 : 17;
+                var accent = own ? Cyan : Gold;
+                Paint(new Rect(px,py,340,130),Ink);
+                Paint(new Rect(px,py,340,_state.TurnPlayer==p ? 7 : 2),accent);
+                Caption(new Rect(px,py+9,340,32),own ? "YOU" : _rival,21,accent);
+                Caption(new Rect(px,py+39,340,50),"LP   "+_state.LifePoints[p],35,Color.white);
+                Caption(new Rect(px,py+92,340,28),$"HAND   {_state.Zone(p,(byte)OcgDuel.LocHand).Count}",17,accent);
+                var hand = _state.Zone(p,(byte)OcgDuel.LocHand);
+                float step = Mathf.Min(116,620f/Mathf.Max(1,hand.Count-1));
+                for (int i=0;i<hand.Count;i++)
                 {
-                    GUILayout.BeginHorizontal();
-                    GUILayout.Label(p == 0 ? (monster ? "You M" : "You S/T") : (monster ? "Opp M" : "Opp S/T"), GUILayout.Width(60));
-                    int n = monster ? DuelState.MonsterSlots : DuelState.SpellSlots;
-                    for (int i = 0; i < n; i++)
-                        GUILayout.Box(Cell(monster ? _state.Monster(p, i) : _state.Spell(p, i)), GUILayout.Width(74), GUILayout.Height(34));
-                    GUILayout.EndHorizontal();
+                    float pos = i-(hand.Count-1)*.5f;
+                    float x = 745+step*pos;
+                    float bend = Mathf.Abs(pos*step)*.065f;
+                    float y = own ? 914+bend : -9-bend;
+                    var matrix = GUI.matrix;
+                    GUIUtility.RotateAroundPivot(dir*pos*step*.026f,new Vector2(x,y+78));
+                    DrawCard(new Rect(x-55,y,110,156),hand[i],!own);
+                    GUI.matrix = matrix;
                 }
-                GUILayout.Label($"   Grave {_state.Zone(p, (byte)OcgDuel.LocGrave).Count}  Banished {_state.Zone(p, (byte)OcgDuel.LocRemoved).Count}  Deck {_state.Zone(p, (byte)OcgDuel.LocDeck).Count}");
+                for (int i=0;i<5;i++)
+                {
+                    float x = 745+dir*(i-2)*176;
+                    Slot(x,530+dir*150,_state.Monster(p,i),"M  "+i);
+                    Slot(x,530+dir*300,_state.Spell(p,i),"S  "+i);
+                }
+                Slot(745-dir*528,530+dir*150,_state.Spell(p,5),"FIELD  5");
+                for (int i=6;i<8;i++)
+                    Slot(745+dir*(i==6 ? -528 : 528),530+dir*300,_state.Spell(p,i),"P  "+i);
+                if (_prompt != null && _prompt.Kind == PromptKind.SelectPlace)
+                {
+                    for (int i=0;i<5;i++)
+                    {
+                        float x = 745+dir*(i-2)*176;
+                        PlaceTarget(x,530+dir*150,p,true,i);
+                        PlaceTarget(x,530+dir*300,p,false,i);
+                    }
+                    PlaceTarget(745-dir*528,530+dir*150,p,false,5);
+                    PlaceTarget(745-dir*528,530+dir*300,p,false,6);
+                    PlaceTarget(745+dir*528,530+dir*300,p,false,7);
+                }
+                float gx = 745+dir*528, gy = 530+dir*150;
+                Paint(new Rect(gx-78,gy-46,156,92),Ink);
+                Caption(new Rect(gx-78,gy-40,156,40),"Grave   "+_state.Zone(p,(byte)OcgDuel.LocGrave).Count,19,accent);
+                Caption(new Rect(gx-78,gy,156,40),"Banished   "+_state.Zone(p,(byte)OcgDuel.LocRemoved).Count,18,Color.white);
+            }
+            for (int i=0;i<2;i++)
+            {
+                var c = _state.Monster(0,5+i);
+                var other = _state.Monster(1,6-i);
+                Slot(745+(i==0 ? -176 : 176),530,c.Present ? c : other,
+                    c.Present ? "YOU  "+(5+i) : other.Present ? "OPP  "+(6-i) : "EX  "+(5+i));
+                int controller = _prompt != null && _prompt.Kind == PromptKind.SelectPlace &&
+                    (_prompt.PlaceBlocked & Prompt.ZoneBit(true,true,(byte)(5+i))) != 0 ? 1 : 0;
+                PlaceTarget(745+(i==0 ? -176 : 176),530,controller,true,controller==0 ? 5+i : 6-i);
             }
         }
 
@@ -343,6 +500,6 @@ namespace NeonHarbor.Duel
             GUI.enabled = true;
         }
 
-        void OnDestroy() { _session?.Dispose(); _cards?.Dispose(); }
+        void OnDestroy() { if (_courtSkin) Destroy(_courtSkin); _session?.Dispose(); _cards?.Dispose(); }
     }
 }

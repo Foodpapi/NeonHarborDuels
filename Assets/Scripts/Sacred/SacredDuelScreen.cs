@@ -98,12 +98,14 @@ namespace NeonHarbor.Sacred
             this.onEnd = onEnd;
             isRpg = onEnd != null;
 
-            // Original harbor backdrop plus the two duelists' portraits.
             CreateFieldArt();
+            Plaque("PlayerPlate",-730,-444,432,142);
+            Plaque("OpponentPlate",730,444,432,142);
+            Plaque("TurnPlate",0,0,172,102);
             oppPortrait = CreateRaw(root, "OppPortrait", actor == null ? SpriteLibrary.Portrait(PortraitKey(this.opponentName)) : Resources.Load<Texture2D>("Crown/Actors/"+actor),
-                new Vector2(110f, 110f), new Vector2(-830f, 360f));
+                new Vector2(110f, 110f), new Vector2(582f, 444f));
             playerPortrait = CreateRaw(root, "PlayerPortrait", actor == null ? SpriteLibrary.Portrait("player") : Resources.Load<Texture2D>("Crown/Actors/"+(avatar ?? "nico")),
-                new Vector2(110f, 110f), new Vector2(-830f, -360f));
+                new Vector2(110f, 110f), new Vector2(-876f, -444f));
 
             codex = CardCodex.Load();
             engine = new DuelEngine(codex, seed: (int)DateTime.Now.Millisecond);
@@ -115,42 +117,30 @@ namespace NeonHarbor.Sacred
             engine.Changed += Refresh;
             engine.Prompt += _ => Refresh();
 
-            phaseText = UIFactory.CreateLabel(root, "Phase", "", 30, new Color(0.95f, 0.95f, 1f),
-                TextAnchor.MiddleCenter, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f),
-                new Vector2(-220f, -90f), new Vector2(220f, -40f));
-            turnText = UIFactory.CreateLabel(root, "Turn", "", 22, new Color(0.6f, 0.75f, 0.95f),
-                TextAnchor.MiddleCenter, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f),
-                new Vector2(-220f, -140f), new Vector2(220f, -95f));
+            var ice = new Color(.52f,.94f,1f);
+            var amber = new Color(1f,.81f,.51f);
+            phaseText = Caption("Phase",0,17,164,40,25,amber);
+            turnText = Caption("Turn",0,-19,164,32,17,ice);
+            playerLpText = Caption("PlayerLp",-670,-423,294,57,29,ice);
+            oppLpText = Caption("OppLp",790,465,294,57,29,amber);
+            playerDeckText = Caption("PlayerDeck",-670,-473,294,38,17,Color.white);
+            oppDeckText = Caption("OppDeck",790,415,294,38,17,Color.white);
 
-            // Left column: portrait on the outside, LP / deck counts just to its right.
-            playerLpText = UIFactory.CreateLabel(root, "PlayerLp", "", 34, new Color(0.4f, 1f, 0.7f),
-                TextAnchor.MiddleLeft, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
-                new Vector2(-760f, -475f), new Vector2(-440f, -425f));
-            oppLpText = UIFactory.CreateLabel(root, "OppLp", "", 34, new Color(1f, 0.55f, 0.55f),
-                TextAnchor.MiddleLeft, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
-                new Vector2(-760f, 425f), new Vector2(-440f, 475f));
-            playerDeckText = UIFactory.CreateLabel(root, "PlayerDeck", "", 20, new Color(0.8f, 0.85f, 0.95f),
-                TextAnchor.MiddleLeft, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
-                new Vector2(-760f, -415f), new Vector2(-440f, -375f));
-            oppDeckText = UIFactory.CreateLabel(root, "OppDeck", "", 20, new Color(0.8f, 0.85f, 0.95f),
-                TextAnchor.MiddleLeft, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
-                new Vector2(-760f, 375f), new Vector2(-440f, 415f));
-
-            nextPhaseButton = MakeButton("NextPhase", "Next Phase", new Vector2(220f, 60f), new Vector2(620f, -40f), () => OnNextPhase());
-            menuButton = MakeButton("Menu", menuLabel, new Vector2(180f, 50f), new Vector2(830f, -40f),
+            nextPhaseButton = MakeButton("NextPhase", "Next Phase", new Vector2(220f, 60f), new Vector2(775f, 100f), () => OnNextPhase());
+            menuButton = MakeButton("Menu", menuLabel, new Vector2(180f, 50f), new Vector2(-810f, 445f),
                 () => { if (isRpg) Finish(); else game.ShowMainMenu(); });
-            extraDeckButton = MakeButton("ExtraDeck", "Extra Deck", new Vector2(190f, 50f), new Vector2(-830f, -40f), () => ShowExtraList());
+            extraDeckButton = MakeButton("ExtraDeck", "Extra Deck", new Vector2(190f, 50f), new Vector2(-810f, -40f), () => ShowExtraList());
 
             logPanel = UIFactory.CreatePanel(root, "LogPanel", new Color(0.02f, 0.04f, 0.08f, 0.9f),
-                new Vector2(0.78f, 0.1f), new Vector2(0.995f, 0.55f), Vector2.zero, Vector2.zero);
+                new Vector2(0.81f, 0.08f), new Vector2(0.988f, 0.55f), Vector2.zero, Vector2.zero);
             logText = UIFactory.CreateLabel(logPanel.transform, "LogText", "", 18, new Color(0.85f, 0.9f, 1f),
                 TextAnchor.UpperLeft, Vector2.zero, Vector2.one, new Vector2(12f, 12f), new Vector2(-12f, -12f));
 
-            handPanel = UIFactory.CreatePanel(root, "HandPanel", new Color(0.03f, 0.05f, 0.1f, 0.75f),
+            handPanel = UIFactory.CreatePanel(root, "HandPanel", Color.clear,
                 new Vector2(0.02f, 0.02f), new Vector2(0.75f, 0.16f), Vector2.zero, Vector2.zero);
 
+            handPanel.GetComponent<Image>().raycastTarget = false;
             BuildField();
-            RenderHand();
 
             contextPanel = UIFactory.CreatePanel(root, "ContextPanel", new Color(0.06f, 0.1f, 0.18f, 0.98f),
                 new Vector2(0.22f, 0.2f), new Vector2(0.78f, 0.8f), Vector2.zero, Vector2.zero);
@@ -183,7 +173,7 @@ namespace NeonHarbor.Sacred
 
         void BuildField()
         {
-            const float slotW = 150f, slotH = 96f, gap = 16f;
+            const float slotW = 136f, slotH = 136f, gap = 44f;
             float rowWidth = 5f * slotW + 4f * gap;
             float x0 = (slotW - rowWidth) * 0.5f;
 
@@ -191,15 +181,15 @@ namespace NeonHarbor.Sacred
             {
                 int z = i;
                 float x = x0 + (i == 5 ? 1 : i) * (slotW + gap);
-                oppMonsterButtons.Add(MakeSlot("OppMonster" + i, new Vector2(slotW, slotH), new Vector2(-x, i == 5 ? 0f : 300f), () => OnOppMonsterClicked(z)));
-                playerMonsterButtons.Add(MakeSlot("PlayerMonster" + i, new Vector2(slotW, slotH), new Vector2(x, i == 5 ? 0f : -300f), () => OnPlayerMonsterClicked(z)));
+                oppMonsterButtons.Add(MakeSlot("OppMonster" + i, new Vector2(slotW, slotH), new Vector2(-x, i == 5 ? 0f : 145f), () => OnOppMonsterClicked(z)));
+                playerMonsterButtons.Add(MakeSlot("PlayerMonster" + i, new Vector2(slotW, slotH), new Vector2(x, i == 5 ? 0f : -145f), () => OnPlayerMonsterClicked(z)));
             }
             for (int i = 0; i < DuelEngine.SpellSlots; i++)
             {
                 int z = i;
                 float x = x0 + (i == 5 ? 1 : i) * (slotW + gap);
-                oppSpellButtons.Add(MakeSlot("OppSpell" + i, new Vector2(slotW, 78f), new Vector2(-x, 200f), () => { }));
-                playerSpellButtons.Add(MakeSlot("PlayerSpell" + i, new Vector2(slotW, 78f), new Vector2(x, -200f), () => OnPlayerSpellClicked(z)));
+                oppSpellButtons.Add(MakeSlot("OppSpell" + i, new Vector2(slotW, slotH), new Vector2(-x, 290f), () => { }));
+                playerSpellButtons.Add(MakeSlot("PlayerSpell" + i, new Vector2(slotW, slotH), new Vector2(x, -290f), () => OnPlayerSpellClicked(z)));
             }
 
             MakeButton("Swing", "Pendulum", new Vector2(190f,50f), new Vector2(-830f,-105f),
@@ -232,11 +222,44 @@ namespace NeonHarbor.Sacred
             ShowContext(labels,actions);
         }
 
+        void Plaque(string name,float x,float y,float w,float h)
+        {
+            var center = new Vector2(.5f,.5f);
+            var pos = new Vector2(x,y);
+            var half = new Vector2(w,h)*.5f;
+            UIFactory.CreatePanel(root,name,new Color(.03f,.075f,.11f,.94f),center,center,pos-half,pos+half);
+            UIFactory.CreatePanel(root,name+"Trim",new Color(.95f,.78f,.46f),center,center,
+                pos+new Vector2(-half.x,half.y-3),pos+half);
+        }
+
+        Text Caption(string name,float x,float y,float w,float h,int size,Color color)
+        {
+            var center = new Vector2(.5f,.5f);
+            var pos = new Vector2(x,y);
+            var half = new Vector2(w,h)*.5f;
+            var label = UIFactory.CreateLabel(root,name,"",size,color,TextAnchor.MiddleCenter,center,center,pos-half,pos+half);
+            label.resizeTextForBestFit = true;
+            label.resizeTextMaxSize = size;
+            label.resizeTextMinSize = 12;
+            label.fontStyle = FontStyle.Bold;
+            return label;
+        }
+
+        readonly Dictionary<Button,RawImage> faces = new Dictionary<Button,RawImage>();
+
         Button MakeSlot(string name, Vector2 size, Vector2 pos, Action onClick)
         {
             var button = UIFactory.CreateButton(root, name, "", size, pos, onClick);
             var label = button.GetComponentInChildren<Text>();
-            if (label != null) label.fontSize = 16;
+            button.GetComponent<Image>().color = Color.clear;
+            CreateRaw(button.transform,"Socket",SunCourt.Stone,size,Vector2.zero);
+            faces[button] = CreateRaw(button.transform,"Face",null,new Vector2(80,112),new Vector2(0,9));
+            label.transform.SetAsLastSibling();
+            label.fontSize = 16;
+            label.resizeTextForBestFit = true;
+            label.resizeTextMinSize = 11;
+            label.resizeTextMaxSize = 16;
+            label.gameObject.AddComponent<Outline>().effectColor = Color.black;
             return button;
         }
 
@@ -263,8 +286,8 @@ namespace NeonHarbor.Sacred
             rect.offsetMax = Vector2.zero;
 
             RawImage raw = go.GetComponent<RawImage>();
-            raw.texture = SpriteLibrary.Field();
-            raw.color = new Color(1f, 1f, 1f, 0.55f);
+            raw.texture = SunCourt.Court ? SunCourt.Court : SpriteLibrary.Field();
+            raw.color = Color.white;
             raw.raycastTarget = false;
         }
 
@@ -676,10 +699,10 @@ namespace NeonHarbor.Sacred
                 releaseButton.GetComponentInChildren<Text>().text = engine.CaptiveMemories == 0 ?
                     "All memories free" : "Return memory  /  " + engine.CaptiveMemories + " left";
             }
-            phaseText.text = "Phase: " + engine.Phase;
+            phaseText.text = engine.Phase.ToString().ToUpperInvariant();
             turnText.text = engine.GameOver
                 ? (engine.Winner == Human ? "You win!" : "You lose")
-                : $"Turn {engine.TurnNumber} · {(engine.TurnPlayer == Human ? "your turn" : "opponent's turn")}";
+                : $"Turn {engine.TurnNumber} · {(engine.TurnPlayer == Human ? "YOU" : "RIVAL")}";
             playerLpText.text = "You: " + engine.Sides[Human].LP + " LP";
             oppLpText.text = opponentName + ": " + engine.Sides[Ai].LP + " LP";
             playerDeckText.text = "Deck " + engine.Sides[Human].Deck.Count + " · Grave " + engine.Sides[Human].Grave.Count + " · Extra " + engine.Sides[Human].Extra.Count;
@@ -721,20 +744,24 @@ namespace NeonHarbor.Sacred
             var f = engine.Sides[side];
             for (int i = 0; i < DuelEngine.MonsterSlots; i++)
             {
-                var c = f.Monsters[i];
-                monsterButtons[i].GetComponentInChildren<Text>().text = DescribeCard(c, side, isMonster: true);
-                monsterButtons[i].GetComponent<Image>().color = c == null
-                    ? new Color(0.12f, 0.16f, 0.24f, 0.6f)
-                    : (c.Set ? new Color(0.25f, 0.2f, 0.35f, 0.9f) : new Color(0.16f, 0.28f, 0.42f, 0.95f));
+                RenderSlot(monsterButtons[i],f.Monsters[i],side,true);
             }
-            for (int i = 0; i < DuelEngine.SpellSlots; i++)
-            {
-                var c = f.Spells[i];
-                spellButtons[i].GetComponentInChildren<Text>().text = DescribeCard(c, side, isMonster: false);
-                spellButtons[i].GetComponent<Image>().color = c == null
-                    ? new Color(0.10f, 0.2f, 0.18f, 0.6f)
-                    : (c.Set ? new Color(0.25f, 0.2f, 0.35f, 0.9f) : new Color(0.12f, 0.3f, 0.25f, 0.95f));
-            }
+            for (int i=0;i<DuelEngine.SpellSlots;i++)
+                RenderSlot(spellButtons[i],f.Spells[i],side,false);
+        }
+
+        void RenderSlot(Button button,DuelCard c,int side,bool monster)
+        {
+            var face = faces[button];
+            var label = button.GetComponentInChildren<Text>();
+            bool hidden = c != null && (c.Set || (!c.FaceUp && side==Ai));
+            face.texture = c == null ? null : hidden ? SunCourt.Back :
+                LocalLibrary.Available(c.Def.id) ? LocalLibrary.Picture(c.Def.id-1000000000) : SpriteLibrary.Card(c.Def.id);
+            face.enabled = face.texture != null;
+            face.rectTransform.localRotation = Quaternion.Euler(0,0,monster && c != null && c.DefensePosition ? 90 : 0);
+            label.text = hidden ? "" : DescribeCard(c,side,monster);
+            label.alignment = face.enabled ? TextAnchor.LowerCenter : TextAnchor.MiddleCenter;
+            label.color = side==Human ? new Color(.72f,1f,1f) : new Color(1f,.87f,.62f);
         }
 
         string DescribeCard(DuelCard c, int side, bool isMonster)
@@ -760,7 +787,7 @@ namespace NeonHarbor.Sacred
             {
                 int index = handButtons.Count;
                 int count = hand.Count;
-                var btn = MakeButton("Hand" + index, "", new Vector2(140f, 128f),
+                var btn = MakeButton("Hand" + index, "", new Vector2(126f, 158f),
                     new Vector2(-(count - 1) * 71f + index * 142f, -450f), () => OnHandClicked(index));
 
                 // Card art fills the top of the button; the name and stats sit below it.
@@ -769,11 +796,11 @@ namespace NeonHarbor.Sacred
                 {
                     RectTransform lr = label.rectTransform;
                     lr.anchorMin = new Vector2(0f, 0f);
-                    lr.anchorMax = new Vector2(1f, 0.36f);
+                    lr.anchorMax = new Vector2(1f, 0.27f);
                     lr.offsetMin = new Vector2(4f, 2f);
                     lr.offsetMax = new Vector2(-4f, 0f);
                 }
-                handArt.Add(CreateRaw(btn.transform, "Art", null, new Vector2(132f, 84f), new Vector2(0f, 22f)));
+                handArt.Add(CreateRaw(btn.transform, "Art", null, new Vector2(82f, 112f), new Vector2(0f, 20f)));
                 handButtons.Add(btn);
             }
             for (int i = 0; i < handButtons.Count; i++)
@@ -782,7 +809,9 @@ namespace NeonHarbor.Sacred
                 btn.gameObject.SetActive(i < hand.Count);
                 if (i >= hand.Count) continue;
                 btn.GetComponent<RectTransform>().anchoredPosition =
-                    new Vector2((i - (hand.Count - 1) * 0.5f) * Mathf.Min(142f, 900f / Mathf.Max(1, hand.Count-1)), -450f);
+                    new Vector2((i - (hand.Count - 1) * 0.5f) * Mathf.Min(130f, 810f / Mathf.Max(1, hand.Count-1)), -450f);
+                if (btn.transform.GetSiblingIndex() > contextPanel.transform.GetSiblingIndex())
+                    btn.transform.SetSiblingIndex(contextPanel.transform.GetSiblingIndex());
                 var c = hand[i];
                 string stats = c.Def.IsMonster
                     ? c.Def.level + "★ " + c.Def.atk + "/" + c.Def.def

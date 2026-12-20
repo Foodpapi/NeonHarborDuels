@@ -69,7 +69,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 ## 3. Status dashboard (UPDATE EVERY SESSION)
 
-**Last updated:** 2026-12-19 by SubQ Savant 1.4, Session 16 (start menu + Starter Deck: Pegasus).
+**Last updated:** 2026-12-19 by Codex, Session 17 (Sun Court, pending Unity verification).
 
 | Milestone | Title | Items | `[x]` | `[~]` | `[ ]` | Gate |
 |---|---|---|---|---|---|---|
@@ -409,6 +409,7 @@ Engine/host/state, verified by real duels.
 
 | ID | Severity | Issue | Where | Plan |
 |---|---|---|---|---|
+| R-COURT | Medium | Sun Court layouts await Play Mode validation | DuelDebugView and SacredDuelScreen | Check zone clicks, hover previews, card concealment and scaling. |
 | R-13 | High | Built-in card changes await Unity compilation and PlayMode verification. Imported effect scripts remain catalogue-only. Some targets are automatically chosen and triggered effects can still resolve inside an existing chain. | Sacred/DuelEngine.cs | Run CardEffectTests, verify prompts and integrate a validated script runtime separately. |
 | R-02 | **High** | `OcgNative` layouts/signatures were written without re-checking the header in-session; wrong layout = crash or silent garbage. | `OcgNative.cs` | M1-02 |
 | R-03 | High | Dispose race: main thread disposes `OcgDuel`/host while the duel thread may be inside the core. | `DuelSession.Dispose`, `YgoProLoopbackHost` | M2-18 (stop flag + join the thread, then destroy the duel on that thread) |
@@ -529,6 +530,8 @@ Add every new dependency here with its license and where it is used.
 | 15 | 2026-12-19 | SubQ Savant 1.4 (OpenCode) | Use Starter Deck: Pegasus as the ocgcore starting deck | `Assets/StreamingAssets/Data/StarterDeckPegasus.ydk` (official 50-card TCG-NA SDP list, stored as passcodes; each name mapped through cards.cdb), `DeckListFile` loader, `WorldController` falls back to it when the collection has no legal deck, `DuelDebugView.Begin` defaults to it when no deck is supplied, `OcgBridgeTests.StarterDeckPegasusPresetIsComplete` checks all 50 codes resolve. | Mapping script over cards.cdb: 50/50 names found, all unique ids. Full PlayMode suite **81/81 passed**, including `StarterDeckPegasusPresetIsComplete` and the OcgBridge duel against WindBot. | Manual check of the duel UI. |
 
 | 16 | 2026-12-19 | SubQ Savant 1.4 (OpenCode) | Add a New Game / Load Game choice at startup and a direct Pegasus-duel entry | `GameBootstrapper` now opens `MainMenuUI` on boot (Main and MainDebug alike) instead of dropping into the campaign. `MainMenuUI` gained Continue (disabled when no save exists), a two-step New Game, and "Duel with Starter Deck: Pegasus" (ocgcore duel, EventSystem disabled while it runs). `SaveData` gained `Exists` and `ResetForNewGame`; New Game resets Crown/simulation/money/collection/deck/flags/overworld position, reseeds via `SacredRpg.EnsureSave`, clears the Crown arrival message and restarts the campaign. `OverworldIntegrationTests` now asserts the menu is the boot screen. Also fixed the local WindBot layout: the earlier move merged into the case-insensitive `Local/windbot` clone, so the runtime now lives at `Local/WindBotRuntime`. | Full PlayMode suite **81/81 passed** (OcgBridge duel vs WindBot playing the Pegasus preset on the human side, 0 retries); batchmode compile after the final edit: **0 errors**. | Clicking through the new menu buttons and the Pegasus duel by hand. |
+
+| 17 | 2026-12-19 | Codex | Redesign both duel fields | Sun Court art, native field with selectable zones and card inspection, campaign slots and HUD | check.py, validate.py, CheckCrown.py and zone geometry passed | No Unity available. Verify input, local artwork and display scaling in Play Mode. |
 
 ## 13. Quick reference
 
