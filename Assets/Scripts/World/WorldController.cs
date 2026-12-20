@@ -75,10 +75,14 @@ namespace NeonHarbor.World
         {
             if (!_opponents.TryGetValue(opponentId, out var opp)) { Debug.LogError("Unknown opponent " + opponentId); _dialogue.Resume(); return; }
 
-            string problem;
+            Sacred.SacredRpg.Boot();
+            string problem = null;
             DeckBuilder.Result deck;
-            using (var cards = new CdbCardSource(LocalDuelPaths.CardsCdb))
-                deck = DeckBuilder.FromCollection(SaveData.Current, cards, out problem);
+            if (Sacred.NicoStarter.TryNative(SaveData.Current.deck,out var codes))
+                deck = new DeckBuilder.Result { Main = codes, Extra = System.Array.Empty<uint>() };
+            else
+                using (var cards = new CdbCardSource(LocalDuelPaths.CardsCdb))
+                    deck = DeckBuilder.FromCollection(SaveData.Current, cards, out problem);
             if (deck == null && DeckListFile.TryLoadStarterDeckPegasus(out var starterMain, out var starterExtra))
             {
                 // Starting deck: Starter Deck: Pegasus until the collection can field a legal deck.

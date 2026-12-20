@@ -8,7 +8,7 @@ namespace NeonHarborDuels.UI
 {
     /// <summary>
     /// Title screen shown when the game starts (Main and MainDebug alike): new game, continue,
-    /// a real-rules duel with the Starter Deck: Pegasus preset, and the standalone modes.
+    /// and the standalone modes.
     /// </summary>
     public sealed class MainMenuUI : IGameScreen
     {
@@ -37,12 +37,11 @@ namespace NeonHarborDuels.UI
 
             _newGameButton = Button("NewGameButton", "New Game", 0f, 98f, OnNewGame);
 
-            Button("PegasusButton", "Duel with Starter Deck: Pegasus", 0f, 16f, () => game.StartPegasusDuel());
-            Button("PlayButton", "Enter the Harbor", 0f, -66f, () => game.ShowOverworld());
-            Button("SacredButton", "Sacred Duel (Modern Rules)", 0f, -148f, () => game.StartSacredDuel());
-            Button("SacredRpgButton", "Sacred RPG", 0f, -230f, () => game.ShowSacredRpg());
-            Button("CollectionButton", "Collection", 0f, -312f, () => game.ShowCollection());
-            Button("QuitButton", "Quit", 0f, -394f, () => game.Quit());
+            Button("PlayButton", "Enter the Harbor", 0f, 16f, () => game.ShowOverworld());
+            Button("SacredButton", "Sacred Duel (Modern Rules)", 0f, -66f, () => game.StartSacredDuel());
+            Button("SacredRpgButton", "Sacred RPG", 0f, -148f, () => game.ShowSacredRpg());
+            Button("CollectionButton", "Collection", 0f, -230f, () => game.ShowCollection());
+            Button("QuitButton", "Quit", 0f, -312f, () => game.Quit());
 
             Label("Footer", "Unity 2022.3.55f1 LTS  ·  built-in render pipeline", 18,
                 new Color(0.45f, 0.55f, 0.70f), TextAnchor.MiddleCenter, 0f, -480f, 40f, 1000f);

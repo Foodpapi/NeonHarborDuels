@@ -125,30 +125,6 @@ namespace NeonHarborDuels.Bootstrap
             Log("new game started.");
         }
 
-        /// <summary>Start menu: play a real-rules ocgcore duel with the Starter Deck: Pegasus preset.</summary>
-        public void StartPegasusDuel()
-        {
-            var duel = FindObjectOfType<DuelDebugView>();
-            if (duel == null) { Log("duel view is not available."); return; }
-            if (!DeckListFile.TryLoadStarterDeckPegasus(out var main, out var extra)) { Log("Starter Deck: Pegasus not found."); return; }
-
-            var events = EventSystem.current;
-            if (events != null) events.enabled = false; // keep the menu behind the duel inert
-            try
-            {
-                duel.Begin(main, extra, "Harbor Bot", "BE2025", winner =>
-                {
-                    if (events != null) events.enabled = true;
-                    ShowMainMenu();
-                });
-            }
-            catch (Exception e)
-            {
-                if (events != null) events.enabled = true;
-                Log("duel failed to start: " + e.Message);
-            }
-        }
-
         public void ShowCollection()
         {
             ShowScreen("Collection", new Color(0.02f, 0.03f, 0.07f, 0.96f),
@@ -210,26 +186,46 @@ namespace NeonHarborDuels.Bootstrap
             if (opp == null) return;
             SacredRpg.Boot();
 
+            void Complete(bool win)
+            {
+                var save = SaveData.Current;
+                if (win && avatar == null)
+                {
+                    save.money += opp.rewardMoney;
+                    if (opp.rewardCards != null)
+                        foreach (int c in opp.rewardCards) save.AddCard((uint)c,1);
+                    save.SetFlag(SacredRpg.WinFlag(opp));
+                    save.Save();
+                }
+                after(win);
+            }
+
+            if (loan == null && NicoStarter.TryNative(SaveData.Current.deck,out var codes))
+            {
+                var duel = FindObjectOfType<DuelDebugView>();
+                if (duel == null) { Debug.LogError("Missing campaign duel view."); Complete(false); return; }
+                var events = EventSystem.current;
+                bool restore = events != null && events.enabled;
+                if (restore) events.enabled = false;
+                if (currentScreenObject != null) currentScreenObject.SetActive(false);
+                void Return(int winner)
+                {
+                    if (restore && events != null) events.enabled = true;
+                    if (currentScreenObject != null) currentScreenObject.SetActive(true);
+                    Complete(winner == 0);
+                }
+                try { duel.Begin(codes,Array.Empty<uint>(),opp.displayName,"BE2025",Return,concordance); }
+                catch (Exception e) { Debug.LogException(e); Return(-1); }
+                return;
+            }
+
             int[] main = loan?.mainDeck ?? SacredRpg.BuildMainDeck();
             int[] extra = loan?.extraDeck ?? SacredRpg.BuildExtraDeck();
-
             ShowScreen("SacredDuel", new Color(0.02f, 0.03f, 0.07f, 0.96f),
                 root => new SacredDuelScreen(this, root, main, extra,
-                    opp.mainDeck != null ? opp.mainDeck : new int[0],
-                    opp.extraDeck != null ? opp.extraDeck : new int[0],
-                    opp.displayName, actor == null ? "Back to Hub" : "Withdraw", win =>
-                    {
-                        var save = SaveData.Current;
-                        if (win && avatar == null)
-                        {
-                            save.money += opp.rewardMoney;
-                            if (opp.rewardCards != null)
-                                foreach (int c in opp.rewardCards) save.AddCard((uint)c, 1);
-                            save.SetFlag(SacredRpg.WinFlag(opp));
-                            save.Save();
-                        }
-                        after(win);
-                    }, actor, concordance, avatar));
+                    opp.mainDeck ?? Array.Empty<int>(), opp.extraDeck ?? Array.Empty<int>(),
+                    opp.displayName, actor == null ? "Back to Hub" : "Withdraw",
+                    Complete, actor, concordance, avatar));
             Log("sacred rpg duel vs " + opp.displayName + ".");
         }
 
@@ -379,4 +375,3 @@ namespace NeonHarborDuels.Bootstrap
         }
     }
 }
-

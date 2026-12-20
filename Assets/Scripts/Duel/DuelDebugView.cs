@@ -21,7 +21,8 @@ namespace NeonHarbor.Duel
         System.Action<int> _onFinished;
         int _finishedWinner = -2;
 
-        readonly DuelState _state = new();
+        DuelState _state = new();
+        int _memories, _returnedOn;
         readonly object _lock = new();
         readonly List<byte[]> _incoming = new();
         readonly Queue<byte[]> _prompts = new();
@@ -38,11 +39,17 @@ namespace NeonHarbor.Duel
         ulong _announceMask;
         byte[] _undecoded;
 
-        void Start() { if (autoStart) Begin(playerMain, playerExtra, botName, botDeck, null); }
+        void Start() { if (autoStart && !IsRunning) Begin(playerMain, playerExtra, botName, botDeck, null); }
 
         /// <summary>Starts a duel. onFinished(winner) runs on the main thread: 0 you, 1 bot, 2 draw.</summary>
-        public void Begin(uint[] main, uint[] extra, string opponentName, string opponentDeck, System.Action<int> onFinished)
+        public void Begin(uint[] main, uint[] extra, string opponentName, string opponentDeck, System.Action<int> onFinished, bool concordance = false)
         {
+            if (_session != null) throw new System.InvalidOperationException("A duel is already running.");
+            _state = new DuelState();
+            _idle = null; _battle = null; _prompt = null; _undecoded = null;
+            _incoming.Clear(); _prompts.Clear(); _zones.Clear(); _picked.Clear();
+            _scroll = Vector2.zero; _status = "Starting...";
+            _memories = concordance ? 3 : 0; _returnedOn = -1;
             _rival = string.IsNullOrEmpty(opponentName) ? "Opponent" : opponentName;
             Sacred.LocalLibrary.Read();
             _onFinished = onFinished;
@@ -62,7 +69,14 @@ namespace NeonHarbor.Duel
             _session.Prompt += p => { lock (_lock) _prompts.Enqueue(p); };
             _session.Failed += e => { lock (_lock) { _status = "Error: " + e.Message; _finishedWinner = -1; } };
             _session.Finished += w => { lock (_lock) { _status = w == 0 ? "You win" : w == 1 ? "Bot wins" : "Draw"; _finishedWinner = w; } };
-            _session.Start(opponentName, opponentDeck);
+            try { _session.Start(opponentName, opponentDeck); }
+            catch
+            {
+                _session.Dispose(); _session = null;
+                _cards.Dispose(); _cards = null;
+                _onFinished = null;
+                throw;
+            }
             enabled = true;
         }
 
@@ -114,7 +128,7 @@ namespace NeonHarbor.Duel
             _finishAt = -1f; _finishedWinner = -2;
             var cb = _onFinished; _onFinished = null;
             enabled = false;
-            cb?.Invoke(winner);
+            cb?.Invoke(winner == 0 && _memories > 0 ? 1 : winner);
         }
 
         string Name(uint code) => _cards.Name(code);
@@ -203,11 +217,23 @@ namespace NeonHarbor.Duel
             Paint(new Rect(1490,0,3,1080),Gold);
             Caption(new Rect(1500,24,410,32),"S U N   C O U R T",20,Gold);
             Caption(new Rect(1500,62,410,52),PhaseTitle(),35,Color.white);
-            Caption(new Rect(1500,115,410,35),$"TURN  {_state.TurnCount}    /    {_status}",19,Cyan);
+            var status = _finishedWinner == 0 && _memories > 0 ? "Memories still bound" : _status;
+            Caption(new Rect(1500,115,410,35),$"TURN  {_state.TurnCount}    /    {status}",19,Cyan);
             Paint(new Rect(1520,166,370,2),Gold);
             GUILayout.BeginArea(new Rect(1510,185,390,870));
             _scroll = GUILayout.BeginScrollView(_scroll);
             if (_state.HasAttack) GUILayout.Label($"Last attack: slot {_state.LastAttacker.Sequence} → {(_state.LastTarget.Location == 0 ? "direct" : "slot " + _state.LastTarget.Sequence)}");
+            if (_memories > 0)
+            {
+                GUILayout.Label("Return all memories before winning. One per turn.");
+                GUI.enabled = _idle != null && _state.TurnPlayer == 0 && _returnedOn != _state.TurnCount;
+                if (GUILayout.Button("Return memory  /  "+_memories+" left"))
+                {
+                    _returnedOn = _state.TurnCount;
+                    _memories--;
+                }
+                GUI.enabled = true;
+            }
             if (_idle != null) DrawIdle();
             else if (_battle != null) DrawBattle();
             else if (_prompt != null) DrawPrompt();

@@ -117,14 +117,21 @@ namespace NeonHarbor.Sacred
                     description=c.text, stats=c.IsMonster ? $"{c.race} {c.attribute} Lv {c.level} • {c.atk} / {c.def}" : ""});
             }
             pool.AddRange(Read());
+            foreach (uint id in NicoStarter.Cards)
+            {
+                int number = (int)id-1000000000;
+                if (!pool.Exists(e=>e.InventoryId==(int)id))
+                    pool.Add(new Entry {number=number, name="Pegasus #"+number, category="Starter Deck: Pegasus",
+                        description="Restore the local card import for artwork and card details."});
+            }
             mode=0; query=""; error=""; Filter(); Open=true;
             if(matches.Count>0) selected=matches[0];
         }
         void OnDisable() { Open=false; }
-        int Count(CardDef c)
+        int Count(Entry entry)
         {
             int n=0;
-            foreach(uint id in draft) if(id==(uint)c.id)n++;
+            foreach(uint id in draft) if(id==(uint)entry.InventoryId)n++;
             return n;
         }
         const int Spread=32;
@@ -136,8 +143,8 @@ namespace NeonHarbor.Sacred
             foreach(var e in pool)
             {
                 if(mode==1 && e.Saved(SaveData.Current)<=0) continue;
-                if(mode==2 && (e.card==null || Count(e.card)==0)) continue;
-                if(mode==3 && e.card==null) continue;
+                if(mode==2 && Count(e)==0) continue;
+                if(mode==3 && e.card==null && !NicoStarter.Contains((uint)e.InventoryId)) continue;
                 if(needle.Length>0)
                 {
                     e.search ??= e.name+" "+e.number+" "+e.category+" "+e.stats+" "+e.description;
@@ -157,6 +164,19 @@ namespace NeonHarbor.Sacred
         }
         public static string Validate(List<uint> cards, CardCodex db, Func<int,int> owned)
         {
+            if (cards.Exists(id => NicoStarter.Contains(id) && !Available((int)id)))
+            {
+                if (!NicoStarter.TryNative(cards,out _))
+                    return "Pegasus needs 40–60 local cards. Remove original Harbor cards or switch decks.";
+                var used = new Dictionary<uint,int>();
+                foreach (uint id in cards)
+                {
+                    used.TryGetValue(id,out int copies);
+                    if (copies >= 3 || copies >= owned((int)id)) return "Too many copies of #"+(id-1000000000u);
+                    used[id] = copies+1;
+                }
+                return "";
+            }
             int main=0, extra=0;
             var counts=new Dictionary<uint,int>();
             foreach(uint id in cards)
@@ -255,7 +275,7 @@ namespace NeonHarbor.Sacred
                     Fill(new Rect(cell.x+3,cell.y+3,110,2),new Color(1,1,1,.24f));
                     Fill(new Rect(cell.x+4,cell.y+5,2,149),new Color(1,1,1,.12f));
                     int n=e.Saved(SaveData.Current);
-                    int used=e.card==null?0:Count(e.card);
+                    int used=Count(e);
                     if(n>0 || used>0)
                     {
                         var badge=new Rect(cell.xMax-48,cell.yMax-25,45,22);
@@ -304,20 +324,21 @@ namespace NeonHarbor.Sacred
             scroll=GUI.BeginScrollView(new Rect(1072,512,325,108),scroll,new Rect(0,0,300,h));
             Print(new Rect(0,0,298,h),desc,16,0xe3e8ef);
             GUI.EndScrollView();
-            int saved=e.Saved(SaveData.Current), count=c==null?0:Count(c);
+            int saved=e.Saved(SaveData.Current), count=Count(e);
             bool writable=!SaveData.Current.ReadOnly;
-            string info=c==null?"Collection only • no duel rules":(Available(c.id)?"Loan 3   •   ":"")+"In deck "+count+"/3";
+            bool starter=NicoStarter.Contains((uint)e.InventoryId);
+            string info=starter ? "Pegasus   •   In deck "+count+"/3" : c==null?"Collection only • no duel rules":(Available(c.id)?"Loan 3   •   ":"")+"In deck "+count+"/3";
             Print(new Rect(1061,622,346,38),"Owned "+saved+"   •   "+info,15,0x9ce5de,true);
             bool debug=DeckDebugAccess.Enabled; // DEBUG
-            bool room=c!=null && (c.IsExtraDeck?extra<15:main<60);
-            if(Button(new Rect(1066,664,160,43),"Add to deck",writable && room && count<3 && (debug || count<SacredRpg.Owned(c.id)),true))
+            bool room=starter ? main<60 : c!=null && (c.IsExtraDeck?extra<15:main<60);
+            if(Button(new Rect(1066,664,160,43),"Add to deck",writable && room && count<3 && (debug || count<SacredRpg.Owned(e.InventoryId)),true))
             {
                 error="";
                 if(debug && count>=saved) Grant(e,count+1-saved); // DEBUG
-                if(count<e.Saved(SaveData.Current) || (!debug && count<SacredRpg.Owned(c.id)))draft.Add((uint)c.id);
+                if(count<e.Saved(SaveData.Current) || (!debug && count<SacredRpg.Owned(e.InventoryId)))draft.Add((uint)e.InventoryId);
             }
             if(Button(new Rect(1238,664,164,43),"Remove",count>0)){
-                draft.Remove((uint)c.id);error="";
+                draft.Remove((uint)e.InventoryId);error="";
                 if(mode==2 && count==1)Filter(true);
             }
             if(debug) // DEBUG
@@ -360,7 +381,7 @@ namespace NeonHarbor.Sacred
             int extra=0,missing=0;
             foreach(uint id in draft){
                 var c=SacredRpg.Codex.Get((int)id);
-                if(c==null) missing++; else if(c.IsExtraDeck)extra++;
+                if(c==null) { if(!NicoStarter.Contains(id)) missing++; } else if(c.IsExtraDeck)extra++;
             }
             int main=draft.Count-extra-missing;
             Print(new Rect(31,9,455,51),"Card binder"+(DeckDebugAccess.Enabled?"   /   DEBUG":""),29,0xffda93,false,true); // DEBUG
@@ -376,7 +397,12 @@ namespace NeonHarbor.Sacred
                 if(Button(new Rect(622+103*i,66,99,41),tabs[i],true,mode==i))next=i;
             if(q!=query || next!=mode){query=q;mode=next;Filter();}
             if(missing>0 && Button(new Rect(1052,65,364,41),"Remove "+missing+" missing from draft"))
-                draft.RemoveAll(x=>SacredRpg.Codex.Get((int)x)==null);
+                draft.RemoveAll(x=>!NicoStarter.Contains(x) && SacredRpg.Codex.Get((int)x)==null);
+            if(missing==0 && Button(new Rect(1052,65,364,41),"Load Pegasus into draft",!SaveData.Current.ReadOnly))
+            {
+                draft.Clear(); draft.AddRange(NicoStarter.Cards);
+                error="Review the draft, then save to equip it."; Filter();
+            }
             Binder();
             Inspector(main,extra);
             var status=SaveData.Current.ReadOnly?"Protected save. Changes disabled.":error;

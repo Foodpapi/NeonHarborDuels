@@ -65,39 +65,12 @@ namespace NeonHarbor.Sacred
         public static void EnsureSave()
         {
             var save = SaveData.Current;
-            if (save.deck != null && save.deck.Count > 0)
-            {
-                if (!save.HasFlag("beacon_pack"))
-                {
-                    save.AddCard(25u, 2);
-                    save.AddCard(26u, 1);
-                    save.SetFlag("beacon_pack");
-                    save.Save();
-                }
-                return;
-            }
-            save.SetFlag("beacon_pack");
-
-            // Preserve currency and purchases when an old save has an empty deck.
-            save.deck.Clear();
-            foreach (int id in SacredDecks.PlayerMain)
-            {
-                save.deck.Add((uint)id);
-                save.collection.TryGetValue((uint)id, out var n);
-                save.collection[(uint)id] = n + 1;
-            }
-            foreach (int id in SacredDecks.PlayerExtra)
-            {
-                save.deck.Add((uint)id);
-                save.collection.TryGetValue((uint)id, out var n);
-                save.collection[(uint)id] = n + 1;
-            }
-            save.Save();
+            if (NicoStarter.Seed(save)) save.Save();
         }
 
         public static int Owned(int id)
         {
-            if (LocalLibrary.Available(id)) return 3;
+            if (LocalLibrary.Available(id) && !NicoStarter.Contains((uint)id)) return 3;
             var owned = SaveData.Current.collection;
             if (owned == null) return 0;
             owned.TryGetValue((uint)id, out var n);
@@ -121,7 +94,7 @@ namespace NeonHarbor.Sacred
             foreach (uint code in deck)
             {
                 var def = Codex != null ? Codex.Get((int)code) : null;
-                if (def != null && !def.IsExtraDeck) n++;
+                if (NicoStarter.Contains(code) || (def != null && !def.IsExtraDeck)) n++;
             }
             return n;
         }
@@ -143,6 +116,9 @@ namespace NeonHarbor.Sacred
         public static string CanAddReason(int id)
         {
             var def = Codex != null ? Codex.Get(id) : null;
+            if (SaveData.Current.deck.Exists(code => NicoStarter.Contains(code) && !LocalLibrary.Available((int)code)) &&
+                !LocalLibrary.Available(id) && !NicoStarter.Contains((uint)id))
+                return "Original Harbor cards cannot be mixed with the Pegasus deck.";
             if (def == null) return "Unknown card.";
             int inDeck = CountInDeck(id);
             if (inDeck >= Owned(id)) return "You do not own another copy.";
@@ -243,4 +219,3 @@ namespace NeonHarbor.Sacred
         }
     }
 }
-
