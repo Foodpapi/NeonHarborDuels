@@ -356,7 +356,7 @@ namespace NeonHarbor.Sacred
                 var c = p.Options[i].Card;
                 if (c != null && c.Def.IsTrap) return i;
             }
-            return -1;
+            return 0;
         }
 
         // ------------------------------------------------------------ input
@@ -429,6 +429,11 @@ namespace NeonHarbor.Sacred
             var labels = new List<string> { card.Def.name };
             var actions = new List<Action> { null };
 
+            if (engine.CanActivateMonster(Human,zone))
+            {
+                labels.Add("Activate effect");
+                actions.Add(() => engine.ActivateMonster(Human,zone));
+            }
             if (card.Set)
             {
                 labels.Add("Flip summon");
@@ -449,7 +454,7 @@ namespace NeonHarbor.Sacred
             var labels = new List<string> { card.Def.name };
             var actions = new List<Action> { null };
 
-            if (!card.Def.IsTrap && engine.CanActivateFromHand(Human, card))
+            if (engine.CanActivateSet(Human,zone))
             {
                 labels.Add("Activate");
                 actions.Add(() => engine.ActivateSetCard(Human, zone));
@@ -608,7 +613,7 @@ namespace NeonHarbor.Sacred
             ClearChildren(contextPanel.transform, contextLabels, contextButtons);
         }
 
-        void RebuildPrompt(DuelPrompt prompt)
+        void RebuildPrompt(DuelPrompt prompt, int page = 0)
         {
             ClearChildren(promptPanel.transform, promptLabels, promptButtons);
             if (prompt == null)
@@ -618,20 +623,30 @@ namespace NeonHarbor.Sacred
             }
 
             var title = MakeText(promptPanel.transform, "PromptTitle",
-                prompt.Player == Human ? "Respond to the chain" : "Opponent is responding...", 24, new Color(1f, 0.9f, 0.6f),
+                prompt.Player == Human ? prompt.Text : "Opponent is responding...", 24, new Color(1f, 0.9f, 0.6f),
                 new Vector2(0f, 1f), new Vector2(1f, 1f), new Vector2(16f, -60f), new Vector2(-16f, -16f));
             promptLabels.Add(title);
 
-            for (int i = 0; i < prompt.Options.Count; i++)
+            const int pageSize = 10;
+            int start = page * pageSize;
+            for (int i = start; i < prompt.Options.Count && i < start + pageSize; i++)
             {
                 int index = i;
-                var btn = MakeButton("PromptOption" + i, prompt.Options[i].Label, new Vector2(320f, 48f),
-                    new Vector2(0f, 40f - index * 52f), () => { engine.ResolvePrompt(index); Refresh(); });
+                int slot = i - start;
+                var btn = MakeButton("PromptOption" + i, prompt.Options[i].Label, new Vector2(320f, 46f),
+                    new Vector2((slot / 5 - 0.5f)*335f, 100f - (slot % 5)*50f),
+                    () => { if (engine.Pending == prompt) engine.ResolvePrompt(index); Refresh(); });
                 promptButtons.Add(btn);
             }
-            var pass = MakeButton("PromptPass", prompt.Player == Human ? "Pass" : "Opponent passes", new Vector2(320f, 48f),
-                new Vector2(0f, 40f - prompt.Options.Count * 52f), () => { engine.ResolvePrompt(-1); Refresh(); });
-            promptButtons.Add(pass);
+            if (page > 0)
+                promptButtons.Add(MakeButton("PromptPrev", "Previous", new Vector2(190f,44f),
+                    new Vector2(-220f,-160f), () => RebuildPrompt(prompt,page-1)));
+            if (start + pageSize < prompt.Options.Count)
+                promptButtons.Add(MakeButton("PromptNext", "Next", new Vector2(190f,44f),
+                    new Vector2(220f,-160f), () => RebuildPrompt(prompt,page+1)));
+            if (prompt.Kind == PromptKind.Chain)
+                promptButtons.Add(MakeButton("PromptPass", "Pass", new Vector2(190f,44f),
+                    new Vector2(0f,-160f), () => { if (engine.Pending == prompt) engine.ResolvePrompt(-1); Refresh(); }));
             promptPanel.SetActive(prompt.Player == Human);
         }
 
@@ -814,4 +829,3 @@ namespace NeonHarbor.Sacred
         }
     }
 }
-

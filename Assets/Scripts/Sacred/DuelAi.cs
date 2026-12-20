@@ -31,11 +31,19 @@ namespace NeonHarbor.Sacred
             int side = _side;
 
             _queue.Add(en => { if (en.Phase == Phase.Draw) en.AdvancePhase(); if (en.Phase == Phase.Standby) en.AdvancePhase(); });
+            for (int i = 0; i < DuelEngine.SpellSlots; i++)
+            {
+                int slot = i;
+                _queue.Add(en => {
+                    var c = en.Sides[side].Spells[slot];
+                    if (c != null && c.Def.IsTrap && en.CanActivateSet(side,slot)) en.ActivateSetCard(side,slot);
+                });
+            }
             // 1. Activate useful normal/quick-play spells in hand.
             for (int i = 0; i < e.Sides[side].Hand.Count; i++)
             {
                 var c = e.Sides[side].Hand[i];
-                if (c.Def.IsSpell && (c.Def.RawKind == "Normal" || c.Def.RawKind == "Field"))
+                if (c.Def.IsSpell && (c.Def.RawKind == "Normal" || c.Def.RawKind == "Field" || c.Def.RawKind == "Ritual" || c.Def.RawKind == "Equip"))
                 {
                     var spell = c;
                     _queue.Add(en =>
@@ -108,6 +116,11 @@ namespace NeonHarbor.Sacred
                 }
             });
 
+            for (int i = 0; i < DuelEngine.MonsterSlots; i++)
+            {
+                int slot = i;
+                _queue.Add(en => en.ActivateMonster(side,slot));
+            }
             _queue.Add(en => { if (en.Phase == Phase.Main1) en.AdvancePhase(); });
             // 5. Battle with every available monster.
             _queue.Add(en =>
@@ -223,4 +236,3 @@ namespace NeonHarbor.Sacred
         public bool HasActions => _queue.Count > 0;
     }
 }
-

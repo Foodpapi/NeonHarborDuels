@@ -20,7 +20,7 @@ namespace NeonHarbor.Sacred
 
         public bool FaceUp;
         public CardPosition Position = CardPosition.Attack;
-        public int SetOnTurn = -1, LastDetach = -1;
+        public int SetOnTurn = -1, LastDetach = -1, LastQuick = -1;
         public bool Set;                    // set (face-down) in a spell/trap zone
         public bool SummonedThisTurn;
         public bool NormalSummonedThisTurn;
@@ -28,6 +28,7 @@ namespace NeonHarbor.Sacred
         public bool PositionChangedThisTurn;
         public bool PiercingThisTurn;
         public bool Negated;
+        public int LastingAtk;
         public int TempAtk;                 // this-turn ATK delta
         public int EquipAtk;                // equip spell bonus
         public int Materials;               // Xyz material count
@@ -70,6 +71,7 @@ namespace NeonHarbor.Sacred
         public int HandIndex = -1;
         public EffectDef Effect;
         public int TargetZone = -1;
+        public DuelCard Target;
         public bool IsAttack;
         public int AttackTargetSide = -1;
         public int AttackTargetZone = -1;
@@ -196,6 +198,11 @@ namespace NeonHarbor.Sacred
             normalUsed = pendulumUsed = false;
             Phase = Phase.Draw;
             ResetTurnFlags(side);
+            foreach (var m in OwnMonsters(1 - side))
+            {
+                m.TempAtk = 0;
+                m.PiercingThisTurn = false;
+            }
             // The opening hand is 5 cards, so the very first turn does not draw.
             if (TurnNumber > 1) DrawCard(side);
             Phase = Phase.Standby;
@@ -293,13 +300,13 @@ namespace NeonHarbor.Sacred
         public int EffectiveAtk(int side, DuelCard c)
         {
             if (c == null || !c.Def.IsMonster) return 0;
-            return Mathf.Max(0, c.Def.atk + c.TempAtk + c.EquipAtk + ContinuousDelta(side, c));
+            return Mathf.Max(0, c.Def.atk + c.LastingAtk + c.TempAtk + c.EquipAtk + ContinuousDelta(side, c));
         }
 
         public int EffectiveDef(int side, DuelCard c)
         {
             if (c == null || !c.Def.IsMonster) return 0;
-            return Mathf.Max(0, c.Def.def + ContinuousDelta(side, c));
+            return Mathf.Max(0, c.Def.def);
         }
 
         int ContinuousDelta(int side, DuelCard c)
@@ -316,7 +323,7 @@ namespace NeonHarbor.Sacred
                 for (int i = 0; i < SpellSlots; i++)
                 {
                     var s = fld.Spells[i];
-                    if (s == null) continue;
+                    if (s == null || s.Set || !s.FaceUp || s.Negated) continue;
                     var e = s.Def.effect;
                     if (e == null || e.trigger != EffectTrigger.Continuous) continue;
                     if (e.action == EffectAction.FieldBoost && p == side && RaceMatches(e.race, c.Def))
@@ -529,6 +536,7 @@ namespace NeonHarbor.Sacred
                 f.Monsters[z] = null;
                 ReleaseOverlay(f, m);
                 if (!def.IsXyz) LeaveMonster(f,m);
+                else ClearMonsterState(f,m);
             }
             f.Extra.RemoveAt(extraIndex);
             PlaceMonster(side, zone, card, CardPosition.Attack, true);
@@ -561,8 +569,18 @@ namespace NeonHarbor.Sacred
             c.Materials = 0;
         }
 
-        static void LeaveMonster(Field f, DuelCard c)
+        void ClearMonsterState(Field f, DuelCard c)
         {
+            for (int i = 0; i < SpellSlots; i++)
+                if (f.Spells[i]?.EquipTargetUid == c.Uid) DestroySpell(f.Owner, i);
+            c.LastingAtk = c.TempAtk = c.EquipAtk = 0;
+            c.LastQuick = c.LastDetach = -1;
+            c.PiercingThisTurn = c.Negated = false;
+        }
+
+        void LeaveMonster(Field f, DuelCard c)
+        {
+            ClearMonsterState(f,c);
             ReleaseOverlay(f,c);
             if (c.Def.IsPendulum) { c.FaceUp = true; f.Extra.Add(c); }
             else f.Grave.Add(c);
@@ -661,6 +679,7 @@ namespace NeonHarbor.Sacred
             Log?.Invoke($"Player {side + 1} flip summons {card.Def.name}.");
             Changed?.Invoke();
             TriggerFlip(side, card);
+            TriggerSummon(side, card);
             return true;
         }
 
@@ -695,9 +714,17 @@ namespace NeonHarbor.Sacred
 
         public bool CanActivateFromHand(int side, DuelCard card)
         {
-            if (GameOver || AwaitingResponse || TurnPlayer != side) return false;
+            if (GameOver || _resolving || AwaitingResponse || TurnPlayer != side) return false;
             if (Phase != Phase.Main1 && Phase != Phase.Main2) return false;
             if (card == null || !card.Def.IsSpell) return false;
+            var f = Sides[side];
+            var effect = card.Def.effect;
+            if (effect == null) return false;
+            if (effect.action == EffectAction.BanishDraw && (f.Grave.Count == 0 || f.Deck.Count == 0)) return false;
+            if (effect.action == EffectAction.SpecialSummonHand &&
+                (f.MonsterCount != 0 || !f.Hand.Exists(c => c.Def.IsNormalMonster && c.Def.level <= effect.levelMax))) return false;
+            if (effect.action == EffectAction.Draw && f.Deck.Count < effect.value) return false;
+            if (effect.action == EffectAction.Search && !f.Deck.Exists(c => c.Def.IsMonster && RaceMatches(effect.race,c.Def))) return false;
             var k = card.Def.RawKind;
             return k == "Normal" || k == "QuickPlay" || k == "Continuous" || k == "Equip" || k == "Field" || k == "Ritual";
         }
@@ -712,7 +739,7 @@ namespace NeonHarbor.Sacred
             var eff = card.Def.effect;
             if (eff == null) return false;
 
-            if (card.Def.RawKind == "Ritual") return ResolveRitualSummon(side, card);
+            if (card.Def.RawKind == "Ritual" && !ResolveRitualSummon(side,card,true)) return false;
 
             int target = -1;
             if (eff.action == EffectAction.Equip || eff.action == EffectAction.BoostAtk || eff.action == EffectAction.Pierce)
@@ -721,75 +748,44 @@ namespace NeonHarbor.Sacred
                 if (target < 0) { Log?.Invoke("No valid target."); return false; }
             }
 
-            f.Hand.RemoveAt(handIndex);
+            if (card.Def.RawKind != "Field" && FirstFreeSpellZone(side) < 0) return false;
 
-            if (card.Def.RawKind == "Field")
-            {
-                if (Sides[side].FieldSpell != null) SendToGraveCard(side, Sides[side].FieldSpell);
-                card.FaceUp = true; card.Set = false;
-                Sides[side].FieldSpell = card;
-                Log?.Invoke($"Player {side + 1} activates field spell {card.Def.name}.");
-                Changed?.Invoke();
-                return true;
-            }
-
-            if (card.Def.RawKind == "Continuous" || card.Def.RawKind == "Equip")
-            {
-                int zone = FirstFreeSpellZone(side);
-                if (zone < 0) { f.Hand.Add(card); return false; }
-                card.FaceUp = true; card.Set = false;
-                Sides[side].Spells[zone] = card;
-                if (card.Def.RawKind == "Equip" && target >= 0)
-                {
-                    var monster = Sides[side].Monsters[target];
-                    card.EquipTargetUid = monster != null ? monster.Uid : -1;
-                    if (monster != null) monster.EquipAtk += eff.value;
-                }
-                Log?.Invoke($"Player {side + 1} activates {card.Def.name}.");
-                Changed?.Invoke();
-                return true;
-            }
-
-            AddChain(new ChainLink { Owner = side, Card = card, FromZone = -1, HandIndex = handIndex, Effect = eff, TargetZone = target });
+            AddChain(new ChainLink { Owner = side, Card = card, HandIndex = handIndex, Effect = eff, TargetZone = target });
             OpenResponse(1 - side);
             return true;
         }
 
+        public bool CanActivateSet(int side, int zone)
+        {
+            if (GameOver || _resolving || AwaitingResponse || side != TurnPlayer ||
+                (Phase != Phase.Main1 && Phase != Phase.Main2) || zone < 0 || zone >= SpellSlots) return false;
+            var c = Sides[side].Spells[zone];
+            if (c == null || !c.Set || c.Def.effect == null) return false;
+            if (c.SetOnTurn == TurnNumber && (c.Def.IsTrap || c.Def.RawKind == "QuickPlay")) return false;
+            return c.Def.IsTrap ? c.Def.effect.trigger == EffectTrigger.Continuous : CanActivateFromHand(side,c);
+        }
+
         public bool ActivateSetCard(int side, int zone)
         {
+            if (!CanActivateSet(side,zone)) return false;
             var f = Sides[side];
-            if (zone < 0 || zone >= SpellSlots) return false;
             var card = f.Spells[zone];
-            if (card == null || !card.Set || (card.SetOnTurn == TurnNumber && (card.Def.IsTrap || card.Def.RawKind == "QuickPlay"))) return false;
-            var eff = card.Def.effect;
-            if (eff == null) return false;
-
             if (card.Def.IsTrap)
             {
-                if (!AwaitingResponse || RespondingPlayer != side) { Log?.Invoke("You cannot activate that trap now."); return false; }
-                AddChain(new ChainLink { Owner = side, Card = card, FromZone = zone, Effect = eff, TargetZone = -1 });
-                OpenResponse(1 - side);
+                AddChain(new ChainLink { Owner = side, Card = card, FromZone = zone, Effect = card.Def.effect });
+                OpenResponse(1-side);
                 return true;
             }
-
-            if (CanActivateFromHand(side, card))
-            {
-                int target = -1;
-                if (eff.action == EffectAction.Equip || eff.action == EffectAction.BoostAtk || eff.action == EffectAction.Pierce)
-                {
-                    target = AutoTargetMonster(side, eff.target);
-                    if (target < 0) return false;
-                }
-                card.Set = false;
-                card.FaceUp = true;
-                AddChain(new ChainLink { Owner = side, Card = card, FromZone = zone, Effect = eff, TargetZone = target });
-                OpenResponse(1 - side);
-                return true;
-            }
+            // Reuse the hand activation checks, restoring the exact slot on failure.
+            f.Spells[zone] = null;
+            f.Hand.Add(card);
+            if (ActivateSpell(side,f.Hand.Count-1)) return true;
+            f.Hand.Remove(card);
+            f.Spells[zone] = card;
             return false;
         }
 
-        bool ResolveRitualSummon(int side, DuelCard spell)
+        bool ResolveRitualSummon(int side, DuelCard spell, bool validateOnly)
         {
             var f = Sides[side];
             var eff = spell.Def.effect;
@@ -804,24 +800,25 @@ namespace NeonHarbor.Sacred
             {
                 if (total >= need) break;
                 if (c == monster || !c.Def.IsMonster) continue;
+                if (c.Def.IsXyz || c.Def.IsLink) continue;
                 total += c.LevelOrRank; materials.Add(c);
             }
             foreach (int z in OwnMonsterZones(side))
             {
                 if (total >= need) break;
                 var c = f.Monsters[z];
+                if (c.Def.IsXyz || c.Def.IsLink) continue;
                 total += c.LevelOrRank; materials.Add(c);
             }
             if (total < need) { Log?.Invoke("Not enough ritual materials."); return false; }
 
-            f.Hand.Remove(spell);
-            f.Grave.Add(spell);
+            if (FirstFreeMonsterZone(side) < 0 && !materials.Exists(m => ZoneOfMonster(side,m) >= 0 && ZoneOfMonster(side,m) < 5)) return false;
+            if (validateOnly) return true;
             f.Hand.Remove(monster);
             foreach (var m in materials)
             {
-                f.Hand.Remove(m);
-                for (int i = 0; i < MonsterSlots; i++) if (f.Monsters[i] == m) f.Monsters[i] = null;
-                f.Grave.Add(m);
+                if (f.Hand.Remove(m)) f.Grave.Add(m);
+                else SendToGrave(side,ZoneOfMonster(side,m));
             }
             int zone = FirstFreeMonsterZone(side);
             if (zone < 0) return false;
@@ -864,8 +861,73 @@ namespace NeonHarbor.Sacred
 
         // ---------------------------------------------------------------- chain
 
+        bool CanQuick(int side, DuelCard m)
+        {
+            var e = m?.Def.effect;
+            return e != null && e.trigger == EffectTrigger.Quick && m.FaceUp && !m.Negated &&
+                m.LastQuick != TurnNumber && !Chain.Exists(l => !l.IsAttack && l.Card == m) &&
+                (e.action != EffectAction.Draw || Sides[side].Deck.Count >= e.value) &&
+                (e.action != EffectAction.DetachDestroy || (m.MaterialCards.Count > 0 && Sides[1-side].MonsterCount > 0));
+        }
+
+        public bool CanActivateMonster(int side, int zone)
+        {
+            return !GameOver && !_resolving && !AwaitingResponse && TurnPlayer == side &&
+                (Phase == Phase.Main1 || Phase == Phase.Main2) && zone >= 0 && zone < MonsterSlots &&
+                CanQuick(side,Sides[side].Monsters[zone]);
+        }
+
+        public bool ActivateMonster(int side, int zone)
+        {
+            if (!CanActivateMonster(side,zone)) return false;
+            var m = Sides[side].Monsters[zone];
+            AddChain(new ChainLink { Owner = side, Card = m, FromZone = zone, Effect = m.Def.effect });
+            OpenResponse(1-side);
+            return true;
+        }
+
         void AddChain(ChainLink link)
         {
+            var card = link.Card;
+            var f = Sides[link.Owner];
+            if (!link.IsAttack && link.Effect != null)
+            {
+                if (card.Def.IsMonster && link.Effect.trigger == EffectTrigger.Quick) card.LastQuick = TurnNumber;
+                if (card.Def.IsSpell || card.Def.IsTrap)
+                {
+                    card.Set = false;
+                    if (link.HandIndex >= 0)
+                    {
+                        f.Hand.Remove(card);
+                        if (card.Def.RawKind != "Field")
+                        {
+                            link.FromZone = FirstFreeSpellZone(link.Owner);
+                            f.Spells[link.FromZone] = card;
+                        }
+                    }
+                }
+                var action = link.Effect.action;
+                if (action == EffectAction.Equip || action == EffectAction.Pierce || action == EffectAction.BoostAtk)
+                {
+                    if (link.TargetZone < 0) link.TargetZone = AutoTargetMonster(link.Owner,link.Effect.target);
+                    if (link.TargetZone >= 0) link.Target = f.Monsters[link.TargetZone];
+                }
+                if (action == EffectAction.DetachDestroy)
+                {
+                    f.Grave.Add(card.MaterialCards[0]);
+                    card.MaterialCards.RemoveAt(0);
+                    card.Materials = card.MaterialCards.Count;
+                    card.LastDetach = TurnNumber;
+                }
+                if (action == EffectAction.DestroyMonster || action == EffectAction.DetachDestroy)
+                {
+                    int opp = 1-link.Owner;
+                    var choices = OwnMonsters(opp);
+                    if (action == EffectAction.DestroyMonster) choices.RemoveAll(m => m.DefensePosition);
+                    link.TargetZone = PickZone(opp,choices);
+                    if (link.TargetZone >= 0) link.Target = Sides[opp].Monsters[link.TargetZone];
+                }
+            }
             Chain.Add(link);
             Log?.Invoke($"Player {link.Owner + 1} chains {link.Card.Def.name}.");
         }
@@ -889,7 +951,7 @@ namespace NeonHarbor.Sacred
             for (int i = 0; i < f.Hand.Count; i++)
             {
                 var c = f.Hand[i];
-                if (side == TurnPlayer && !Chain.Exists(l => l.Card == c) && c.Def.IsSpell && c.Def.RawKind == "QuickPlay" && c.Def.effect != null)
+                if (side == TurnPlayer && FirstFreeSpellZone(side) >= 0 && f.MonsterCount > 0 && !Chain.Exists(l => l.Card == c) && c.Def.IsSpell && c.Def.RawKind == "QuickPlay" && c.Def.effect != null)
                     list.Add(new PromptOption { Label = c.Def.name, Card = c, HandIndex = i, Effect = c.Def.effect });
             }
             for (int i = 0; i < SpellSlots; i++)
@@ -899,7 +961,11 @@ namespace NeonHarbor.Sacred
                 var e = c.Def.effect;
                 if (e == null) continue;
                 // Attack-triggered traps can only be chained while an attack is actually pending.
-                bool attackPending = Chain.Exists(l => l.IsAttack);
+                var last = Chain[Chain.Count-1];
+                bool attackPending = Chain.Exists(l => l.IsAttack && l.Owner != side);
+                if (e.action == EffectAction.NegateSpellTrap &&
+                    (last.Owner == side || last.IsAttack || !(last.Card.Def.IsSpell || last.Card.Def.IsTrap || (last.Card.Def.IsPendulum && last.Effect == last.Card.Def.pendulumEffect)))) continue;
+                if (e.action == EffectAction.BoostAtk && f.MonsterCount == 0) continue;
                 bool chainable = (c.Def.IsTrap && (e.trigger == EffectTrigger.Quick
                                                 || (e.trigger == EffectTrigger.OnAttackDeclared && attackPending)))
                                 || (c.Def.IsSpell && e.trigger == EffectTrigger.Quick);
@@ -907,12 +973,11 @@ namespace NeonHarbor.Sacred
             }
             foreach (var m in OwnMonsters(side))
             {
-                if (!m.FaceUp || Chain.Exists(l => l.Card == m)) continue;
-                if (m.Def.effect != null && m.Def.effect.action == EffectAction.DetachDestroy &&
-                    (m.Materials == 0 || m.LastDetach == TurnNumber || Sides[1-side].MonsterCount == 0)) continue;
-                if (m.Def.effect != null && m.Def.effect.trigger == EffectTrigger.Quick)
+                if (CanQuick(side,m))
                     list.Add(new PromptOption { Label = m.Def.name + " (effect)", Card = m, Zone = ZoneOfMonster(side, m), Effect = m.Def.effect });
             }
+            if (Chain[Chain.Count-1].Card.Def.RawKind == "Counter")
+                list.RemoveAll(o => o.Card.Def.RawKind != "Counter");
             return list;
         }
 
@@ -920,10 +985,19 @@ namespace NeonHarbor.Sacred
         {
             if (Pending == null) return;
             var p = Pending;
+            if (p.Kind == PromptKind.SelectCard && (choice < 0 || choice >= p.Options.Count)) return;
             Pending = null;
             AwaitingResponse = false;
             RespondingPlayer = -1;
 
+            if (p.Kind == PromptKind.SelectCard)
+            {
+                var f = Sides[p.Player];
+                var discard = p.Options[choice].Card;
+                if (f.Hand.Remove(discard)) f.Grave.Add(discard);
+                ResolveChain();
+                return;
+            }
             if (p.Kind != PromptKind.Chain) return;
             if (choice < 0 || choice >= p.Options.Count) { ResolveChain(); return; }
             var opt = p.Options[choice];
@@ -947,14 +1021,15 @@ namespace NeonHarbor.Sacred
                         else Log?.Invoke("The attack is negated.");
                     }
                     else ResolveLink(link);
-                    if (GameOver) break;
+                    if (GameOver || Pending != null) break;
                 }
             }
             finally
             {
                 _resolving = false;
-                Chain.Clear();
+                if (Pending == null) Chain.Clear();
             }
+            if (Pending != null) Prompt?.Invoke(Pending);
             Changed?.Invoke();
         }
 
@@ -962,30 +1037,65 @@ namespace NeonHarbor.Sacred
         {
             var card = link.Card;
             if (card == null) return;
-            if (card.Negated) { Log?.Invoke(card.Def.name + " was negated."); SendActivatedToGrave(link); return; }
-            var eff = link.Effect ?? card.Def.effect ?? card.Def.pendulumEffect;
-            if (eff == null) return;
-            ApplyEffect(link.Owner, card, eff, link.TargetZone);
-            SendActivatedToGrave(link);
-        }
-
-        void SendActivatedToGrave(ChainLink link)
-        {
-            var card = link.Card;
-            if (card == null) return;
-            bool toGrave = card.Def.IsTrap || (card.Def.IsSpell && (card.Def.RawKind == "Normal" || card.Def.RawKind == "QuickPlay"));
-            if (!toGrave) return;
-            if (link.FromZone >= 0)
+            var f = Sides[link.Owner];
+            var e = link.Effect;
+            if (e == null) return;
+            bool negated = link.Negated || card.Negated;
+            bool inSlot = link.FromZone >= 0 && link.FromZone < SpellSlots && f.Spells[link.FromZone] == card;
+            if (card.Def.IsPendulum && e == card.Def.pendulumEffect)
             {
-                var z = Sides[link.Owner].Spells[link.FromZone];
-                if (z == card) Sides[link.Owner].Spells[link.FromZone] = null;
+                if (!inSlot) return;
+                if (negated)
+                {
+                    f.Spells[link.FromZone] = null;
+                    f.Pendulum[link.FromZone / 4] = null;
+                    f.Grave.Add(card);
+                }
+                else ApplyEffect(link.Owner,card,e,-1);
+                return;
             }
-            else if (link.HandIndex >= 0)
+            if (!negated && card.Def.RawKind == "Field")
             {
-                var hand = Sides[link.Owner].Hand;
-                if (hand.Contains(card)) hand.Remove(card);
+                if (f.FieldSpell != null) f.Grave.Add(f.FieldSpell);
+                f.FieldSpell = card;
+                card.FaceUp = true;
+                return;
             }
-            if (!Sides[link.Owner].Grave.Contains(card)) Sides[link.Owner].Grave.Add(card);
+            if (!negated && inSlot && e.trigger == EffectTrigger.Continuous)
+            {
+                card.FaceUp = true;
+                return;
+            }
+            if (!negated && e.trigger != EffectTrigger.Continuous)
+            {
+                if (e.action == EffectAction.RitualSummon) ResolveRitualSummon(link.Owner,card,false);
+                else if (e.trigger == EffectTrigger.OnMonsterDestroyed)
+                {
+                    int index = f.Grave.IndexOf(link.Target);
+                    if (index >= 0) SpecialSummonFromGrave(link.Owner,index,true,e.levelMax);
+                }
+                else if (e.action == EffectAction.Equip)
+                {
+                    if (inSlot && link.Target != null && f.Monsters[link.TargetZone] == link.Target)
+                    {
+                        card.FaceUp = true;
+                        card.EquipTargetUid = link.Target.Uid;
+                        link.Target.EquipAtk += e.value;
+                        return;
+                    }
+                }
+                else if (e.action == EffectAction.DestroyMonster || e.action == EffectAction.DetachDestroy)
+                {
+                    if (link.Target != null && Sides[1-link.Owner].Monsters[link.TargetZone] == link.Target &&
+                        (e.action != EffectAction.DestroyMonster || !link.Target.DefensePosition))
+                        ApplyEffect(link.Owner,card,e,link.TargetZone);
+                }
+                else if (link.Target == null || f.Monsters[link.TargetZone] == link.Target)
+                    ApplyEffect(link.Owner,card,e,link.TargetZone);
+            }
+            if (!card.Def.IsSpell && !card.Def.IsTrap) return;
+            if (inSlot) f.Spells[link.FromZone] = null;
+            if ((inSlot || card.Def.RawKind == "Field") && !f.Grave.Contains(card)) f.Grave.Add(card);
         }
 
         /// <summary>
@@ -999,7 +1109,7 @@ namespace NeonHarbor.Sacred
             if (Phase != Phase.Main1 && Phase != Phase.Main2) return false;
             if (handIndex < 0 || handIndex >= f.Hand.Count) return false;
             var card = f.Hand[handIndex];
-            if (!card.Def.IsPendulum || card.Def.pendulumEffect == null) return false;
+            if (!card.Def.IsPendulum || card.Def.pendulumEffect?.trigger != EffectTrigger.OnActivate) return false;
             int scale = card.Def.pendulumScale;
             if (scale < 1 || scale > 12) return false;
             int slot = f.Spells[0] == null ? 0 : f.Spells[4] == null ? 1 : -1;
@@ -1011,7 +1121,8 @@ namespace NeonHarbor.Sacred
             f.Spells[slot * 4] = card;
             Log?.Invoke($"Player {side + 1} sets a pendulum scale ({scale}).");
             Changed?.Invoke();
-            ApplyEffect(side, card, card.Def.pendulumEffect, -1);
+            AddChain(new ChainLink { Owner = side, Card = card, Effect = card.Def.pendulumEffect, FromZone = slot*4 });
+            OpenResponse(1-side);
             return true;
         }
 
@@ -1055,7 +1166,10 @@ namespace NeonHarbor.Sacred
                 PlaceMonster(side,slots[i],c,CardPosition.Attack,true);
                 c.SummonedThisTurn = true;
             }
-            foreach (var c in picks) TriggerSummon(side,c);
+            foreach (var c in picks)
+                if (c.Def.effect?.trigger == EffectTrigger.OnSummon)
+                    AddChain(new ChainLink { Owner = side, Card = c, FromZone = ZoneOfMonster(side,c), Effect = c.Def.effect });
+            if (Chain.Count > 0) OpenResponse(1-side);
             Changed?.Invoke();
             return true;
         }
@@ -1074,7 +1188,23 @@ namespace NeonHarbor.Sacred
             {
                 case EffectAction.Damage: Damage(1 - side, eff.value); break;
                 case EffectAction.Heal: Sides[side].LP += eff.value; break;
-                case EffectAction.Draw: for (int i = 0; i < eff.value; i++) DrawCard(side); break;
+                case EffectAction.Draw:
+                    for (int i = 0; i < eff.value && !GameOver; i++) DrawCard(side);
+                    var field = Sides[side];
+                    if (eff.discard == 1 && !GameOver && field.Hand.Count > 1)
+                    {
+                        Pending = new DuelPrompt { Kind = PromptKind.SelectCard, Player = side, Text = "Choose a card to discard" };
+                        foreach (var option in field.Hand)
+                            Pending.Options.Add(new PromptOption { Card = option, Label = option.Def.name });
+                        AwaitingResponse = true;
+                        RespondingPlayer = side;
+                    }
+                    else if (eff.discard == 1 && !GameOver && field.Hand.Count == 1)
+                    {
+                        field.Grave.Add(field.Hand[0]);
+                        field.Hand.RemoveAt(0);
+                    }
+                    break;
                 case EffectAction.Search: Search(side, eff.race); break;
                 case EffectAction.BanishDraw:
                     if (Sides[side].Grave.Count > 0)
@@ -1092,9 +1222,9 @@ namespace NeonHarbor.Sacred
                 case EffectAction.DestroyAllSpellTrap: DestroyAllOpponentSpellTraps(side); break;
                 case EffectAction.BoostAtk: BoostMonster(side, targetZone, eff.value); break;
                 case EffectAction.ReduceAtkAll:
-                    foreach (var m in OwnMonsters(1 - side)) m.TempAtk -= eff.value;
+                    foreach (var m in OwnMonsters(1 - side)) m.LastingAtk -= eff.value;
                     break;
-                case EffectAction.DetachDestroy: DetachAndDestroy(side, card, targetZone); break;
+                case EffectAction.DetachDestroy: DestroyOpponentMonster(side, targetZone); break;
                 case EffectAction.Pierce: PierceMonster(side, targetZone); break;
                 case EffectAction.AttackNegate:
                     foreach (var l in Chain)
@@ -1132,7 +1262,7 @@ namespace NeonHarbor.Sacred
             for (int i = 0; i < f.Grave.Count; i++)
             {
                 var c = f.Grave[i];
-                if (!c.Def.IsMonster || c.Def.level > levelMax) continue;
+                if (!c.Def.IsMonster || c.Def.IsXyz || c.Def.IsLink || c.Def.level > levelMax) continue;
                 if (c.Def.level > bestLevel) { bestLevel = c.Def.level; best = i; }
             }
             if (best >= 0) SpecialSummonFromGrave(side, best, false, levelMax);
@@ -1145,7 +1275,7 @@ namespace NeonHarbor.Sacred
             for (int i = 0; i < f.Hand.Count; i++)
             {
                 var c = f.Hand[i];
-                if (!c.Def.IsMonster || c.Def.IsExtraDeck || c.Def.level > levelMax) continue;
+                if (!c.Def.IsNormalMonster || c.Def.level > levelMax) continue;
                 if (c.Def.level > bestLevel) { bestLevel = c.Def.level; best = i; }
             }
             if (best >= 0) SpecialSummonFromHand(side, best, false);
@@ -1167,7 +1297,12 @@ namespace NeonHarbor.Sacred
             if (zone < 0 || zone >= SpellSlots || Sides[opp].Spells[zone] == null)
             {
                 var list = OwnSpellTraps(opp);
-                if (list.Count == 0) return;
+                if (list.Count == 0)
+                {
+                    var f = Sides[opp];
+                    if (f.FieldSpell != null) { f.Grave.Add(f.FieldSpell); f.FieldSpell = null; }
+                    return;
+                }
                 zone = ZoneOfSpell(opp, list[0]);
             }
             DestroySpell(opp, zone);
@@ -1176,6 +1311,8 @@ namespace NeonHarbor.Sacred
         void DestroyAllOpponentSpellTraps(int side)
         {
             int opp = 1 - side;
+            var f = Sides[opp];
+            if (f.FieldSpell != null) { f.Grave.Add(f.FieldSpell); f.FieldSpell = null; }
             for (int i = 0; i < SpellSlots; i++)
                 if (Sides[opp].Spells[i] != null) DestroySpell(opp, i);
         }
@@ -1202,16 +1339,6 @@ namespace NeonHarbor.Sacred
                 zone = ZoneOfMonster(side, own[0]);
             }
             if (zone >= 0) Sides[side].Monsters[zone].PiercingThisTurn = true;
-        }
-
-        void DetachAndDestroy(int side, DuelCard source, int targetZone)
-        {
-            if (source.MaterialCards.Count == 0 || source.LastDetach == TurnNumber) return;
-            source.LastDetach = TurnNumber;
-            Sides[side].Grave.Add(source.MaterialCards[0]);
-            source.MaterialCards.RemoveAt(0);
-            source.Materials = source.MaterialCards.Count;
-            DestroyOpponentMonster(side,targetZone);
         }
 
         void NegateLastChain()
@@ -1274,7 +1401,7 @@ namespace NeonHarbor.Sacred
             int zone = link.FromZone;
             if (zone < 0 || zone >= MonsterSlots) return;
             var attacker = Sides[side].Monsters[zone];
-            if (attacker == null) return;
+            if (attacker != link.Card || attacker == null) return;
 
             int atk = EffectiveAtk(side, attacker);
             if (link.AttackTargetZone < 0)
@@ -1365,8 +1492,6 @@ namespace NeonHarbor.Sacred
             c.EquipAtk = 0;
             LeaveMonster(f,c);
             Log?.Invoke(c.Def.name + " is destroyed.");
-            foreach (var eq in OwnSpellTraps(side))
-                if (eq.EquipTargetUid == c.Uid) eq.EquipTargetUid = -1;
             Changed?.Invoke();
             TriggerMonsterDestroyed(side, c);
         }
@@ -1435,11 +1560,11 @@ namespace NeonHarbor.Sacred
             for (int i = 0; i < SpellSlots; i++)
             {
                 var t = f.Spells[i];
-                if (t == null || !t.Def.IsTrap) continue;
+                if (t == null || !t.Def.IsTrap || !t.Set || t.SetOnTurn == TurnNumber || !f.Grave.Contains(card)) continue;
                 var e = t.Def.effect;
                 if (e != null && e.trigger == EffectTrigger.OnMonsterDestroyed)
                 {
-                    AddChain(new ChainLink { Owner = side, Card = t, FromZone = i, Effect = e });
+                    AddChain(new ChainLink { Owner = side, Card = t, FromZone = i, Effect = e, Target = card });
                     if (!_resolving) OpenResponse(1 - side);
                     break;
                 }
@@ -1447,4 +1572,3 @@ namespace NeonHarbor.Sacred
         }
     }
 }
-

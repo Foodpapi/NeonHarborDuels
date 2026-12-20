@@ -69,7 +69,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 ## 3. Status dashboard (UPDATE EVERY SESSION)
 
-**Last updated:** 2026-12-19 by SubQ Savant 1.4, Session 11 (debug card-grant scene).
+**Last updated:** 2026-12-19 by Codex, Session 13 (built-in duel effects, pending Unity verification).
 
 | Milestone | Title | Items | `[x]` | `[~]` | `[ ]` | Gate |
 |---|---|---|---|---|---|---|
@@ -409,6 +409,7 @@ Engine/host/state, verified by real duels.
 
 | ID | Severity | Issue | Where | Plan |
 |---|---|---|---|---|
+| R-13 | High | Built-in card changes await Unity compilation and PlayMode verification. Imported effect scripts remain catalogue-only. Some targets are automatically chosen and triggered effects can still resolve inside an existing chain. | Sacred/DuelEngine.cs | Run CardEffectTests, verify prompts and integrate a validated script runtime separately. |
 | R-02 | **High** | `OcgNative` layouts/signatures were written without re-checking the header in-session; wrong layout = crash or silent garbage. | `OcgNative.cs` | M1-02 |
 | R-03 | High | Dispose race: main thread disposes `OcgDuel`/host while the duel thread may be inside the core. | `DuelSession.Dispose`, `YgoProLoopbackHost` | M2-18 (stop flag + join the thread, then destroy the duel on that thread) |
 | R-04 | High | Auto-declining sum/counter/sort/announce-card prompts (-1) can cause infinite `MSG_RETRY` loops or stalls. | `DuelDebugView.Update` | M2-10..13, M2-14 |
@@ -518,6 +519,8 @@ Add every new dependency here with its license and where it is used.
 | 11 | 2026-12-19 | SubQ Savant 1.4 (OpenCode, Windows PC, Unity 2022.3.55f1 installed) | Add a removable debug scene that can grant any card from the F8 deck menu | New `Assets/Scripts/Debug/` (`DeckDebugAccess` static switch + `DeckDebugMode` component) and `Assets/Scenes/MainDebug.unity` (exact copy of Main plus a "Deck Debug Mode" object). `LocalLibrary` hooks, each marked `DEBUG:`: every card addable to 3 copies, "Add copy" grants missing collection copies, extra "Grant 3 copies" button, Owned filter shows everything, header shows `[DEBUG]`. README documents the scene and removal steps. | The user's open Unity 2022.3.55f1 editor imported the new scripts and scene and recompiled with **no compile errors** (Editor.log: two synchronous recompiles, no `error CS`; MainDebug imported). Diff of Main vs MainDebug: only the appended debug object. | The F8 grant flow itself was not played (no PlayMode run of MainDebug). Manual check: open MainDebug, press Play, F8, add an unowned card, save, confirm it is in the collection. |
 
 | 12 | 2026-12-19 | Codex | Debug grants and searchable binder | 32 pockets, stored vs borrowed copies, catalogue-only grants, namespaced IDs, protected saves, F8 during intro, scene lifecycle | Static binder checks, CheckCrown and TestImport passed; BinderTests added | Unity unavailable |
+
+| 13 | 2026-12-19 | Codex | Audit built-in effects | Chain negation, activation costs and conditions, monster actions, discard choice, trap timing, equip cleanup, AI and 24 PlayMode cases | Static review of 42 cards and 32 effect definitions. check.py, CheckCrown.py, validate.py and TestImport.py passed | Unity and C# compiler unavailable. Local card archive absent. See R-13. |
 
 ## 13. Quick reference
 

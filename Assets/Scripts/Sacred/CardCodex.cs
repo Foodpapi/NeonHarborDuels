@@ -50,6 +50,7 @@ namespace NeonHarbor.Sacred
         public EffectTrigger trigger;
         public EffectAction action;
         public int value;
+        public int discard;
         public EffectTarget target;
         public string race;     // optional race filter for Search / FieldBoost
         public int levelMax;    // optional level cap for special summons
@@ -189,4 +190,3 @@ namespace NeonHarbor.Sacred
         }
     }
 }
-

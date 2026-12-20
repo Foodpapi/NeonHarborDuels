@@ -274,6 +274,7 @@
       "effect": {
         "trigger": "Quick",
         "action": "Draw",
+        "discard": 1,
         "value": 1,
         "target": "Self"
       }
