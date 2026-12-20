@@ -20,6 +20,8 @@ namespace NeonHarbor.Duel
             {
                 var p = Path.Combine(root, file);
                 if (File.Exists(p)) return File.ReadAllBytes(p);
+                var official = Path.Combine(root, "official", file);
+                if (File.Exists(official)) return File.ReadAllBytes(official);
             }
             return null;
         }

@@ -144,6 +144,96 @@ namespace NeonHarbor.Tests
                     Assert.IsTrue(cards.TryGet(code, out _, out _), "cards.cdb should know " + code);
         }
 
+        [TestCase(false)]
+        [TestCase(true)]
+        public void ToonWorldActivatesOnTurnOne(bool setFirst)
+        {
+            const uint toon = 15259703, vanilla = 89631139;
+            string scripts = LocalDuelPaths.ScriptsDir;
+            if (!File.Exists(Path.Combine(Application.dataPath,"Plugins/x86_64/ocgcore.dll")) ||
+                !File.Exists(LocalDuelPaths.CardsCdb) || !Directory.Exists(scripts))
+                Assert.Ignore("Requires the local ocgcore, cards.cdb and CardScripts installation.");
+
+            var source = new FolderScriptSource(scripts);
+            Assert.IsNotNull(source.Load("c15259703.lua"),"Missing Toon World script in CardScripts/official.");
+            using var cards = new CdbCardSource(LocalDuelPaths.CardsCdb);
+            using var duel = new OcgDuel(cards,source);
+            var state = new DuelState();
+            duel.Create(OcgDuel.DuelModeMr5,seed:23UL);
+            // Deliberately fixed five-card hands. No bot, shuffle or unrelated quick effects.
+            duel.AddCard(0,toon,OcgDuel.LocDeck);
+            for (int i=0;i<4;i++) duel.AddCard(0,vanilla,OcgDuel.LocDeck);
+            for (int i=0;i<5;i++) duel.AddCard(1,vanilla,OcgDuel.LocDeck);
+            duel.Start();
+            bool set=false, activated=false;
+            for (int step=0;step<32;step++)
+            {
+                var messages=new List<byte[]>();
+                duel.Process(messages);
+                byte[] reply=null;
+                foreach (var m in messages)
+                {
+                    Assert.AreNotEqual(1,m[0],"ocgcore requested a retry");
+                    state.Apply(m);
+                    if (m[0]==Msg.SelectIdleCmd)
+                    {
+                        var options=IdleCommand.Parse(m,out var player);
+                        Assert.AreEqual(0,player);
+                        Assert.AreEqual(1,state.TurnCount);
+                        if (activated)
+                        {
+                            Assert.AreEqual(7000,state.LifePoints[0],"Pay the activation cost exactly once");
+                            for (int z=0;z<5;z++)
+                            {
+                                var card=state.Spell(0,z);
+                                if (card.Code==toon && !card.FaceDown) return;
+                            }
+                            Assert.Fail("Toon World should remain face-up.");
+                        }
+                        uint location=set ? OcgDuel.LocSzone : OcgDuel.LocHand;
+                        int activate=options.FindIndex(o=>o.Kind==IdleKind.Activate &&
+                            o.Card.Code==toon && o.Card.Location==location);
+                        Assert.GreaterOrEqual(activate,0,"Missing Activate for Toon World");
+                        if (setFirst && !set)
+                        {
+                            int index=options.FindIndex(o=>o.Kind==IdleKind.SetSpellTrap && o.Card.Code==toon);
+                            Assert.GreaterOrEqual(index,0);
+                            Assert.True(DuelDebugView.SameSlot(options[index].Card,options[activate].Card));
+                            reply=options[index].ToResponse();
+                            set=true;
+                        }
+                        else
+                        {
+                            reply=options[activate].ToResponse();
+                            activated=true;
+                        }
+                    }
+                    else if (m[0]==18 || m[0]==16 || m[0]==12 || m[0]==13)
+                        reply=Respond(m);
+                }
+                Assert.IsNotNull(reply,"Unexpected prompt or premature duel end");
+                duel.SetResponse(reply);
+            }
+            Assert.Fail("Activation did not resolve within 32 prompts.");
+        }
+
+        [Test]
+        public void ScriptSourceFindsSharedAndOfficialScripts()
+        {
+            var root=Path.Combine(Path.GetTempPath(),Guid.NewGuid().ToString("N"));
+            Directory.CreateDirectory(Path.Combine(root,"official"));
+            try
+            {
+                File.WriteAllBytes(Path.Combine(root,"constant.lua"),new byte[]{1});
+                File.WriteAllBytes(Path.Combine(root,"official","c15259703.lua"),new byte[]{2});
+                var source=new FolderScriptSource(root);
+                CollectionAssert.AreEqual(new byte[]{1},source.Load("constant.lua"));
+                CollectionAssert.AreEqual(new byte[]{2},source.Load("c15259703.lua"));
+                Assert.IsNull(source.Load("absent.lua"));
+            }
+            finally { Directory.Delete(root,true); }
+        }
+
         // Deliberately dumb policy: pass with the human side, accept only mandatory choices.
         static byte[] Respond(byte[] msg)
         {

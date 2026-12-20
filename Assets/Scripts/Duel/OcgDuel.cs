@@ -43,6 +43,8 @@ namespace NeonHarbor.Duel
         IntPtr _duel;
 
         public event Action<string> Log;
+        string scriptError;
+        bool loadingLibraries;
 
         public OcgDuel(ICardSource cards, IScriptSource scripts)
         {
@@ -59,7 +61,12 @@ namespace NeonHarbor.Duel
             _readerDel = ReadCard;
             _doneDel = (p, d) => { /* setcode buffers are freed in Dispose */ };
             _scriptDel = ReadScript;
-            _logDel = (p, s, t) => Log?.Invoke(Marshal.PtrToStringAnsi(s));
+            _logDel = (p, s, t) =>
+            {
+                string message = Marshal.PtrToStringAnsi(s);
+                if (t == (int)OcgNative.LogType.Error) scriptError ??= message;
+                Log?.Invoke(message);
+            };
 
             var rng = seed ?? (ulong)DateTime.UtcNow.Ticks;
             var opt = new OcgNative.DuelOptions
@@ -76,6 +83,23 @@ namespace NeonHarbor.Duel
             var status = (OcgNative.DuelCreationStatus)OcgNative.OCG_CreateDuel(out _duel, ref opt);
             if (status != OcgNative.DuelCreationStatus.Success)
                 throw new InvalidOperationException("OCG_CreateDuel failed: " + status);
+
+            // OCG_CreateDuel installs the Lua reader. The host must execute the
+            // shared definitions before OCG_DuelNewCard calls initial_effect.
+            loadingLibraries = true;
+            try
+            {
+                RequireLibrary("constant.lua");
+                RequireLibrary("utility.lua");
+            }
+            finally { loadingLibraries = false; }
+        }
+
+        void RequireLibrary(string name)
+        {
+            if (!LoadScript(name) || scriptError != null)
+                throw new InvalidDataException("Cannot initialize ocgcore " + name + ". " +
+                    (scriptError ?? "Check the ProjectIgnis CardScripts folder and version."));
         }
 
         void ReadCard(IntPtr payload, uint code, OcgNative.CardData* data)
@@ -92,22 +116,37 @@ namespace NeonHarbor.Duel
 
         int ReadScript(IntPtr payload, IntPtr duel, IntPtr namePtr)
         {
-            var name = Marshal.PtrToStringAnsi(namePtr);
-            var bytes = _scripts.Load(name);
-            if (bytes == null) return 0;
-            return OcgNative.OCG_LoadScript(duel, bytes, (uint)bytes.Length, name);
+            string name = Marshal.PtrToStringAnsi(namePtr);
+            try
+            {
+                var bytes = _scripts.Load(name);
+                if (bytes == null || bytes.Length == 0)
+                {
+                    if (loadingLibraries) scriptError ??= "Missing Lua dependency " + name;
+                    return 0;
+                }
+                return OcgNative.OCG_LoadScript(duel,bytes,(uint)bytes.Length,name);
+            }
+            catch (Exception ex)
+            {
+                // Never unwind a managed file error through the native callback.
+                scriptError ??= "Reading " + name + " failed: " + ex.Message;
+                return 0;
+            }
         }
 
         public bool LoadScript(string name)
         {
             var b = _scripts.Load(name);
-            return b != null && OcgNative.OCG_LoadScript(_duel, b, (uint)b.Length, name) != 0;
+            return b != null && b.Length > 0 && OcgNative.OCG_LoadScript(_duel, b, (uint)b.Length, name) != 0;
         }
 
         public void AddCard(byte team, uint code, uint loc, uint seq = 0, uint pos = PosFaceDownDefense)
         {
             var info = new OcgNative.NewCardInfo { team = team, duelist = 0, code = code, con = team, loc = loc, seq = seq, pos = pos };
             OcgNative.OCG_DuelNewCard(_duel, ref info);
+            if (scriptError != null)
+                throw new InvalidDataException("ocgcore failed while adding card " + code + ": " + scriptError);
         }
 
         public void Start() => OcgNative.OCG_StartDuel(_duel);
@@ -120,6 +159,8 @@ namespace NeonHarbor.Duel
             {
                 status = (OcgNative.DuelStatus)OcgNative.OCG_DuelProcess(_duel);
                 Drain(messages);
+                if (scriptError != null)
+                    throw new InvalidDataException("ocgcore script error: " + scriptError);
             } while (status == OcgNative.DuelStatus.Continue);
             return status;
         }

@@ -69,7 +69,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 ## 3. Status dashboard (UPDATE EVERY SESSION)
 
-**Last updated:** 2026-12-20 by Codex, Session 22 (set visibility and opening shuffle).
+**Last updated:** 2026-12-20 by Codex, Session 23 (ocgcore Lua initialization).
 
 | Milestone | Title | Items | `[x]` | `[~]` | `[ ]` | Gate |
 |---|---|---|---|---|---|---|
@@ -410,6 +410,7 @@ Engine/host/state, verified by real duels.
 | ID | Severity | Issue | Where | Plan |
 |---|---|---|---|---|
 | R-WALK | Low | Walk cycle awaits in-engine review | NicoWalk | Check four directions, collisions, foot alignment and idle with both input methods. |
+| R-LUA | High | Shared Lua initialization pending native confirmation | OcgBridgeTests.ToonWorldActivatesOnTurnOne | Verify from hand and after setting, then replay WindBot tests for both seats. |
 | R-NICO | Medium | Native personal deck uses WindBot BE2025 in place of incompatible Harbor opponents. The boss gate checks returned memories at victory without changing native LP. | GameBootstrapper | Verify consecutive campaign duels and save migration in Unity. |
 | R-COURT | Medium | Sun Court layouts await Play Mode validation | DuelDebugView and SacredDuelScreen | Check zone clicks, hover previews, card concealment and scaling. |
 | R-13 | High | Built-in card changes await Unity compilation and PlayMode verification. Imported effect scripts remain catalogue-only. Some targets are automatically chosen and triggered effects can still resolve inside an existing chain. | Sacred/DuelEngine.cs | Run CardEffectTests, verify prompts and integrate a validated script runtime separately. |
@@ -544,6 +545,8 @@ Add every new dependency here with its license and where it is used.
 | 21 | 2026-12-19 | Codex | Card commands, opening throw and clean shutdown | Seat-aware WindBot sessions, slot-based actions, card text, both opening flows and completed queue handling | Project checks passed. Added PlayMode coverage for both seats, throw results, matching and shutdown. | Unity and WindBot unavailable here. Verify Play Mode teardown and both seats locally. |
 
 | 22 | 2026-12-20 | Codex | Face-down visibility and fresh opening shuffles | Handle MSG_SET and flip codes, keep defense cards centered, shuffle both native main deck copies and refresh Sacred seeds. Protocol checked against edo9300/ygopro-core operations.cpp and ocgapi_constants.h. | check.py, validate.py, CheckCrown.py and TestImport.py passed. Six PlayMode cases added. | Unity unavailable. Check set rendering and opening hands locally. |
+
+| 23 | 2026-12-20 | Codex | Restore native Lua spell activation | Load constant.lua then utility.lua before adding cards, resolve official scripts, report Lua failures. Checked edo9300/edopro gframe/game.cpp Game::SetupDuel, edo9300/ygopro-core interpreter.cpp and playerop.cpp, ProjectIgnis/CardScripts official/c15259703.lua and utility.lua. | Static startup order, check.py, validate.py, CheckCrown.py and TestImport.py passed. Added two Toon World native cases and script lookup test. | Unity, local CardScripts and ocgcore unavailable |
 
 ## 13. Quick reference
 

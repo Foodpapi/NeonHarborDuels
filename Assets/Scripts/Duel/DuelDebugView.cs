@@ -1,5 +1,4 @@
 using System.Collections.Generic;
-using System.IO;
 using UnityEngine;
 
 namespace NeonHarbor.Duel
@@ -12,7 +11,7 @@ namespace NeonHarbor.Duel
     /// </summary>
     public class DuelDebugView : MonoBehaviour
     {
-        [SerializeField] string scriptsFolder = LocalDuelPaths.ScriptsDir;
+        [SerializeField] string scriptsFolder; // Optional override. Resolve the local installation at launch.
         [SerializeField] string botName = "Harbor Bot";
         [SerializeField] string botDeck = "Blue-Eyes";
         [SerializeField] uint[] playerMain;
@@ -53,7 +52,7 @@ namespace NeonHarbor.Duel
             _rival = string.IsNullOrEmpty(opponentName) ? "Opponent" : opponentName;
             Sacred.LocalLibrary.Read();
             _onFinished = onFinished;
-            _finishedWinner = -2;
+            _finishedWinner = -2; _failure = null;
             // Default to the Starter Deck: Pegasus preset when no deck is supplied.
             if ((main == null || main.Length == 0) && DeckListFile.TryLoadStarterDeckPegasus(out var starterMain, out var starterExtra))
             {
@@ -70,13 +69,13 @@ namespace NeonHarbor.Duel
         {
             _human=first ? 0 : 1;
             _cards = new CdbCardSource(LocalDuelPaths.CardsCdb);
-            var scripts = new FolderScriptSource(scriptsFolder, Path.Combine(scriptsFolder, "official"));
+            var scripts = new FolderScriptSource(string.IsNullOrWhiteSpace(scriptsFolder) ? LocalDuelPaths.ScriptsDir : scriptsFolder);
             _session = new DuelSession(_cards, scripts, (main, extra),first);
 
             // Events arrive on the duel thread; queue them and apply on the main thread in Update().
             _session.Message += m => { lock (_lock) _incoming.Add(m); };
             _session.Prompt += p => { lock (_lock) _prompts.Enqueue(p); };
-            _session.Failed += e => { lock (_lock) { _status = "Error: " + e.Message; _finishedWinner = -1; } };
+            _session.Failed += e => { lock (_lock) { _failure = e; _finishedWinner = -1; } };
             _session.Finished += w => { lock (_lock) { _status = w == 0 ? "You win" : w == 1 ? "Bot wins" : "Draw"; _finishedWinner = w; } };
             try { _session.Start(opponentName, opponentDeck); }
             catch
@@ -116,6 +115,17 @@ namespace NeonHarbor.Duel
             int done; lock (_lock) done = _finishedWinner;
             if (done > -2 && _session != null)
             {
+                if (done == -1 && _failure != null)
+                {
+                    if (_finishAt < 0)
+                    {
+                        Debug.LogError("Duel startup or runtime error: " + _failure);
+                        _status = "Duel error";
+                        _selected = null;
+                        _finishAt = float.PositiveInfinity;
+                    }
+                    return;
+                }
                 // Show the result for a moment, then hand control back to the world (-1 = error).
                 _finishAt = _finishAt < 0 ? Time.unscaledTime + 2f : _finishAt;
                 if (Time.unscaledTime >= _finishAt) EndDuel(done);
@@ -130,6 +140,7 @@ namespace NeonHarbor.Duel
             }
         }
 
+        System.Exception _failure;
         float _finishAt = -1f;
 
         void EndDuel(int winner)
@@ -343,6 +354,14 @@ namespace NeonHarbor.Duel
                 GUI.matrix = Matrix4x4.TRS(offset,Quaternion.identity,new Vector3(scale,scale,1));
                 if (SunCourt.Court) GUI.DrawTexture(new Rect(0,0,1490,1080),SunCourt.Court,ScaleMode.ScaleAndCrop);
                 if (_opening!=null) { DrawOpening(); return; }
+                if (_failure != null && _finishedWinner == -1)
+                {
+                    Paint(new Rect(380,300,1160,480),Ink);
+                    Caption(new Rect(420,330,1080,80),"DUEL ERROR",32,Gold);
+                    Caption(new Rect(420,420,1080,210),_failure.Message,22,Color.white);
+                    if (GUI.Button(new Rect(810,665,300,64),"Return")) EndDuel(-1);
+                    return;
+                }
                 _preview = 0;
                 if (_selected.HasValue) GUI.enabled=false;
                 DrawBoard();
