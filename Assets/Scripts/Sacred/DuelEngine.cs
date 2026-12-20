@@ -143,6 +143,8 @@ namespace NeonHarbor.Sacred
         public readonly List<ChainLink> Chain = new List<ChainLink>();
 
         public event Action Changed;
+        // Capture the destination before a one-shot spell can resolve and leave play.
+        public event Action<int,DuelCard,int,bool> CardPlayed;
         public event Action<string> Log;
         public event Action<DuelPrompt> Prompt;
 
@@ -623,6 +625,7 @@ namespace NeonHarbor.Sacred
             card.Position = card.Def.IsLink ? CardPosition.Attack : pos;
             card.Set = false;
             Sides[side].Monsters[zone] = card;
+            CardPlayed?.Invoke(side,card,zone,!faceUp);
         }
 
         public bool SetMonster(int side, int handIndex)
@@ -648,6 +651,7 @@ namespace NeonHarbor.Sacred
             card.Set = true;
             card.SummonedThisTurn = true;
             Sides[side].Monsters[zone] = card;
+            CardPlayed?.Invoke(side,card,zone,true);
             normalUsed = true;
             Log?.Invoke($"Player {side + 1} sets a monster.");
             Changed?.Invoke();
@@ -671,6 +675,7 @@ namespace NeonHarbor.Sacred
             card.Position = CardPosition.Defense;
             card.SetOnTurn = TurnNumber;
             Sides[side].Spells[zone] = card;
+            CardPlayed?.Invoke(side,card,zone,true);
             Log?.Invoke($"Player {side + 1} sets a card.");
             Changed?.Invoke();
             return true;
@@ -914,6 +919,7 @@ namespace NeonHarbor.Sacred
                             link.FromZone = FirstFreeSpellZone(link.Owner);
                             f.Spells[link.FromZone] = card;
                         }
+                        CardPlayed?.Invoke(link.Owner,card,link.FromZone,false);
                     }
                 }
                 var action = link.Effect.action;
@@ -1133,6 +1139,7 @@ namespace NeonHarbor.Sacred
             card.Set = false;
             f.Pendulum[slot] = card;
             f.Spells[slot * 4] = card;
+            CardPlayed?.Invoke(side,card,slot*4,false);
             Log?.Invoke($"Player {side + 1} sets a pendulum scale ({scale}).");
             Changed?.Invoke();
             AddChain(new ChainLink { Owner = side, Card = card, Effect = card.Def.pendulumEffect, FromZone = slot*4 });

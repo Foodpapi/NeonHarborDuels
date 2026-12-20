@@ -69,7 +69,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 ## 3. Status dashboard (UPDATE EVERY SESSION)
 
-**Last updated:** 2026-12-20 by SubQ Savant 1.4, Session 25 (flip display fix, chain auto-pass).
+**Last updated:** 2026-12-20 by Codex, Session 28 (duel playback, awaiting Unity review).
 
 | Milestone | Title | Items | `[x]` | `[~]` | `[ ]` | Gate |
 |---|---|---|---|---|---|---|
@@ -410,6 +410,7 @@ Engine/host/state, verified by real duels.
 | ID | Severity | Issue | Where | Plan |
 |---|---|---|---|---|
 | R-WALK | Low | Walk cycle awaits in-engine review | NicoWalk | Check four directions, collisions, foot alignment and idle with both input methods. |
+| R-PLAY | Medium | Presentation pacing requires in-game verification | DuelPlayback and SacredDuelScreen | Check timing, chained plays and prompts in Unity. |
 | R-LUA | High | Shared Lua initialization pending native confirmation | OcgBridgeTests.ToonWorldActivatesOnTurnOne | Verify from hand and after setting, then replay WindBot tests for both seats. |
 | R-NICO | Medium | Native personal deck uses WindBot BE2025 in place of incompatible Harbor opponents. The boss gate checks returned memories at victory without changing native LP. | GameBootstrapper | Verify consecutive campaign duels and save migration in Unity. |
 | R-COURT | Medium | Sun Court layouts await Play Mode validation | DuelDebugView and SacredDuelScreen | Check zone clicks, hover previews, card concealment and scaling. |
@@ -555,6 +556,8 @@ Add every new dependency here with its license and where it is used.
 | 26 | 2026-12-20 | SubQ Savant 1.4 (OpenCode, Windows PC, Unity 2022.3.55f1) | Give Gia the real Starter Deck: Tea Gardner list | `SacredOpponent.nativeDeck` added; Gia's `Rivals.txt` entry points at `Assets/Decks/Starter deck Tea Gardner.ydk`. In `StartCampaignDuel` an opponent with a native deck now forces the ocgcore path (using the Pegasus starter for the player if their own deck is not native-compatible), and `DuelDebugView`/`DuelSession`/`WindBotLauncher` pass the deck file to WindBot (`DeckFile=`), so Gia plays the Tea deck with WindBot as her AI. Her Sacred deck is unchanged for non-native paths. `GameBootstrapper.ResolveNativeDeck` accepts project-relative, Assets-relative, StreamingAssets or absolute paths. | Static review against WindBot's `Program.cs` (`DeckFile` config) and `Deck.Load` (rooted path support). The user's editor reported one compile error (CS0165 on `codes`) which was fixed by initializing it before the `&&`. Follow-up: `CrownCampaign.Duel` and `Simulation` rebuild opponents from the rival template and were not copying `nativeDeck`, so the Crown path never passed it (WindBot fell back to its own deck); both now propagate it. Second follow-up: the BE2025 executor only registers actions for its own cards, so with Tea's list it took no actions; native campaign duels now launch WindBot's generic executor ("Test" = DoEverythingExecutor). Standalone WindBot runs confirmed both the quoted path with spaces and the generic executor load. | PlayMode run pending (the user's Unity editor held the project); the Gia rematch itself still needs a human. Face her via Crown menu → Travel & practice (beat 1 is already cleared on the current save). |
 
 | 27 | 2026-12-20 | SubQ Savant 1.4 (OpenCode) | Let the debug scene load any `Assets/Decks/*.ydk` as the player's deck | `DeckDebugAccess` gained `SelectedDeckFile`, `AvailableDecks`, `CycleDeck` and `ApplyOverride`; `LocalDuelPaths.DecksDir` resolves `Assets/Decks`; `DuelDebugView.Begin` applies the override before the Pegasus default; the F8 binder (bottom row) and the main menu (in place of the footer, debug scene only) cycle the picker. New test `DebugDeckPickerCyclesYdkFiles`. | Not yet compiled or run - the user's Unity editor held the project. | Run the PlayMode suite; in MainDebug pick a deck and start a native duel to confirm it loads. |
+
+| 28 | 2026-12-20 | Codex | Animate plays and pace AI turns | Queue native presentation before prompts/results, move and reveal cards, show attacks, sequence Sacred AI actions and gate input during flights. MSG_CHAINING verified in edo9300/ygopro-core ocgapi_constants.h and processor.cpp. | check.py, validate.py, CheckCrown.py and TestImport.py passed. Added five DuelPlaybackTests cases. | Unity unavailable. Check Gia, both seats, set cards and response windows. |
 
 ## 13. Quick reference
 

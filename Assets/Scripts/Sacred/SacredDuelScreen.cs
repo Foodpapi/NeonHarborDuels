@@ -3,6 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using DuelPlayback = NeonHarbor.Duel.DuelPlayback;
 using NeonHarborDuels.Bootstrap;
 using NeonHarborDuels.UI;
 
@@ -114,6 +115,7 @@ namespace NeonHarbor.Sacred
             engine.LoadDeck(Human, this.playerMain, this.playerExtra);
             engine.LoadDeck(Ai, this.aiMain, this.aiExtra);
             engine.Log += OnLog;
+            engine.CardPlayed += QueuePlay;
             engine.Changed += Refresh;
             engine.Prompt += _ => Refresh();
 
@@ -370,14 +372,122 @@ namespace NeonHarbor.Sacred
             loop = game.StartCoroutine(RunLoop());
         }
 
-        IEnumerator RunLoop()
+        readonly List<DuelCard> shownHand = new List<DuelCard>();
+        readonly List<DuelCard> shownRival = new List<DuelCard>();
+        readonly List<RawImage> rivalBacks = new List<RawImage>();
+        readonly Queue<(int side,DuelCard card,int zone,bool hidden,bool defense,bool monster)> plays = new();
+        bool animating;
+        int revision;
+        float nextDecision;
+        GameObject inputShield;
+        RawImage flight;
+
+        void RenderRivalHand()
         {
-            var wait = new WaitForSeconds(0.5f);
+            var hand=engine.Sides[Ai].Hand;
+            shownRival.Clear();
+            shownRival.AddRange(hand);
+            while (rivalBacks.Count<hand.Count)
+            {
+                var back=CreateRaw(root,"RivalBack",SunCourt.Back,new Vector2(94,132),Vector2.zero);
+                back.transform.SetSiblingIndex(contextPanel.transform.GetSiblingIndex());
+                rivalBacks.Add(back);
+            }
+            for (int i=0;i<rivalBacks.Count;i++)
+            {
+                rivalBacks[i].gameObject.SetActive(i<hand.Count);
+                if (i<hand.Count) rivalBacks[i].rectTransform.anchoredPosition=
+                    new Vector2((i-(hand.Count-1)*.5f)*Mathf.Min(102,810f/Mathf.Max(1,hand.Count-1)),450);
+            }
+        }
+
+        void QueuePlay(int side,DuelCard card,int zone,bool hidden)
+        {
+            bool monster=zone>=0 && engine.Sides[side].Monsters[zone]==card;
+            plays.Enqueue((side,card,zone,hidden,card.DefensePosition,monster));
+            if (!inputShield)
+            {
+                inputShield=UIFactory.CreatePanel(root,"CardFlight",Color.clear);
+                flight=CreateRaw(inputShield.transform,"Card",null,new Vector2(80,112),Vector2.zero);
+            }
+            if (!animating) flight.enabled=false;
+            inputShield.transform.SetAsLastSibling();
+            inputShield.SetActive(true);
+            promptPanel.SetActive(false);
+            shownPrompt=null;
+        }
+
+        IEnumerator AnimatePlay()
+        {
+            animating=true;
+            flight.enabled=true;
+            var play=plays.Dequeue();
+            var card=play.card;
+            bool own=play.side==Human;
+            int index=(own ? shownHand : shownRival).IndexOf(card);
+            Vector2 origin=new Vector2(-560,own ? -350 : 350);
+            if (index>=0)
+            {
+                var source=own ? handButtons[index].transform : rivalBacks[index].transform;
+                origin=((RectTransform)source).anchoredPosition;
+                source.gameObject.SetActive(false);
+            }
+            bool monster=play.monster;
+            var slots=monster ? (own ? playerMonsterButtons : oppMonsterButtons)
+                              : (own ? playerSpellButtons : oppSpellButtons);
+            Vector2 destination=play.zone<0 ? new Vector2(own ? -520 : 520,own ? -145 : 145)
+                : ((RectTransform)slots[play.zone].transform).anchoredPosition+Vector2.up*9;
+            Texture2D art=play.hidden ? SunCourt.Back : LocalLibrary.Available(card.Def.id)
+                ? LocalLibrary.Picture(card.Def.id-1000000000) : SpriteLibrary.Card(card.Def.id);
+            float duration=own ? DuelPlayback.PlayerFlight : DuelPlayback.RivalFlight;
+            float start=Time.unscaledTime;
             while (true)
             {
-                Drive();
-                Refresh();
-                yield return wait;
+                float t=Mathf.Clamp01((Time.unscaledTime-start)/duration);
+                float ease=DuelPlayback.Ease(t), lift=DuelPlayback.Lift(t);
+                float flip=own || play.hidden || index<0 ? 1 : Mathf.SmoothStep(0,1,(t-.19f)/.34f);
+                flight.texture=flip<.5f || !art ? SunCourt.Back : art;
+                var rect=flight.rectTransform;
+                rect.anchoredPosition=Vector2.Lerp(origin,destination,ease)+Vector2.up*(42*lift);
+                rect.localRotation=Quaternion.Euler(0,0,(play.defense && monster ? 90*ease : 0)+8*lift);
+                float size=1+.5f*lift;
+                rect.localScale=new Vector3(size*Mathf.Max(.035f,Mathf.Abs(Mathf.Cos(flip*Mathf.PI))),size,1);
+                if (t>=1) break;
+                yield return null;
+            }
+            yield return new WaitForSecondsRealtime(own ? .16f : .52f);
+            flight.enabled=false;
+            if (plays.Count==0) inputShield.SetActive(false);
+            animating=false;
+            Refresh();
+            nextDecision=Time.unscaledTime+.25f;
+        }
+
+        IEnumerator RunLoop()
+        {
+            nextDecision=Time.unscaledTime+.55f;
+            while (!shutdown)
+            {
+                if (plays.Count>0)
+                {
+                    yield return AnimatePlay();
+                    continue;
+                }
+                if (Time.unscaledTime>=nextDecision && !engine.GameOver)
+                {
+                    // Skip empty AI probes without making the player wait for empty slots.
+                    for (int n=0;n<64;n++)
+                    {
+                        bool planning=engine.TurnPlayer==Ai && engine.Pending==null;
+                        int before=revision;
+                        Drive();
+                        if (!planning || revision!=before || plays.Count>0 || engine.Pending!=null ||
+                            engine.GameOver || !ai.HasActions || engine.TurnPlayer!=Ai) break;
+                    }
+                    Refresh();
+                    nextDecision=Time.unscaledTime+.85f;
+                }
+                yield return null;
             }
         }
 
@@ -749,7 +859,8 @@ namespace NeonHarbor.Sacred
 
         void Refresh()
         {
-            if (shutdown || engine == null) return;
+            if (shutdown || engine == null || plays.Count>0 || animating) return;
+            revision++;
 
             if (releaseButton != null)
             {
@@ -840,7 +951,10 @@ namespace NeonHarbor.Sacred
 
         void RenderHand()
         {
+            RenderRivalHand();
             var hand = engine.Sides[Human].Hand;
+            shownHand.Clear();
+            shownHand.AddRange(hand);
             while (handButtons.Count < hand.Count)
             {
                 int index = handButtons.Count;
@@ -912,6 +1026,7 @@ namespace NeonHarbor.Sacred
             if (loop != null) game.StopCoroutine(loop);
             Finish();
             engine.Log -= OnLog;
+            engine.CardPlayed -= QueuePlay;
             engine.Changed -= Refresh;
         }
     }

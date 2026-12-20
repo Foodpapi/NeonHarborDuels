@@ -24,7 +24,8 @@ namespace NeonHarbor.Duel
         DuelState _state = new();
         int _memories, _returnedOn;
         readonly object _lock = new();
-        readonly List<byte[]> _incoming = new();
+        readonly Queue<byte[]> _incoming = new();
+        DuelPlayback _playback = new();
         readonly Queue<byte[]> _prompts = new();
 
         DuelSession _session;
@@ -46,6 +47,8 @@ namespace NeonHarbor.Duel
         {
             if (IsRunning) throw new System.InvalidOperationException("A duel is already running.");
             _state = new DuelState();
+            _playback = new DuelPlayback();
+            _autoPass=false;
             _idle = null; _battle = null; _prompt = null; _undecoded = null;
             _incoming.Clear(); _prompts.Clear(); _zones.Clear(); _picked.Clear();
             _scroll = Vector2.zero; _status = "Starting...";
@@ -76,10 +79,10 @@ namespace NeonHarbor.Duel
             _session = new DuelSession(_cards, scripts, (main, extra),first);
 
             // Events arrive on the duel thread; queue them and apply on the main thread in Update().
-            _session.Message += m => { lock (_lock) _incoming.Add(m); };
+            _session.Message += m => { lock (_lock) _incoming.Enqueue(m); };
             _session.Prompt += p => { lock (_lock) _prompts.Enqueue(p); };
             _session.Failed += e => { lock (_lock) { _failure = e; _finishedWinner = -1; } };
-            _session.Finished += w => { lock (_lock) { _status = w == 0 ? "You win" : w == 1 ? "Bot wins" : "Draw"; _finishedWinner = w; } };
+            _session.Finished += w => { lock (_lock) { _finishedWinner = w; } };
             try { _session.Start(opponentName, opponentDeck, opponentDeckFile); }
             catch
             {
@@ -98,11 +101,16 @@ namespace NeonHarbor.Duel
         void Update()
         {
             if (_session==null) return;
+            int done;
             lock (_lock)
             {
-                if (_incoming.Count>0 || _prompts.Count>0) _selected=null;
-                foreach (var m in _incoming) _state.Apply(m);
-                _incoming.Clear();
+                done=_finishedWinner;
+                if (_selected.HasValue && _failure==null) return;
+                if (_failure==null && !_playback.Advance(_state,_incoming,_human,Time.unscaledTime))
+                {
+                    _status=_playback.Caption ?? "Resolving";
+                    return;
+                }
 
                 if (!Busy && _undecoded == null && _prompts.Count > 0)
                 {
@@ -120,7 +128,7 @@ namespace NeonHarbor.Duel
                 }
             }
 
-            int done; lock (_lock) done = _finishedWinner;
+
             if (done > -2 && _session != null)
             {
                 if (done == -1 && _failure != null)
@@ -134,6 +142,7 @@ namespace NeonHarbor.Duel
                     }
                     return;
                 }
+                _status=done==0 ? (_memories>0 ? "Memories still bound" : "You win") : done==1 ? "Bot wins" : "Draw";
                 // Show the result for a moment, then hand control back to the world (-1 = error).
                 _finishAt = _finishAt < 0 ? Time.unscaledTime + 2f : _finishAt;
                 if (Time.unscaledTime >= _finishAt) EndDuel(done);
@@ -180,6 +189,7 @@ namespace NeonHarbor.Duel
             _idle = null; _battle = null; _prompt = null; _picked.Clear(); _zones.Clear(); _announceMask = 0;
             _scroll = Vector2.zero;
             _selected=null;
+            _status="Resolving";
             _session.Respond(response);
         }
 
@@ -259,7 +269,7 @@ namespace NeonHarbor.Duel
         void CardClick(Rect rect,CardRef card)
         {
             var ev=Event.current;
-            if (_selected.HasValue || ev.type!=EventType.MouseDown || ev.button!=0 ||
+            if (_finishAt>=0 || _playback.Flying || _selected.HasValue || ev.type!=EventType.MouseDown || ev.button!=0 ||
                 !rect.Contains(ev.mousePosition) || _prompt?.Kind==PromptKind.SelectPlace) return;
             ev.Use();
             _selected=card;
@@ -385,6 +395,8 @@ namespace NeonHarbor.Duel
                 _preview = 0;
                 if (_selected.HasValue) GUI.enabled=false;
                 DrawBoard();
+                if (_playback.Flying) DrawFlight();
+                else if (_playback.ShowingAttack) DrawAttackPath();
                 if (_selected.HasValue && Event.current.isMouse && Event.current.mousePosition.x>=1490)
                     Event.current.Use();
                 DrawCommands();
@@ -415,9 +427,27 @@ namespace NeonHarbor.Duel
             Paint(new Rect(1490,0,3,1080),Gold);
             Caption(new Rect(1500,24,410,32),"S U N   C O U R T",20,Gold);
             Caption(new Rect(1500,62,410,52),PhaseTitle(),35,Color.white);
-            var status = _finishedWinner == 0 && _memories > 0 ? "Memories still bound" : _status;
+            var status = _status;
             Caption(new Rect(1500,115,410,35),$"TURN  {_state.TurnCount}    /    {status}",19,Cyan);
             Paint(new Rect(1520,166,370,2),Gold);
+            if (_playback.ShowingPlay)
+            {
+                uint code=_playback.Code;
+                bool concealed=code==0 || (_playback.Flying && _playback.Progress<.36f &&
+                    _playback.From.Location==OcgDuel.LocHand && _playback.From.Controller!=_human);
+                if (!concealed)
+                {
+                    var image=Sacred.LocalLibrary.Picture((int)code);
+                    if (image) GUI.DrawTexture(new Rect(1541,242,324,466),image,ScaleMode.ScaleToFit);
+                    Caption(new Rect(1512,726,386,110),Name(code),24,Gold);
+                }
+                else
+                {
+                    GUI.DrawTexture(new Rect(1575,290,256,364),SunCourt.Back);
+                    Caption(new Rect(1512,726,386,110),code==0 ? "Face-down card" : "Playing…",24,Gold);
+                }
+                return;
+            }
             GUILayout.BeginArea(new Rect(1510,185,390,870));
             _scroll = GUILayout.BeginScrollView(_scroll);
             if (_state.HasAttack) GUILayout.Label($"Last attack: slot {_state.LastAttacker.Sequence} → {(_state.LastTarget.Location == 0 ? "direct" : "slot " + _state.LastTarget.Sequence)}");
@@ -450,14 +480,16 @@ namespace NeonHarbor.Duel
             {
                 if (art) GUI.DrawTexture(inner,art);
                 else { Paint(inner,Ink); Caption(inner,Name(code),15,Color.white); }
-                if (r.Contains(Event.current.mousePosition)) _preview = code;
+                if (!_playback.Flying && r.Contains(Event.current.mousePosition)) _preview = code;
             }
         }
 
         void Slot(float x,float y,FieldCard card,string label,int player,int seq,bool monster=false)
         {
             GUI.DrawTexture(new Rect(x-72,y-72,144,144),SunCourt.Stone);
-            if (!card.Present)
+            var from=_playback.From;
+            if (!card.Present || (_playback.Flying && from.Controller==player && from.Sequence==seq &&
+                from.Location==(monster ? OcgDuel.LocMzone : OcgDuel.LocSzone)))
             {
                 Caption(new Rect(x-64,y-17,128,34),label,17,new Color(.22f,.16f,.09f,.85f));
                 return;
@@ -498,6 +530,64 @@ namespace NeonHarbor.Duel
             else if (_zones.Count < _prompt.PlaceCount) _zones.Add(key);
         }
 
+        void DrawAttackPath()
+        {
+            var attacker=_state.LastAttacker;
+            var target=_state.LastTarget;
+            bool own=attacker.Controller==_human;
+            var start=DuelPlayback.Socket(own,true,(int)attacker.Sequence);
+            var end=target.Location==0 ? (own ? new Vector2(1302,82) : new Vector2(188,998))
+                : DuelPlayback.Socket(target.Controller==_human,true,(int)target.Sequence);
+            Vector2 delta=end-start;
+            float t=_playback.Progress;
+            float length=delta.magnitude*DuelPlayback.Ease(t*1.65f);
+            float opacity=1-DuelPlayback.Ease((t-.68f)/.32f);
+            var old=GUI.matrix;
+            try
+            {
+                GUI.matrix=old*Matrix4x4.TRS(start,Quaternion.Euler(0,0,Mathf.Atan2(delta.y,delta.x)*Mathf.Rad2Deg),Vector3.one);
+                var color=own ? Cyan : Gold;
+                color.a=.3f*opacity;
+                Paint(new Rect(0,-8,length,16),color);
+                color.a=opacity;
+                Paint(new Rect(0,-2,length,4),color);
+                GUI.matrix=GUI.matrix*Matrix4x4.TRS(new Vector3(length,0,0),Quaternion.Euler(0,0,45),Vector3.one);
+                Paint(new Rect(-9,-9,18,18),color);
+            }
+            finally { GUI.matrix=old; }
+        }
+
+        void DrawFlight()
+        {
+            var from=_playback.From;
+            var to=_playback.To;
+            bool own=from.Controller==_human;
+            bool monster=to.Location==OcgDuel.LocMzone;
+            Vector2 end=DuelPlayback.Socket(to.Controller==_human,monster,(int)to.Sequence);
+            Vector2 origin=new Vector2(own ? 1273 : 217,own ? 680 : 380);
+            if (from.Location==OcgDuel.LocHand && from.Controller<2)
+                origin=DuelPlayback.Hand((int)from.Sequence,_state.Zone(from.Controller,from.Location).Count,own);
+            else if (from.Location==OcgDuel.LocMzone || from.Location==OcgDuel.LocSzone)
+                origin=DuelPlayback.Socket(own,from.Location==OcgDuel.LocMzone,(int)from.Sequence);
+            else if (from.Location==OcgDuel.LocExtra) origin=new Vector2(own ? 217 : 1273,own ? 970 : 90);
+            float t=_playback.Progress, ease=DuelPlayback.Ease(t), lift=DuelPlayback.Lift(t);
+            var center=Vector2.Lerp(origin,end,ease)+new Vector2(0,-38*lift);
+            float size=Mathf.Lerp(1,.96f,ease)+.46f*lift;
+            float angle=(monster && (to.Position&12)!=0 ? 90*ease : 0)+Mathf.Clamp((end.x-origin.x)*.018f,-9,9)*lift;
+            bool reveal=!own && from.Location==OcgDuel.LocHand && _playback.Code!=0;
+            float turn=reveal ? Mathf.SmoothStep(0,1,(t-.19f)/.34f) : 1;
+            float width=size*Mathf.Max(.035f,Mathf.Abs(Mathf.Cos(turn*Mathf.PI)));
+            var old=GUI.matrix;
+            try
+            {
+                GUI.matrix=old*Matrix4x4.TRS(center,Quaternion.Euler(0,0,angle),new Vector3(width,size,1));
+                Paint(new Rect(-49,-68+lift*15,104,146),new Color(0,0,0,.25f*lift));
+                Paint(new Rect(-54,-75,108,150),new Color(1,.79f,.36f,.4f*lift));
+                DrawCard(new Rect(-50,-71,100,142),_playback.Code,_playback.Code==0 || turn<.5f);
+            }
+            finally { GUI.matrix=old; }
+        }
+
         void DrawBoard()
         {
             for (int p=1;p>=0;p--)
@@ -515,11 +605,16 @@ namespace NeonHarbor.Duel
                 // Keep both rows inside the margins between the HUD and the spell zones.
                 const float width=100f, height=142f;
                 float step = Mathf.Min(106f,636f/Mathf.Max(1,hand.Count-1));
-                float left = 745f - (width + step*(hand.Count-1))*.5f;
-                float handY = own ? 1080f-height-4f : 4f;
+                var source=_playback.From;
+                bool leaving=_playback.Flying && source.Controller==p && source.Location==OcgDuel.LocHand && source.Sequence<hand.Count;
                 for (int i=0;i<hand.Count;i++)
                 {
-                    var r=new Rect(left+i*step,handY,width,height);
+                    if (leaving && i==source.Sequence) continue;
+                    var center=DuelPlayback.Hand(i,hand.Count,own);
+                    if (leaving)
+                        center=Vector2.Lerp(center,DuelPlayback.Hand(i>source.Sequence ? i-1 : i,hand.Count-1,own),
+                            DuelPlayback.Ease(_playback.Progress));
+                    var r=new Rect(center.x-width/2,center.y-height/2,width,height);
                     DrawCard(r,hand[i],!own);
                     if (own && hand[i]!=0)
                     {

@@ -73,24 +73,30 @@ namespace NeonHarbor.Sacred
                 }
             });
 
-            _queue.Add(en =>
+            // One successful set per action, even when a spell just drew more cards.
+            for (int i=0;i<DuelEngine.SpellSlots;i++)
+                _queue.Add(en =>
+                {
+                    var hand=en.Sides[side].Hand;
+                    for (int n=hand.Count-1;n>=0;n--)
+                    {
+                        var card=hand[n].Def;
+                        if ((card.IsTrap || (card.IsSpell && card.RawKind=="QuickPlay")) &&
+                            en.SetSpellTrap(side,n)) return;
+                    }
+                });
+            for (int i=0;i<DuelEngine.MonsterSlots;i++)
             {
-                var f = en.Sides[side];
-                for (int i=f.Hand.Count-1; i>=0; i--)
+                int z=i;
+                _queue.Add(en =>
                 {
-                    var d=f.Hand[i].Def;
-                    if (d.IsTrap || (d.IsSpell && d.RawKind=="QuickPlay")) en.SetSpellTrap(side,i);
-                }
-                for (int z=0; z<DuelEngine.MonsterSlots; z++)
-                {
-                    var m=f.Monsters[z];
-                    if (m==null || m.SummonedThisTurn) continue;
+                    var m=en.Sides[side].Monsters[z];
+                    if (m==null || m.SummonedThisTurn) return;
                     if (m.Set && en.Sides[1-side].MonsterCount==0) en.FlipSummon(side,z);
                     else if (m.DefensePosition && en.ChangePositionWouldWork(side,z) &&
                         (m.Def.atk>m.Def.def || en.Sides[1-side].MonsterCount==0)) en.ChangePosition(side,z);
-                    if (en.Pending!=null || en.GameOver) break;
-                }
-            });
+                });
+            }
 
             // 3. Pendulum scales.
             _queue.Add(en =>
@@ -101,20 +107,14 @@ namespace NeonHarbor.Sacred
             });
 
             // 4. Extra deck summons, strongest first.
-            _queue.Add(en =>
-            {
-                // Work on a snapshot: SummonFromExtra removes the card from the live extra deck.
-                var snapshot = new List<DuelCard>(en.Sides[side].Extra);
-                foreach (var card in snapshot)
+            foreach (var card in new List<DuelCard>(e.Sides[side].Extra))
+                _queue.Add(en =>
                 {
-                    var d = card.Def;
-                    if (!d.IsExtraDeck) continue;
-                    int[] mats = FindMaterials(en, side, d);
-                    if (mats == null) continue;
-                    int idx = en.Sides[side].Extra.IndexOf(card);
-                    if (idx >= 0) en.SummonFromExtra(side, idx, mats);
-                }
-            });
+                    int idx=en.Sides[side].Extra.IndexOf(card);
+                    if (idx<0 || !card.Def.IsExtraDeck) return;
+                    int[] mats=FindMaterials(en,side,card.Def);
+                    if (mats!=null) en.SummonFromExtra(side,idx,mats);
+                });
 
             for (int i = 0; i < DuelEngine.MonsterSlots; i++)
             {
@@ -123,12 +123,12 @@ namespace NeonHarbor.Sacred
             }
             _queue.Add(en => { if (en.Phase == Phase.Main1) en.AdvancePhase(); });
             // 5. Battle with every available monster.
-            _queue.Add(en =>
+            for (int i=0;i<DuelEngine.MonsterSlots;i++)
             {
-                if (en.Phase != Phase.Battle) return;
-                for (int z = 0; z < DuelEngine.MonsterSlots; z++)
+                int z=i;
+                _queue.Add(en =>
                 {
-                    if (!en.CanAttack(side, z)) continue;
+                    if (en.Phase!=Phase.Battle || !en.CanAttack(side,z)) return;
                     var opp = en.Sides[1 - side];
                     int target = -1;
                     if (opp.MonsterCount > 0)
@@ -145,9 +145,8 @@ namespace NeonHarbor.Sacred
                         target = bestZone;
                     }
                     en.DeclareAttack(side, z, target);
-                    if (en.Pending != null || en.GameOver) return;
-                }
-            });
+                });
+            }
 
             _queue.Add(en => en.EndTurn());
         }
