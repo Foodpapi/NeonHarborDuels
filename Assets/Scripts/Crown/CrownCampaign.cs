@@ -60,6 +60,7 @@ namespace NeonHarbor.Crown
         Mode mode, resume;
         int room,line;
         Vector2 player, target;
+        NicoWalk motion;
         bool walking;
         string message;
         static string arrival;
@@ -72,6 +73,9 @@ namespace NeonHarbor.Crown
         public void Init(GameBootstrapper owner)
         {
             game=owner;
+            var actor=new GameObject("Nico");
+            actor.transform.SetParent(transform,false);
+            motion=actor.AddComponent<NicoWalk>();
             rivals=Newtonsoft.Json.JsonConvert.DeserializeObject<Dictionary<string,SacredOpponent>>(
                 Resources.Load<TextAsset>("Crown/Rivals").text);
             library=gameObject.AddComponent<LocalLibrary>();
@@ -90,7 +94,7 @@ namespace NeonHarbor.Crown
         void Enter(int i)
         {
             room=i;backdrop=Resources.Load<Texture2D>("Crown/Maps/"+i);
-            player=new Vector2(640,575);walking=false;mode=Mode.Field;
+            player=new Vector2(640,575);motion.ResetFacing();walking=false;mode=Mode.Field;
         }
         void Say(string text, Mode back=Mode.Field){message=text;resume=back;mode=Mode.Message;}
         Texture2D Actor(string id)
@@ -105,6 +109,13 @@ namespace NeonHarbor.Crown
         }
         bool Visible(Beat b) => b.room==room && !(b.id=="king" && b.room==5 && Current.room>5);
         void Update()
+        {
+            var previous=player;
+            int previousRoom=room;
+            UpdateField();
+            motion.Step(room==previousRoom && mode==Mode.Field && !LocalLibrary.Open ? player-previous : Vector2.zero);
+        }
+        void UpdateField()
         {
             if(Input.GetKeyDown(KeyCode.F8)){walking=false;library.Toggle();return;}
             if(LocalLibrary.Open) return;
@@ -243,7 +254,7 @@ namespace NeonHarbor.Crown
                 Panel(clue.x-31,clue.y-32,62,42);
                 Text("+",clue.x-30,clue.y-34,60,44,31,gold,true);
             }
-            Figure("nico",player,116);
+            if (!motion.Draw(player)) Figure("nico",player,116);
             Panel(0,0,1280,78);
             Text("CROWN OF MEMORY",24,7,312,34,24,gold);
             Text(places[room],24,40,310,28,18,ice);

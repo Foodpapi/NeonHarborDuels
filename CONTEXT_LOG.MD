@@ -69,7 +69,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 ## 3. Status dashboard (UPDATE EVERY SESSION)
 
-**Last updated:** 2026-12-19 by Codex, Session 18 (Nico starter migration, pending Unity verification).
+**Last updated:** 2026-12-19 by Codex, Session 19 (Nico walk cycle, pending Unity verification).
 
 | Milestone | Title | Items | `[x]` | `[~]` | `[ ]` | Gate |
 |---|---|---|---|---|---|---|
@@ -409,6 +409,7 @@ Engine/host/state, verified by real duels.
 
 | ID | Severity | Issue | Where | Plan |
 |---|---|---|---|---|
+| R-WALK | Low | Walk cycle awaits in-engine review | NicoWalk | Check four directions, collisions, foot alignment and idle with both input methods. |
 | R-NICO | Medium | Native personal deck uses WindBot BE2025 in place of incompatible Harbor opponents. The boss gate checks returned memories at victory without changing native LP. | GameBootstrapper | Verify consecutive campaign duels and save migration in Unity. |
 | R-COURT | Medium | Sun Court layouts await Play Mode validation | DuelDebugView and SacredDuelScreen | Check zone clicks, hover previews, card concealment and scaling. |
 | R-13 | High | Built-in card changes await Unity compilation and PlayMode verification. Imported effect scripts remain catalogue-only. Some targets are automatically chosen and triggered effects can still resolve inside an existing chain. | Sacred/DuelEngine.cs | Run CardEffectTests, verify prompts and integrate a validated script runtime separately. |
@@ -535,6 +536,8 @@ Add every new dependency here with its license and where it is used.
 | 17 | 2026-12-19 | Codex | Redesign both duel fields | Sun Court art, native field with selectable zones and card inspection, campaign slots and HUD | check.py, validate.py, CheckCrown.py and zone geometry passed | No Unity available. Verify input, local artwork and display scaling in Play Mode. |
 
 | 18 | 2026-12-19 | Codex | Make Pegasus Nico’s starter and retire the shortcut | Seed the 50-card list once, migrate untouched starters, preserve edited decks, route personal Pegasus decks through ocgcore. Story loans remain separate. | Static list and routing checks plus check.py, validate.py, CheckCrown.py and TestImport.py passed. Three PlayMode cases added. | Unity unavailable. Native campaign uses BE2025 and requires memories returned before victory against Sorn. |
+
+| 19 | 2026-12-19 | Codex | Nico directional walk sheet and animation | NicoWalk child with 8 legacy clips sampled by actual distance. Mirrored side profile and corrected front step. Optional editable clips via Neon Harbor menu. | check.py, validate.py, CheckCrown.py and nine-frame geometry passed. Six PlayMode cases added. | Unity unavailable. Verify walk cadence and stance transitions in Play Mode. |
 
 ## 13. Quick reference
 
