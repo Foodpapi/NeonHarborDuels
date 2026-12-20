@@ -559,6 +559,8 @@ Add every new dependency here with its license and where it is used.
 
 | 28 | 2026-12-20 | Codex | Animate plays and pace AI turns | Queue native presentation before prompts/results, move and reveal cards, show attacks, sequence Sacred AI actions and gate input during flights. MSG_CHAINING verified in edo9300/ygopro-core ocgapi_constants.h and processor.cpp. | check.py, validate.py, CheckCrown.py and TestImport.py passed. Added five DuelPlaybackTests cases. | Unity unavailable. Check Gia, both seats, set cards and response windows. |
 
+| 29 | 2026-12-20 | Codex | Show piles, animated draws and combat stats | Both boards deal one card per flight, keep rival draws hidden, show Main, Extra (including Fusion), GY and banished stacks and label face-up monsters. Native stats refresh at core decision points with printed values as fallback. Test both seats, multi-draw, hidden banish, Link, defense position and ATK modifiers in Unity. Python checks passed. Unity unavailable here. |
+
 ## 13. Quick reference
 
 ### 13.1 Message ids used (from `ocgapi_constants.h`)

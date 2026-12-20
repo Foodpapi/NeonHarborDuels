@@ -17,6 +17,15 @@ namespace NeonHarbor.Duel
         public float Progress { get; private set; }
         public string Caption { get; private set; }
         byte[] landing;
+        readonly Queue<byte[]> draws=new();
+
+        public static Vector2 Pile(bool own,uint location)
+        {
+            int dir=own ? 1 : -1;
+            if (location==OcgDuel.LocExtra) return new Vector2(745-dir*655,530+dir*300);
+            if (location==OcgDuel.LocGrave) return new Vector2(745+dir*528,530+dir*150);
+            return new Vector2(745+dir*655,530+dir*(location==OcgDuel.LocRemoved ? 150 : 300));
+        }
         float start, duration, until;
         bool rival;
 
@@ -46,16 +55,49 @@ namespace NeonHarbor.Duel
                 if (Progress<1) return false;
                 state.Apply(landing);
                 landing=null;
-                until=now+(rival ? .72f : .22f);
+                until=now+(To.Location==OcgDuel.LocHand ? .055f : rival ? .72f : .22f);
             }
             if (ShowingAttack) Progress=Mathf.Clamp01((now-start)/duration);
             if (now<until) return false;
             ShowingAttack=false;
             Caption=null;
             ShowingPlay=false;
-            while (messages.Count>0)
+            while (draws.Count>0 || messages.Count>0)
             {
-                var m=messages.Dequeue();
+                var m=draws.Count>0 ? draws.Dequeue() : messages.Dequeue();
+                if (m[0]==Msg.Draw)
+                {
+                    if (m.Length<14 || m[1]>1) continue;
+                    int count=System.BitConverter.ToInt32(m,2);
+                    if (count<1 || count>(m.Length-6)/8) continue;
+                    // Keep the remaining draws ahead of any later prompts or moves.
+                    if (count>1)
+                    {
+                        for (int i=0;i<count;i++)
+                        {
+                            var one=new byte[14];
+                            one[0]=Msg.Draw; one[1]=m[1]; one[2]=1;
+                            System.Buffer.BlockCopy(m,6+i*8,one,6,8);
+                            draws.Enqueue(one);
+                        }
+                        continue;
+                    }
+                    byte seat=m[1];
+                    if (seat!=human && System.BitConverter.ToUInt32(m,6)!=0)
+                    {
+                        m=(byte[])m.Clone();
+                        System.Array.Clear(m,6,4);
+                    }
+                    From=new LocInfo(seat,(byte)OcgDuel.LocDeck,0);
+                    To=new LocInfo(seat,(byte)OcgDuel.LocHand,(uint)state.Zone(seat,(byte)OcgDuel.LocHand).Count);
+                    rival=seat!=human;
+                    Code=rival ? 0 : System.BitConverter.ToUInt32(m,6);
+                    Caption=rival ? "Opponent draws" : "You draw";
+                    ShowingPlay=false;
+                    start=now; duration=state.TurnCount==0 ? .24f : .52f;
+                    Progress=0; landing=m;
+                    return false;
+                }
                 if (m[0]==Msg.Move && m.Length>=25)
                 {
                     using var reader=new BinaryReader(new MemoryStream(m,1,m.Length-1));
@@ -63,17 +105,25 @@ namespace NeonHarbor.Duel
                     var from=new LocInfo(reader);
                     var to=new LocInfo(reader);
                     bool field=to.Location==OcgDuel.LocMzone || to.Location==OcgDuel.LocSzone;
-                    if (field && to.Controller<2 && to.Sequence<(to.Location==OcgDuel.LocMzone ? DuelState.MonsterSlots : DuelState.SpellSlots)
-                        && (from.Location & 0x80)==0)
+                    bool pile=to.Location==OcgDuel.LocGrave || to.Location==OcgDuel.LocRemoved ||
+                        to.Location==OcgDuel.LocExtra || to.Location==OcgDuel.LocDeck;
+                    bool hand=to.Location==OcgDuel.LocHand;
+                    if (to.Controller<2 && (pile || hand || (field &&
+                        to.Sequence<(to.Location==OcgDuel.LocMzone ? DuelState.MonsterSlots : DuelState.SpellSlots))) &&
+                        (from.Location!=to.Location || from.Controller!=to.Controller || field))
                     {
                         From=from; To=to;
-                        Code=(to.Position & 5)==0 ? 0 : code;
+                        bool visible=hand ? to.Controller==human : to.Location==OcgDuel.LocGrave ||
+                            (to.Location!=OcgDuel.LocDeck && (to.Position & 5)!=0);
+                        Code=visible ? code : 0;
                         ShowingPlay=true;
                         rival=(from.Controller<2 ? from.Controller : to.Controller)!=human;
                         start=now; duration=rival ? RivalFlight : PlayerFlight;
                         Progress=0;
                         landing=m;
-                        Caption=Code==0 ? "Setting a card" : "Playing a card";
+                        Caption=hand ? "To hand" : to.Location==OcgDuel.LocGrave ? "To Graveyard" :
+                            to.Location==OcgDuel.LocRemoved ? "Banished" : pile ? "Returned to deck" :
+                            Code==0 ? "Setting a card" : "Playing a card";
                         return false;
                     }
                     state.Apply(m);
@@ -91,9 +141,6 @@ namespace NeonHarbor.Duel
                     case Msg.NewTurn:
                         Caption=state.TurnPlayer==human ? "Your turn" : "Opponent’s turn";
                         wait=.65f; break;
-                    case Msg.Draw:
-                        if (state.TurnCount>0) { Caption="Draw"; wait=.38f; }
-                        break;
                     case Msg.NewPhase:
                         if (state.TurnPlayer!=human) wait=.22f;
                         break;

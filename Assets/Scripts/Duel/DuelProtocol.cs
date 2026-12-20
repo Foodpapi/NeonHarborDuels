@@ -14,6 +14,7 @@ namespace NeonHarbor.Duel
     public readonly struct LocInfo
     {
         public readonly byte Controller, Location; public readonly uint Sequence, Position;
+        public LocInfo(byte player,byte location,uint sequence) { Controller=player; Location=location; Sequence=sequence; Position=0; }
         public LocInfo(BinaryReader r) { Controller = r.ReadByte(); Location = r.ReadByte(); Sequence = r.ReadUInt32(); Position = r.ReadUInt32(); }
     }
 

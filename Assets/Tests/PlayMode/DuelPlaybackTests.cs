@@ -69,6 +69,68 @@ namespace NeonHarbor.Tests
             Assert.AreEqual(1,DuelPlayback.Ease(1));
         }
 
+        [TestCase(0)]
+        [TestCase(1)]
+        public void OpeningDrawsLandOneAtATimeAndRespectSeats(int human)
+        {
+            var state=new DuelState();
+            var clock=new DuelPlayback();
+            var queue=new Queue<byte[]>();
+            queue.Enqueue(new byte[]{Msg.Start,(byte)human,64,31,0,0,64,31,0,0,40,0,5,0,44,0,8,0});
+            queue.Enqueue(new byte[]{Msg.Draw,0,2,0,0,0,42,0,0,0,1,0,0,0,43,0,0,0,1,0,0,0});
+            queue.Enqueue(new byte[]{Msg.NewTurn,1});
+            Assert.False(clock.Advance(state,queue,human,0));
+            Assert.AreEqual(40,state.Zone(0,1).Count);
+            Assert.AreEqual(44,state.Zone(1,1).Count);
+            Assert.AreEqual(5,state.Zone(0,64).Count);
+            Assert.AreEqual(8,state.Zone(1,64).Count);
+            Assert.AreEqual(human==0 ? 42u : 0u,clock.Code);
+            Assert.IsEmpty(state.Zone(0,2));
+            Assert.False(clock.Advance(state,queue,human,.25f));
+            Assert.AreEqual(39,state.Zone(0,1).Count);
+            Assert.AreEqual(1,state.Zone(0,2).Count);
+            Assert.False(clock.Advance(state,queue,human,.32f));
+            Assert.AreEqual(human==0 ? 43u : 0u,clock.Code);
+            Assert.AreEqual(0,state.TurnCount);
+            Assert.False(clock.Advance(state,queue,human,.6f));
+            Assert.AreEqual(38,state.Zone(0,1).Count);
+            Assert.AreEqual(2,state.Zone(0,2).Count);
+            Assert.AreEqual(human==0 ? 43u : 0u,state.Zone(0,2)[1]);
+        }
+
+        [Test] public void HiddenBanishRemovesMonsterWithoutExposingArt()
+        {
+            var state=new DuelState();
+            state.Apply(Play(0,99,0,1));
+            var move=Play(0,99,0,8);
+            move[6]=(byte)OcgDuel.LocMzone;
+            move[16]=(byte)OcgDuel.LocRemoved;
+            var queue=new Queue<byte[]>();
+            queue.Enqueue(move);
+            var clock=new DuelPlayback();
+            Assert.False(clock.Advance(state,queue,0,0));
+            Assert.Zero(clock.Code);
+            Assert.True(state.Monster(0,0).Present);
+            Assert.False(clock.Advance(state,queue,0,.5f));
+            Assert.False(state.Monster(0,0).Present);
+            CollectionAssert.AreEqual(new uint[]{0},state.Zone(0,32));
+        }
+
+        [Test] public void PublicStatsFollowTheMonsterAndClearOnRemoval()
+        {
+            var state=new DuelState();
+            state.Apply(Play(1,99,5,4));
+            state.Apply(new byte[]{255,1,5,1,0,0,0,80,5,0,0,88,2,0,0});
+            Assert.True(state.Monster(1,5).HasStats);
+            Assert.AreEqual(1360,state.Monster(1,5).Attack);
+            Assert.AreEqual(600,state.Monster(1,5).DefenseValue);
+            var move=Play(1,99,0,1);
+            move[6]=4; move[7]=5; move[16]=16;
+            state.Apply(move);
+            Assert.False(state.Monster(1,5).HasStats);
+            CollectionAssert.AreEqual(new uint[]{99},state.Zone(1,16));
+        }
+
         [Test] public void SacredAiDoesNotSetMultipleTrapsInOneStep()
         {
             var db=Sacred.CardCodex.Load();

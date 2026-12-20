@@ -8,6 +8,8 @@ namespace NeonHarbor.Duel
     public struct FieldCard
     {
         public uint Code; public uint Position; public int Overlays;
+        public bool HasStats, Link;
+        public int Attack, DefenseValue;
         public bool Present => Code != 0 || Position != 0;
         public bool FaceDown => (Position & 0xA) != 0;
         public bool Defense => (Position & 0xC) != 0;
@@ -20,6 +22,8 @@ namespace NeonHarbor.Duel
     /// </summary>
     public sealed class DuelState
     {
+        // Internal UI packet, never sent to WindBot.
+        internal const byte StatsMessage=255;
         public const int MonsterSlots = 7, SpellSlots = 8;
 
         public readonly int[] LifePoints = { 8000, 8000 };
@@ -60,6 +64,28 @@ namespace NeonHarbor.Duel
             var r = new BinaryReader(new MemoryStream(msg));
             switch (r.ReadByte())
             {
+                case Msg.Start:
+                    if (msg.Length<18) return;
+                    r.ReadByte();
+                    LifePoints[0]=r.ReadInt32(); LifePoints[1]=r.ReadInt32();
+                    _lists.Clear();
+                    for (int seat=0;seat<2;seat++)
+                    {
+                        ListOf(seat,(byte)OcgDuel.LocDeck).AddRange(new uint[r.ReadUInt16()]);
+                        ListOf(seat,(byte)OcgDuel.LocExtra).AddRange(new uint[r.ReadUInt16()]);
+                    }
+                    break;
+                case StatsMessage:
+                    if (msg.Length!=15) return;
+                    byte player=r.ReadByte(), index=r.ReadByte();
+                    if (player>=2 || index>=MonsterSlots) return;
+                    ref var monster=ref _mzone[player][index];
+                    if (!monster.Present || monster.FaceDown) return;
+                    monster.Link=(r.ReadUInt32()&0x4000000)!=0;
+                    monster.Attack=r.ReadInt32();
+                    monster.DefenseValue=r.ReadInt32();
+                    monster.HasStats=true;
+                    break;
                 case Msg.NewTurn: TurnPlayer = r.ReadByte(); TurnCount++; break;
                 case Msg.NewPhase: Phase = r.ReadUInt16(); break;
                 case Msg.Damage: LifePoints[r.ReadByte()] -= (int)r.ReadUInt32(); break;
@@ -128,6 +154,9 @@ namespace NeonHarbor.Duel
             else if (from.Location != 0) Remove(from);
 
             if (toOverlay) { AdjustOverlay(to, +1); return; }
+            if (to.Location==0) return;
+            if (to.Location==OcgDuel.LocDeck ||
+                ((to.Location==OcgDuel.LocExtra || to.Location==OcgDuel.LocRemoved) && (to.Position&5)==0)) code=0;
             Place(code, to);
         }
 

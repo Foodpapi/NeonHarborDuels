@@ -145,6 +145,14 @@ namespace NeonHarbor.Sacred
         public event Action Changed;
         // Capture the destination before a one-shot spell can resolve and leave play.
         public event Action<int,DuelCard,int,bool> CardPlayed;
+        public event Action<int,DuelCard> CardDrawn;
+        public event Action<int,DuelCard,List<DuelCard>> Piled;
+
+        void AddToPile(Field field,List<DuelCard> pile,DuelCard card)
+        {
+            pile.Add(card);
+            Piled?.Invoke(field.Owner,card,pile);
+        }
         public event Action<string> Log;
         public event Action<DuelPrompt> Prompt;
 
@@ -255,6 +263,7 @@ namespace NeonHarbor.Sacred
             card.Position = CardPosition.Attack;
             card.Set = false;
             f.Hand.Add(card);
+            CardDrawn?.Invoke(side,card);
             if (!silent) Log?.Invoke($"Player {side + 1} draws a card.");
             Changed?.Invoke();
         }
@@ -574,9 +583,9 @@ namespace NeonHarbor.Sacred
             return -1;
         }
 
-        static void ReleaseOverlay(Field f, DuelCard c)
+        void ReleaseOverlay(Field f, DuelCard c)
         {
-            f.Grave.AddRange(c.MaterialCards);
+            foreach (var material in c.MaterialCards) AddToPile(f,f.Grave,material);
             c.MaterialCards.Clear();
             c.Materials = 0;
         }
@@ -594,8 +603,8 @@ namespace NeonHarbor.Sacred
         {
             ClearMonsterState(f,c);
             ReleaseOverlay(f,c);
-            if (c.Def.IsPendulum) { c.FaceUp = true; f.Extra.Add(c); }
-            else f.Grave.Add(c);
+            if (c.Def.IsPendulum) { c.FaceUp = true; AddToPile(f,f.Extra,c); }
+            else AddToPile(f,f.Grave,c);
         }
 
         bool FusionMatches(int side, CardDef def, int[] zones)
@@ -832,7 +841,7 @@ namespace NeonHarbor.Sacred
             f.Hand.Remove(monster);
             foreach (var m in materials)
             {
-                if (f.Hand.Remove(m)) f.Grave.Add(m);
+                if (f.Hand.Remove(m)) AddToPile(f,f.Grave,m);
                 else SendToGrave(side,ZoneOfMonster(side,m));
             }
             int zone = FirstFreeMonsterZone(side);
@@ -930,7 +939,7 @@ namespace NeonHarbor.Sacred
                 }
                 if (action == EffectAction.DetachDestroy)
                 {
-                    f.Grave.Add(card.MaterialCards[0]);
+                    AddToPile(f,f.Grave,card.MaterialCards[0]);
                     card.MaterialCards.RemoveAt(0);
                     card.Materials = card.MaterialCards.Count;
                     card.LastDetach = TurnNumber;
@@ -1009,7 +1018,7 @@ namespace NeonHarbor.Sacred
             {
                 var f = Sides[p.Player];
                 var discard = p.Options[choice].Card;
-                if (f.Hand.Remove(discard)) f.Grave.Add(discard);
+                if (f.Hand.Remove(discard)) AddToPile(f,f.Grave,discard);
                 if (p.Kind == PromptKind.HandLimit)
                 {
                     if (f.Hand.Count > MaxHand) PromptHandLimit();
@@ -1069,14 +1078,14 @@ namespace NeonHarbor.Sacred
                 {
                     f.Spells[link.FromZone] = null;
                     f.Pendulum[link.FromZone / 4] = null;
-                    f.Grave.Add(card);
+                    AddToPile(f,f.Grave,card);
                 }
                 else ApplyEffect(link.Owner,card,e,-1);
                 return;
             }
             if (!negated && card.Def.RawKind == "Field")
             {
-                if (f.FieldSpell != null) f.Grave.Add(f.FieldSpell);
+                if (f.FieldSpell != null) AddToPile(f,f.Grave,f.FieldSpell);
                 f.FieldSpell = card;
                 card.FaceUp = true;
                 return;
@@ -1115,7 +1124,7 @@ namespace NeonHarbor.Sacred
             }
             if (!card.Def.IsSpell && !card.Def.IsTrap) return;
             if (inSlot) f.Spells[link.FromZone] = null;
-            if ((inSlot || card.Def.RawKind == "Field") && !f.Grave.Contains(card)) f.Grave.Add(card);
+            if ((inSlot || card.Def.RawKind == "Field") && !f.Grave.Contains(card)) AddToPile(f,f.Grave,card);
         }
 
         /// <summary>
@@ -1222,7 +1231,7 @@ namespace NeonHarbor.Sacred
                     }
                     else if (eff.discard == 1 && !GameOver && field.Hand.Count == 1)
                     {
-                        field.Grave.Add(field.Hand[0]);
+                        AddToPile(field,field.Grave,field.Hand[0]);
                         field.Hand.RemoveAt(0);
                     }
                     break;
@@ -1232,7 +1241,7 @@ namespace NeonHarbor.Sacred
                     {
                         var b = Sides[side].Grave[Sides[side].Grave.Count - 1];
                         Sides[side].Grave.RemoveAt(Sides[side].Grave.Count - 1);
-                        Sides[side].Banished.Add(b);
+                        AddToPile(Sides[side],Sides[side].Banished,b);
                         DrawCard(side);
                     }
                     break;
@@ -1322,7 +1331,7 @@ namespace NeonHarbor.Sacred
                 if (list.Count == 0)
                 {
                     var f = Sides[opp];
-                    if (f.FieldSpell != null) { f.Grave.Add(f.FieldSpell); f.FieldSpell = null; }
+                    if (f.FieldSpell != null) { AddToPile(f,f.Grave,f.FieldSpell); f.FieldSpell = null; }
                     return;
                 }
                 zone = ZoneOfSpell(opp, list[0]);
@@ -1334,7 +1343,7 @@ namespace NeonHarbor.Sacred
         {
             int opp = 1 - side;
             var f = Sides[opp];
-            if (f.FieldSpell != null) { f.Grave.Add(f.FieldSpell); f.FieldSpell = null; }
+            if (f.FieldSpell != null) { AddToPile(f,f.Grave,f.FieldSpell); f.FieldSpell = null; }
             for (int i = 0; i < SpellSlots; i++)
                 if (Sides[opp].Spells[i] != null) DestroySpell(opp, i);
         }
@@ -1527,7 +1536,7 @@ namespace NeonHarbor.Sacred
             if (c.Def.IsPendulum)
             {
                 f.Pendulum[zone / 4] = null;
-                f.Extra.Add(c);
+                AddToPile(f,f.Extra,c);
                 Changed?.Invoke();
                 return;
             }
@@ -1537,7 +1546,7 @@ namespace NeonHarbor.Sacred
                     if (m.Uid == c.EquipTargetUid) { m.EquipAtk = Mathf.Max(0, m.EquipAtk - (c.Def.effect != null ? c.Def.effect.value : 0)); break; }
                 c.EquipTargetUid = -1;
             }
-            f.Grave.Add(c);
+            AddToPile(f,f.Grave,c);
             Log?.Invoke(c.Def.name + " is destroyed.");
             Changed?.Invoke();
         }
@@ -1555,7 +1564,7 @@ namespace NeonHarbor.Sacred
         void SendToGraveCard(int side, DuelCard c)
         {
             if (c == null) return;
-            Sides[side].Grave.Add(c);
+            AddToPile(Sides[side],Sides[side].Grave,c);
         }
 
         // ---------------------------------------------------------------- triggers

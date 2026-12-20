@@ -246,6 +246,7 @@ namespace NeonHarbor.Duel
                 if (_stop) return;
                 if (pending == null) continue;
 
+                _duel.PublishMonsterStats(HumanMessage);
                 byte player = pending[1];
                 bool human = player == _humanSeat;
                 if (human) HumanPrompt?.Invoke(pending);

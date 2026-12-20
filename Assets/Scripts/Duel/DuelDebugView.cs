@@ -29,7 +29,8 @@ namespace NeonHarbor.Duel
         readonly Queue<byte[]> _prompts = new();
 
         DuelSession _session;
-        CdbCardSource _cards;
+        // Keep UI lookups independent of the duel thread's mutable SQLite cache.
+        CdbCardSource _cards, _coreCards;
         string _status = "Starting...";
 
         // Current prompt, set on the main thread only.
@@ -76,7 +77,8 @@ namespace NeonHarbor.Duel
             _human=first ? 0 : 1;
             _cards = new CdbCardSource(LocalDuelPaths.CardsCdb);
             var scripts = new FolderScriptSource(string.IsNullOrWhiteSpace(scriptsFolder) ? LocalDuelPaths.ScriptsDir : scriptsFolder);
-            _session = new DuelSession(_cards, scripts, (main, extra),first);
+            _coreCards = new CdbCardSource(LocalDuelPaths.CardsCdb);
+            _session = new DuelSession(_coreCards, scripts, (main, extra),first);
 
             // Events arrive on the duel thread; queue them and apply on the main thread in Update().
             _session.Message += m => { lock (_lock) _incoming.Enqueue(m); };
@@ -87,6 +89,7 @@ namespace NeonHarbor.Duel
             catch
             {
                 _session.Dispose(); _session = null;
+                _coreCards.Dispose(); _coreCards=null;
                 _cards.Dispose(); _cards = null;
                 throw;
             }
@@ -175,6 +178,7 @@ namespace NeonHarbor.Duel
         void EndDuel(int winner)
         {
             _session?.Dispose(); _session = null;
+            _coreCards?.Dispose(); _coreCards=null;
             _cards?.Dispose(); _cards = null;
             _finishAt = -1f; _finishedWinner = -2;
             var cb = _onFinished; _onFinished = null;
@@ -508,6 +512,27 @@ namespace NeonHarbor.Duel
             }
             try { DrawCard(new Rect(x-48,y-68,96,136),card.Code,card.FaceDown); }
             finally { GUI.matrix = old; }
+            if (monster && !card.FaceDown && (card.Position&5)!=0)
+            {
+                int atk=card.Attack, def=card.DefenseValue;
+                bool link=card.Link;
+                if (!card.HasStats && _cards.TryGet(card.Code,out var data,out _))
+                {
+                    atk=data.attack; def=data.defense; link=(data.type&0x4000000)!=0;
+                }
+                else if (!card.HasStats) atk=def=-1;
+                string stats=(atk<0 ? "?" : atk.ToString())+"/"+(link ? "—" : def<0 ? "?" : def.ToString());
+                var bar=new Rect(x-76,y+43,152,31);
+                Paint(bar,Ink);
+                Paint(new Rect(bar.x,bar.y,152,2),player==_human ? Cyan : Gold);
+                Caption(bar,stats,23,Color.white);
+                if (card.Overlays>0)
+                {
+                    Paint(new Rect(x-70,y-65,40,24),Ink);
+                    Caption(new Rect(x-70,y-65,40,24),"+"+card.Overlays,16,Gold);
+                }
+                return;
+            }
             if (card.FaceDown) label = "SET  " + label;
             Paint(new Rect(x-55,y+46,110,24),Ink);
             Caption(new Rect(x-55,y+46,110,24),label+(card.Overlays>0 ? "  +"+card.Overlays : ""),15,Color.white);
@@ -563,18 +588,26 @@ namespace NeonHarbor.Duel
             var to=_playback.To;
             bool own=from.Controller==_human;
             bool monster=to.Location==OcgDuel.LocMzone;
-            Vector2 end=DuelPlayback.Socket(to.Controller==_human,monster,(int)to.Sequence);
-            Vector2 origin=new Vector2(own ? 1273 : 217,own ? 680 : 380);
+            bool receiving=to.Controller==_human;
+            bool hand=to.Location==OcgDuel.LocHand;
+            bool field=monster || to.Location==OcgDuel.LocSzone;
+            int total=hand ? _state.Zone(to.Controller,to.Location).Count+1 : 0;
+            Vector2 end=hand ? DuelPlayback.Hand(Mathf.Min((int)to.Sequence,total-1),total,receiving)
+                : field ? DuelPlayback.Socket(receiving,monster,(int)to.Sequence) : DuelPlayback.Pile(receiving,to.Location);
+            Vector2 origin=DuelPlayback.Pile(own,from.Location);
             if (from.Location==OcgDuel.LocHand && from.Controller<2)
                 origin=DuelPlayback.Hand((int)from.Sequence,_state.Zone(from.Controller,from.Location).Count,own);
-            else if (from.Location==OcgDuel.LocMzone || from.Location==OcgDuel.LocSzone)
-                origin=DuelPlayback.Socket(own,from.Location==OcgDuel.LocMzone,(int)from.Sequence);
-            else if (from.Location==OcgDuel.LocExtra) origin=new Vector2(own ? 217 : 1273,own ? 970 : 90);
+            else if ((from.Location&0x7f)==OcgDuel.LocMzone || from.Location==OcgDuel.LocSzone)
+                origin=DuelPlayback.Socket(own,from.Location!=OcgDuel.LocSzone,(int)from.Sequence);
+            else if (from.Location==0) origin=end+Vector2.up*90;
             float t=_playback.Progress, ease=DuelPlayback.Ease(t), lift=DuelPlayback.Lift(t);
             var center=Vector2.Lerp(origin,end,ease)+new Vector2(0,-38*lift);
-            float size=Mathf.Lerp(1,.96f,ease)+.46f*lift;
+            bool fromPile=from.Location==OcgDuel.LocDeck || from.Location==OcgDuel.LocExtra ||
+                from.Location==OcgDuel.LocGrave || from.Location==OcgDuel.LocRemoved;
+            float size=Mathf.Lerp(fromPile ? .72f : 1,hand ? 1 : field ? .96f : .72f,ease)+.46f*lift;
             float angle=(monster && (to.Position&12)!=0 ? 90*ease : 0)+Mathf.Clamp((end.x-origin.x)*.018f,-9,9)*lift;
-            bool reveal=!own && from.Location==OcgDuel.LocHand && _playback.Code!=0;
+            bool reveal=_playback.Code!=0 && ((!own && from.Location==OcgDuel.LocHand) ||
+                from.Location==OcgDuel.LocDeck || from.Location==OcgDuel.LocExtra || (from.Position&10)!=0);
             float turn=reveal ? Mathf.SmoothStep(0,1,(t-.19f)/.34f) : 1;
             float width=size*Mathf.Max(.035f,Mathf.Abs(Mathf.Cos(turn*Mathf.PI)));
             var old=GUI.matrix;
@@ -586,6 +619,34 @@ namespace NeonHarbor.Duel
                 DrawCard(new Rect(-50,-71,100,142),_playback.Code,_playback.Code==0 || turn<.5f);
             }
             finally { GUI.matrix=old; }
+        }
+
+        void DrawPile(int seat,byte location,string title)
+        {
+            bool own=seat==_human;
+            var center=DuelPlayback.Pile(own,location);
+            var cards=_state.Zone(seat,location);
+            int top=cards.Count-1;
+            var source=_playback.From;
+            if (_playback.Flying && source.Controller==seat && source.Location==location &&
+                (source.Sequence==top || location==OcgDuel.LocDeck)) top--;
+            var r=new Rect(center.x-36,center.y-51,72,102);
+            var accent=own ? Cyan : Gold;
+            Paint(r,Ink);
+            if (top>=0)
+            {
+                for (int i=Mathf.Min(4,top);i>0;i--)
+                {
+                    var layer=new Rect(r.x+i*2,r.y+i*2,r.width,r.height);
+                    Paint(layer,accent);
+                    layer.height-=1; layer.width-=1;
+                    Paint(layer,Ink);
+                }
+                DrawCard(r,cards[top],location==OcgDuel.LocDeck || cards[top]==0);
+            }
+            var strip=new Rect(center.x-60,center.y+46,120,27);
+            Paint(strip,Ink);
+            Caption(strip,title+"  "+cards.Count,17,accent);
         }
 
         void DrawBoard()
@@ -611,6 +672,9 @@ namespace NeonHarbor.Duel
                 {
                     if (leaving && i==source.Sequence) continue;
                     var center=DuelPlayback.Hand(i,hand.Count,own);
+                    if (_playback.Flying && _playback.To.Location==OcgDuel.LocHand && _playback.To.Controller==p)
+                        center=Vector2.Lerp(center,DuelPlayback.Hand(i>=_playback.To.Sequence ? i+1 : i,hand.Count+1,own),
+                            DuelPlayback.Ease(_playback.Progress));
                     if (leaving)
                         center=Vector2.Lerp(center,DuelPlayback.Hand(i>source.Sequence ? i-1 : i,hand.Count-1,own),
                             DuelPlayback.Ease(_playback.Progress));
@@ -643,10 +707,10 @@ namespace NeonHarbor.Duel
                     PlaceTarget(745-dir*528,530+dir*300,p,false,6);
                     PlaceTarget(745+dir*528,530+dir*300,p,false,7);
                 }
-                float gx = 745+dir*528, gy = 530+dir*150;
-                Paint(new Rect(gx-78,gy-46,156,92),Ink);
-                Caption(new Rect(gx-78,gy-40,156,40),"Grave   "+_state.Zone(p,(byte)OcgDuel.LocGrave).Count,19,accent);
-                Caption(new Rect(gx-78,gy,156,40),"Banished   "+_state.Zone(p,(byte)OcgDuel.LocRemoved).Count,18,Color.white);
+                DrawPile(p,(byte)OcgDuel.LocDeck,"DECK");
+                DrawPile(p,(byte)OcgDuel.LocExtra,"EXTRA");
+                DrawPile(p,(byte)OcgDuel.LocGrave,"GY");
+                DrawPile(p,(byte)OcgDuel.LocRemoved,"BANISHED");
             }
             for (int i=0;i<2;i++)
             {
@@ -833,6 +897,6 @@ namespace NeonHarbor.Duel
             GUI.enabled = true;
         }
 
-        void OnDestroy() { if (_courtSkin) Destroy(_courtSkin); _session?.Dispose(); _cards?.Dispose(); }
+        void OnDestroy() { if (_courtSkin) Destroy(_courtSkin); _session?.Dispose(); _coreCards?.Dispose(); _cards?.Dispose(); }
     }
 }

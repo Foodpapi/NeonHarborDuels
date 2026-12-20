@@ -116,6 +116,10 @@ namespace NeonHarbor.Sacred
             engine.LoadDeck(Ai, this.aiMain, this.aiExtra);
             engine.Log += OnLog;
             engine.CardPlayed += QueuePlay;
+            engine.CardDrawn += (side,card)=>QueueFlight(side,card,-1,side==Ai,Travel.Draw);
+            engine.Piled += (side,card,pile)=>QueueFlight(side,card,-1,false,
+                pile==engine.Sides[side].Grave ? Travel.Grave :
+                pile==engine.Sides[side].Extra ? Travel.Extra : Travel.Banished);
             engine.Changed += Refresh;
             engine.Prompt += _ => Refresh();
 
@@ -143,6 +147,7 @@ namespace NeonHarbor.Sacred
 
             handPanel.GetComponent<Image>().raycastTarget = false;
             BuildField();
+            BuildPiles();
 
             contextPanel = UIFactory.CreatePanel(root, "ContextPanel", new Color(0.06f, 0.1f, 0.18f, 0.98f),
                 new Vector2(0.22f, 0.2f), new Vector2(0.78f, 0.8f), Vector2.zero, Vector2.zero);
@@ -202,6 +207,7 @@ namespace NeonHarbor.Sacred
         {
             openingShield.SetActive(false);
             contextPanel.transform.SetSiblingIndex(promptPanel.transform.GetSiblingIndex());
+            RenderPiles();
             engine.Start(first);
             StartLoop();
             Refresh();
@@ -375,18 +381,70 @@ namespace NeonHarbor.Sacred
         readonly List<DuelCard> shownHand = new List<DuelCard>();
         readonly List<DuelCard> shownRival = new List<DuelCard>();
         readonly List<RawImage> rivalBacks = new List<RawImage>();
-        readonly Queue<(int side,DuelCard card,int zone,bool hidden,bool defense,bool monster)> plays = new();
+        enum Travel { Play, Draw, Grave, Banished, Extra }
+        readonly Queue<(int side,DuelCard card,int zone,bool hidden,bool defense,bool monster,Travel kind)> plays = new();
+        readonly Dictionary<(int,Travel),(RawImage face,Text label,string title)> piles=new();
+        readonly Dictionary<DuelCard,Vector2> origins=new();
+        readonly Dictionary<DuelCard,Button> fieldSources=new();
+
+        static Vector2 PilePoint(int side,Travel kind)
+        {
+            int dir=side==Human ? 1 : -1;
+            bool left=kind==Travel.Extra || kind==Travel.Banished;
+            return new Vector2(dir*(left ? -520 : 520),dir*(kind==Travel.Extra || kind==Travel.Draw ? -290 : -145));
+        }
+
+        void BuildPiles()
+        {
+            for (int side=0;side<2;side++)
+            foreach (var kind in new[]{Travel.Draw,Travel.Extra,Travel.Grave,Travel.Banished})
+            {
+                var center=PilePoint(side,kind);
+                string title=kind==Travel.Draw ? "DECK" : kind==Travel.Grave ? "GY" : kind.ToString().ToUpperInvariant();
+                CreateRaw(root,title+" Base",SunCourt.Stone,new Vector2(109,124),center);
+                var face=CreateRaw(root,title,null,new Vector2(72,102),center);
+                var label=Caption(title+" Count",center.x,center.y-60,136,24,18,
+                    side==Human ? new Color(.72f,1,1) : new Color(1,.87f,.62f));
+                label.gameObject.AddComponent<Outline>().effectColor=Color.black;
+                piles[(side,kind)]=(face,label,title);
+            }
+            RenderPiles();
+        }
+
+        static Texture2D Artwork(DuelCard card) => LocalLibrary.Available(card.Def.id)
+            ? LocalLibrary.Picture(card.Def.id-1000000000) : SpriteLibrary.Card(card.Def.id);
+
+        void RenderPiles()
+        {
+            origins.Clear();
+            foreach (var pair in piles)
+            {
+                var (side,kind)=pair.Key;
+                var f=engine.Sides[side];
+                var list=kind==Travel.Draw ? f.Deck : kind==Travel.Grave ? f.Grave :
+                    kind==Travel.Extra ? f.Extra : f.Banished;
+                var (face,label,title)=pair.Value;
+                label.text=title+"  "+list.Count;
+                face.enabled=list.Count>0;
+                if (list.Count==0) continue;
+                var card=list[list.Count-1];
+                face.texture=kind==Travel.Draw || (kind==Travel.Extra && !card.FaceUp) ? SunCourt.Back : Artwork(card);
+                if (kind!=Travel.Draw)
+                    foreach (var item in list) origins[item]=PilePoint(side,kind);
+            }
+        }
+
+        static Vector2 HandPoint(bool own,int i,int count) =>
+            new Vector2((i-(count-1)*.5f)*Mathf.Min(own ? 130 : 102,810f/Mathf.Max(1,count-1)),own ? -450 : 450);
+
         bool animating;
         int revision;
         float nextDecision;
         GameObject inputShield;
         RawImage flight;
 
-        void RenderRivalHand()
+        void RenderRivalHand(List<DuelCard> hand)
         {
-            var hand=engine.Sides[Ai].Hand;
-            shownRival.Clear();
-            shownRival.AddRange(hand);
             while (rivalBacks.Count<hand.Count)
             {
                 var back=CreateRaw(root,"RivalBack",SunCourt.Back,new Vector2(94,132),Vector2.zero);
@@ -397,14 +455,17 @@ namespace NeonHarbor.Sacred
             {
                 rivalBacks[i].gameObject.SetActive(i<hand.Count);
                 if (i<hand.Count) rivalBacks[i].rectTransform.anchoredPosition=
-                    new Vector2((i-(hand.Count-1)*.5f)*Mathf.Min(102,810f/Mathf.Max(1,hand.Count-1)),450);
+                    HandPoint(false,i,hand.Count);
             }
         }
 
-        void QueuePlay(int side,DuelCard card,int zone,bool hidden)
+        void QueuePlay(int side,DuelCard card,int zone,bool hidden) =>
+            QueueFlight(side,card,zone,hidden,Travel.Play);
+
+        void QueueFlight(int side,DuelCard card,int zone,bool hidden,Travel kind)
         {
             bool monster=zone>=0 && engine.Sides[side].Monsters[zone]==card;
-            plays.Enqueue((side,card,zone,hidden,card.DefensePosition,monster));
+            plays.Enqueue((side,card,zone,hidden,card.DefensePosition,monster,kind));
             if (!inputShield)
             {
                 inputShield=UIFactory.CreatePanel(root,"CardFlight",Color.clear);
@@ -425,8 +486,17 @@ namespace NeonHarbor.Sacred
             var card=play.card;
             bool own=play.side==Human;
             int index=(own ? shownHand : shownRival).IndexOf(card);
-            Vector2 origin=new Vector2(-560,own ? -350 : 350);
-            if (index>=0)
+            bool draw=play.kind==Travel.Draw;
+            var shown=own ? shownHand : shownRival;
+            Vector2 origin=PilePoint(play.side,Travel.Draw);
+            if (!draw && fieldSources.TryGetValue(card,out var fieldButton))
+            {
+                origin=((RectTransform)fieldButton.transform).anchoredPosition+Vector2.up*9;
+                faces[fieldButton].enabled=false;
+                fieldButton.GetComponentInChildren<Text>().text="";
+            }
+            else if (!draw && origins.TryGetValue(card,out var point)) origin=point;
+            else if (!draw && index>=0)
             {
                 var source=own ? handButtons[index].transform : rivalBacks[index].transform;
                 origin=((RectTransform)source).anchoredPosition;
@@ -437,25 +507,57 @@ namespace NeonHarbor.Sacred
                               : (own ? playerSpellButtons : oppSpellButtons);
             Vector2 destination=play.zone<0 ? new Vector2(own ? -520 : 520,own ? -145 : 145)
                 : ((RectTransform)slots[play.zone].transform).anchoredPosition+Vector2.up*9;
-            Texture2D art=play.hidden ? SunCourt.Back : LocalLibrary.Available(card.Def.id)
-                ? LocalLibrary.Picture(card.Def.id-1000000000) : SpriteLibrary.Card(card.Def.id);
+            if (draw) destination=HandPoint(own,shown.Count,shown.Count+1)+(own ? Vector2.up*20 : Vector2.zero);
+            else if (play.kind!=Travel.Play) destination=PilePoint(play.side,play.kind);
+            Texture2D art=play.hidden ? SunCourt.Back : Artwork(card);
             float duration=own ? DuelPlayback.PlayerFlight : DuelPlayback.RivalFlight;
+            bool dealing=draw && engine.TurnNumber==1 && engine.Phase==Phase.Standby;
+            if (draw) duration=dealing ? .24f : .52f;
             float start=Time.unscaledTime;
             while (true)
             {
                 float t=Mathf.Clamp01((Time.unscaledTime-start)/duration);
                 float ease=DuelPlayback.Ease(t), lift=DuelPlayback.Lift(t);
-                float flip=own || play.hidden || index<0 ? 1 : Mathf.SmoothStep(0,1,(t-.19f)/.34f);
+                if (draw)
+                    for (int i=0;i<shown.Count;i++)
+                    {
+                        var item=own ? (RectTransform)handButtons[i].transform : rivalBacks[i].rectTransform;
+                        item.anchoredPosition=Vector2.Lerp(HandPoint(own,i,shown.Count),HandPoint(own,i,shown.Count+1),ease);
+                    }
+                bool reveal=!play.hidden && (draw || (!own && index>=0) || origin==PilePoint(play.side,Travel.Extra));
+                float flip=reveal ? Mathf.SmoothStep(0,1,(t-.19f)/.34f) : 1;
                 flight.texture=flip<.5f || !art ? SunCourt.Back : art;
                 var rect=flight.rectTransform;
                 rect.anchoredPosition=Vector2.Lerp(origin,destination,ease)+Vector2.up*(42*lift);
                 rect.localRotation=Quaternion.Euler(0,0,(play.defense && monster ? 90*ease : 0)+8*lift);
-                float size=1+.5f*lift;
+                float size=draw ? Mathf.Lerp(.91f,own ? 1f : 1.18f,ease)+.5f*lift :
+                    Mathf.Lerp(1,play.kind==Travel.Play ? 1 : .91f,ease)+.5f*lift;
                 rect.localScale=new Vector3(size*Mathf.Max(.035f,Mathf.Abs(Mathf.Cos(flip*Mathf.PI))),size,1);
                 if (t>=1) break;
                 yield return null;
             }
-            yield return new WaitForSecondsRealtime(own ? .16f : .52f);
+            fieldSources.Remove(card);
+            if (!draw) origins[card]=destination;
+            if (draw)
+            {
+                shown.Add(card);
+                int remaining=0;
+                foreach (var pending in plays)
+                    if (pending.kind==Travel.Draw && pending.side==play.side) remaining++;
+                var stack=piles[(play.side,Travel.Draw)];
+                int left=engine.Sides[play.side].Deck.Count+remaining;
+                stack.label.text="DECK  "+left;
+                stack.face.enabled=left>0;
+                if (own) RenderPlayerHand(shownHand);
+                else RenderRivalHand(shownRival);
+            }
+            else if (play.kind!=Travel.Play)
+            {
+                var stack=piles[(play.side,play.kind)];
+                stack.face.texture=art;
+                stack.face.enabled=true;
+            }
+            yield return new WaitForSecondsRealtime(draw ? .055f : own ? .16f : .52f);
             flight.enabled=false;
             if (plays.Count==0) inputShield.SetActive(false);
             animating=false;
@@ -877,6 +979,8 @@ namespace NeonHarbor.Sacred
             playerDeckText.text = "Deck " + engine.Sides[Human].Deck.Count + " · Grave " + engine.Sides[Human].Grave.Count + " · Extra " + engine.Sides[Human].Extra.Count;
             oppDeckText.text = "Deck " + engine.Sides[Ai].Deck.Count + " · Grave " + engine.Sides[Ai].Grave.Count + " · Extra " + engine.Sides[Ai].Extra.Count;
 
+            RenderPiles();
+            fieldSources.Clear();
             RenderField(Human, playerMonsterButtons, playerSpellButtons, showBacks: true);
             RenderField(Ai, oppMonsterButtons, oppSpellButtons, showBacks: true);
             RenderHand();
@@ -923,12 +1027,20 @@ namespace NeonHarbor.Sacred
         {
             var face = faces[button];
             var label = button.GetComponentInChildren<Text>();
-            bool hidden = c != null && (c.Set || (!c.FaceUp && side==Ai));
+            if (c!=null) fieldSources[c]=button;
+            bool hidden = c != null && (c.Set || (!c.FaceUp && (monster || side==Ai)));
             face.texture = c == null ? null : hidden ? SunCourt.Back :
                 LocalLibrary.Available(c.Def.id) ? LocalLibrary.Picture(c.Def.id-1000000000) : SpriteLibrary.Card(c.Def.id);
             face.enabled = face.texture != null;
             face.rectTransform.localRotation = Quaternion.Euler(0,0,monster && c != null && c.DefensePosition ? 90 : 0);
             label.text = hidden ? "SET" : DescribeCard(c,side,monster);
+            if (monster && c!=null && !hidden)
+            {
+                label.resizeTextMaxSize=21;
+                label.fontSize=21;
+                label.text=engine.EffectiveAtk(side,c)+"/"+(c.Def.IsLink ? "—" : engine.EffectiveDef(side,c).ToString())
+                    +(c.Materials>0 ? "  +"+c.Materials : "");
+            }
             label.alignment = face.enabled ? TextAnchor.LowerCenter : TextAnchor.MiddleCenter;
             label.color = side==Human ? new Color(.72f,1f,1f) : new Color(1f,.87f,.62f);
         }
@@ -951,10 +1063,17 @@ namespace NeonHarbor.Sacred
 
         void RenderHand()
         {
-            RenderRivalHand();
+            shownRival.Clear();
+            shownRival.AddRange(engine.Sides[Ai].Hand);
+            RenderRivalHand(shownRival);
             var hand = engine.Sides[Human].Hand;
             shownHand.Clear();
             shownHand.AddRange(hand);
+            RenderPlayerHand(shownHand);
+        }
+
+        void RenderPlayerHand(List<DuelCard> hand)
+        {
             while (handButtons.Count < hand.Count)
             {
                 int index = handButtons.Count;
@@ -981,7 +1100,7 @@ namespace NeonHarbor.Sacred
                 btn.gameObject.SetActive(i < hand.Count);
                 if (i >= hand.Count) continue;
                 btn.GetComponent<RectTransform>().anchoredPosition =
-                    new Vector2((i - (hand.Count - 1) * 0.5f) * Mathf.Min(130f, 810f / Mathf.Max(1, hand.Count-1)), -450f);
+                    HandPoint(true,i,hand.Count);
                 if (btn.transform.GetSiblingIndex() > contextPanel.transform.GetSiblingIndex())
                     btn.transform.SetSiblingIndex(contextPanel.transform.GetSiblingIndex());
                 var c = hand[i];

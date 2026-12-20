@@ -149,6 +149,26 @@ namespace NeonHarbor.Duel
                 throw new InvalidDataException("ocgcore failed while adding card " + code + ": " + scriptError);
         }
 
+        // Query on the duel thread while the core is waiting for a response.
+        internal void PublishMonsterStats(Action<byte[]> publish)
+        {
+            if (publish==null) return;
+            for (byte seat=0;seat<2;seat++)
+            for (byte slot=0;slot<DuelState.MonsterSlots;slot++)
+            {
+                // POSITION, TYPE, ATTACK, DEFENSE. Each field is u16 length, u32 tag, u32 value.
+                var query=new OcgNative.QueryInfo { flags=0x30a, con=seat, loc=LocMzone, seq=slot };
+                var ptr=OcgNative.OCG_DuelQuery(_duel,out uint length,ref query);
+                if (ptr==IntPtr.Zero || length<40 || (Marshal.ReadInt32(ptr,6)&5)==0) continue;
+                if (Marshal.ReadInt32(ptr,2)!=2 || Marshal.ReadInt32(ptr,12)!=8 ||
+                    Marshal.ReadInt32(ptr,22)!=0x100 || Marshal.ReadInt32(ptr,32)!=0x200) continue;
+                var packet=new byte[15];
+                packet[0]=DuelState.StatsMessage; packet[1]=seat; packet[2]=slot;
+                for (int i=0;i<3;i++) Marshal.Copy(IntPtr.Add(ptr,16+i*10),packet,3+i*4,4);
+                publish(packet);
+            }
+        }
+
         public void Start() => OcgNative.OCG_StartDuel(_duel);
 
         /// <summary>Run until the core wants a response or the duel ends. Returns the raw message list.</summary>
