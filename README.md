@@ -86,10 +86,17 @@ picks up replacements automatically.
 
 ### Main menu
 
+The game now opens on the main menu (in both `Main.unity` and `MainDebug.unity`), so you always
+choose how to start instead of resuming invisibly.
+
 | Button | Action |
 | --- | --- |
+| **Continue · Load Game** | Resumes the Crown campaign at the last saved checkpoint (greyed out when no save exists). |
+| **New Game** | Erases progress (the old save is kept as `save.json.bak`) and restarts the Crown campaign. Needs a second click to confirm. |
+| **Duel with Starter Deck: Pegasus** | A real-rules `ocgcore` duel against WindBot using the 50-card Starter Deck: Pegasus preset. |
 | **Enter the Harbor** | Opens the top-down harbor overworld. |
 | **Sacred Duel (Modern Rules)** | Starts a Sacred Cards duel with Master Rule 5 mechanics against the AI. |
+| **Sacred RPG** | Opens the Sacred progression hub (roster, shop, deck editor). |
 | **Collection** | Shows every card in the database. |
 | **Quit** | Stops play mode (editor) or quits the build. |
 
@@ -171,12 +178,19 @@ The native pieces are local-only and never committed (see `.gitignore`):
 | --- | --- |
 | `Assets/Plugins/x86_64/ocgcore.dll` | built from `edo9300/ygopro-core` (API v11) |
 | `Assets/Plugins/x86_64/sqlite3.dll` | 64-bit SQLite for the Unity editor |
-| `Assets/StreamingAssets/WindBot/` | `WindBot.exe`, `cards.cdb`, `Decks/`, `bots.json` |
-| `Assets/StreamingAssets/CardScripts/` | `ProjectIgnis/CardScripts` (`c<code>.lua`, `constant.lua`, ...) |
+| `Local/WindBot/` | `WindBot.exe`, `cards.cdb`, `Decks/`, `bots.json` |
+| `Local/CardScripts/` | `ProjectIgnis/CardScripts` (`c<code>.lua`, `constant.lua`, ...) |
+
+`Local/` sits outside `Assets/` on purpose: Unity would otherwise import WindBot's 32-bit
+`sqlite3.dll` as a plugin (clashing with the editor's 64-bit one) and generate `.meta` files
+for all 23k card scripts. `LocalDuelPaths` resolves these folders and falls back to
+`StreamingAssets` for builds.
 
 Duels launched through `WorldController` (dialogue `duel:` actions) use this path, with WindBot
-as the opponent. `OcgBridgeTests` plays a complete duel against WindBot and asserts it reaches
-an end without retries.
+as the opponent. When the saved collection cannot field a legal deck, the player starts with the
+**Starter Deck: Pegasus** preset (`Assets/StreamingAssets/Data/StarterDeckPegasus.ydk`, the official
+50-card SDP list stored as passcodes). `OcgBridgeTests` plays a complete duel against WindBot and
+asserts it reaches an end without retries.
 
 - In the editor: **Window → General → Test Runner**, switch to **Play Mode**, then **Run All**.
 - From the command line:

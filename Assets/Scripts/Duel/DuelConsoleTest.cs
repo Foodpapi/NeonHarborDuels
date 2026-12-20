@@ -12,7 +12,7 @@ namespace NeonHarbor
     /// </summary>
     public class DuelConsoleTest : MonoBehaviour
     {
-        [SerializeField] string scriptsFolder = Path.Combine(Application.streamingAssetsPath, "CardScripts");
+        [SerializeField] string scriptsFolder = LocalDuelPaths.ScriptsDir;
         [SerializeField] string botName = "Harbor Bot";
         [SerializeField] string botDeck = "Blue-Eyes"; // any deck name that exists in WindBot's Decks folder
         [SerializeField] uint[] playerMain;           // card codes for the human deck
@@ -22,8 +22,7 @@ namespace NeonHarbor
 
         void Start()
         {
-            var dir = Path.Combine(Application.streamingAssetsPath, "WindBot");
-            var cards = new CdbCardSource(Path.Combine(dir, "cards.cdb"));
+            var cards = new CdbCardSource(LocalDuelPaths.CardsCdb);
             var scripts = new FolderScriptSource(scriptsFolder, Path.Combine(scriptsFolder, "official"));
 
             _session = new DuelSession(cards, scripts, (playerMain, playerExtra));

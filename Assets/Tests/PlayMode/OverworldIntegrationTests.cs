@@ -50,7 +50,7 @@ namespace NeonHarbor.Tests
             host = new GameObject("TestBootstrapper");
             boot = host.AddComponent<GameBootstrapper>();
             yield return null;
-            Assert.IsInstanceOf<NeonHarbor.Crown.CrownCampaign>(Field<object>(boot, "currentScreen"));
+            Assert.IsInstanceOf<NeonHarborDuels.UI.MainMenuUI>(Field<object>(boot, "currentScreen"));
             boot.ShowOverworld();
             yield return null; // Test the legacy campaign explicitly.
         }

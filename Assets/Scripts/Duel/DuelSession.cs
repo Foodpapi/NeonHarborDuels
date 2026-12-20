@@ -30,8 +30,8 @@ namespace NeonHarbor.Duel
         {
             int port = _host.Listen();
             _host.RunAsync();
-            var dir = Path.Combine(Application.streamingAssetsPath, "WindBot");
-            _bot.Start(dir, botName, botDeck, port, Path.Combine(dir, "cards.cdb"));
+            var dir = LocalDuelPaths.WindBotDir;
+            _bot.Start(dir, botName, botDeck, port, LocalDuelPaths.CardsCdb);
         }
 
         public void Respond(byte[] response) => _host.SubmitHumanResponse(response);

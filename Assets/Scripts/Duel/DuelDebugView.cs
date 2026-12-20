@@ -13,7 +13,7 @@ namespace NeonHarbor.Duel
     /// </summary>
     public class DuelDebugView : MonoBehaviour
     {
-        [SerializeField] string scriptsFolder = Path.Combine(Application.streamingAssetsPath, "CardScripts");
+        [SerializeField] string scriptsFolder = LocalDuelPaths.ScriptsDir;
         [SerializeField] string botName = "Harbor Bot";
         [SerializeField] string botDeck = "Blue-Eyes";
         [SerializeField] uint[] playerMain;
@@ -46,8 +46,13 @@ namespace NeonHarbor.Duel
         {
             _onFinished = onFinished;
             _finishedWinner = -2;
-            var dir = Path.Combine(Application.streamingAssetsPath, "WindBot");
-            _cards = new CdbCardSource(Path.Combine(dir, "cards.cdb"));
+            // Default to the Starter Deck: Pegasus preset when no deck is supplied.
+            if ((main == null || main.Length == 0) && DeckListFile.TryLoadStarterDeckPegasus(out var starterMain, out var starterExtra))
+            {
+                main = starterMain;
+                extra = starterExtra;
+            }
+            _cards = new CdbCardSource(LocalDuelPaths.CardsCdb);
             var scripts = new FolderScriptSource(scriptsFolder, Path.Combine(scriptsFolder, "official"));
             _session = new DuelSession(_cards, scripts, (main, extra));
 

@@ -18,8 +18,7 @@ namespace NeonHarbor.Tests
     /// </summary>
     public class OcgBridgeTests
     {
-        const string PlayerDeck = "AI_BE2025";  // .ydk file name for the human side
-        const string BotDeck = "BE2025";        // executor name WindBot registers for that deck
+        const string BotDeck = "BE2025";        // executor name WindBot registers for its deck
 
         volatile int _winner = -2;
         volatile bool _promptSeen;
@@ -30,17 +29,17 @@ namespace NeonHarbor.Tests
         [UnityTest, Timeout(150000)]
         public IEnumerator DuelAgainstWindBotReachesAnEnd()
         {
-            string windbot = Path.Combine(Application.streamingAssetsPath, "WindBot");
-            string scripts = Path.Combine(Application.streamingAssetsPath, "CardScripts");
-            string cdb = Path.Combine(windbot, "cards.cdb");
-            string deckFile = Path.Combine(windbot, "Decks", PlayerDeck + ".ydk");
+            string windbot = LocalDuelPaths.WindBotDir;
+            string scripts = LocalDuelPaths.ScriptsDir;
+            string cdb = LocalDuelPaths.CardsCdb;
             if (!File.Exists(Path.Combine(Application.dataPath, "Plugins/x86_64/ocgcore.dll")) || !File.Exists(cdb) ||
-                !Directory.Exists(scripts) || !File.Exists(deckFile) || !File.Exists(Path.Combine(windbot, "WindBot.exe")))
+                !Directory.Exists(scripts) || !File.Exists(Path.Combine(windbot, "WindBot.exe")))
                 Assert.Ignore("Local ocgcore/WindBot pieces are not installed (see CONTEXT_LOG section 4).");
 
-            _winner = -2; _promptSeen = false; _retries = 0; _error = null;
-            var main = new List<uint>(); var extra = new List<uint>();
-            LoadYdk(deckFile, main, extra);
+            _winner = -2; _promptSeen = false; _retries = 0; _error = null; _turn = 0;
+            // The human plays the same Starter Deck: Pegasus preset the main menu uses.
+            Assert.IsTrue(DeckListFile.TryLoadStarterDeckPegasus(out var mainArray, out var extraArray), "the Pegasus preset should load");
+            var main = new List<uint>(mainArray); var extra = new List<uint>(extraArray);
             Assert.GreaterOrEqual(main.Count, 40, "player deck should be legal");
 
             var cards = new CdbCardSource(cdb);
@@ -79,17 +78,17 @@ namespace NeonHarbor.Tests
             Debug.Log($"[OcgBridgeTests] duel finished. winner={_winner} retries={_retries}");
         }
 
-        static void LoadYdk(string path, List<uint> main, List<uint> extra)
+        [Test]
+        public void StarterDeckPegasusPresetIsComplete()
         {
-            List<uint> cur = main;
-            foreach (var raw in File.ReadAllLines(path))
-            {
-                var line = raw.Trim();
-                if (line == "#extra") { cur = extra; continue; }
-                if (line == "!side") { cur = null; continue; }
-                if (line.Length == 0 || line.StartsWith("#") || line.StartsWith("!")) continue;
-                if (uint.TryParse(line, out var code)) cur?.Add(code);
-            }
+            string cdb = LocalDuelPaths.CardsCdb;
+            if (!File.Exists(cdb)) Assert.Ignore("local cards.cdb is not installed");
+            Assert.IsTrue(DeckListFile.TryLoadStarterDeckPegasus(out var main, out var extra), "the preset deck should load");
+            Assert.GreaterOrEqual(main.Length, 40, "the starter deck must be a legal main deck size");
+            Assert.LessOrEqual(main.Length, 60);
+            using (var cards = new CdbCardSource(cdb))
+                foreach (var code in main)
+                    Assert.IsTrue(cards.TryGet(code, out _, out _), "cards.cdb should know " + code);
         }
 
         // Deliberately dumb policy: pass with the human side, accept only mandatory choices.

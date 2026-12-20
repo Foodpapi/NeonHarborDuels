@@ -1,17 +1,21 @@
 using System;
 using UnityEngine;
 using UnityEngine.UI;
+using NeonHarbor;
 using NeonHarborDuels.Bootstrap;
 
 namespace NeonHarborDuels.UI
 {
     /// <summary>
-    /// Title screen shown by the bootstrapper when the main scene loads.
+    /// Title screen shown when the game starts (Main and MainDebug alike): new game, continue,
+    /// a real-rules duel with the Starter Deck: Pegasus preset, and the standalone modes.
     /// </summary>
     public sealed class MainMenuUI : IGameScreen
     {
         private readonly GameBootstrapper game;
         private readonly Transform root;
+        private Button _newGameButton;
+        private bool _newGameArmed;
 
         public MainMenuUI(GameBootstrapper game, Transform root)
         {
@@ -23,19 +27,37 @@ namespace NeonHarborDuels.UI
         private void Build()
         {
             Label("Title", game.Config.GameTitle, 84, new Color(0.20f, 0.90f, 1.00f),
-                TextAnchor.MiddleCenter, 0f, 300f, 120f, 1400f);
+                TextAnchor.MiddleCenter, 0f, 310f, 120f, 1400f);
 
             Label("Subtitle", $"A neon harbor card duel  ·  v{game.Config.Version}", 26,
-                new Color(0.70f, 0.80f, 0.95f), TextAnchor.MiddleCenter, 0f, 225f, 50f, 1000f);
+                new Color(0.70f, 0.80f, 0.95f), TextAnchor.MiddleCenter, 0f, 238f, 50f, 1000f);
 
-            Button("PlayButton", "Enter the Harbor", 460f, 76f, 0f, 120f, () => game.ShowOverworld());
-            Button("SacredButton", "Sacred Duel (Modern Rules)", 460f, 76f, 0f, 30f, () => game.StartSacredDuel());
-            Button("SacredRpgButton", "Sacred RPG", 460f, 76f, 0f, -60f, () => game.ShowSacredRpg());
-            Button("CollectionButton", "Collection", 460f, 76f, 0f, -150f, () => game.ShowCollection());
-            Button("QuitButton", "Quit", 460f, 76f, 0f, -240f, () => game.Quit());
+            Button("ContinueButton", "Continue  ·  Load Game", 0f, 180f, () => game.ContinueGame())
+                .interactable = SaveData.Exists;
+
+            _newGameButton = Button("NewGameButton", "New Game", 0f, 98f, OnNewGame);
+
+            Button("PegasusButton", "Duel with Starter Deck: Pegasus", 0f, 16f, () => game.StartPegasusDuel());
+            Button("PlayButton", "Enter the Harbor", 0f, -66f, () => game.ShowOverworld());
+            Button("SacredButton", "Sacred Duel (Modern Rules)", 0f, -148f, () => game.StartSacredDuel());
+            Button("SacredRpgButton", "Sacred RPG", 0f, -230f, () => game.ShowSacredRpg());
+            Button("CollectionButton", "Collection", 0f, -312f, () => game.ShowCollection());
+            Button("QuitButton", "Quit", 0f, -394f, () => game.Quit());
 
             Label("Footer", "Unity 2022.3.55f1 LTS  ·  built-in render pipeline", 18,
                 new Color(0.45f, 0.55f, 0.70f), TextAnchor.MiddleCenter, 0f, -480f, 40f, 1000f);
+        }
+
+        // A single click should never wipe a save, so the first click only arms the button.
+        private void OnNewGame()
+        {
+            if (!_newGameArmed)
+            {
+                _newGameArmed = true;
+                _newGameButton.GetComponentInChildren<Text>().text = "New Game  ·  click again to erase progress";
+                return;
+            }
+            game.NewGame();
         }
 
         void Label(string name, string text, int size, Color color, TextAnchor align, float x, float y, float h, float w)
@@ -45,9 +67,9 @@ namespace NeonHarborDuels.UI
                 new Vector2(x - w * 0.5f, y - h * 0.5f), new Vector2(x + w * 0.5f, y + h * 0.5f));
         }
 
-        void Button(string name, string label, float w, float h, float x, float y, Action onClick)
+        Button Button(string name, string label, float x, float y, Action onClick)
         {
-            UIFactory.CreateButton(root, name, label, new Vector2(w, h), new Vector2(x, y), onClick);
+            return UIFactory.CreateButton(root, name, label, new Vector2(460f, 68f), new Vector2(x, y), onClick);
         }
 
         public void Shutdown()

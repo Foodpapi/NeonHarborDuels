@@ -32,6 +32,27 @@ namespace NeonHarbor
             ? System.IO.Path.Combine(Application.persistentDataPath, "save.json")
             : PathOverride;
 
+        /// <summary>True when a save file exists on disk (Continue is available).</summary>
+        [JsonIgnore] public static bool Exists => File.Exists(PathOnDisk);
+
+        /// <summary>Wipes all progress for a new game and writes it to disk (old file kept as .bak).</summary>
+        public void ResetForNewGame()
+        {
+            version = CurrentVersion;
+            ReadOnly = false;
+            crownStep = 0;
+            simMachine = 0;
+            simPoints = 0;
+            money = 500;
+            collection = new Dictionary<uint, int>();
+            deck = new List<uint>();
+            flags = new HashSet<string>();
+            mapId = "";
+            posX = 0;
+            posY = 0;
+            Save();
+        }
+
         public bool HasFlag(string f) => flags.Contains(f);
         public void SetFlag(string f) => flags.Add(f);
 

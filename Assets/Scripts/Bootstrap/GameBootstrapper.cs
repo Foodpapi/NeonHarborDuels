@@ -3,6 +3,7 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 using NeonHarbor;
+using NeonHarbor.Duel;
 using NeonHarbor.Overworld;
 using NeonHarborDuels.Core;
 using NeonHarborDuels.UI;
@@ -83,7 +84,7 @@ namespace NeonHarborDuels.Bootstrap
             uiRect.offsetMax = Vector2.zero;
 
             Log($"bootstrapped v{Config.Version} · {Cards.Count} cards loaded.");
-            ShowCrown();
+            ShowMainMenu();
         }
 
         // ---------------------------------------------------------------- screens
@@ -104,6 +105,48 @@ namespace NeonHarborDuels.Bootstrap
             ShowScreen("MainMenu", new Color(0.02f, 0.03f, 0.07f, 0.96f),
                 root => new MainMenuUI(this, root));
             Log("main menu shown.");
+        }
+
+        /// <summary>Start menu: resume the Crown campaign from the last saved checkpoint.</summary>
+        public void ContinueGame() => ShowCrown();
+
+        /// <summary>Start menu: erase progress and begin the Crown campaign from the first room.</summary>
+        public void NewGame()
+        {
+            SaveData.Current.ResetForNewGame();
+            OverworldState.MapId = OverworldState.DefaultMap;
+            OverworldState.X = 20;
+            OverworldState.Y = 13;
+            OverworldState.HasPosition = false;
+            SacredRpg.Boot();
+            SacredRpg.EnsureSave(); // reseed the starter collection/deck after the wipe
+            NeonHarbor.Crown.CrownCampaign.ClearArrival();
+            ShowCrown();
+            Log("new game started.");
+        }
+
+        /// <summary>Start menu: play a real-rules ocgcore duel with the Starter Deck: Pegasus preset.</summary>
+        public void StartPegasusDuel()
+        {
+            var duel = FindObjectOfType<DuelDebugView>();
+            if (duel == null) { Log("duel view is not available."); return; }
+            if (!DeckListFile.TryLoadStarterDeckPegasus(out var main, out var extra)) { Log("Starter Deck: Pegasus not found."); return; }
+
+            var events = EventSystem.current;
+            if (events != null) events.enabled = false; // keep the menu behind the duel inert
+            try
+            {
+                duel.Begin(main, extra, "Harbor Bot", "BE2025", winner =>
+                {
+                    if (events != null) events.enabled = true;
+                    ShowMainMenu();
+                });
+            }
+            catch (Exception e)
+            {
+                if (events != null) events.enabled = true;
+                Log("duel failed to start: " + e.Message);
+            }
         }
 
         public void ShowCollection()

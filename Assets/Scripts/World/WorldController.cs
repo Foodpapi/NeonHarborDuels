@@ -75,11 +75,16 @@ namespace NeonHarbor.World
         {
             if (!_opponents.TryGetValue(opponentId, out var opp)) { Debug.LogError("Unknown opponent " + opponentId); _dialogue.Resume(); return; }
 
-            var dir = Path.Combine(Application.streamingAssetsPath, "WindBot");
             string problem;
             DeckBuilder.Result deck;
-            using (var cards = new CdbCardSource(Path.Combine(dir, "cards.cdb")))
+            using (var cards = new CdbCardSource(LocalDuelPaths.CardsCdb))
                 deck = DeckBuilder.FromCollection(SaveData.Current, cards, out problem);
+            if (deck == null && DeckListFile.TryLoadStarterDeckPegasus(out var starterMain, out var starterExtra))
+            {
+                // Starting deck: Starter Deck: Pegasus until the collection can field a legal deck.
+                deck = new DeckBuilder.Result { Main = starterMain, Extra = starterExtra };
+                problem = null;
+            }
             if (deck == null) { _shop.Notice(problem, _dialogue.Resume); return; }
 
             GridPlayerController.InputLocked = true;

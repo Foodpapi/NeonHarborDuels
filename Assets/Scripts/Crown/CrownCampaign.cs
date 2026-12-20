@@ -63,6 +63,8 @@ namespace NeonHarbor.Crown
         bool walking;
         string message;
         static string arrival;
+        /// <summary>Drops any message left over from a previous campaign (used by New Game).</summary>
+        public static void ClearArrival() { arrival = null; }
         GUIStyle label,button;
         Vector2 clue => new Vector2(room%2==0?195:1085,540);
         string Flag(int i) => "crown.clue."+i;
