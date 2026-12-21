@@ -1,0 +1,48 @@
+{
+  "nodes": {
+    "start": {
+      "speaker": "Ines",
+      "text": "Take my key. Follow the road east to Cranes Row. Ro was on the radio when the light went out. Ask him about the bell.",
+      "next": null,
+      "requiresFlag": "beat_ines",
+      "elseNext": "challenge",
+      "choices": [
+        {
+          "text": "Browse the stall",
+          "next": null,
+          "action": "shop:harbor_stall"
+        },
+        {
+          "text": "Duel Ines",
+          "next": null,
+          "action": "duel:ines"
+        },
+        {
+          "text": "Leave",
+          "next": null
+        }
+      ]
+    },
+    "challenge": {
+      "speaker": "Ines",
+      "text": "My sister is on the midnight ferry. I can see her cabin light, but the beacon is dark. Win my station key and you can challenge the crew who shut it down.",
+      "next": null,
+      "choices": [
+        {
+          "text": "Browse the stall",
+          "next": null,
+          "action": "shop:harbor_stall"
+        },
+        {
+          "text": "Duel Ines",
+          "next": null,
+          "action": "duel:ines"
+        },
+        {
+          "text": "Leave",
+          "next": null
+        }
+      ]
+    }
+  }
+}

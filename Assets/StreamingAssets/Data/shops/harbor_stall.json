@@ -1,0 +1,11 @@
+{
+  "shopId": "harbor_stall",
+  "entries": [
+    { "cardCode": 46986414, "price": 400, "stock": -1, "requiresFlag": "" },
+    { "cardCode": 89631139, "price": 800, "stock": 3,  "requiresFlag": "" },
+    { "cardCode": 74677422, "price": 600, "stock": -1, "requiresFlag": "" },
+    { "cardCode": 40640057, "price": 150, "stock": -1, "requiresFlag": "" },
+    { "cardCode": 5318639,  "price": 200, "stock": -1, "requiresFlag": "" },
+    { "cardCode": 44095762, "price": 350, "stock": -1, "requiresFlag": "beat_ines" }
+  ]
+}

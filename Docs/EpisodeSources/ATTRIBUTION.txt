@@ -1,0 +1,5 @@
+Episode titles and short summaries fetched from Wikipedia (en.wikipedia.org).
+Wikipedia text is available under CC BY-SA 4.0; see
+https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License
+Only factual titles and short summaries are stored. Full episode transcripts are not
+downloaded or redistributed. All RPG dialogue in the game is newly written.

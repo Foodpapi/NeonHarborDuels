@@ -1,0 +1,43 @@
+{
+ "1_duel_monsters": {
+  "sourcePage": "List of Yu-Gi-Oh! episodes",
+  "episodes": [
+   {
+    "number": 1,
+    "title": "Yu-Gi-Oh!",
+    "summary": "This was a 30-minute movie produced by Toei Animation in Japan. The movie is about a boy named Shougo Aoyama, who is too timid to duel, even after he got a powerful rare card in his deck, the legendary Red-Eyes Black Dragon. Yugi tries to bring Shougo's courage out in a duel with Seto Kaiba, who has his eyes on Shougo's rare card.This movie is based on the 1998 anime series."
+   },
+   {
+    "number": 2,
+    "title": "Yu-Gi-Oh! The Movie: Pyramid of Light",
+    "summary": "In the movie, the evil sorcerer Anubis wants revenge on Yami Yugi, having been defeated by him long ago, and awakens after Yugi Muto solves the Millennium Puzzle. The evil sorcerer possesses the cards Andro Sphinx and Sphinx Teleia, which can be merged into Theinen the Great Sphinx. He also possesses the Pyramid of Light, a corrupted version of the Millennium Puzzle, which also has a card version. His plans to obtain his revenge by using Kaiba to defeat Yami Yugi, in order to completely revive as the King of Destruction and annihilate mankind.This movie is based on the Duel Monsters anime series, and is also set after the Battle City arc."
+   },
+   {
+    "number": 3,
+    "title": "Yu-Gi-Oh! Bonds Beyond Time / 10th Anniversary Yu-Gi-Oh! Movie: Super Fusion! Bonds That Transcended Time",
+    "summary": "In the movie, Yusei Fudo of New Domino City has his ace monster, Stardust Dragon, stolen by a mysterious man, Paradox, who has come from the future. Paradox plans to erase the creation of Duel Monsters by disposing of Maximillion Pegasus in the past. Yusei goes through a time slip and reaches Jaden Yuki, one capable of using the power of Card Spirits. In pursuit of Paradox, Yusei and Jaden travel to the times of the legendary duelist, Yugi Muto. They meet with him and make an agreement to combine their powers to fight. To stop Paradox's plans and retrieve Stardust Dragon, Yugi, Jaden, and Yusei's grand duel with Paradox unfolds.This movie is based on the Duel Monsters anime series and its first two spin-offs, Yu-Gi-Oh! GX and Yu-Gi-Oh! 5D's."
+   },
+   {
+    "number": 4,
+    "title": "Yu-Gi-Oh! The Dark Side of Dimensions",
+    "summary": "A new threat arises when the Millennium Items are unearthed. Kaiba, obsessed with defeating Pharaoh Atem in a rematch, gathers the pieces of the Millennium Puzzle, planning to reassemble it. Aigami shows up with the Quantum Cube and steals two of the pieces. Kaiba reclaims one, but he must get the other by defeating Yugi. Yugi and Kaiba duel, with Yugi completing the Millennium Puzzle midway through after Kaiba refuses to believe Atem's soul is no longer in the Puzzle. Their duel is interrupted by Aigami who has been engulfed by the Millennium Ring's evil, as it was unearthed along with the Puzzle. Yugi and Kaiba team up to defeat him, with Pharaoh Atem's spirit eventually showing up to win the duel. The defeat returns Aigami to normal and destroys the Millennium Ring. Later, Kaiba uses the Quantum Cube to duel Pharaoh Atem in the afterlife."
+   }
+  ]
+ },
+ "2_gx": {
+  "sourcePage": "List of Yu-Gi-Oh! GX episodes",
+  "episodes": []
+ },
+ "3_5ds": {
+  "sourcePage": "List of Yu-Gi-Oh! 5D's episodes",
+  "episodes": []
+ },
+ "5_arcv": {
+  "sourcePage": "List of Yu-Gi-Oh! Arc-V episodes",
+  "episodes": []
+ },
+ "6_vrains": {
+  "sourcePage": "List of Yu-Gi-Oh! VRAINS episodes",
+  "episodes": []
+ }
+}

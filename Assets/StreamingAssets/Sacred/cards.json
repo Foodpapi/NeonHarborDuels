@@ -1,0 +1,620 @@
+{
+  "cards": [
+    {
+      "id": 1,
+      "name": "Harbor Dragon",
+      "type": "Monster",
+      "kind": "Normal",
+      "level": 7,
+      "attribute": "DARK",
+      "race": "Dragon",
+      "atk": 2500,
+      "def": 2000,
+      "text": "A dragon coiled around the harbor's central pylon."
+    },
+    {
+      "id": 2,
+      "name": "Neon Lancer",
+      "type": "Monster",
+      "kind": "Normal",
+      "level": 4,
+      "attribute": "WIND",
+      "race": "Warrior",
+      "atk": 1800,
+      "def": 1200,
+      "text": "Its lance is a length of bent neon tubing."
+    },
+    {
+      "id": 3,
+      "name": "Dock Guardian",
+      "type": "Monster",
+      "kind": "Normal",
+      "level": 4,
+      "attribute": "EARTH",
+      "race": "Rock",
+      "atk": 0,
+      "def": 2000,
+      "text": "It has not moved since the docks were poured."
+    },
+    {
+      "id": 4,
+      "name": "Voltage Cat",
+      "type": "Monster",
+      "kind": "Effect",
+      "level": 3,
+      "attribute": "LIGHT",
+      "race": "Thunder",
+      "atk": 1200,
+      "def": 800,
+      "text": "When this card is summoned: draw 1 card.",
+      "effect": {
+        "trigger": "OnSummon",
+        "action": "Draw",
+        "value": 1,
+        "target": "None"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Signal Wolf",
+      "type": "Monster",
+      "kind": "Effect",
+      "level": 4,
+      "attribute": "DARK",
+      "race": "Beast",
+      "atk": 1600,
+      "def": 1000,
+      "text": "When this card is summoned: inflict 500 damage.",
+      "effect": {
+        "trigger": "OnSummon",
+        "action": "Damage",
+        "value": 500,
+        "target": "Opponent"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Chrome Kraken",
+      "type": "Monster",
+      "kind": "Normal",
+      "level": 5,
+      "attribute": "WATER",
+      "race": "SeaSerpent",
+      "atk": 2000,
+      "def": 1500,
+      "text": "It ships in from the fog. Nobody orders it."
+    },
+    {
+      "id": 7,
+      "name": "Harbor Siren",
+      "type": "Monster",
+      "kind": "Effect",
+      "level": 4,
+      "attribute": "WATER",
+      "race": "Spellcaster",
+      "atk": 1500,
+      "def": 1200,
+      "text": "When this card is summoned: add 1 WATER monster from your deck to your hand.",
+      "effect": {
+        "trigger": "OnSummon",
+        "action": "Search",
+        "race": "WATER"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Lantern Spirit",
+      "type": "Monster",
+      "kind": "Effect",
+      "level": 2,
+      "attribute": "LIGHT",
+      "race": "Fairy",
+      "atk": 600,
+      "def": 400,
+      "text": "When this card is summoned: gain 500 LP.",
+      "effect": {
+        "trigger": "OnSummon",
+        "action": "Heal",
+        "value": 500,
+        "target": "Self"
+      }
+    },
+    {
+      "id": 9,
+      "name": "Tide Reaper",
+      "type": "Monster",
+      "kind": "Normal",
+      "level": 6,
+      "attribute": "DARK",
+      "race": "Zombie",
+      "atk": 2200,
+      "def": 1800,
+      "text": "Collects what the harbor owes."
+    },
+    {
+      "id": 10,
+      "name": "Zero Harbor",
+      "type": "Monster",
+      "kind": "Normal",
+      "level": 8,
+      "attribute": "DARK",
+      "race": "Psychic",
+      "atk": 2800,
+      "def": 2400,
+      "text": "A ghost frequency wearing a coat."
+    },
+    {
+      "id": 11,
+      "name": "The Lantern",
+      "type": "Monster",
+      "kind": "Effect",
+      "level": 7,
+      "attribute": "LIGHT",
+      "race": "Fairy",
+      "atk": 2400,
+      "def": 2000,
+      "text": "When this card is summoned: inflict 800 damage.",
+      "effect": {
+        "trigger": "OnSummon",
+        "action": "Damage",
+        "value": 800,
+        "target": "Opponent"
+      }
+    },
+    {
+      "id": 12,
+      "name": "Fog Wraith",
+      "type": "Monster",
+      "kind": "Effect",
+      "level": 4,
+      "attribute": "DARK",
+      "race": "Fiend",
+      "atk": 1400,
+      "def": 1400,
+      "text": "When this card is summoned: all your opponent's monsters lose 200 ATK.",
+      "effect": {
+        "trigger": "OnSummon",
+        "action": "ReduceAtkAll",
+        "value": 200,
+        "target": "AllOpponentMonsters"
+      }
+    },
+    {
+      "id": 13,
+      "name": "Cargo Golem",
+      "type": "Monster",
+      "kind": "Normal",
+      "level": 5,
+      "attribute": "EARTH",
+      "race": "Machine",
+      "atk": 1900,
+      "def": 2000,
+      "text": "It stacks containers and grudges."
+    },
+    {
+      "id": 14,
+      "name": "Storm Petrel",
+      "type": "Monster",
+      "kind": "Effect",
+      "level": 3,
+      "attribute": "WIND",
+      "race": "WingedBeast",
+      "atk": 1000,
+      "def": 900,
+      "text": "When this card is summoned: add 1 WIND monster from your deck to your hand.",
+      "effect": {
+        "trigger": "OnSummon",
+        "action": "Search",
+        "race": "WIND"
+      }
+    },
+    {
+      "id": 15,
+      "name": "Abyss Fish",
+      "type": "Monster",
+      "kind": "Normal",
+      "level": 3,
+      "attribute": "WATER",
+      "race": "Fish",
+      "atk": 1200,
+      "def": 1000,
+      "text": "It glows where the floodlights do not reach."
+    },
+    {
+      "id": 16,
+      "name": "Neon Sprite",
+      "type": "Monster",
+      "kind": "Tuner",
+      "level": 2,
+      "attribute": "LIGHT",
+      "race": "Cyberse",
+      "atk": 800,
+      "def": 800,
+      "text": "Tuner. When this card is summoned: special summon 1 level 2 or lower monster from your graveyard.",
+      "effect": {
+        "trigger": "OnSummon",
+        "action": "SpecialSummonGrave",
+        "value": 1,
+        "levelMax": 2,
+        "target": "OwnGrave"
+      }
+    },
+    {
+      "id": 17,
+      "name": "Neon Leviathan",
+      "type": "Monster",
+      "kind": "Fusion",
+      "level": 8,
+      "attribute": "WATER",
+      "race": "SeaSerpent",
+      "atk": 2800,
+      "def": 2400,
+      "text": "Fusion. 'Neon Sprite' + 'Harbor Dragon'. When this card is summoned: destroy 1 spell/trap your opponent controls.",
+      "materials": [
+        "Neon Sprite",
+        "Harbor Dragon"
+      ],
+      "effect": {
+        "trigger": "OnSummon",
+        "action": "DestroySpellTrap",
+        "target": "OpponentSpellTrap"
+      }
+    },
+    {
+      "id": 18,
+      "name": "Harbor Vanguard",
+      "type": "Monster",
+      "kind": "Synchro",
+      "level": 7,
+      "attribute": "WIND",
+      "race": "Warrior",
+      "atk": 2400,
+      "def": 1800,
+      "text": "Synchro. 1 Tuner + 1 or more non-Tuner monsters. Once per turn: draw 1 card, then discard 1 card.",
+      "effect": {
+        "trigger": "Quick",
+        "action": "Draw",
+        "discard": 1,
+        "value": 1,
+        "target": "Self"
+      }
+    },
+    {
+      "id": 19,
+      "name": "Abyss Knight",
+      "type": "Monster",
+      "kind": "Xyz",
+      "level": 4,
+      "attribute": "DARK",
+      "race": "Warrior",
+      "atk": 2000,
+      "def": 2000,
+      "text": "Xyz. 2 level 4 monsters. Once per turn: detach 1 material, then destroy 1 monster your opponent controls.",
+      "effect": {
+        "trigger": "Quick",
+        "action": "DetachDestroy",
+        "value": 1,
+        "target": "OpponentMonster"
+      }
+    },
+    {
+      "id": 20,
+      "name": "Lantern Deity",
+      "type": "Monster",
+      "kind": "Ritual",
+      "level": 6,
+      "attribute": "LIGHT",
+      "race": "Fairy",
+      "atk": 2200,
+      "def": 1800,
+      "text": "Ritual. Must be ritual summoned with 'Lantern Rite'. When this card is summoned: gain 1000 LP.",
+      "effect": {
+        "trigger": "OnSummon",
+        "action": "Heal",
+        "value": 1000,
+        "target": "Self"
+      }
+    },
+    {
+      "id": 21,
+      "name": "Harbor Oracle",
+      "type": "Monster",
+      "kind": "Pendulum",
+      "level": 4,
+      "attribute": "WATER",
+      "race": "Spellcaster",
+      "atk": 1200,
+      "def": 1200,
+      "pendulumScale": 3,
+      "text": "Pendulum: add 1 WATER monster from your deck to your hand. Monster: when summoned, draw 1 card.",
+      "effect": {
+        "trigger": "OnSummon",
+        "action": "Draw",
+        "value": 1,
+        "target": "Self"
+      },
+      "pendulumEffect": {
+        "trigger": "OnActivate",
+        "action": "Search",
+        "race": "WATER"
+      }
+    },
+    {
+      "id": 22,
+      "name": "Reef Turtle",
+      "type": "Monster",
+      "kind": "Normal",
+      "level": 4,
+      "attribute": "WATER",
+      "race": "Reptile",
+      "atk": 800,
+      "def": 2000,
+      "text": "Slow, patient, and very hard to move."
+    },
+    {
+      "id": 23,
+      "name": "Neon Striker",
+      "type": "Monster",
+      "kind": "Effect",
+      "level": 4,
+      "attribute": "LIGHT",
+      "race": "Warrior",
+      "atk": 1700,
+      "def": 1000,
+      "text": "When this card is summoned: destroy 1 spell/trap your opponent controls.",
+      "effect": {
+        "trigger": "OnSummon",
+        "action": "DestroySpellTrap",
+        "target": "OpponentSpellTrap"
+      }
+    },
+    {
+      "id": 24,
+      "name": "Deep Current",
+      "type": "Monster",
+      "kind": "Normal",
+      "level": 5,
+      "attribute": "WATER",
+      "race": "Aqua",
+      "atk": 1800,
+      "def": 1600,
+      "text": "It pulls the whole tide behind it."
+    },
+    {
+      "id": 30,
+      "name": "Harbor Bolt",
+      "type": "Spell",
+      "spellType": "Normal",
+      "text": "Inflict 1000 damage to your opponent.",
+      "effect": {
+        "trigger": "OnActivate",
+        "action": "Damage",
+        "value": 1000,
+        "target": "Opponent"
+      }
+    },
+    {
+      "id": 31,
+      "name": "Neon Recharge",
+      "type": "Spell",
+      "spellType": "Normal",
+      "text": "Draw 2 cards.",
+      "effect": {
+        "trigger": "OnActivate",
+        "action": "Draw",
+        "value": 2,
+        "target": "Self"
+      }
+    },
+    {
+      "id": 32,
+      "name": "Tide Call",
+      "type": "Spell",
+      "spellType": "Normal",
+      "text": "Add 1 WATER monster from your deck to your hand.",
+      "effect": {
+        "trigger": "OnActivate",
+        "action": "Search",
+        "race": "WATER"
+      }
+    },
+    {
+      "id": 33,
+      "name": "Lantern Rite",
+      "type": "Spell",
+      "spellType": "Ritual",
+      "text": "Ritual summon 1 'Lantern Deity' from your hand.",
+      "effect": {
+        "trigger": "OnActivate",
+        "action": "RitualSummon",
+        "cardId": 20,
+        "target": "Self"
+      }
+    },
+    {
+      "id": 34,
+      "name": "Reef Shield",
+      "type": "Spell",
+      "spellType": "Equip",
+      "text": "Equipped monster gains 500 ATK.",
+      "effect": {
+        "trigger": "OnActivate",
+        "action": "Equip",
+        "value": 500,
+        "target": "OwnMonster"
+      }
+    },
+    {
+      "id": 35,
+      "name": "Harbor Fog",
+      "type": "Spell",
+      "spellType": "Field",
+      "text": "All WATER monsters you control gain 200 ATK.",
+      "effect": {
+        "trigger": "Continuous",
+        "action": "FieldBoost",
+        "value": 200,
+        "race": "WATER",
+        "target": "AllOwnMonsters"
+      }
+    },
+    {
+      "id": 36,
+      "name": "Neon Surge",
+      "type": "Spell",
+      "spellType": "QuickPlay",
+      "text": "1 monster gains 800 ATK until the end of this turn.",
+      "effect": {
+        "trigger": "Quick",
+        "action": "BoostAtk",
+        "value": 800,
+        "target": "OwnMonster"
+      }
+    },
+    {
+      "id": 37,
+      "name": "Recycle",
+      "type": "Spell",
+      "spellType": "Normal",
+      "text": "Banish 1 card in your graveyard, then draw 1 card.",
+      "effect": {
+        "trigger": "OnActivate",
+        "action": "BanishDraw",
+        "value": 1,
+        "target": "OwnGrave"
+      }
+    },
+    {
+      "id": 38,
+      "name": "Piercing Light",
+      "type": "Spell",
+      "spellType": "Normal",
+      "text": "This turn, 1 of your monsters inflicts piercing battle damage.",
+      "effect": {
+        "trigger": "OnActivate",
+        "action": "Pierce",
+        "value": 1,
+        "target": "OwnMonster"
+      }
+    },
+    {
+      "id": 39,
+      "name": "Extra Fate",
+      "type": "Spell",
+      "spellType": "Normal",
+      "text": "If you control no monsters, special summon 1 level 4 or lower monster from your hand.",
+      "effect": {
+        "trigger": "OnActivate",
+        "action": "SpecialSummonHand",
+        "value": 1,
+        "levelMax": 4,
+        "target": "Self"
+      }
+    },
+    {
+      "id": 40,
+      "name": "Neon Storm",
+      "type": "Spell",
+      "spellType": "Normal",
+      "text": "Destroy all spells and traps your opponent controls.",
+      "effect": {
+        "trigger": "OnActivate",
+        "action": "DestroyAllSpellTrap",
+        "target": "AllOpponentSpellTraps"
+      }
+    },
+    {
+      "id": 50,
+      "name": "Harbor Ward",
+      "type": "Trap",
+      "trapType": "Normal",
+      "text": "When your opponent declares an attack: negate the attack.",
+      "effect": {
+        "trigger": "OnAttackDeclared",
+        "action": "AttackNegate",
+        "target": "None"
+      }
+    },
+    {
+      "id": 51,
+      "name": "Neon Counter",
+      "type": "Trap",
+      "trapType": "Counter",
+      "text": "When your opponent activates a spell/trap: negate the activation and destroy it.",
+      "effect": {
+        "trigger": "Quick",
+        "action": "NegateSpellTrap",
+        "target": "None"
+      }
+    },
+    {
+      "id": 52,
+      "name": "Floodgate",
+      "type": "Trap",
+      "trapType": "Continuous",
+      "text": "Your opponent's monsters lose 200 ATK.",
+      "effect": {
+        "trigger": "Continuous",
+        "action": "ReduceAtkAll",
+        "value": 200,
+        "target": "AllOpponentMonsters"
+      }
+    },
+    {
+      "id": 53,
+      "name": "Rescue Net",
+      "type": "Trap",
+      "trapType": "Normal",
+      "text": "When a monster you control is destroyed: special summon it in defense position.",
+      "effect": {
+        "trigger": "OnMonsterDestroyed",
+        "action": "SpecialSummonGrave",
+        "value": 1,
+        "levelMax": 99,
+        "target": "OwnGrave"
+      }
+    },
+    {
+      "id": 54,
+      "name": "Mirror Reef",
+      "type": "Trap",
+      "trapType": "Normal",
+      "text": "When your opponent declares an attack: destroy 1 attack-position monster they control.",
+      "effect": {
+        "trigger": "OnAttackDeclared",
+        "action": "DestroyMonster",
+        "target": "OpponentMonster"
+      }
+    },
+    {
+      "id": 25,
+      "name": "Beacon Pilot",
+      "type": "Monster",
+      "kind": "Pendulum",
+      "level": 4,
+      "attribute": "WATER",
+      "race": "Cyberse",
+      "atk": 1500,
+      "def": 900,
+      "pendulumScale": 8,
+      "pendulumEffect": {
+        "trigger": "OnActivate",
+        "action": "Search",
+        "race": "Cyberse"
+      },
+      "text": "Scale 8. Add a Cyberse monster from your deck to your hand."
+    },
+    {
+      "id": 26,
+      "name": "Breakwater Relay",
+      "type": "Monster",
+      "kind": "Link",
+      "level": 0,
+      "attribute": "LIGHT",
+      "race": "Cyberse",
+      "atk": 2100,
+      "def": 0,
+      "text": "LINK-2. Two face-up monsters. Lower left and lower right arrows."
+    }
+  ]
+}

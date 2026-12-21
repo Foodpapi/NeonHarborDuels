@@ -1,0 +1,110 @@
+using NUnit.Framework;
+using UnityEngine;
+using NeonHarbor.Series;
+
+namespace NeonHarbor.Tests
+{
+    /// <summary>Guards the RPG Maker export/import path and the machine-1 RPG.</summary>
+    public class YugiWorldTests
+    {
+        [Test] public void RpgMakerMapsExportIntoUnity()
+        {
+            var classroom = RpgMap.Load("yugi_classroom");
+            var street = RpgMap.Load("yugi_street");
+            var shop = RpgMap.Load("yugi_shop");
+            Assert.IsNotNull(classroom);
+            Assert.IsNotNull(street);
+            Assert.IsNotNull(shop);
+            Assert.AreEqual(20, classroom.width);
+            Assert.AreEqual(15, classroom.height);
+            Assert.AreEqual("DuelWorld_A2", classroom.tileset);
+            Assert.IsTrue(HasNpc(classroom, "joey"));
+            Assert.IsTrue(HasNpc(classroom, "kaiba"));
+            Assert.IsTrue(HasNpc(classroom, "tea"));
+            Assert.IsTrue(HasNpc(shop, "grandpa"));
+            Assert.AreEqual("yugi_street", classroom.ExitAt(19, 7).target);
+            Assert.AreEqual("yugi_shop", street.ExitAt(19, 7).target);
+            Assert.AreEqual("yugi_street", shop.ExitAt(0, 7).target);
+        }
+
+        [Test] public void RpgMakerTilesAndSpritesRender()
+        {
+            var sheet = RpgArt.Tileset();
+            Assert.IsNotNull(sheet);
+            Assert.AreEqual(768, sheet.width);
+            Assert.AreEqual(384, sheet.height);
+
+            var yugi = RpgArt.Character("Yugi");
+            Assert.IsNotNull(yugi);
+            Assert.AreEqual(48, yugi.width);
+            Assert.AreEqual(48, yugi.height);
+
+            var map = RpgMap.Load("yugi_classroom");
+            var rendered = RpgArt.Render(map);
+            Assert.IsNotNull(rendered);
+            Assert.AreEqual(20 * 48, rendered.width);
+            Assert.AreEqual(15 * 48, rendered.height);
+        }
+
+        [Test] public void RpgMakerTilesActuallyRender()
+        {
+            var map = RpgMap.Load("yugi_classroom");
+            var tex = RpgArt.Render(map);
+            Assert.IsNotNull(tex);
+            // Tile (10,1) is the classroom floor. The old bottom-left sampling left it blank.
+            Color c = tex.GetPixel(10 * 48 + 30, (map.height - 1 - 1) * 48 + 30);
+            Assert.Greater(c.r, 0.2f, "floor tile should be painted, not the dark clear colour");
+            Assert.Greater(c.b, 0.3f);
+        }
+
+        [Test] public void YugiStartsOnWalkableTileAndWallsBlock()
+        {
+            var map = RpgMap.Load("yugi_classroom");
+            Assert.IsTrue(map.Walkable(map.startX, map.startY));
+            Assert.IsFalse(map.Walkable(0, 0));
+            Assert.IsFalse(map.Walkable(3, 4));   // a desk tile
+        }
+
+        [Test] public void EveryEpisodeHasAnRpgScript()
+        {
+            var index = Resources.Load<TextAsset>("Series/Scripts/index");
+            Assert.IsNotNull(index);
+            int count = (int)Newtonsoft.Json.Linq.JObject.Parse(index.text)["count"];
+            Assert.AreEqual(1215, count);
+
+            var first = Resources.Load<TextAsset>("Series/Scripts/1_1");
+            Assert.IsNotNull(first);
+            var script = Newtonsoft.Json.Linq.JObject.Parse(first.text);
+            Assert.AreEqual("Yugi Muto", (string)script["protagonist"]);
+            Assert.AreEqual("The Heart of the Cards", (string)script["title"]);
+            var scenes = (Newtonsoft.Json.Linq.JArray)script["scenes"];
+            Assert.GreaterOrEqual(scenes.Count, 5);
+            Assert.AreEqual("duel", (string)scenes[2]["type"]);
+            Assert.AreEqual("walk", (string)scenes[4]["type"]);
+        }
+
+        [Test] public void GxWorldIsBuiltFromItsScript()
+        {
+            var campus = RpgMap.Load("gx_campus");
+            Assert.IsNotNull(campus);
+            Assert.IsTrue(HasNpc(campus, "alexis"));
+            Assert.IsTrue(HasNpc(campus, "chazz"));
+            Assert.AreEqual("gx_arena", campus.ExitAt(19, 7).target);
+            Assert.IsNotNull(RpgArt.Character("Jaden"));
+
+            var script = Resources.Load<TextAsset>("Series/Scripts/2_1");
+            Assert.IsNotNull(script);
+            var body = script.text;
+            StringAssert.Contains("Jaden Yuki", body);
+            StringAssert.Contains("The Next King of Games", body);
+            StringAssert.Contains("Walk to Chazz Princeton", body);
+        }
+
+        static bool HasNpc(RpgMap map, string id)
+        {
+            if (map.npcs == null) return false;
+            foreach (var npc in map.npcs) if (npc.id == id) return true;
+            return false;
+        }
+    }
+}

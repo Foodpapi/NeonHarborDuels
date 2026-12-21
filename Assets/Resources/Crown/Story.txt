@@ -1,0 +1,56 @@
+Providence • 5:12 a.m.|luca|Luca Valli|If that espresso machine makes one more noise, I'm giving it your room.
+Providence • 5:12 a.m.|nico|Niccolò Bellandi|It only screams when you turn it on. I do the same thing. You still let me live here.
+Providence • 5:12 a.m.|gia|Gianna Valli|Smile, Nico. I need a before picture. They say Elysium can show you your ancestors. I want to know how far back the hair goes.
+Providence • 5:12 a.m.|sofia|Sofia Valli|Leave the white streak alone. Half my actors pay me to do that.
+Providence • 5:12 a.m.|bianca|Bianca Bellandi|Take this envelope. Your mother wrote on the back. Don't lose the front either. That's my shopping list.
+Elysium World • Admissions|denise|Denise Walker Valli|Excuse me. I signed for a ninety-minute visit. How long is a “permanent cognitive derivative”?
+Elysium World • Admissions|sorn|Dr. Valeria Sorn|My father forgot my name before he forgot how to play cards. I would have given anything for one more hand. That's what we keep here.
+Elysium World • Admissions|gia|Gia|Mom, I took a picture of the form. Look at the timestamp. He signed it tomorrow.
+I • The borrowed hand|host|The Curator|Welcome to the match. Your entry fee is one memory of home. You may reclaim it with a victory.
+I • The borrowed hand|nico|Nico|Fine. Take the sound the coffee machine makes. Honestly, keep it.
+I • The borrowed hand|puzzle|The Puzzle Keeper|Who said that?
+I • The borrowed hand|nico|Nico|You heard me?
+I • The borrowed hand|puzzle|The Puzzle Keeper|I heard the machine. Then I remembered fixing it. I've never seen one in my life.
+I • The borrowed hand|king|The Exiled King|Ask him before you play his hand. I learned that lesson rather late.
+II • The service lift|giovanni|Giovanni Valli, maintenance recording|If the lift knocks twice, stop it. If it knocks three times, somebody's in the shaft. Knock back.
+II • The service lift|nico|Nico|Three knocks. From inside a wall the park says it never built.
+II • The service lift|marco|Marco Valli|You used to sleep on my chest. I can remember your weight. Tell me something. Was I ever actually there?
+II • The service lift|nico|Nico|I was hoping you could tell me.
+II • The service lift|marco|Marco|They found the relics months ago. Every time you let somebody else make a move, another door opens. They're measuring the doors.
+II • Outside the chair|angela|Angela Moretti Valli|That's my son on the monitor. I knew the day Elena brought you home. I thought if I kept quiet, they'd leave you alone.
+II • Outside the chair|luca|Luca|Marco was my brother. I should've told you. You weren't a debt I paid for him. You were a kid who needed breakfast.
+II • Outside the chair|gia|Gia|Cousins? That sounds like an administrative problem. My brother's still in that chair.
+III • The drowned archive|menkheru|Menkheru of the Western Sea|The palace ordered me to correct the stars. Every ship was to follow a single light.
+III • The drowned archive|thaleia|Thaleia of Keftiu|One light works until the ship carrying it sinks. Give every boat a lamp. Now watch the water.
+III • The drowned archive|pietro|Pietro Bellandi, on the back of a photograph|Providence, first snow. The sky looks just like Trieste. Next summer, I promise.
+III • The drowned archive|nico|Nico|The same cloud in every picture. They're filling in the gaps. How much of what Dad remembers came from me?
+III • The drowned archive|chiara|Chiara Bellandi|Your mother missed my graduation. Ask her why. If she gives you a beautiful answer, that's the park talking. She forgot.
+III • The drowned archive|elena|Elena Bellandi, conservation notes|Leave the crack visible. Otherwise the next person won't know where the painting ends and my work begins.
+IV • The binding|leontios|Leontios Kallistratos, unsent letter|Andreas, I have never been so proud as the day you put down my books and carried your mother out.
+IV • The binding|andreas|Andreas Kallistratos|I thought he died ashamed of me.
+IV • The binding|caterina|Caterina Bellandi|The letter was in the spine. Sometimes the only way to save a book is to cut the binding.
+IV • The binding|maria|Maria Argyre|My husband copied the prophecy. I wrote the warning in the margin. Turn the page sideways.
+IV • The binding|bianca|Bianca|“Let no hand bind its points into a ring.” I had that on the fridge for twelve years. You boys covered it with pizza coupons.
+IV • The binding|king|The Exiled King|If you let me leave, you will lose the strongest card in your hand.
+IV • The binding|puzzle|The Puzzle Keeper|I know. I also know you packed yesterday.
+V • Five open doors|academy|The Scholar|The little fox has its own pulse. When I say we want to stay together, let it answer too.
+V • Five open doors|mechanic|The Engineer|I pulled the central relay. Every station still has power. Each one needs a volunteer.
+V • Five open doors|twins|The Chorus|We can speak together. Listen carefully. One of us just said no.
+V • Five open doors|performer|The Performer|She stitched all my lives into one coat. Help me find the seams.
+V • Five open doors|synthetic|The Witness|If a copy can say yes, can a copy change its mind?
+Concordance • Final hand|sorn|Dr. Sorn|I can give your father a body. I can bring Elena home. One signature and nobody ever has to lose anybody again.
+Concordance • Final hand|elena|Elena, reconstructed|Nico, sweetheart. Why don't you ask what I want?
+Concordance • Final hand|nico|Nico|Her card is in my hand. Her name has been replaced with mine.
+Concordance • Final hand|sorn|Dr. Sorn|You can keep her. All you have to do is end your turn.|choice
+Concordance • Release|nico|Nico|I slide her card across the table. For the first time, the portrait turns away from me.
+Concordance • Release|elena|Elena, reconstructed|I'd like to see my sister. I owe her an apology.
+Concordance • Release|marco|Marco|I'll hold the exits. You don't have to decide what to call me before you go.
+Concordance • Release|nico|Nico|Okay, Marco. Thank you for knocking back.
+Concordance • Outside|denise|Denise|Gia, send the waiver and the recording together. Luca, the release lever's dead.
+Concordance • Outside|luca|Luca|Good thing Dad left me the tools.
+Providence • Next morning|bianca|Bianca|I see the park has issued a formal apology. Does that include parking?
+Providence • Next morning|luca|Luca|You thinking about changing your last name?
+Providence • Next morning|nico|Nico|I'm thinking about it. Hand me the comb.
+Providence • Next morning|gia|Gia|There it goes. Five points. Exactly like the before picture.
+Providence • Next morning|puzzle|A voice from the counter|One more game?
+Providence • Next morning|nico|Nico|After breakfast.

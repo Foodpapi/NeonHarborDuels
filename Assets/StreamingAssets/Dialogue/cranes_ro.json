@@ -1,0 +1,45 @@
+{
+  "nodes": {
+    "start": {
+      "speaker": "Dockhand Ro",
+      "text": "Hear that third strike under the crane motor? Someone cut the recording. Sable keeps the originals at Market Arcade, east of here.",
+      "next": null,
+      "requiresFlag": "beat_ro",
+      "elseNext": "challenge",
+      "choices": [
+        {
+          "text": "Duel Dockhand Ro",
+          "next": null,
+          "action": "duel:ro"
+        },
+        {
+          "text": "Leave",
+          "next": null
+        }
+      ]
+    },
+    "challenge": {
+      "speaker": "Dockhand Ro",
+      "text": "I heard the bell twice. Two means hold all traffic. Then I saw the ferry turn straight for the rocks. Beat me and I’ll play you the tape.",
+      "next": null,
+      "requiresFlag": "beat_ines",
+      "elseNext": "locked",
+      "choices": [
+        {
+          "text": "Duel Dockhand Ro",
+          "next": null,
+          "action": "duel:ro"
+        },
+        {
+          "text": "Leave",
+          "next": null
+        }
+      ]
+    },
+    "locked": {
+      "speaker": "Dockhand Ro",
+      "text": "Ines keeps the first key at Ferry Landing. Head west.",
+      "next": null
+    }
+  }
+}
