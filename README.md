@@ -8,7 +8,7 @@ Open Assets/Scenes/Main.unity in Unity 2022.3.55f1 and press Play. Choose New Ga
 
 Walk with WASD or arrows, or click a destination. Approach a machine or the shop and press E. Clicking a station walks Nico over, then clicking again interacts. F8 opens the deck editor. Esc opens the pause menu with Save and return to title.
 
-Each of the eight machines has three connected maps. Each world follows its own series. Outside investigations only appear after returning to Nico. Esc opens the menu and Leave machine returns you to Nico. Each machine remembers its own progress.
+Machine 1 has five maps, including KaibaCorp and the hospital. Each other machine has three. Each world follows its own series. Outside investigations only appear after returning to Nico. Esc opens the menu and Leave machine returns you to Nico. Each machine remembers its own progress.
 
 After a clear, investigate the marked object and meet the opponent in the real world. You can edit your deck, shop and retry. Win eight outside duels to qualify for the Meridian Open. The ending takes place back at the bakery.
 
@@ -276,3 +276,8 @@ editor restart.
 
 `Assets/Scripts/NeonHarbor.asmdef` references the `Unity.InputSystem` and
 `Unity.Newtonsoft.Json` assemblies; both packages must stay in the manifest.
+
+
+## Episode authoring and Memory Duels
+
+Follow [EPISODE_DESIGN_LOGIC.md](EPISODE_DESIGN_LOGIC.md) for the first two episodes and future scripts. Play story duels as the lead. Inside a machine, open Esc and choose Memory Duels after a side match resolves. A win unlocks the other side of that matchup. Episode 2 continues after either completed Pegasus result.

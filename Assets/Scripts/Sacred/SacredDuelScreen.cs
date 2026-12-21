@@ -25,7 +25,8 @@ namespace NeonHarbor.Sacred
         readonly DuelAi ai;
 
         readonly int[] playerMain, playerExtra, aiMain, aiExtra;
-        readonly string opponentName;
+        readonly string opponentName, playerName;
+        readonly Action cancel;
         readonly string menuLabel;
         readonly bool isRpg;
         Action<bool> onEnd;
@@ -86,7 +87,7 @@ namespace NeonHarbor.Sacred
         /// end callback; the standalone mode uses the default decks.
         /// </summary>
         public SacredDuelScreen(GameBootstrapper game, Transform root, int[] playerMain, int[] playerExtra,
-            int[] aiMain, int[] aiExtra, string opponentName, string menuLabel, Action<bool> onEnd, string actor = null, bool concordance = false, string avatar = null)
+            int[] aiMain, int[] aiExtra, string opponentName, string menuLabel, Action<bool> onEnd, string actor = null, bool concordance = false, string avatar = null, Action cancel = null, string playerName = null)
         {
             this.game = game;
             this.root = root;
@@ -97,19 +98,24 @@ namespace NeonHarbor.Sacred
             this.opponentName = string.IsNullOrEmpty(opponentName) ? "Opponent" : opponentName;
             this.menuLabel = string.IsNullOrEmpty(menuLabel) ? "Main Menu" : menuLabel;
             this.onEnd = onEnd;
+            this.cancel = cancel;
+            this.playerName = playerName ?? "You";
             isRpg = onEnd != null;
 
             CreateFieldArt();
             Plaque("PlayerPlate",-730,-444,432,142);
             Plaque("OpponentPlate",730,444,432,142);
             Plaque("TurnPlate",0,0,172,102);
-            oppPortrait = CreateRaw(root, "OppPortrait", actor == null ? SpriteLibrary.Portrait(PortraitKey(this.opponentName)) : Resources.Load<Texture2D>("Crown/Actors/"+actor),
+            oppPortrait = CreateRaw(root, "OppPortrait", actor == null ? SpriteLibrary.Portrait(PortraitKey(this.opponentName)) :
+                actor is "Kaiba" or "Joey" or "Tea" or "Grandpa" ? NeonHarbor.Series.RpgArt.Character(actor) : Resources.Load<Texture2D>("Crown/Actors/"+actor),
                 new Vector2(110f, 110f), new Vector2(582f, 444f));
-            playerPortrait = CreateRaw(root, "PlayerPortrait", actor == null ? SpriteLibrary.Portrait("player") : (avatar == "Yugi" || avatar == "Jaden" || (avatar != null && avatar.StartsWith("@"))
+            playerPortrait = CreateRaw(root, "PlayerPortrait", actor == null ? SpriteLibrary.Portrait("player") : (avatar is "Yugi" or "Jaden" or "Tea" or "Joey" or "Kaiba" or "Grandpa" || (avatar != null && avatar.StartsWith("@"))
                     ? NeonHarbor.Series.RpgArt.Character(avatar)
                     : Resources.Load<Texture2D>("Crown/Actors/"+(avatar ?? "nico"))),
                 new Vector2(110f, 110f), new Vector2(-876f, -444f));
 
+            if (actor == "no_portrait") oppPortrait.enabled = false;
+            if (avatar == "no_portrait") playerPortrait.enabled = false;
             codex = CardCodex.Load();
             engine = new DuelEngine(codex);
             ai = new DuelAi(Ai, seed: Guid.NewGuid().GetHashCode());
@@ -976,7 +982,7 @@ namespace NeonHarbor.Sacred
             turnText.text = engine.GameOver
                 ? (engine.Winner == Human ? "You win!" : "You lose")
                 : $"Turn {engine.TurnNumber} · {(engine.TurnPlayer == Human ? "YOU" : "RIVAL")}";
-            playerLpText.text = "You: " + engine.Sides[Human].LP + " LP";
+            playerLpText.text = playerName + ": " + engine.Sides[Human].LP + " LP";
             oppLpText.text = opponentName + ": " + engine.Sides[Ai].LP + " LP";
             playerDeckText.text = "Deck " + engine.Sides[Human].Deck.Count + " · Grave " + engine.Sides[Human].Grave.Count + " · Extra " + engine.Sides[Human].Extra.Count;
             oppDeckText.text = "Deck " + engine.Sides[Ai].Deck.Count + " · Grave " + engine.Sides[Ai].Grave.Count + " · Extra " + engine.Sides[Ai].Extra.Count;
@@ -1138,7 +1144,8 @@ namespace NeonHarbor.Sacred
             endFired = true;
             var cb = onEnd;
             onEnd = null;
-            cb?.Invoke(engine.Winner == Human);
+            if (!engine.GameOver && cancel != null) cancel();
+            else cb?.Invoke(engine.GameOver && engine.Winner == Human);
         }
 
         public void Shutdown()

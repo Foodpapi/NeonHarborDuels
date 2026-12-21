@@ -6,6 +6,50 @@ namespace NeonHarbor.Tests
 {
     public class SimulationTests
     {
+        [Test] public void PegasusAcceptsBothResultsButWithdrawalIsNotAResult()
+        {
+            Assert.IsTrue(Simulation.AdvancesStory(true,true));
+            Assert.IsTrue(Simulation.AdvancesStory(false,true));
+            Assert.IsFalse(Simulation.AdvancesStory(null,true));
+            Assert.IsFalse(Simulation.AdvancesStory(false,false));
+            Assert.IsTrue(Simulation.AdvancesStory(true,false));
+        }
+
+        [Test] public void MemoryUnlocksAreLocalAndSurviveReload()
+        {
+            var save = new SaveData();
+            var tea = new MemoryMatch(1,"2|Tea|Joey Wheeler|academy|gia|class".Split('|'));
+            var regional = new MemoryMatch(1,"2|Weevil Underwood|Rex Raptor|academy|mechanic|regional".Split('|'));
+            var other = new MemoryMatch(2,"2|A|B|academy|king|class".Split('|'));
+            Assert.IsFalse(tea.Available(save));
+            tea.Reveal(save);
+            Assert.IsTrue(tea.Available(save));
+            Assert.IsFalse(regional.Available(save));
+            tea.Record(save,false,false);
+            tea.Record(save,true,true);
+            Assert.IsFalse(tea.Reverse(save));
+            tea.Record(save,false,true);
+            save = JsonConvert.DeserializeObject<SaveData>(JsonConvert.SerializeObject(save));
+            Assert.IsTrue(tea.Reverse(save));
+            Assert.IsFalse(other.Available(save));
+            Assert.AreEqual(0,Simulation.Progress(save,0));
+            Assert.AreEqual(0,save.simPoints);
+            save.SetFlag(Simulation.Key(0,1));
+            Assert.IsTrue(regional.Available(save));
+            Assert.IsFalse(regional.Reverse(save));
+            Assert.IsTrue(tea.Reverse(save));
+        }
+
+        [Test] public void OnlyLeadMatchupsBelongInTheStory()
+        {
+            int n = 0;
+            foreach (var name in new[]{"Yugi and Joey","Jaden","Yusei","Yuma","Yuya","Playmaker","Yuga","Yudias"})
+                Assert.IsTrue(MemoryMatch.IsLead(++n,name));
+            Assert.IsTrue(MemoryMatch.IsLead(1,"Yami Yugi"));
+            Assert.IsFalse(MemoryMatch.IsLead(1,"Yami Bakura"));
+            Assert.Throws<System.ArgumentException>(() => new MemoryMatch(1,"144|Joey|Yugi|king|academy|bad".Split('|')));
+        }
+
         [Test] public void PreviousCheckpointsRetainTheirDuelAndUpgradeOnce()
         {
             var visit = new SaveData.Visit { episode=2, scene=5 };

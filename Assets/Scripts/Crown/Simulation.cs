@@ -5,6 +5,43 @@ using NeonHarbor.Sacred;
 
 namespace NeonHarbor.Crown
 {
+    // Catalog numbers are one-based. Only Simulation uses zero-based indexes.
+    public sealed class MemoryMatch
+    {
+        public readonly int machine, episode;
+        public readonly string player, rival, playerDeck, rivalDeck, id;
+        string Key => $"memory.{machine}.{episode}.{id}";
+
+        public static bool IsLead(int machine, string side)
+        {
+            string[] leads = { "Yugi", "Jaden", "Yusei", "Yuma", "Yuya", "Yusaku", "Yuga", "Yudias" };
+            foreach (string word in (side ?? "").Split(' ', ',', '&'))
+                if (word == leads[machine-1] || (machine == 1 && (word == "Pharaoh" || word == "Atem"))
+                    || (machine == 6 && word == "Playmaker")) return true;
+            return false;
+        }
+
+        public MemoryMatch(int machine, string[] row)
+        {
+            this.machine = machine;
+            episode = int.Parse(row[0]);
+            player = row[1]; rival = row[2];
+            rivalDeck = row[3]; playerDeck = row[4]; id = row[5];
+            if (id.Length == 0 || IsLead(machine,player) || IsLead(machine,rival))
+                throw new ArgumentException("Invalid memory matchup " + Key);
+        }
+
+        public bool Available(SaveData save) => save.HasFlag(Key + ".seen")
+            || save.HasFlag(Simulation.Key(machine-1,episode-1))
+            || (machine == 1 && episode == 1 && id == "shop" && save.HasFlag("yugi.called"));
+        public void Reveal(SaveData save) => save.SetFlag(Key + ".seen");
+        public bool Reverse(SaveData save) => Available(save) && save.HasFlag(Key + ".won");
+        public void Record(SaveData save, bool reverse, bool won)
+        {
+            if (won && !reverse && Available(save)) save.SetFlag(Key + ".won");
+        }
+    }
+
     /// <summary>
     /// The eight Duel World machines. Each machine replays one anime series and has its own
     /// episode count, so progress is keyed by (machine, episode) rather than a flat index.
@@ -14,6 +51,10 @@ namespace NeonHarbor.Crown
         // Episode totals for: Yu-Gi-Oh!, GX, 5D's, ZEXAL, ARC-V, VRAINS, SEVENS, GO RUSH!!
         public static readonly int[] Counts = { 224, 180, 154, 146, 148, 120, 92, 151 };
         public const int Machines = 8;
+
+        // null means the player left before a result or the duel could not start.
+        public static bool AdvancesStory(bool? victory, bool advanceOnLoss) =>
+            victory.HasValue && (victory.Value || advanceOnLoss);
 
         public static int Length(int machine) => Counts[machine];
         public static int Total { get { int n = 0; foreach (int c in Counts) n += c; return n; } }

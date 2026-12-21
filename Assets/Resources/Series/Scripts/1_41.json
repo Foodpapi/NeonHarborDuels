@@ -1,1 +1,58 @@
-{"id": "1_41", "machine": 1, "episode": 41, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "The Wrath of Rebecca", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 41. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"The Wrath of Rebecca\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "The Wrath of Rebecca"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_41",
+  "machine": 1,
+  "episode": 41,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "The Wrath of Rebecca",
+  "deckPreset": "grandpa",
+  "scenes": [
+    {
+      "type": "walk",
+      "to": "Solomon Moto",
+      "map": "yugi_shop"
+    },
+    {
+      "type": "talk",
+      "beat": "challenge",
+      "speaker": "Rebecca Hawkins",
+      "text": "My grandfather had a Blue-Eyes White Dragon. Then he went to Egypt with you, Mr. Moto. How come you're the one who came home with it?"
+    },
+    {
+      "type": "talk",
+      "beat": "challenge",
+      "speaker": "Solomon Moto",
+      "text": "Rebecca... you're Arthur's granddaughter."
+    },
+    {
+      "type": "talk",
+      "beat": "challenge",
+      "speaker": "Rebecca Hawkins",
+      "text": "I'm here to take it back."
+    },
+    {
+      "type": "talk",
+      "beat": "challenge",
+      "speaker": "Yugi Muto",
+      "text": "Kaiba tore it. I saved both halves."
+    },
+    {
+      "type": "talk",
+      "beat": "challenge",
+      "speaker": "Rebecca Hawkins",
+      "text": "You expect me to believe that?"
+    },
+    {
+      "type": "talk",
+      "beat": "challenge",
+      "speaker": "Yugi Muto",
+      "text": "You can see them yourself. And if you still want a duel, I'll play you."
+    },
+    {
+      "type": "duel",
+      "opponent": "Rebecca Hawkins",
+      "deck": "king",
+      "rivalPreset": "gia"
+    }
+  ]
+}

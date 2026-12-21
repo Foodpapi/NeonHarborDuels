@@ -36,15 +36,9 @@ for m, (key, label, hero, rival, deck) in enumerate(series):
     known = {e['number']: e['title'] for e in titles.get(key, [])}
     for n in range(1, counts[m] + 1):
         title = known.get(n, 'Episode %d' % n)
-        if m == 0 and n == 1:
-            scenes = [
-                {'type': 'talk', 'speaker': hero, 'text': 'Another day at school. I still cannot believe this is my life.'},
-                {'type': 'talk', 'speaker': rival, 'text': 'Hey, Yugi! Class is over. How about a duel? I have been waiting all day.'},
-                {'type': 'duel', 'opponent': rival, 'deck': 'story', 'label': 'Joey Wheeler'},
-                {'type': 'talk', 'speaker': 'Seto Kaiba', 'text': 'Did I hear that right? Your grandfather owns a card shop? I will be there after school.'},
-                {'type': 'walk', 'to': 'yugi_shop', 'label': "Walk to Grandpa's card shop after school"},
-                {'type': 'duel', 'opponent': 'Solomon Moto', 'deck': 'story', 'label': 'Grandpa'},
-            ]
+        if m == 0 and n in (1, 2, 41, 42):
+            # These hand-authored scripts live in the RPG Maker project.
+            scenes = json.loads((root / ('1_%d.json' % n)).read_text(encoding='utf8'))['scenes']
         else:
             scenes = [
                 {'type': 'talk', 'speaker': hero, 'text': '%s — episode %d. The machine drops you into the middle of it.' % (label, n)},

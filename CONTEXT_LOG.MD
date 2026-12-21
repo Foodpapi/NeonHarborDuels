@@ -69,6 +69,8 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 ## 3. Status dashboard (UPDATE EVERY SESSION)
 
+**Session 40, 2026-12-21** Two authored opening episodes, 64 Machine 1 replay entries including provisional later matches. Milestone gate counts unchanged.
+
 **Last updated:** 2026-12-21 by Hy4 flash Free, Session 32 (machine 1 is now a walkable Yugi RPG, verified in a worktree).
 
 | Milestone | Title | Items | `[x]` | `[~]` | `[ ]` | Gate |
@@ -94,7 +96,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 **Session 32 state (2026-12-21).** The episode-select approach was rejected by the user and superseded. Machine 1 now opens a **walkable RPG**: you are Yugi Muto in Domino City, with a classroom (Joey, Kaiba, Tea), an after-school street, and Grandpa's card shop. Episode one unfolds through talking and walking; duels offer Yugi's story deck or the player's deck; Esc → Leave machine returns to Nico. New maps are in `HarborMap.cs`, the screen is `Assets/Scripts/Series/YugiWorldScreen.cs`, five generated character sprites are in `Assets/Resources/Sprites/Actors/`, and a main-menu button reaches it directly. Verified: batchmode compile (0 errors) and 124 PlayMode tests (118 passed, 0 failed, 6 skipped) in an isolated worktree; three new `YugiWorldTests` pass. Machines 2–8 still use the old episode list. Nobody has played the Yugi world by hand.
 
-**Next action:** Playtest new and migrated saves in Unity, including outside losses and the tower. Audit Machine 1 match timing and replace the other seven machines' repeated encounters with authored scenes.
+**Next action:** Test Episode 2 and memory returns using EPISODE_DESIGN_LOGIC.md. Playtest new and migrated saves in Unity, including outside losses and the tower. Audit Machine 1 match timing and replace the other seven machines' repeated encounters with authored scenes.
 
 ---
 
@@ -115,6 +117,8 @@ Cloud sandbox note: the agent sandbox used in Session 1 is Linux with no Unity. 
 ---
 
 ## 5. Architecture
+
+Machine stories use travel, talk, walk, memory and duel scenes. See EPISODE_DESIGN_LOGIC.md for catalog fields, checkpoint migration and replay flags.
 
 ```
 Overworld  (GridPlayerController, Npc, MapExit)
@@ -249,6 +253,8 @@ Districts run west to east on row 12, connected both ways. NPC tiles below.
 | homecoming | Postgame |
 
 ## 8. Milestones and checklists
+
+- [~] Episode 2 and machine-only Memory Duels compiled and checked offline. Verify pause, reverse, resume, Pegasus and Episode 3 handoff in Unity.
 
 Each item: `ID` — description — **Done when** (acceptance). Current marks reflect Session 1.
 
@@ -413,6 +419,8 @@ Engine/host/state, verified by real duels.
 
 ## 9. Known issues and risks (keep current)
 
+[~] Session 40. Unity PlayMode pending for Memory Duels and Episode 2. Later catalog winners and decks remain provisional. Legacy in-progress Episode 2 restarts at school.
+
 - Outside story and all eight machine routes need Unity PlayMode verification. Machines 2-8 still reuse encounters. Machine 1 has provisional match and deck data. See STORY_DESIGN.md section 8.
 
 | ID | Severity | Issue | Where | Plan |
@@ -483,6 +491,7 @@ Add every new dependency here with its license and where it is used.
 ## 11. Decision log (append only)
 
 | Date | Decision | Reason / evidence |
+| 2026-12-21 | Only lead duels are playable in story. Side matches unlock immediately and persist. | User Episode 2 brief. Reverse requires a forward win per matchup. |
 |---|---|---|
 | 2026-12-17 | Make an **original game** (name, characters, text, art), not a copy of any commercial title. | Content/IP safety; user chose original placeholder content. |
 | 2026-12-17 | WindBot connects via a **local loopback YGOPro-protocol host**; WindBot stays unmodified. | WindBot speaks the network protocol and does not call ocgcore directly; user chose this option. |
@@ -593,6 +602,8 @@ Add every new dependency here with its license and where it is used.
 | 36 | 2026-12-21 | Codex | Machine 1 fan art and tiles | Machine1Cast.png cropped from supplied WebP for four actors, directional Yugi and speaker art. Map tiles.png mapped to classroom, shop and street. Grandpa kept existing art. Checked 16 frames and 900 tile placements offline. Assemblies compiled. Unity PlayMode unverified. |
 | 37 | 2026-12-21 | Codex | Nico outside story and machine progression | Eight outside chapters, tower and epilogue, 24 maps, 8 echoes, 64 machine story beats, Machine 1 draft with 115 encounters and 144 interludes. Unity Roslyn compiled both assemblies. Seven isolated Mono tests passed. Offline validation covered all map routes, echo positions and 224 Machine 1 slots. PlayMode unverified. |
 | 38 | 2026-12-21 | Codex | Isolate machine narratives and rename Solomon Moto | Removed clue and dialogue overlays, old tower callbacks, pause text and outside portrait leak. Updated generators and saved scene indexing. Both assemblies compiled. Eight isolated tests passed. Scanned 1,215 scripts in each export, 24 maps, matches and interludes. Unity PlayMode unverified. |
+| 39 | 2026-12-21 | Codex | Episode one and Hawkins continuity | Rebuilt Episode 1 with two playable duels, card reveal, night call, KaibaCorp and hospital. Rebecca debuts in 41. Egypt gift explained in 42. Both assemblies compiled. Checked 1-42 continuity and five routes offline. No PlayMode run. Tristan uses named dialogue without art. |
+| 40 | 2026-12-21 | Codex | Memory Duels and Episode 2 | Added machine pause archive, individual reverse wins, classroom, shop, TV room and Pegasus aftermath plus EPISODE_DESIGN_LOGIC.md. Both assemblies compiled. 11 standalone tests passed. Checked four map routes and catalog keys. Unity PlayMode pending. |
 | 34 | 2026-12-21 | Codex | Simplify the RPG title screen | Three choices, overwrite confirmation and PlayerPrefs options. Added menu round-trip test. Game and tests compiled using Unity Roslyn. PlayMode blocked at licensing. |
 | 35 | 2026-12-21 | Codex | Replace Crown campaign with invitation and park | Nico opening, park, DP shop, machine checkpoints, temporary next-duel prompts and gated Sorn. Both assemblies compiled. Five SimulationTests passed under Mono with isolated Unity path/log stubs. PlayMode blocked by licensing. |
 

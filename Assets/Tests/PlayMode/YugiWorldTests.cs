@@ -7,6 +7,24 @@ namespace NeonHarbor.Tests
     /// <summary>Guards the RPG Maker export/import path and the machine-1 RPG.</summary>
     public class YugiWorldTests
     {
+        [Test] public void EpisodeTwoHasTwoMemoriesAndOneOutcomeIndependentStoryDuel()
+        {
+            var script = Newtonsoft.Json.Linq.JObject.Parse(Resources.Load<TextAsset>("Series/Scripts/1_2").text);
+            var events = new System.Collections.Generic.List<string>();
+            foreach (var scene in script["scenes"])
+            {
+                if ((string)scene["type"] == "memory") events.Add((string)scene["memoryId"]);
+                if ((string)scene["type"] == "duel")
+                {
+                    Assert.IsTrue((bool)scene["advanceOnLoss"]);
+                    events.Add((string)scene["opponent"]);
+                }
+                if ((string)scene["text"] == "Nooo, Grandpa!") events.Add("aftermath");
+            }
+            CollectionAssert.AreEqual(new[]{"class","regional","Maximillion Pegasus","aftermath"},events);
+            Assert.IsTrue(HasNpc(RpgMap.Load("yugi_room"),"joey"));
+        }
+
         [Test] public void RpgMakerMapsExportIntoUnity()
         {
             var classroom = RpgMap.Load("yugi_classroom");
@@ -80,6 +98,32 @@ namespace NeonHarbor.Tests
             Assert.AreEqual("walk", (string)scenes[4]["type"]);
         }
 
+        [Test] public void RebeccaDebutsInEpisode41AndTheGiftIsExplainedIn42()
+        {
+            var first = Resources.Load<TextAsset>("Series/Scripts/1_1").text;
+            var scenes = (Newtonsoft.Json.Linq.JArray)Newtonsoft.Json.Linq.JObject.Parse(first)["scenes"];
+            var opponents = new System.Collections.Generic.List<string>();
+            foreach (var scene in scenes)
+                if ((string)scene["type"] == "duel") opponents.Add((string)scene["opponent"]);
+            CollectionAssert.AreEqual(new[] {"Joey Wheeler","Seto Kaiba"},opponents);
+            Assert.AreEqual("hospital",(string)scenes[scenes.Count-1]["beat"]);
+            StringAssert.Contains("Blue-Eyes White Dragon",first);
+            StringAssert.DoesNotContain("Hawkins",first);
+            StringAssert.DoesNotContain("Egypt",first);
+            const string early = @"(?i)\b(Rebecc?a|Hawkins)\b";
+            for (int n=1; n<41; n++)
+                StringAssert.DoesNotMatch(early, Resources.Load<TextAsset>("Series/Scripts/1_"+n).text);
+            foreach (var name in new[] {"Matches","Interludes"})
+                foreach (var line in Resources.Load<TextAsset>("Series/"+name).text.Split('\n'))
+                    if (int.TryParse(line.Split('|')[0],out int n) && n < 41)
+                        StringAssert.DoesNotMatch(early,line);
+            foreach (var map in Resources.LoadAll<TextAsset>("Series/Maps"))
+                if (map.name.StartsWith("yugi_")) StringAssert.DoesNotMatch(early,map.text);
+            StringAssert.Contains("Rebecca Hawkins",Resources.Load<TextAsset>("Series/Scripts/1_41").text);
+            StringAssert.Contains("I gave Solomon that Blue-Eyes in Egypt",Resources.Load<TextAsset>("Series/Scripts/1_42").text);
+            Assert.IsNotNull(Resources.Load<Texture2D>("Series/Art/ShopDragon"));
+        }
+
         [Test] public void GxWorldIsBuiltFromItsScript()
         {
             var campus = RpgMap.Load("gx_campus");
@@ -101,7 +145,7 @@ namespace NeonHarbor.Tests
         {
             var ids = Newtonsoft.Json.JsonConvert.DeserializeObject<string[]>(
                 Resources.Load<TextAsset>("Series/Maps/index").text);
-            Assert.AreEqual(24,ids.Length);
+            Assert.AreEqual(27,ids.Length);
             foreach (var id in ids)
             {
                 var map = RpgMap.Load(id);
@@ -132,7 +176,8 @@ namespace NeonHarbor.Tests
             {
                 if (row.Trim().Length == 0 || row.StartsWith("#")) continue;
                 var parts = row.Split('|');
-                Assert.AreEqual(5,parts.Length);
+                Assert.AreEqual(NeonHarbor.Crown.MemoryMatch.IsLead(1,parts[1]) ? 5 : 6,parts.Length);
+                if (parts.Length == 6) new NeonHarbor.Crown.MemoryMatch(1,parts);
                 int n = int.Parse(parts[0]);
                 Assert.GreaterOrEqual(n,last);
                 last = n;

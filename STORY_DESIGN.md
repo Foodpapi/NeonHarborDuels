@@ -128,7 +128,7 @@ games living inside one game.
 - New Game opens at the bakery with Nico, Bianca, Gia and Luca. The letter and dialogue are a first draft using the existing family cast.
 - Nico walks through a single park with a card shop and eight machine stations. The initial layout uses the existing park backdrop. Duel wins earn DP for the shop.
 - Machine 1 opens the existing walkable first afternoon. Leaving preserves the map, position and story flags.
-- Each machine has three connected maps. Machines 3-8 have provisional layouts and stand-in actors. Many scenes still reuse an objective and a duel. Full episode-specific RPG writing remains in progress.
+- Machine 1 has five maps. Machines 2-8 each have three connected maps. Machines 3-8 have provisional layouts and stand-in actors. Many scenes still reuse an objective and a duel. Full episode-specific RPG writing remains in progress.
 - The outside chapters, tournament and epilogue use Crown/Outside.txt. All evidence is found outside the machines.
 - Duel Harbour is reserved for future versus multiplayer.
 
@@ -137,6 +137,12 @@ games living inside one game.
 - `FetchEpisodeSources.py` retrieves **episode titles** from Wikipedia (facts only, CC BY-SA; attribution in `Docs/EpisodeSources/ATTRIBUTION.txt`). Full copyrighted episode transcripts are not downloaded. `BuildEpisodeScripts.py` then writes **one original RPG event script per episode** — 1,215 scripts, exported into `Assets/Resources/Series/Scripts/`. Each script is a talk / walk / duel scene sequence built from the title, so it can drive an episode's RPG scenes once each series world is authored.
 
 - Machine 2 now runs on the same principle as machine 1: `SeriesWorldScreen.cs` reads the exported maps and the per-episode event script, walks you through Duel Academy as **Jaden Yuki**, and plays talk / walk / duel scenes in order. Its world is the campus → arena → dormitory, with Alexis, Chazz, Zane, Bastion and Syrus as the first characters. Episode 1 is "The Next King of Games".
+
+### Episode 1 continuity
+
+Yugi duels Joey in class. Kaiba overhears the rare-card conversation. Joey, Tristan and Tea accompany Yugi to Solomon Moto's shop. Solomon refuses to sell the Blue-Eyes because a friend gave it to him. The night call establishes the kidnapping and Solomon's off-screen defeat. Yugi receives his deck and faces Kaiba at KaibaCorp. The Puzzle judgment leads to the hospital scene. Completion is recorded after the last hospital line.
+
+Keep Rebecca entirely absent through Episode 40. She makes her first appearance in Episode 41. Dr. Hawkins confirms his gift to Solomon in Egypt in Episode 42. The paper envelope is the visual link. Episodes 1, 41 and 42 use the authored RPG Maker scripts preserved by BuildEpisodeScripts.py.
 
 ## 8. Remaining work and sources
 
@@ -147,3 +153,8 @@ The table is a draft. It includes condensed simulations of flashbacks, team batt
 Use the individual Yugipedia episode pages (https://yugipedia.com/wiki/Yu-Gi-Oh%21_-_Episode_001 through Episode_224), and the five broadcast season guides (https://en.wikipedia.org/wiki/Yu-Gi-Oh!_Duel_Monsters_season_1 through season_5) as factual references. Abridged series numbering differs (https://thetvdb.com/series/yu-gi-oh-the-abridged-series).
 
 Machines 2-8 still need verified match sequences, unique episode scenes and additional maps. Current challenge names come from the old generated scripts. They repeat. Check deck compatibility and native opponent behavior, which depends on the installed deck files. Playtest transitions, saving, the outside clues, retries and tower ending in Unity.
+
+
+## Episode authoring and Memory Duels
+
+Follow [EPISODE_DESIGN_LOGIC.md](EPISODE_DESIGN_LOGIC.md) for the first two episodes and future scripts. Play story duels as the lead. Inside a machine, open Esc and choose Memory Duels after a side match resolves. A win unlocks the other side of that matchup. Episode 2 continues after either completed Pegasus result.

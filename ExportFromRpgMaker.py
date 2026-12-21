@@ -49,6 +49,6 @@ for map_file in sorted((SRC / 'data').glob('Map*.json')):
     index.append(world['id'])
     print('exported', world['id'], len(world['tiles'][0]), 'x', len(world['tiles']))
 
-index.extend(p.stem for p in sorted(DST_MAPS.glob('world*.json')) if p.stem not in index)
+index.extend(p.stem for p in sorted(DST_MAPS.glob('*.json')) if p.stem != 'index' and p.stem not in index)
 (DST_MAPS / 'index.json').write_text(json.dumps(index), encoding='utf8')
 print('exporter done:', len(index), 'maps')

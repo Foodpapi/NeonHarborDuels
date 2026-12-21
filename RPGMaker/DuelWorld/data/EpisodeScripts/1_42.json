@@ -1,1 +1,64 @@
-{"id": "1_42", "machine": 1, "episode": 42, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "The Ties of Friendship", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 42. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"The Ties of Friendship\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "The Ties of Friendship"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_42",
+  "machine": 1,
+  "episode": 42,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "The Ties of Friendship",
+  "deckPreset": "grandpa",
+  "scenes": [
+    {
+      "type": "walk",
+      "to": "Solomon Moto",
+      "map": "yugi_shop"
+    },
+    {
+      "type": "talk",
+      "beat": "egypt",
+      "speaker": "Rebecca Hawkins",
+      "text": "You kept the envelope, too? That's Grandpa's handwriting."
+    },
+    {
+      "type": "talk",
+      "beat": "egypt",
+      "speaker": "Dr. Hawkins",
+      "text": "It is. I gave Solomon that Blue-Eyes in Egypt, Rebecca. He never took a thing from me."
+    },
+    {
+      "type": "talk",
+      "beat": "egypt",
+      "speaker": "Solomon Moto",
+      "text": "When we were trapped together, we were down to our last water. Arthur and I played a game to decide who'd drink."
+    },
+    {
+      "type": "talk",
+      "beat": "egypt",
+      "speaker": "Dr. Hawkins",
+      "text": "He could have beaten me. He saw how thirsty I was and gave up the game instead. When we got out, I wanted him to have my best card."
+    },
+    {
+      "type": "talk",
+      "beat": "egypt",
+      "speaker": "Rebecca Hawkins",
+      "text": "So that's why you kept it, even after it was torn."
+    },
+    {
+      "type": "talk",
+      "beat": "egypt",
+      "speaker": "Solomon Moto",
+      "text": "Every time I held it."
+    },
+    {
+      "type": "talk",
+      "beat": "egypt",
+      "speaker": "Dr. Hawkins",
+      "text": "You still have a terrible habit of folding the envelope, Sol."
+    },
+    {
+      "type": "talk",
+      "beat": "egypt",
+      "speaker": "Solomon Moto",
+      "text": "And you still owe me a rematch."
+    }
+  ]
+}

@@ -22,7 +22,8 @@ namespace NeonHarbor.Series
 
         [Serializable] sealed class Scene
         {
-            public string type, speaker, text, opponent, deck, label, to, rivalPreset;
+            public string type, speaker, text, opponent, deck, label, to, rivalPreset, map, memoryId;
+            public bool advanceOnLoss = false, shadow = false;
         }
 
         [Serializable] sealed class Episode
@@ -97,6 +98,8 @@ namespace NeonHarbor.Series
             if (visit.episode == episodeNumber && episode?.scenes != null)
             {
                 visit.UpgradeSceneOrder(machine, Simulation.Length(machine-1));
+                if (machine == 1 && episodeNumber == 2 && visit.sceneOrder < 2)
+                    visit.scene = 0; // The old three-duel template has no equivalent checkpoints.
                 // An old final checkpoint may already be past the last duel.
                 if (visit.scene == episode.scenes.Length && episodeNumber == Simulation.Length(machine-1))
                 {
@@ -113,7 +116,7 @@ namespace NeonHarbor.Series
 
         void Remember()
         {
-            visit.sceneOrder = 1;
+            visit.sceneOrder = 2;
             visit.map = map.id;
             visit.x = Mathf.FloorToInt(playerCenter.x / TilePx);
             visit.y = Mathf.FloorToInt(playerCenter.y / TilePx);
@@ -128,7 +131,7 @@ namespace NeonHarbor.Series
             var asset = Resources.Load<TextAsset>("Series/Scripts/" + machine + "_" + number);
             episode = asset == null ? null : JsonConvert(asset.text);
             sceneIndex = 0;
-            walkMap = null;
+            walkMap = episode?.scenes != null && episode.scenes.Length > 0 ? episode.scenes[0].map : null;
             // Old exports repeated one generic conversation and often targeted an absent NPC.
             // Keep authored scenes intact. Give each placeholder a reachable contact before its match.
             if (episode?.scenes?.Length == 5 && episode.scenes[0].text?.Contains("machine drops you") == true)
@@ -143,9 +146,14 @@ namespace NeonHarbor.Series
                     foreach (var raw in Resources.Load<TextAsset>("Series/Matches").text.Split('\n'))
                     {
                         string[] fields = raw.Trim().Split('|');
-                        if (fields.Length != 5 || fields[0] != number.ToString()) continue;
+                        if (fields.Length < 5 || fields[0] != number.ToString()) continue;
                         sequence.Add(new Scene {type="talk",speaker=contact,
                             text=episode.title + "   /   " + fields[1] + " vs. " + fields[2]});
+                        if (fields.Length == 6)
+                        {
+                            sequence.Add(new Scene {type="memory",memoryId=fields[5]});
+                            continue;
+                        }
                         sequence.Add(new Scene {type="duel",speaker=fields[1],opponent=fields[2],
                             rivalPreset=fields[3],deck=fields[4]});
                     }
@@ -248,6 +256,8 @@ namespace NeonHarbor.Series
             duelPanel.SetActive(false);
         }
 
+        MemoryDuelMenu memories;
+
         void BuildPause()
         {
             pausePanel = UIFactory.CreatePanel(root, "Pause", new Color(0.01f, 0.02f, 0.05f, 0.94f)).gameObject;
@@ -257,7 +267,8 @@ namespace NeonHarbor.Series
             Label("PauseTitle", protagonist.ToUpperInvariant(), 36,
                 new Color(1f, 0.84f, 0.4f), TextAnchor.MiddleCenter, 0f, 260f, 70f, 800f, pausePanel.transform);
             MakeButton(pausePanel.transform, "Resume", "Resume", 460f, 58f, 0f, 170f, () => TogglePause(false));
-            MakeButton(pausePanel.transform, "Deck", "Edit my deck   F8", 460f, 58f, 0f, 90f, () => { });
+            memories = new MemoryDuelMenu(game,root,machine);
+            MakeButton(pausePanel.transform, "Memories", "Memory Duels", 460f, 58f, 0f, 90f, memories.Open);
             MakeButton(pausePanel.transform, "Leave", "Leave machine", 460f, 58f, 0f, 10f, LeaveMachine);
             MakeButton(pausePanel.transform, "Quit", "Quit game", 460f, 58f, 0f, -70f, game.Quit);
             pausePanel.SetActive(false);
@@ -279,6 +290,18 @@ namespace NeonHarbor.Series
             background = RpgArt.Render(map);
             mapImage = CreateRaw(worldRoot, "Map", background,
                 new Vector2(map.width * TilePx, map.height * TilePx), Vector2.zero);
+
+            if (map.id == "yugi_room")
+            {
+                var tv = UIFactory.CreatePanel(mapImage.transform,"Television",new Color(.05f,.06f,.11f));
+                var rect = tv.GetComponent<RectTransform>();
+                rect.anchorMin = rect.anchorMax = Vector2.zero;
+                rect.sizeDelta = new Vector2(3*TilePx,2*TilePx);
+                rect.anchoredPosition = new Vector2(10.5f*TilePx,13.5f*TilePx);
+                UIFactory.CreatePanel(tv.transform,"Screen",new Color(.12f,.28f,.46f),
+                    Vector2.zero,Vector2.one,new Vector2(9,12),new Vector2(-9,-8));
+                Label("Channel","TV",21,Color.white,TextAnchor.MiddleCenter,0,0,48,120,tv.transform);
+            }
 
             foreach (var spawn in map.npcs)
             {
@@ -340,6 +363,7 @@ namespace NeonHarbor.Series
             if (Input.GetKeyDown(KeyCode.Escape))
             {
                 if (fading) return;
+                if (memories.Close()) return;
                 TogglePause(!paused);
                 return;
             }
@@ -448,18 +472,39 @@ namespace NeonHarbor.Series
                 return;
             }
             if (scene == null) { CompleteEpisode(); return; }
+            if (scene.type == "talk" || scene.type == "memory")
+            {
+                objectiveText.text = "Ep. " + episodeNumber + "  /  " + episode.title;
+                hintText.text = "E   Next     Esc   Pause";
+            }
+            mapImage.color = scene.shadow ? new Color(.48f,.42f,.8f) : Color.white;
             switch (scene.type)
             {
+                case "travel":
+                    LoadMap(scene.map,0,0);
+                    NextScene();
+                    break;
+                case "memory":
+                    var match = memories.Find(episodeNumber,scene.memoryId);
+                    match.Reveal(SaveData.Current);
+                    SaveData.Current.Save();
+                    BeginDialogue("Memory Duel unlocked", scene.text ?? (match.player + " vs. " + match.rival));
+                    objectiveText.text = "Esc  /  Memory Duels";
+                    advanceOnClose = true;
+                    break;
                 case "talk":
                     BeginDialogue(scene.speaker, scene.text);
                     advanceOnClose = true;
                     break;
                 case "duel":
+                    if (!MemoryMatch.IsLead(machine,scene.speaker ?? protagonist))
+                        throw new InvalidOperationException("Use a memory scene or put the lead first in " + episode.id);
                     choosingDuel = true;
                     duelPanel.SetActive(true);
                     objectiveText.text = "Duel " + (scene.opponent ?? "the duelist");
                     break;
                 case "walk":
+                    walkMap = scene.map ?? walkMap;
                     objectiveText.text = "Ep. " + episodeNumber + "  /  " + scene.to;
                     hintText.text = (walkMap == null ? map.displayName : RpgMap.Load(walkMap).displayName)
                         + "    /    Move with WASD    E to talk    Esc for menu";
@@ -538,6 +583,7 @@ namespace NeonHarbor.Series
             speakerText.text = speaker ?? "";
             bodyText.text = text ?? "";
             var character = chars.Find(c => !string.IsNullOrEmpty(speaker) && c.name.IndexOf(speaker,StringComparison.OrdinalIgnoreCase)>=0);
+            speakerImage.gameObject.SetActive(character != null || speaker == protagonist || speaker == "Yami Yugi");
             speakerImage.texture = character == null ? RpgArt.Character(spriteKey) : character.image.texture;
             nextButton.gameObject.SetActive(true);
         }
@@ -568,10 +614,11 @@ namespace NeonHarbor.Series
             };
             SacredOpponent loan = story ? rivals[scene.rivalPreset == null ? deckPreset : scene.deck] : null;
             Remember();
-            game.StartCampaignDuel(opponent, won => {
+            void FinishStory(bool? won) {
                 // The old UI has been destroyed by the duel. Only touch save state here.
-                if (won) visit.scene++;
-                if (won && visit.scene >= episode.scenes.Length)
+                bool advance = Simulation.AdvancesStory(won,scene.advanceOnLoss);
+                if (advance) visit.scene++;
+                if (advance && visit.scene >= episode.scenes.Length)
                 {
                     var save = SaveData.Current;
                     Simulation.Award(save,machine-1,episodeNumber-1);
@@ -586,7 +633,11 @@ namespace NeonHarbor.Series
                 }
                 SaveData.Current.Save();
                 game.ShowSeriesWorld(machine);
-            }, enemyKey == "boss" || enemyKey == "gia" ? "host" : enemyKey, false, loan, spriteKey);
+            }
+            string actor = machine == 1 ? MemoryDuelMenu.Portrait(opponent.displayName)
+                : enemyKey == "boss" || enemyKey == "gia" ? "host" : enemyKey;
+            game.StartCampaignDuel(opponent, won => FinishStory(won), actor, false, loan, spriteKey,
+                () => FinishStory(null), scene.speaker ?? protagonist);
         }
 
         void TogglePause(bool on)
@@ -644,10 +695,119 @@ namespace NeonHarbor.Series
 
         public void Shutdown()
         {
+            memories.Shutdown();
             if (tick != null) game.StopCoroutine(tick);
             if (background != null) UnityEngine.Object.Destroy(background);
             SaveData.Current.seriesX = Mathf.FloorToInt(playerCenter.x / TilePx);
             SaveData.Current.seriesY = Mathf.FloorToInt(playerCenter.y / TilePx);
+        }
+    }
+
+    // Keep the world alive under the duel so even a mid-conversation replay returns
+    // to the exact line, without invoking the campaign reward or progression code.
+    sealed class MemoryDuelMenu
+    {
+        readonly GameBootstrapper game;
+        readonly Transform world;
+        readonly List<MemoryMatch> matches = new();
+        GameObject panel, arena;
+        SacredDuelScreen duel;
+        const int PageSize = 6;
+
+        public MemoryDuelMenu(GameBootstrapper game, Transform world, int machine)
+        {
+            this.game = game;
+            this.world = world;
+            var catalog = Resources.Load<TextAsset>("Series/Matches" + (machine == 1 ? "" : machine.ToString()));
+            if (catalog == null) return;
+            foreach (string line in catalog.text.Split('\n'))
+            {
+                var fields = line.Trim().Split('|');
+                if (!line.StartsWith("#") && fields.Length == 6)
+                    matches.Add(new MemoryMatch(machine,fields));
+            }
+        }
+
+        public MemoryMatch Find(int episode, string id) =>
+            matches.Find(m => m.episode == episode && m.id == id)
+            ?? throw new InvalidOperationException($"Missing memory {episode}/{id}");
+
+        public bool Close()
+        {
+            if (panel == null) return false;
+            panel.SetActive(false);
+            UnityEngine.Object.Destroy(panel);
+            panel = null;
+            return true;
+        }
+
+        public void Open() => Show(0);
+
+        void Show(int page)
+        {
+            Close();
+            panel = UIFactory.CreatePanel(world,"MemoryDuels",new Color(.025f,.045f,.09f,.99f)).gameObject;
+            var center = new Vector2(.5f,.5f);
+            void Label(string text, int size, float y) =>
+                UIFactory.CreateLabel(panel.transform,"Title",text,size,new Color(1,.84f,.52f),
+                    TextAnchor.MiddleCenter,center,center,new Vector2(-850,y-32),new Vector2(850,y+32));
+            Button ButtonAt(string text, float x, float y, float width, Action click) =>
+                UIFactory.CreateButton(panel.transform,"Memory",text,new Vector2(width,72),new Vector2(x,y),click);
+            var save = SaveData.Current;
+            var list = matches.FindAll(m => m.Available(save));
+            list.Reverse();
+            Label("MEMORY DUELS",44,432);
+            Label(list.Count == 0 ? "Watch a duel in the story to unlock it here." :
+                "Play the winning side first. Win to unlock the reverse duel.",25,360);
+            for (int i=0; i<PageSize && page*PageSize+i<list.Count; i++)
+            {
+                var match = list[page*PageSize+i];
+                float y = 254-i*102;
+                ButtonAt($"Ep. {match.episode}    /    {match.player} vs. {match.rival}",-288,y,1000,
+                    () => Play(match,false,page));
+                bool reverse = match.Reverse(save);
+                ButtonAt(reverse ? "Reverse  /  " + match.rival : "Reverse locked",508,y,540,
+                    () => Play(match,true,page)).interactable = reverse;
+            }
+            if (page>0) ButtonAt("Newer",-450,-405,320,()=>Show(page-1));
+            ButtonAt("Back",0,-405,320,()=>Close());
+            if ((page+1)*PageSize<list.Count) ButtonAt("Older",450,-405,320,()=>Show(page+1));
+        }
+
+        internal static string Portrait(string name) => name switch {
+            "Tea" => "Tea", "Joey" or "Joey Wheeler" => "Joey",
+            "Kaiba" or "Seto Kaiba" => "Kaiba", "Solomon Moto" => "Grandpa", _ => "no_portrait"
+        };
+
+        void Play(MemoryMatch m, bool reverse, int page)
+        {
+            var save = SaveData.Current;
+            if (arena != null || !m.Available(save) || (reverse && !m.Reverse(save))) return;
+            var decks = Newtonsoft.Json.JsonConvert.DeserializeObject<Dictionary<string,SacredOpponent>>(
+                Resources.Load<TextAsset>("Crown/Rivals").text);
+            var loan = decks[reverse ? m.rivalDeck : m.playerDeck];
+            var enemy = decks[reverse ? m.playerDeck : m.rivalDeck];
+            string player = reverse ? m.rival : m.player;
+            string rival = reverse ? m.player : m.rival;
+            arena = UIFactory.CreatePanel(world.parent,"MemoryArena",Color.black).gameObject;
+            world.gameObject.SetActive(false);
+            duel = new SacredDuelScreen(game,arena.transform,loan.mainDeck,loan.extraDeck,
+                enemy.mainDeck,enemy.extraDeck,rival,"Withdraw",won => {
+                    if (arena == null) return;
+                    m.Record(save,reverse,won);
+                    if (won && !reverse) save.Save();
+                    Shutdown();
+                    world.gameObject.SetActive(true);
+                    Show(page);
+                },Portrait(rival),false,Portrait(player),null,player);
+        }
+
+        public void Shutdown()
+        {
+            if (arena != null) UnityEngine.Object.Destroy(arena);
+            arena = null;
+            duel?.Shutdown();
+            duel = null;
         }
     }
 }
