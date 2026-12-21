@@ -69,7 +69,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 ## 3. Status dashboard (UPDATE EVERY SESSION)
 
-**Last updated:** 2026-12-21 by Arena agent, Session 37 (original pixel-art tiles generated and placed in Yugi's three maps; Unity visual run still pending).
+**Last updated:** 2026-12-21 by Arena agent, Session 38 (cast character sheets redrawn with recognizable anime silhouettes; Unity visual review pending).
 
 | Milestone | Title | Items | `[x]` | `[~]` | `[ ]` | Gate |
 |---|---|---|---|---|---|---|
@@ -80,7 +80,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 | M4 | Overworld core | 14 | 0 | 5 | 9 | Walk between 2+ maps with collisions |
 | M5 | Dialogue & NPCs | 12 | 0 | 7 | 5 | NPC conversations drive shop, duel, flags |
 | M6 | Collection, shop, deck editor | 13 | 0 | 9 | 4 | Buy → build deck → duel loop |
-| M7 | Content: city, story, opponents | 16 | 0 | 7 | 9 | Content-complete vertical slice |
+| M7 | Content: city, story, opponents | 16 | 0 | 8 | 8 | Content-complete vertical slice |
 | M8 | Save, settings, audio, polish | 12 | 0 | 5 | 7 | Quit/resume without loss |
 | M9 | QA, tests, packaging, licensing | 12 | 0 | 0 | 12 | Release candidate |
 
@@ -96,7 +96,9 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 **Session 37 state (2026-12-21).** Replaced the sparse color-block tilesheet with 31 original 48px pixel-art tiles (school wood floors, walls, desk/chair, chalkboard/windows, city facades/asphalt/sidewalk/crosswalk, shelves, shop counter and accents). Placed the tiles across the classroom, street and card shop; made the classroom and shop exits walkable. Exported the tilesheet and map data to Unity Resources. Added test assertions for tile placement, walkable exits and visible floor/chalkboard samples. Python generation/export, JSON/map dimensions and exit checks passed; `check.py`, `CheckCrown.py` and `TestImport.py` passed. `validate.py` still fails its stale `len(rows)==96` assertion (it predates the added maps). No Unity executable is available in this sandbox, so Unity compilation, PlayMode and visual presentation remain unverified.
 
-**Next action:** Playtest the bakery, park, shop, machine transitions, save reload and newly tiled Yugi maps in Unity. Expand the first walkable RPG beyond the opening and replace remaining temporary duel prompts with playable scenes.
+**Session 38 state (2026-12-21).** Redrew all 11 RPG Maker 4×2 character sheets (Yugi, Joey, Kaiba, Tea, Grandpa, Jaden, Alexis, Chazz, Zane, Bastion, Syrus) as detailed, recognizable pixel-art character designs with distinct hair, clothes, accessories, four facing directions and walk variants. Exported each sheet to `Assets/Resources/Series/Art/`; the exporter preserved the existing Unity GUIDs. Added a PlayMode test for dimensions and distinct front-facing sprites. Script generation/export and Python image validations passed. Unity is unavailable here, so C# compilation, PlayMode and character likeness at in-game scale remain unverified.
+
+**Next action:** Playtest the bakery, park, shop, machine transitions, save reload and newly tiled Yugi maps/character sprites in Unity. Expand the first walkable RPG beyond the opening and replace remaining temporary duel prompts with playable scenes.
 
 ---
 
@@ -377,7 +379,7 @@ Engine/host/state, verified by real duels.
 - [~] **M7-09** Story flags map (table of flags → what they unlock) in this file.
 - [ ] **M7-10** Quests/side tasks (≥ 3).
 - [ ] **M7-11** Original art direction doc (palette, sprite size, tile size).
-- [ ] **M7-12** Original sprites/tilesets/portraits (placeholder acceptable; tracked).
+- [~] **M7-12** Original sprites/tilesets/portraits (placeholder acceptable; tracked). *Note 2026-12-21:* generated and tracked the Yugi/GX cast 4×2 pixel-art sheets plus the machine-1 tileset; Play Mode appearance is not verified.
 - [ ] **M7-13** Original music/SFX plan; list required cues.
 - [ ] **M7-14** Tutorial opponent + guided first duel.
 - [~] **M7-15** Final opponent + ending scene.
@@ -450,7 +452,7 @@ Engine/host/state, verified by real duels.
 | R-25 | Med | Episode opponents and "story decks" are approximations (rotating rosters mapped to existing codex presets); real anime deck lists are not bundled. Protagonist portraits reuse existing original art. | `GenerateEpisodes.py`, `Simulation.cs`, `Resources/Crown/Actors` | agreed approximation for this pass; replace with real art/lists if supplied |
 | R-26 | Med | The 4×2 machine grid, 9-episode paging and 1,215-episode progression have only been checked by compile/tests and static checks, never seen in Unity play. | `CrownCampaign.cs`, `Episodes.txt` | manual Play Mode review; check button overlap and page navigation |
 | R-27 | High | Machines 2–8 still open the old episode-select list, not full walkable RPGs. The user explicitly wants eight complete RPGs. | `CrownCampaign.cs`, `Simulation.cs` | convert one series world at a time using the machine-1 pattern; keep Sorn gated on eight |
-| R-28 | Med | The Yugi world (including the newly tiled classroom, street and shop) has automated map/render assertions but has never been played by a human; tile legibility, sprite scale, camera, collision, exits and dialogue flow need review. | `YugiWorldScreen.cs`, `RpgMakerMap.cs`, `BuildRpgMakerProject.py` | manual Play Mode walkthrough |
+| R-28 | Med | The Yugi world (including the tiled maps and redrawn cast sprites) has static/render assertions but has never been played by a human; tile legibility, character likeness at game scale, sprite scale, camera, collision, exits and dialogue flow need review. | `YugiWorldScreen.cs`, `RpgMakerMap.cs`, `BuildRpgMakerProject.py` | manual Play Mode walkthrough |
 
 ### Resolved
 - 2026-12-17 (Session 1): draw-masking read the card count as one byte instead of u32 at offset 2 → fixed.
@@ -509,6 +511,7 @@ Add every new dependency here with its license and where it is used.
 | 2026-12-20 | **Override §2.3 / §14**: the eight simulation machines use the real Yu-Gi-Oh anime series, protagonists and full episode catalog instead of original stand-ins. | The user explicitly chose "Override, use real anime" when asked about the conflict (§0.1.4: follow the user, then record the change). Scope set in the same exchange: all episodes playable, story decks approximated with existing codex presets, and **retheme machines only** — the nine-room Crown narrative (Luca/Gia, keepsakes, puzzles, crossings, Sorn) stays unchanged. |
 | 2026-12-21 | **Superseded the episode-list approach.** A machine must drop the player into a full playable RPG where they *are* the protagonist and walk around living the anime; picking "Episode N" and duelling is not the game. | The user rejected the 1,215-row episode menu outright: "This isn't a select episode 1 and duel then select episode 2 then duel. I'm talking about 8 full RPG's in one RPG." Machine 1 is now a walkable Yugi world (classroom → Joey → Kaiba overhears → walk to Grandpa's shop); the other seven machines still use the old list until converted. |
 | 2026-12-21 | Author the series worlds in **RPG Maker MZ** (the installed tool, not MV) and export tiles/sprites/maps into Unity; use Wikipedia episode titles to write **original** RPG event scripts rather than downloading copyrighted transcripts. | User asked to use their RPG Maker install "as much as possible" and to find a script for every episode. Web search was unavailable (402); Wikipedia was reachable via webfetch. Only factual titles were kept (CC BY-SA, attribution recorded); all RPG dialogue is newly written. |
+| 2026-12-21 | Make the Yugi/GX machine cast's character sprite sheets visually recognizable as the actual anime characters, per the user's direct request. | This continues the user's 2026-12-20 choice to use real anime protagonists and character rosters in the eight machines, overriding §2.3's original-character-only rule for those series characters; dialogue, episode scripts and unrelated Neon Harbor content stay original. |
 
 ---
 
@@ -592,6 +595,7 @@ Add every new dependency here with its license and where it is used.
 | 34 | 2026-12-21 | Codex | Simplify the RPG title screen | Three choices, overwrite confirmation and PlayerPrefs options. Added menu round-trip test. Game and tests compiled using Unity Roslyn. PlayMode blocked at licensing. |
 | 35 | 2026-12-21 | Codex | Replace Crown campaign with invitation and park | Nico opening, park, DP shop, machine checkpoints, temporary next-duel prompts and gated Sorn. Both assemblies compiled. Five SimulationTests passed under Mono with isolated Unity path/log stubs. PlayMode blocked by licensing. |
 | 37 | 2026-12-21 | Arena agent | Generate original Yugi-world map tiles and place them in the classroom, street and card shop | Expanded `BuildRpgMakerProject.py` to create 31 original 48px pixel-art tiles, painted classroom/street/shop layouts, corrected the classroom exit door, and exported the sheet/maps into `Assets/Resources/Series`. `ExportFromRpgMaker.py` now preserves existing Unity GUIDs on re-export. Updated README and `YugiWorldTests` for placed tiles, rendered floor/chalkboard and walkable exits. | Generator/exporter and Python syntax checks passed; map dimensions, required tile IDs and exit walkability passed; `check.py`, `CheckCrown.py`, `TestImport.py` passed. | `validate.py` fails its pre-existing/stale assertion expecting 96 ASCII rows (the file now has more maps); no Unity executable is available, so C# compile, PlayMode and in-editor appearance are not verified. |
+| 38 | 2026-12-21 | Arena agent | Upgrade the anime character sprite sheets to match the characters the user asked for | Replaced generic shapes with individually designed 4×2 pixel-art sheets for Yugi, Joey, Kaiba, Tea, Grandpa, Jaden, Alexis, Chazz, Zane, Bastion and Syrus; included direction variants, walking poses, signature hair/outfit palettes and small accessories. Regenerated source PNGs and Unity exports; preserved existing asset GUIDs. Added a PlayMode test for all 11 sheet dimensions and distinct front frames; updated README and M7-12. | Python syntax and image checks passed: all 11 sheets are 192×96 RGBA, contain nontransparent pixel art, have four distinct directional frames, distinct cast designs, and match their Unity exports byte-for-byte. `check.py` and `git diff --check` passed. | No Unity executable: C# compile, PlayMode, animation behavior and visual likeness at in-game scale remain unverified. |
 
 ## 13. Quick reference
 

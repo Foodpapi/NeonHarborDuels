@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using NUnit.Framework;
 using UnityEngine;
 using NeonHarbor.Series;
@@ -49,6 +50,32 @@ namespace NeonHarbor.Tests
             Assert.IsNotNull(rendered);
             Assert.AreEqual(20 * 48, rendered.width);
             Assert.AreEqual(15 * 48, rendered.height);
+        }
+
+        [Test] public void AnimeCastSpritesheetsAreDistinctAndProperlyPacked()
+        {
+            string[] names = { "Yugi", "Joey", "Kaiba", "Tea", "Grandpa", "Jaden", "Alexis", "Chazz", "Zane", "Bastion", "Syrus" };
+            var signatures = new HashSet<uint>();
+            foreach (var name in names)
+            {
+                var sheet = Resources.Load<Texture2D>("Series/Art/Char_" + name);
+                Assert.IsNotNull(sheet, "Missing character sheet " + name);
+                Assert.AreEqual(192, sheet.width);
+                Assert.AreEqual(96, sheet.height);
+                var frame = RpgArt.Character(name);
+                Assert.IsNotNull(frame, "Missing front frame " + name);
+                Assert.AreEqual(48, frame.width);
+                Assert.AreEqual(48, frame.height);
+                uint hash = 2166136261;
+                foreach (var pixel in frame.GetPixels32())
+                {
+                    hash = unchecked((hash ^ pixel.r) * 16777619);
+                    hash = unchecked((hash ^ pixel.g) * 16777619);
+                    hash = unchecked((hash ^ pixel.b) * 16777619);
+                    hash = unchecked((hash ^ pixel.a) * 16777619);
+                }
+                Assert.IsTrue(signatures.Add(hash), "Character art should be distinct: " + name);
+            }
         }
 
         [Test] public void RpgMakerTilesActuallyRender()
