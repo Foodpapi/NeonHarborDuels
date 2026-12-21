@@ -13,7 +13,14 @@ namespace NeonHarbor
         public const int CurrentVersion = 1;
         public int version = CurrentVersion;
         [JsonIgnore] public bool ReadOnly { get; private set; }
-        public int crownStep;
+        public int crownStep; // Legacy save compatibility.
+        public int invitationLine;
+        public int parkX, parkY;
+        public string machineMap = "yugi_classroom";
+        public int machineX = 20, machineY = 19;
+        public int seriesMachine;
+        public string seriesMap = "";
+        public int seriesX, seriesY;
         public int simMachine, simPoints;
         public int money = 500;
         public Dictionary<uint, int> collection = new();
@@ -40,7 +47,13 @@ namespace NeonHarbor
         {
             version = CurrentVersion;
             ReadOnly = false;
-            crownStep = 0;
+            crownStep = invitationLine = parkX = parkY = 0;
+            machineMap = "yugi_classroom";
+            machineX = 20;
+            machineY = 19;
+            seriesMachine = 0;
+            seriesMap = "";
+            seriesX = seriesY = 0;
             simMachine = 0;
             simPoints = 0;
             money = 500;

@@ -73,6 +73,22 @@ namespace NeonHarbor.Tests
         }
 
         [UnityTest]
+        public IEnumerator TitleOffersOnlyRpgChoicesAndReturnsFromOptions()
+        {
+            boot.ShowMainMenu();
+            yield return null;
+            var menu = Field<GameObject>(boot, "currentScreenObject");
+            var buttons = menu.GetComponentsInChildren<Button>();
+            CollectionAssert.AreEqual(new[] { "New Game", "Load Game", "Options" },
+                System.Array.ConvertAll(buttons, b => b.GetComponentInChildren<Text>().text));
+            Assert.AreEqual(SaveData.Exists, buttons[1].interactable);
+            buttons[2].onClick.Invoke();
+            Assert.IsFalse(buttons[0].gameObject.activeInHierarchy);
+            menu.transform.Find("Options/BackButton").GetComponent<Button>().onClick.Invoke();
+            CollectionAssert.AreEqual(buttons, menu.GetComponentsInChildren<Button>());
+        }
+
+        [UnityTest]
         public IEnumerator TheHarborBootsAndInesSellsACard()
         {
             var screen = Field<OverworldScreen>(boot, "currentScreen");

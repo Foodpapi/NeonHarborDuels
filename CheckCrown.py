@@ -39,19 +39,20 @@ for r,points in rooms.items():
 print(len(story),'lines;',len(route),'beats;',len(rooms),'maps;',len(duels),'distinct decks. All interactions and keepsakes reachable.')
 src=Path('Assets/Scripts/Crown/Simulation.cs').read_text(encoding='utf8')
 counts=[int(x.strip()) for x in re.search(r'Counts\s*=\s*\{([^}]*)\}',src).group(1).split(',')]
-actors=[s.strip().strip('"') for s in re.search(r'actorKeys\s*=\s*\{([^}]*)\}',src).group(1).split(',')]
 presets=[s.strip().strip('"') for s in re.search(r'presets\s*=\s*\{([^}]*)\}',src).group(1).split(',')]
-assert len(counts)==len(actors)==len(presets)==8
+assert len(counts)==len(presets)==8
 episodes=read('Episodes')
 assert len(episodes)==sum(counts),(len(episodes),sum(counts))
 offset=0
 for m,count in enumerate(counts):
- for n,row in enumerate(episodes[offset:offset+count]):
+ block=episodes[offset:offset+count]
+ heroes={row[0] for row in block}
+ assert len(heroes)==1 and (root/'Actors'/f'{next(iter(heroes))}.png').exists(),(m,heroes)
+ for n,row in enumerate(block):
   assert len(row)==5
   hero,enemy,title,opening,closing=row
-  assert hero==actors[m],(m,hero)
   assert enemy in rivals and enemy not in ('sorn','boss'),(m,n,enemy)
-  assert all((root/'Actors'/f'{a}.png').exists() for a in (hero,enemy)),(m,n)
+  assert (root/'Actors'/f'{enemy}.png').exists(),(m,n,enemy)
   assert all((opening,title,closing)) and title.startswith(f'Episode {n+1} —'),(m,n)
  offset+=count
 assert len({row[2] for row in episodes})==len(episodes)

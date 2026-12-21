@@ -19,9 +19,9 @@ namespace NeonHarbor.Series
     /// </summary>
     public sealed class YugiWorldScreen : IGameScreen
     {
-        const int TilePx = MapArt.DefaultTilePixels;
+        int TilePx => map == null ? 48 : map.tileSize;
         const float MoveSpeed = 5.5f;
-        const float CharacterSize = 64f;
+        const float CharacterSize = 48f;
 
         sealed class Line
         {
@@ -43,7 +43,7 @@ namespace NeonHarbor.Series
         readonly GameBootstrapper game;
         readonly Transform root;
 
-        HarborMap map;
+        RpgMap map;
         Texture2D mapTexture;
         RectTransform viewport, worldRoot;
         RawImage mapImage, playerImage;
@@ -67,9 +67,15 @@ namespace NeonHarbor.Series
         readonly List<Line> script = new List<Line>();
         int lineIndex;
 
-        public static string MapId = "yugi_classroom";
-        public static int X = 20, Y = 19;
+        public static string MapId { get => SaveData.Current.machineMap; set => SaveData.Current.machineMap = value; }
+        public static int X { get => SaveData.Current.machineX; set => SaveData.Current.machineX = value; }
+        public static int Y { get => SaveData.Current.machineY; set => SaveData.Current.machineY = value; }
         public static string ReturnLine;
+
+        public static void ResetVisit()
+        {
+            ReturnLine = null;
+        }
 
         static string Flag(string id) => "yugi." + id;
 
@@ -82,7 +88,9 @@ namespace NeonHarbor.Series
             BuildHud();
             BuildDialogue();
             BuildPause();
-            LoadMap(MapId, X, Y);
+            if (MapId != "yugi_street" && MapId != "yugi_shop" && MapId != "yugi_classroom")
+                LoadMap("yugi_classroom", 20, 19);
+            else LoadMap(MapId, X, Y);
 
             if (!string.IsNullOrEmpty(ReturnLine))
             {
@@ -181,14 +189,14 @@ namespace NeonHarbor.Series
             if (mapImage != null) UnityEngine.Object.Destroy(mapImage.gameObject);
             if (playerImage != null) UnityEngine.Object.Destroy(playerImage.gameObject);
 
-            map = HarborMap.Get(id);
-            mapTexture = MapArt.Render(map, TilePx);
+            map = RpgMap.Load(id) ?? RpgMap.Load("yugi_classroom");
+            mapTexture = RpgArt.Render(map);
             mapImage = CreateRaw(worldRoot, "Map", mapTexture,
                 new Vector2(map.width * TilePx, map.height * TilePx), Vector2.zero);
 
             foreach (var spawn in map.npcs)
             {
-                Texture2D tex = Resources.Load<Texture2D>("Sprites/Actors/" + spawn.id);
+                Texture2D tex = RpgArt.Character(spawn.sprite);
                 var image = CreateRaw(worldRoot, "Npc_" + spawn.id, tex,
                     new Vector2(CharacterSize, CharacterSize),
                     new Vector2(spawn.x * TilePx + TilePx * 0.5f, spawn.y * TilePx + TilePx * 0.5f)
@@ -198,7 +206,7 @@ namespace NeonHarbor.Series
                 chars.Add(new CharView { id = spawn.id, name = spawn.name, x = spawn.x, y = spawn.y, image = image });
             }
 
-            yugiTexture = Resources.Load<Texture2D>("Sprites/Actors/yugi");
+            yugiTexture = RpgArt.Character("Yugi");
             playerImage = CreateRaw(worldRoot, "Yugi", yugiTexture, new Vector2(CharacterSize, CharacterSize), Vector2.zero);
 
             int px = Mathf.Clamp(spawnX, 0, map.width - 1);
@@ -207,7 +215,7 @@ namespace NeonHarbor.Series
             playerCenter = new Vector2(px * TilePx + TilePx * 0.5f, py * TilePx + TilePx * 0.5f);
             MapId = map.id; X = px; Y = py;
             RefreshObjective();
-            moneyText.text = "Credits  " + SaveData.Current.money;
+            moneyText.text = SaveData.Current.simPoints + " DP";
         }
 
         IEnumerator FadeThen(Action mid)
@@ -313,7 +321,7 @@ namespace NeonHarbor.Series
                 if (exit != null)
                 {
                     X = exit.spawnX; Y = exit.spawnY;
-                    GoToMap(exit.targetMap, exit.spawnX, exit.spawnY);
+                    GoToMap(exit.target, exit.spawnX, exit.spawnY);
                 }
             }
         }
@@ -445,11 +453,15 @@ namespace NeonHarbor.Series
             game.StartCampaignDuel(opponent, won => {
                 if (won)
                 {
-                    SaveData.Current.SetFlag(Flag(who));
+                    var save = SaveData.Current;
+                    int earned = save.HasFlag(Flag(who)) ? 25 : 100;
+                    save.simPoints += earned;
+                    save.SetFlag(Flag(who));
+                    if (who == "grandpa") save.SetFlag(NeonHarbor.Crown.Simulation.Key(0, 0));
                     SaveData.Current.Save();
-                    ReturnLine = who == "grandpa"
+                    ReturnLine = "+" + earned + " DP   " + (who == "grandpa"
                         ? "Grandpa closes the shop early. The first episode is behind you - and Kaiba is already planning the next one. Esc, then Leave machine, returns you to Nico."
-                        : "You won. Kaiba is still in the classroom - go back and speak to him.";
+                        : "You won. Kaiba is still in the classroom - go back and speak to him.");
                 }
                 else ReturnLine = "The memory rewinds. Your cards are safe. Try the duel again.";
                 game.ShowYugiWorld();
@@ -535,7 +547,7 @@ namespace NeonHarbor.Series
             X = Mathf.FloorToInt(playerCenter.x / TilePx);
             Y = Mathf.FloorToInt(playerCenter.y / TilePx);
             SaveData.Current.Save();
-            game.ShowCrown();
+            game.ShowDuelWorld();
         }
 
         // ---------------------------------------------------------------- widgets

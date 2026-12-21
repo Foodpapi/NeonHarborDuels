@@ -6,6 +6,24 @@ namespace NeonHarbor.Tests
 {
     public class SimulationTests
     {
+        [Test] public void InvitationAndParkSurviveReload()
+        {
+            var save = new SaveData { invitationLine = 4, parkX = 320, parkY = 233,
+                machineMap = "yugi_shop", machineX = 7, machineY = 9 };
+            save.SetFlag("yugi.grandpa");
+            save = SaveData.FromJson(JsonConvert.SerializeObject(save));
+            Assert.AreEqual(4, save.invitationLine);
+            Assert.AreEqual(320, save.parkX);
+            Assert.AreEqual(233, save.parkY);
+            Assert.AreEqual("yugi_shop", save.machineMap);
+            Assert.AreEqual(7, save.machineX);
+            Assert.AreEqual(9, save.machineY);
+            Assert.IsTrue(Simulation.Migrate(save));
+            Assert.AreEqual(1, Simulation.Progress(save, 0));
+            Assert.IsFalse(Simulation.Migrate(save));
+            Assert.AreEqual(0, save.simPoints);
+        }
+
         [Test] public void SwitchingMachinesAndReplayingDoesNotSkipASeal()
         {
             var save = new SaveData();

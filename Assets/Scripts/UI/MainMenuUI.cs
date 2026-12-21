@@ -2,85 +2,101 @@ using System;
 using UnityEngine;
 using UnityEngine.UI;
 using NeonHarbor;
-using NeonHarbor.DebugTools;
 using NeonHarborDuels.Bootstrap;
 
 namespace NeonHarborDuels.UI
 {
-    /// <summary>
-    /// Title screen shown when the game starts (Main and MainDebug alike): new game, continue,
-    /// and the standalone modes.
-    /// </summary>
     public sealed class MainMenuUI : IGameScreen
     {
-        private readonly GameBootstrapper game;
-        private readonly Transform root;
-        private Button _newGameButton;
-        private bool _newGameArmed;
+        const string VolumeKey = "Audio.MasterPercent";
+        const string FullscreenKey = "Display.Fullscreen";
+        readonly GameObject main, options, confirm;
+        readonly Text volume, display;
+        int percent;
+        bool fullscreen;
 
         public MainMenuUI(GameBootstrapper game, Transform root)
         {
-            this.game = game;
-            this.root = root;
-            Build();
-        }
+            main = UIFactory.CreatePanel(root, "TitleMenu", Color.clear);
+            options = UIFactory.CreatePanel(root, "Options", Color.clear);
+            confirm = UIFactory.CreatePanel(root, "ConfirmNewGame", Color.clear);
 
-        private void Build()
-        {
-            Label("Title", game.Config.GameTitle, 84, new Color(0.20f, 0.90f, 1.00f),
-                TextAnchor.MiddleCenter, 0f, 310f, 120f, 1400f);
-
-            Label("Subtitle", $"A neon harbor card duel  ·  v{game.Config.Version}", 26,
-                new Color(0.70f, 0.80f, 0.95f), TextAnchor.MiddleCenter, 0f, 238f, 50f, 1000f);
-
-            Button("ContinueButton", "Continue  ·  Load Game", 0f, 180f, () => game.ContinueGame())
-                .interactable = SaveData.Exists;
-
-            _newGameButton = Button("NewGameButton", "New Game", 0f, 98f, OnNewGame);
-
-            Button("DuelWorldButton", "Duel World  ·  Machine 1: Play as Yugi", 0f, 16f, () => game.ShowYugiWorld());
-            Button("PlayButton", "Enter the Harbor", 0f, -66f, () => game.ShowOverworld());
-            Button("SacredButton", "Sacred Duel (Modern Rules)", 0f, -148f, () => game.StartSacredDuel());
-            Button("SacredRpgButton", "Sacred RPG", 0f, -230f, () => game.ShowSacredRpg());
-            Button("CollectionButton", "Collection", 0f, -312f, () => game.ShowCollection());
-            Button("QuitButton", "Quit", 0f, -394f, () => game.Quit());
-
-            // In the debug scene this replaces the footer with the .ydk deck picker used by native duels.
-            if (DeckDebugAccess.Enabled)
-                Button("DebugDeckButton", "Debug deck: " + DeckDebugAccess.SelectedDeckName + "   (click to cycle)", 0f, -480f,
-                    () => { DeckDebugAccess.CycleDeck(); game.ShowMainMenu(); });
-            else
-                Label("Footer", "Unity 2022.3.55f1 LTS  ·  built-in render pipeline", 18,
-                    new Color(0.45f, 0.55f, 0.70f), TextAnchor.MiddleCenter, 0f, -480f, 40f, 1000f);
-        }
-
-        // A single click should never wipe a save, so the first click only arms the button.
-        private void OnNewGame()
-        {
-            if (!_newGameArmed)
+            Heading(main, game.Config.GameTitle, 80);
+            Add(main, "NewGameButton", "New Game", 52, () =>
             {
-                _newGameArmed = true;
-                _newGameButton.GetComponentInChildren<Text>().text = "New Game  ·  click again to erase progress";
-                return;
-            }
-            game.NewGame();
+                if (SaveData.Exists) Show(confirm);
+                else game.NewGame();
+            });
+            var load = Add(main, "LoadGameButton", "Load Game", -36, game.ContinueGame);
+            load.interactable = SaveData.Exists;
+            if (!load.interactable) load.GetComponentInChildren<Text>().color = Color.gray;
+            Add(main, "OptionsButton", "Options", -124, () => Show(options));
+
+            Heading(confirm, "Replace your saved game?", 48);
+            Add(confirm, "CancelButton", "Cancel", 52, () => Show(main));
+            Add(confirm, "ReplaceButton", "Replace Save", -36, game.NewGame);
+
+            percent = Mathf.Clamp(PlayerPrefs.GetInt(VolumeKey, 100), 0, 100);
+            AudioListener.volume = percent / 100f;
+            fullscreen = PlayerPrefs.GetInt(FullscreenKey, Screen.fullScreen ? 1 : 0) != 0;
+            if (!Application.isEditor && Screen.fullScreen != fullscreen)
+                Screen.fullScreen = fullscreen;
+
+            Heading(options, "Options", 64);
+            var center = new Vector2(.5f, .5f);
+            volume = UIFactory.CreateLabel(options.transform, "Volume", "", 26, Color.white,
+                TextAnchor.MiddleCenter, center, center, new Vector2(-155, 18), new Vector2(155, 86));
+            Add(options, "Quieter", "-", 52, () => ChangeVolume(-10), -196, 68);
+            Add(options, "Louder", "+", 52, () => ChangeVolume(10), 196, 68);
+            display = Add(options, "Fullscreen", "", -36, ToggleFullscreen).GetComponentInChildren<Text>();
+            Add(options, "BackButton", "Back", -124, () => Show(main));
+            Refresh();
+            Show(main);
         }
 
-        void Label(string name, string text, int size, Color color, TextAnchor align, float x, float y, float h, float w)
+        void Show(GameObject page)
         {
-            UIFactory.CreateLabel(root, name, text, size, color, align,
-                new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
-                new Vector2(x - w * 0.5f, y - h * 0.5f), new Vector2(x + w * 0.5f, y + h * 0.5f));
+            main.SetActive(page == main);
+            options.SetActive(page == options);
+            confirm.SetActive(page == confirm);
         }
 
-        Button Button(string name, string label, float x, float y, Action onClick)
+        void ChangeVolume(int delta)
         {
-            return UIFactory.CreateButton(root, name, label, new Vector2(460f, 68f), new Vector2(x, y), onClick);
+            percent = Mathf.Clamp(percent + delta, 0, 100);
+            AudioListener.volume = percent / 100f;
+            PlayerPrefs.SetInt(VolumeKey, percent);
+            Refresh();
         }
 
-        public void Shutdown()
+        void ToggleFullscreen()
         {
-            // Nothing to unsubscribe from.
+            fullscreen = !fullscreen;
+            if (!Application.isEditor) Screen.fullScreen = fullscreen;
+            PlayerPrefs.SetInt(FullscreenKey, fullscreen ? 1 : 0);
+            Refresh();
         }
+
+        void Refresh()
+        {
+            volume.text = $"Master Volume  {percent}%";
+            display.text = fullscreen ? "Fullscreen   On" : "Fullscreen   Off";
+        }
+
+        static void Heading(GameObject page, string title, int size)
+        {
+            var center = new Vector2(.5f, .5f);
+            UIFactory.CreateLabel(page.transform, "Title", title, size, new Color(.2f, .9f, 1f),
+                TextAnchor.MiddleCenter, center, center, new Vector2(-700, 130), new Vector2(700, 250));
+        }
+
+        static Button Add(GameObject page, string name, string label, float y, Action click,
+            float x = 0, float width = 460)
+        {
+            return UIFactory.CreateButton(page.transform, name, label, new Vector2(width, 68),
+                new Vector2(x, y), click);
+        }
+
+        public void Shutdown() { }
     }
 }

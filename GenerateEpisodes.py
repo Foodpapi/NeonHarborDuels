@@ -11,7 +11,9 @@ import json, re
 root = Path('Assets/Resources/Crown')
 src = Path('Assets/Scripts/Crown/Simulation.cs').read_text(encoding='utf8')
 counts = [int(x.strip()) for x in re.search(r'Counts\s*=\s*\{([^}]*)\}', src).group(1).split(',')]
-heroes = [s.strip().strip('"') for s in re.search(r'actorKeys\s*=\s*\{([^}]*)\}', src).group(1).split(',')]
+# actorKeys was removed from Simulation.cs when machine 1 became a playable world;
+# keep the original per-machine portrait keys here so the legacy catalog can be regenerated.
+heroes = ['puzzle', 'academy', 'mechanic', 'twins', 'performer', 'synthetic', 'host', 'king']
 assert len(counts) == len(heroes) == 8
 
 rivals = json.loads((root / 'Rivals.txt').read_text(encoding='utf8'))

@@ -90,10 +90,10 @@ namespace NeonHarborDuels.Bootstrap
 
         // ---------------------------------------------------------------- screens
 
-        public void ShowCrown()
+        public void ShowDuelWorld()
         {
             SacredRpg.Boot();
-            ShowScreen("CrownOfMemory", Color.clear, root =>
+            ShowScreen("DuelWorld", Color.clear, root =>
             {
                 var screen = root.gameObject.AddComponent<NeonHarbor.Crown.CrownCampaign>();
                 screen.Init(this);
@@ -110,6 +110,15 @@ namespace NeonHarborDuels.Bootstrap
             Log("entered Duel World machine 1 as Yugi Muto.");
         }
 
+        /// <summary>Enter a script-driven series world: machine 2 is Jaden Yuki's Duel Academy RPG.</summary>
+        public void ShowSeriesWorld(int machine)
+        {
+            SacredRpg.Boot();
+            ShowScreen("SeriesWorld" + machine, new Color(0.02f, 0.03f, 0.07f, 0.96f),
+                root => new NeonHarbor.Series.SeriesWorldScreen(this, root, machine));
+            Log("entered Duel World machine " + machine + ".");
+        }
+
         public void ShowMainMenu()
         {
             ShowScreen("MainMenu", new Color(0.02f, 0.03f, 0.07f, 0.96f),
@@ -117,10 +126,10 @@ namespace NeonHarborDuels.Bootstrap
             Log("main menu shown.");
         }
 
-        /// <summary>Start menu: resume the Crown campaign from the last saved checkpoint.</summary>
-        public void ContinueGame() => ShowCrown();
+        /// <summary>Start menu: resume Duel World from the last saved checkpoint.</summary>
+        public void ContinueGame() => ShowDuelWorld();
 
-        /// <summary>Start menu: erase progress and begin the Crown campaign from the first room.</summary>
+        /// <summary>Start menu: erase progress and begin Duel World from the invitation.</summary>
         public void NewGame()
         {
             SaveData.Current.ResetForNewGame();
@@ -130,8 +139,8 @@ namespace NeonHarborDuels.Bootstrap
             OverworldState.HasPosition = false;
             SacredRpg.Boot();
             SacredRpg.EnsureSave(); // reseed the starter collection/deck after the wipe
-            NeonHarbor.Crown.CrownCampaign.ClearArrival();
-            ShowCrown();
+            NeonHarbor.Series.YugiWorldScreen.ResetVisit();
+            ShowDuelWorld();
             Log("new game started.");
         }
 
