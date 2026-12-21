@@ -69,6 +69,34 @@ namespace NeonHarbor.Crown
             return n;
         }
 
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        public static bool SeekEpisode(SaveData save,int machine,int episode)
+        {
+            if(save.ReadOnly || machine<1 || machine>Machines ||
+                episode<1 || episode>Length(machine-1)) return false;
+            // Reconstruct the contiguous prefix without granting points or outside wins.
+            for(int i=0;i<Length(machine-1);i++)
+            {
+                save.ClearFlag("series."+machine+"."+(i+1));
+                string flag=Key(machine-1,i);
+                if(i<episode-1) save.SetFlag(flag);
+                else save.ClearFlag(flag);
+            }
+            save.visits.Remove(machine);
+            save.seriesMachine=machine;
+            save.seriesMap="";
+            save.seriesX=save.seriesY=0;
+            if(machine==1)
+            {
+                save.flags.RemoveWhere(f=>f.StartsWith("yugi.",StringComparison.Ordinal));
+                if(episode>1) save.SetFlag("yugi.grandpa");
+                save.machineMap="yugi_classroom";
+                save.machineX=10; save.machineY=11;
+            }
+            return true;
+        }
+#endif
+
         public static int Clears(SaveData save)
         {
             int count = 0;

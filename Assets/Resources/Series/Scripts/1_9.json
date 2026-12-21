@@ -1,1 +1,459 @@
-{"id": "1_9", "machine": 1, "episode": 9, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Duel with a Ghoul", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 9. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Duel with a Ghoul\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Duel with a Ghoul"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_9",
+  "machine": 1,
+  "episode": 9,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Duel with a Ghoul",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 7,
+  "abridgedTitle": "Cliffhanger",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "\"The Lonely Man\" from The Incredible Hulk 1977 TV Series plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Previously on Yu-Gi-Oh!..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yugi, I think I'm pregnant, and Yami's the father!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Tristan, don't leave me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I'm sorry, Joey, it's just not working out between us."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "But I love you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yugi, I think I'm pregnant, and Weevil's the father!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Grampa! So you're the one who shot Tristan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Grampa",
+      "text": "Yes, it was I!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yugi, I think I'm pregnant, and Bakura's the--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "No [bleep]ing way."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Okay, I lied about that one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "This time, Yugi, you don't stand a ghost of a chance!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Yugi, I think I'm pregnant, and you're the father!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And now, the thrilling conclusion! Wait a minute, did any of that stuff actually happen?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Title sequence"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "At the Dueling Field"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hair Guy",
+      "text": "Attention, duelists! My hair has abducted this small child! If you want me to release him, you must first defeat Seto Kaiba's ghost in a duel!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Are you trying to tell me that Kaiba came back from the dead just to play a card game with me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hair Guy",
+      "text": "Yes!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Either this is a trick, or this show is even dumber than I thought."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It's true Yugi, I've returned from the dead in order to defeat you. My desire for vengeance was so strong that even hell itself could not hope to contain-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "OK, time out! Does anybody believe for even one second that this guy is a ghost?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I do!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Anyone besides Tristan?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(pause)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I do!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What's your point?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "My point is you're not a ghost. No eff-ing way."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Then explain how I have this! The Hitotsu-Me Giant!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(sarcastically) Oh. You're right. That definitely proves it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Look, I'm a ghost, okay? Quit being such a jerk."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "If you're a ghost, then I'm straight."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "cut to a forest"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Now that Pegasus thinks I'm dead, I can work on redeeming my character in the eyes of the fans!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Wait a minute, how the hell did I climb up the side of a cliff while holding a briefcase? And, for that matter, how the hell did I get here? Into the Kaiba Cave!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "The 1960's Batman theme music plays as Kaiba enters his cave"
+    },
+    {
+      "type": "talk",
+      "speaker": "Computer",
+      "text": "Hi there, Kaiba, I'm your inappropriately voiced computer system."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Wait a second, do you mean I have to spend the entire episode talking to a machine?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Computer",
+      "text": "It's like looking in a mirror, isn't it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Using my leet haxzor skills, I'm going to bring down one of Pegasus's satellites so that I can gain access to his computer systems. Hooray for cyber-terrorism!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Computer",
+      "text": "It looks like you're just pressing the same keys over and over again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That's because I learned how to hack by watching old episodes of Star Trek."
+    },
+    {
+      "type": "talk",
+      "speaker": "Computer",
+      "text": "Since I'm such an advanced computer, I can make Pegasus's computer systems look like a really boring video game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the blue screen of death appears on the computer)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Ahh! The blue screen of death! My mortal enemy..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(back at the dueling field)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You don't stand a ghost of a chance, Yugi, because this time I'm--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "How many times are you going to use that line?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to black screen)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[honestly, they use that pun way too much. here, I'll prove it...]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "[clip from actual episode] It's me, Kaiba, and this time, you don't stand a ghost of a chance!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hair Guy",
+      "text": "[clip from actual episode] Yugi, you don't have a ghost of a chance beating Kaiba because this time he is a ghost!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "[clip from actual episode] I'm afraid you don't stand a ghost of a chance in a duel against me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Captions",
+      "text": "Yu-Gi-Oh! where bad puns go to die"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Bonz cameo FTW!)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Whoooo-oooo, I'm a ghost, whoo-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, stop it! You're not fooling anyone."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's a ghost!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Tristan doesn't count."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "That's not my brother! Everyone says he's a bad person, but it's not true!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "He stole my grandfather's favorite card, put him in the hospital and then left you at the mercy of his enemies! Face it kid, your brother's a giant prick!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Kaiba Cave"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Even though I'm his archrival, I'm going to use this virus to help Yugi win. Finally, being a rich nerd pays off."
+    },
+    {
+      "type": "talk",
+      "speaker": "Computer",
+      "text": "You really do need to get laid."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Dueling field)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Aha! See? You're not a ghost at all! You're some kind of... gay clown, apparently."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Eww! It's slightly more repulsive than regular clowns!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gay Clown",
+      "text": "Actually, I'm not a clown. I'm Seto Kaiba's evil side brought back from the Shadow Realm by Pegasus--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's even less believable than the whole ghost story! You don't even know what you are, do you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gay Clown",
+      "text": "No..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Didn't think so. MIND CRUSH!! (mind crushes the gay clown to death) Did I just kill a gay clown?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "That ghost didn't scare me, even if I did just sh*t my pants."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "He didn't stand a ghost of a chance!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(everyone laughs)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, what happened to Mokuba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Who cares?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(End. The Batman song plays again)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[i think i'm pregnant...]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Stinger:"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(as Bender) Bite my shiny metal ass!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(as Fry) It doesn't look so shiny to me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Shinier than yours, meatbag."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Yami Bakura appears on screen along with the text: his time is at hand..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(we're all going to die)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "1x07"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Kaiba impostor",
+      "rivalPreset": "king",
+      "deck": "menkheru"
+    }
+  ]
+}

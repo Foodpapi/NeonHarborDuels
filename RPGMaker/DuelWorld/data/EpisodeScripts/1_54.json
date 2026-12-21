@@ -1,1 +1,556 @@
-{"id": "1_54", "machine": 1, "episode": 54, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Obelisk the Tormentor", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 54. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Obelisk the Tormentor\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Obelisk the Tormentor"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_54",
+  "machine": 1,
+  "episode": 54,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Obelisk the Tormentor",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 26,
+  "abridgedTitle": "Mo' Money, Mo' Card Games",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, paisanos! It's the Super Yu-Gi-Oh! Brothers Super Show!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "In the 4 months since the last episode aired, (zoom down on duel training room) I have created a brand-new, ultra-efficient, technologically advanced (emphasized echo) DUEL DISK"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "SYSTEM! And that's not all. I also have a sexy new outfit. With these weapons at my disposal Yugi will be powerless to defeat me. Also I have a God Card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(he looks elderly, has flowing white hair, wears headphones with a microphone, and has a smooth voice) Mr. Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "We have prepared the duel robot for your ridiculously complicated card game training exercise."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "What's going on, Seto?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "The truth is, Mokuba, even a God Card can't defeat Yugi Moto. He's a main character."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "The only way I'll ever have a chance of beating him in a children's card game is by doing something that nobody has ever done."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "No, Bro! You can't mean you're actually going to--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I have to, Mokuba. It's the only way."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "But it's too dangerous! Nobody's ever tried it and survived!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I know, but I have no choice. I have to actually learn how to play Duel Monsters!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba Corp",
+      "text": "(Cue The Dramatic Prairie Dog)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba Corp",
+      "text": "Title sequence: Yu-Gi-Oh! The Abridged Series"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba Corp",
+      "text": "Museum"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh, my God, a giant rock!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes. Clearly it was my destiny to behold this giant rock."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Welcome, Pharaoh. I have something very important to tell you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Does it concern my handsomeness?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "No. I am Ishizu Ishtar, and I hold all the secrets to your past."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You know the truth of my past? Then tell me, who am I? Why am I here? And why do I feel so very comfortable in leather?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba Corp",
+      "text": "(\"Prologue\" from Army of Darkness soundtrack plays as Ishizu speaks)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Thousands of years ago, you defeated an ancient evil force that threatened to destroy the world."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Now destiny is about to repeat itself in the Battle City Tournament that will determine the fate of the whole universe!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "(end ominous music) And as for the leather pants, don't worry, it's just a phase you're going through. You'll soon grow out of it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's it? Don't I at least get a flashback?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "I just spoiled the entire plot of Season Two. What more do you want?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I demand a flashback!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Fine! Have your smelly flashback. Behold, Pharaoh, as I now reveal unto you the events of the distant past!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba Corp",
+      "text": "(harp strum begins flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Baby Atem",
+      "text": "(in Yami's regular voice) Wah! Wah! Baby Pharaoh wants milk! Somebody fetch me a nipple!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba Corp",
+      "text": "(harp strum ends flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "There, satisfied?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Not really. I was hoping to see something a little later on in my life."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Oh, in that case..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba Corp",
+      "text": "(harp strum begins another flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Egyptian Soldier",
+      "text": "Pharaoh! The Thief King's men are killing everybody in the city! What should we do to stop them?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Atem",
+      "text": "Wah! Wah! Baby Pharaoh wants milk! Somebody fetch me a nipple!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba Corp",
+      "text": "(harp strum ends flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You're just [bleep]-ing with me, aren't you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Indeed I am."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Activating the duel robot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duel Robot",
+      "text": "//Welcome, to the Aperture Science Duel Monsters training program, if you win this children's card game, there will be cake."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Engaging my new (emphasized echo) DUEL DISK SYSTEM!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[potential for child injury = very much]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I summon Boar Soldier! Hitotsu-Me Giant! Maha Vailo! And...some kind of evil zebra-unicorn thing... Seriously, what the hell is that supposed to be?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Whatever it is, I'll be seeing it in my nightmares...."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duel Robot",
+      "text": "//Setting two monsters in defense mode..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "What a digital dummy! The robot gave Seto a huge lead!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[actual 4kids dialogue]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duel Robot",
+      "text": "//Now summoning 3 Blue-Eyes White Dragons."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Wait a minute, did you just summon a bunch of monsters in one turn?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duel Robot",
+      "text": "//Affirmative. So?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I thought I designed you to follow the rules as closely as possible!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duel Robot",
+      "text": "//After analyzing the Duel Monsters Rulebook, I concluded that no card game could possibly be so unnecessarily complicated; therefore I wiped the rules from my memory."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Even the most advanced computer in the world can't figure out this game!"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Kaiba vs. Duel computer   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "What a digital dummy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mr. Kaiba is in serious danger! See? These randomly coloured bars indicate danger. Don't you get that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Now I sacrifice my monsters in order to summon Obelisk the Tormentor!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[rejected cloverfield monster design]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Go, Obelisk! Kill that weird evil unicorn zebra-thing! It's really freaking me out! Oh, and while you're at it, defeat the Duel Robot as well."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Obelisk's power level is off the charts! The randomly colored bars are going crazy! See? That indicates great power!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Obelisk! Attack now! Show my Blue Eyes why you're known as the Tormentor!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Voices",
+      "text": "(sound suspiciously like Joey and Tristan): *TOOOOORMENT!*"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "The cake is a lie, bitch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba Corp",
+      "text": "Battle City"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I feel so troubled."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Don't worry about it, Pharaoh. I think you look good in leather pants."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "This goes way beyond leather pants, Téa, and I never thought I'd say that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Ishizu told me I must enter the Battle City Tournament in order to fulfill my destiny and save the world. Do you KNOW what this means?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "No, what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It means the writers are recycling the same tired plot device from Season One! Next thing you know, all the old characters will be showing up inexplicably--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Did somebody say \"old characters\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Why is there a random prostitute running towards us? Oh, it's Mai."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What in the name of German Alternative rockgroup Falco are you doing here, Mai?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I'm here to compete in the tournament that was announced about five minutes ago."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "How very convenient, but I wonder who could be behind all of this. It must be somebody with lots of money..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Maybe it's Tristan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No, not Tristan."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Ummm... Joey?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Getting warmer..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(appears on TV screen) Surprise, it's me!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Wow, I totally didn't see that coming!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Hello, all you Domino City dweebs! As you're well aware by now, my revolutionary new Battle City Tournament will be starting in a few episodes, so you don't have much time to get"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "yourself a brand new (emphasized echo) DUEL DISK SYSTEM! ...trademark. And by the way, everybody competing will be forced to follow the official Duel Monsters Rulebook!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, rock me Amadeus! That's the first real plot twist this show's ever had!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I don't know which is bigger, his face on the big screen, or my boobs."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Your boobs."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(Flown in by a helicopter): Behold! My Kaiba-copter!...trademark."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba! He looks almost as ridiculous as me now!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(raises a finger toward the sky): Don't forget to register and pick up your Duel Disk because exactly one week from tod--(his finger hits the helicopter's rotorblades and is cut"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "off) AARGH! My FINGER! It came clean off! Somebody call an ambulance! Mokuba! Can't you fly this helicopter properly?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Sorry bro!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What a digital dummy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba Corp",
+      "text": "Ending: Falco's \"Rock Me Amadeus\" plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[anyone got a spare finger they're not using?]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba Corp",
+      "text": "Stinger, from Grand Theft Auto: Vice City"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bandit Keith",
+      "text": "Tim! They've got your wife!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bonz",
+      "text": "But I'm not married!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bandit Keith",
+      "text": "You are now! To AMERICA!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba Corp",
+      "text": "Post-ending"
+    },
+    {
+      "type": "talk",
+      "speaker": "Baby Atem",
+      "text": "Wah! Wah! Baby Pharaoh went doody in his diaper!! And where the hell is that nipple?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba Corp",
+      "text": "(Again, cue The Dramatic Prairie Dog)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[rejected cloverfield monster design]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba Corp",
+      "text": "2x04"
+    }
+  ]
+}

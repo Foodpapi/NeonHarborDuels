@@ -1,1 +1,571 @@
-{"id": "1_22", "machine": 1, "episode": 22, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Face Off, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 22. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Face Off, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Face Off, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_22",
+  "machine": 1,
+  "episode": 22,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Face Off, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 14,
+  "abridgedTitle": "When Yami Met Sally",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You're watching Yu-Gi-Oh! When you could be outside doing something else!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Finally! Fresh air! I love the smell of card games in the morning!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Look, guys, we're right outside Pegasus's castle!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Now we just gotta win the prize money! And then I can buy some new friends."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "What about your sister, Joey?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, I can buy a new sister too!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I'm glad Bakura's gay, otherwise we never would have gotten out of that cave."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "( holding his gaydar, which appears to be pointing up, towards him): Oh, so just because I have a gaydar, you automatically assume I'm gay? Bloody tart."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "Title sequence"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey Téa, remember the time we became friends?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "No, but I do remember the 4Kids version."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "Flashback to Téa's restaurant she used to work in"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Welcome to Kentucky Fried McBurger King, where all our meat is freshly slaughtered! (sees Yugi and Joey)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh shoot, it's those dorks from school! They'll drive away our customers with all their talk of card games. I've got to do something!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey Yug, you know what they call a Quarter Pounder in France? A Royale with Cheese! It's all because of the metric system."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I wonder what they call the Super Special Awesome Burger?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Kiss my grits, you geeks!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Holy cow, I think I'm in love!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I don't want to be just a waitress my whole life, you know. I'm saving up my money to become a table dancer in New York."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, that's where my accent used to live."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(voiceover) The next day I found a suspicious note in my locker."
+    },
+    {
+      "type": "talk",
+      "speaker": "Note",
+      "text": "Dear Téa, we found you a secret dance studio. Please come at once. PS: Bring lots of money so that I can steal it from you."
+    },
+    {
+      "type": "talk",
+      "speaker": "at school",
+      "text": "at the \"dance studio\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Well this is just about the worst dance studio ever! (a mugger appears) Hey, are you my dance instructor?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mugger",
+      "text": "Just hand over all your money, girly!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Screw you man, I'm not paying for lessons! (she bites his arm and gets flung into the wall and knocked out)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I was unconscious for this next part, but fortunately I can still remember it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm here for my ballet classes. I should warn you, I look damn good in a tutu."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mugger",
+      "text": "Get lost, I'm tryin' to mug this girl."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You won't like me when I'm angry. Hulk Smash! (mind crushes him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "When I woke up I was staring at the man of my dreams."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, sweet cheeks, you wanna get off the dance floor? I'm about to shake my money maker."
+    },
+    {
+      "type": "talk",
+      "speaker": "at school",
+      "text": "End flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "And then we got married and had two beautiful children."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I'm pretty sure I don't remember that part. Hey Téa, do you still have that waitress uniform?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey! Stop developing your characters, we have card games to play!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Look everyone, some random loser is blocking our path."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Ever since you beat me in that first episode, nobody has been able to take me seriously. But that will all change once I defeat you in a children's card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "That Kaiba bloke needs to get shagged."
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Seto Kaiba",
+      "rivalPreset": "king",
+      "deck": "menkheru"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking) I have to beat Yugi if I ever want to see my little brother again. I miss you, Mokuba..."
+    },
+    {
+      "type": "talk",
+      "speaker": "at school",
+      "text": "The Way We Were plays."
+    },
+    {
+      "type": "talk",
+      "speaker": "at school",
+      "text": "Flashback to Mokuba being kidnapped from his home by Kemo, subtitled KIDNAPPING #1"
+    },
+    {
+      "type": "talk",
+      "speaker": "at school",
+      "text": "Flashback to Mokuba being kidnapped by Kemo at the Duelist Kingdom, subtitled KIDNAPPING #2"
+    },
+    {
+      "type": "talk",
+      "speaker": "at school",
+      "text": "Flashback (well, foward) to Mokuba being kidnapped in the Virtual World in a net, subtitled KIDNAPPING #46"
+    },
+    {
+      "type": "talk",
+      "speaker": "at school",
+      "text": "Flash foward to Mokuba being kidnapped by Bakura, subtitled KIDNAPPING #83"
+    },
+    {
+      "type": "talk",
+      "speaker": "at school",
+      "text": "Flash foward to Mokuba being kidnapped by a helicopter, subtitled KIDNAPPING #171"
+    },
+    {
+      "type": "talk",
+      "speaker": "at school",
+      "text": "Flash foward to Mokuba being kidnapped by Tristan, subtitled KIDNAPPING #2,042"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking) Hmm, perhaps I should consider keeping him on a leash."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I accept your challenge, Kaiba. Kicking your butt never gets old."
+    },
+    {
+      "type": "talk",
+      "speaker": "at school",
+      "text": "On the roof"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Let's play on the roof as a homage to Clerks. We'll use my new Duel Disk system, because I have a hard-on for technology."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Don't worry Yug, we'll be supporting ya all the way."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Ten bucks on Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Fifty bucks on Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "A hundred quid on Kaiba!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "I've won ten star chips...in America!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "My hair is inviting you to enter the castle!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "Don't mind if I do! (enters the castle) Man, that guy sure likes talking about his hair."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "Man, that guy sure likes talking about America."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the castle",
+      "text": "On the roof"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You may have beaten me before, Yugi, but this time I have the upper hand."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I've placed my faith in the heart of the cards, and without Exodia, you have no chance of overcoming my unstoppable Blue-Eyes White Dragons!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, well at least I'm not adopted!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What did you just say?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Sorry, did I touch a nerve? Why don't you run home and cry to mommy? Oh that's right, you don't have one!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yugi, I respect you as a duelist, but if you continue to act like a petulant child then-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, everybody, look at me! I'm Seto Kaiba! I have a dragon fetish, and I sound like Brock, from Pokémon! Screw the rules, I'm in love with Nurse Joy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That's it, Muto, you're [bleep]ing dead! (draws a card) With this card I'll be able to combine three of my Blue-Eyes White Dragons in order to summon a monster without peer!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "A monster so powerful that-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "For the love of Ra, just play the damn card already."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Fine. Come forth, Blue-Eyes Ultimate Dragon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, poopie!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Get up on the Hydra's back, Yug!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I activate Asexual Reproduction! Prepare to be completely smothered by my giant hairy balls!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the castle",
+      "text": "Watching from a tower above"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "This is almost as exciting as my favourite movie, Pearl Harbor! Those Japanese bastards got what was coming to them...in America!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I shall fuse my Mammoth Graveyard with your Dragon, causing it to decay from the inside!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "How the hell did you do that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's called cheating, deal with it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'd rather die than lose to my arch rival. (steps up onto the edge of the roof)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Oh my! If Yugi attacks, the shock waves could send Kaiba flying right off the edge of the castle!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Your gay friend is right, Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "I'm not gay, I'm just British!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Dude, don't you think you're overreacting a little? I mean it's just a card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Card games are serious business. Now unleash your attack, if you have the guts!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "This is awesome! Yugi's gonna kill Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I've always dreamed this moment would come!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba must die!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "But what would grandpa say?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Yuuugiii... kill that son of a bitch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yugi, no! You can't take this risk! He might survive!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "She's right! We can't! (Yami transforms back into Yugi) Stop!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "I don't believe it! Yugi forfeited the match to Kaiba! Ben Affleck would be ashamed...in America!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I knew my emo strategy would pay off. You geeks are so gullible."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I lost a card game! I no longer have a reason to live!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "In that case, can I be the main character?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hell no!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Bugger!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the castle",
+      "text": "End. Beck's \"Loser\" plays."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[they call it \"le super special awesome burger\"]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the castle",
+      "text": "Stinger:"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "(as Nappa from Dragon Ball Z) Vegeta! What does the scouter say about his power level?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the castle",
+      "text": "Noah appears on screen with a Life Point counter reading 9300"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "(as Vegeta) It's over nine THOOOUUSAAAAND!!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "WHAT?!?!?! Nine thousand?!?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the castle",
+      "text": "1x14"
+    }
+  ]
+}

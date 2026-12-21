@@ -1,1 +1,729 @@
-{"id": "1_55", "machine": 1, "episode": 55, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Stalked by the Rare Hunters", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 55. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Stalked by the Rare Hunters\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Stalked by the Rare Hunters"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_55",
+  "machine": 1,
+  "episode": 55,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Stalked by the Rare Hunters",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 27,
+  "abridgedTitle": "She Blinded Me With Card Games",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, remember when Bakura used to be in this show? ...Neither do I!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(angry) Man, I can't believe Kaiba started his own tournament! Now I have to enter it and get the prize money for my sister's eye operation!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "But Joey, there isn't any prize money. The winner gets his opponent's rarest card. Besides, I thought you already won the prize money in Season One."
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Rare Hunter vs. Joey   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, well, I kinda spent that money on trading cards..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Joey Wheeler, you selfish bastard!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(angrier) Shut up, Tristan! You just wanna get into Serenity's pants!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "No, I don't! I want to have sex with her! (pauses) Ohhhh, that's what you meant..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside School",
+      "text": "Title Sequence"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside School",
+      "text": "In a tournament register"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hello, we're Japanese teenagers."
+    },
+    {
+      "type": "talk",
+      "speaker": "Guy",
+      "text": "Then you must be here to buy some pornographic comic books disguised as graphic novels."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "What? No! We're just here to register for the new card game tournament, since we have absolutely nothing better to do with our lives."
+    },
+    {
+      "type": "talk",
+      "speaker": "Guy",
+      "text": "Ah, you must be Yugi Moto. I'll enter your name into the KaibaCorp database and we'll see what comes up. Here you go."
+    },
+    {
+      "type": "talk",
+      "speaker": "Guy",
+      "text": "(Photo shows Yami in a tutu) Since you qualify for the tournament, here's your free duel disk."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Sweet! This is going straight onto eBay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Does it say anything about me on your magical computer-box thing?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Guy",
+      "text": "Let me see..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside School",
+      "text": "Screen comes up with \"Never Gonna Give You Up\" by Rick Astley"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "That bastard Kaiba Rickrolled me! I haven't been this mad since they made [http://www.yugiohtheabridgedseries.com/user/1641/ HeavyDDR] a submod!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Joey, no! If you get too angry you'll become the Incredible Hulk!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Tristan, that's Bruce Banner."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I thought it applied to everyone!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Guy",
+      "text": "Listen, if it'll get you to leave any quicker I'll just register you in the tournament and give you a free duel disk."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside School",
+      "text": "(Joey grabs his duel disk and hums the Legend of Zelda treasure chest tune, then thrusts the duel disk over his head)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Looks like Joey found a duel disk."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Let's get out of here. The obscure references are making me dizzy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Guy",
+      "text": "(Talks into phone) Everything is going according to the plan, Master Marik."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(on the phone) Excellent, my mind-slave, excellent! Ha-haha, ha-haha-hahahahahah! Now about those pornographic comic books I ordered..."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I'm late for my sister's operation, so I'm gonna go take a shortcut through some dangerous back alleys in the middle of the night."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "That sounds potentially fatal."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yup, wish me luck!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "(Joey runs away)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "There goes a guy with a sister I'd like to bang."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(singsong) Tristan and Serenity sitting in a tree."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "K-I-S-S-I-N-G."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(thinking) They know my secret! I'll just have to kill them all!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "Joey in the alley, music from Run Lola Run playing"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(thinking) Man, my sister is gonna be so proud of me when she hears I'm in the new tournament. Hopefully that will distract her from her imminent blindness."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "He sees three hooded figures straight forward"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(thinking) Hey, a bunch of creepy looking guys in cloaks! I think I'll run directly towards them. (aloud) Hey, what gives here? My sister's waiting for me at the hospital!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rare Hunter",
+      "text": "I'm afraid she'll be waiting a long time, Joey Wheeler!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "And who might you be?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rare Hunter",
+      "text": "We are the elite group known as Rare Hunters. My name is Steve. And these are my associates. They are also called Steve. We're here to take your rarest card!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You mean you're gonna kick the crap out of me and steal it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rare Hunter",
+      "text": "No! First we're going to challenge you to a children's card game! Then we will kick the crap out of you and steal it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wouldn't it be much easier just to skip the first step?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rare Hunter",
+      "text": "Yes! Yes it would!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "At the hospital, with caption \"Meanwhile, on the anime version of Grey's Anatomy...\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "JOEY'S MOM: (using a very manly voice) Don't worry, Serenity. Joey will be here soon, and then you'll be able to have your operation."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "I know, Daddy, but sometimes I think Joey cares more about card games than he does about me. I guess I'm just being silly."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "JOEY'S MOM: That's right, sweetie."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "Back in the alley"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Man, this card game is awesome! I can't even remember what I was supposed to be doing! Whatever it was, it probably wasn't very important."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "And it certainly didn't involve any of my close family members."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rare Hunter",
+      "text": "I'm afraid your time is up, Joey Wheeler. Exodia, obliterate!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "Exodia fires his lasers with the \"shoop da whoop\" face"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Ow! The hologram that has no physical presence somehow managed to knock me over!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rare Hunter",
+      "text": "That's right, Wheeler. Now we'll be taking your Red-Eyes Black Dragon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It is heavily implied that you are punching me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rare Hunter",
+      "text": "I claim this card in the name of Mars. Isn't that lovely?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "Scene change to the hospital, Joey's mother knocking on Serenity's door"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "JOEY'S MOM: Serenity, open this door! Let me comfort you with the sound of my voice."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "No, Daddy, no! I'm not having the operation until Joey gets here!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_shop"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "The phone rings"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Yugi! Answer that phone. I'd get it myself, but I think I'm having a heart attack. Yes... yes, it's definitely a heart attack. Um... help, by the way."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "(Yugi gets the phone, still in his pajamas)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Help!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Holy cow! You're saying Joey went missing last night?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Help!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "And you haven't seen him all day?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Help?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You mean he didn't show up at the hospital?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Help?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Don't worry, I'm sure we'll be able to find him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Help your grandpa, Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You can count on us."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Why won't anybody help?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "Yugi and Téa meet on the side of the road"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Well, he's not in the park."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well, I'm outta ideas."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "Tristan appears riding a motorcycle, with George Thorogood's Bad to the Bone playing"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "Sudden tape screech stops music"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[WTF?]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Tristan, I'm going to regret asking this, but... why do you have a motorbike?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Because in the future, card games will be played on motorbikes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "That... is the stupidest thing that has ever come out of your mouth. \"Card games on motorbikes\". Come on!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "Promotional image of Yu-Gi-Oh! 5D's, with O Fortuna playing in the background"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[you gotta be sh***ing me]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "Yugi runs over a montage of backgrounds"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Joey! Where are you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "Téa runs over a montage of warehouse backgrounds"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Help! I'm being chased by warehouses! Ooh... Aah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "Tristan is on his motorbike"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(singing the Speed Racer theme)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "Here he comes, here comes Speed Racer,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "he's a demon on wheels."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "He's a demon and he's gonna be chasin' after someone."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "(Music from Dragon Quest VIII: Journey of the Cursed King plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "[here's where things get rather"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "confusing...]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "[in the original japanese episode"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "there's a scene where tristan"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "confronts joey on the beach,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "breaking him out of his stupor"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "by violently punching him...]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "[...4kids decided to eliminate"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "this scene, thereby ridding"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "the \"finding joey\" subplot"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "of any real conclusion...]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "[... instead we got this.]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "Tristan zooms past on his motorbike"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "HeyguysIfoundJoeybye!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "(appears for a very short time) [no kidding]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the game shop",
+      "text": "Joey arrives at the hospital and stands outside Serenity's room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Serenity, are you in there? It's me, Joey. I'm sorry I let ya down, Sis. I was supposed to be here for you. But I got distracted by a meaningless children's card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Plus I spent the prize money on trading cards. Can you ever forgive me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "No, you selfish bastard!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Well, hey, there's no need for that kind of language."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Joey, I could go blind!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, but... sight is overrated. You don't need eyesight to do the really important things. You know, like card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Okay, maybe that's a bad example, but, Serenity, as long as I'm around, nothing bad will ever happen to you. I promise."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[the following day...]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Help!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Back at the game shop",
+      "text": "Yugi is on the phone with Joey"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "So the operation was a failure, and Serenity's going to go blind?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yep. The good news is, Serenity won't be needing her trading cards anymore."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Wow, you're kind of a selfish bastard, Joey. ...So what cards does she have, anyway?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Back at the game shop",
+      "text": "Ending: Speed Racer theme plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[credit to alcnolien for the yami pic]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Back at the game shop",
+      "text": "Stinger, from The Wizard"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "I love the Power Glove. It's so bad."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "He touched my breast!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Back at the game shop",
+      "text": "Flash doodle of Marik reading porn"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "This pornography is really quite good."
+    },
+    {
+      "type": "talk",
+      "speaker": "Back at the game shop",
+      "text": "Dr. Octagonapus from The Lazer Collection flies in."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dr. Octagonapus",
+      "text": "DR. OCTAGONAPUS, BLARRRRRRRRRRRRRRRRRRRRRRGH!!!!!!!!!!!!!!!!! (Attacks Marik with a shoop da whoop lazer)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[dr octagonapus belongs to DominicFear - go watch the lazer collections]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Back at the game shop",
+      "text": "2x05"
+    }
+  ]
+}

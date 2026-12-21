@@ -1,1 +1,1012 @@
-{"id": "1_166", "machine": 1, "episode": 166, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Flight of Fear – Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 166. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Flight of Fear – Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Flight of Fear – Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_166",
+  "machine": 1,
+  "episode": 166,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Flight of Fear – Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 77,
+  "abridgedTitle": "Loopy In The Sky With Duel Disks",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "Previously on Yu-Gi-Oh! Abridged"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Previously on Yu-Gi-Oh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Pilot",
+      "text": "Thank you for flying Orichalcos Airlines. If you look out the window, you'll see one of the many plot holes in Season 4. Oh sorry, that was the Grand Canyon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Hey, bro, I think the pilot may be evil."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "If I close my eyes and pretend real hard, it's like I'm flying on a dragon, wheeeeeeee..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "This time, on Yu-Gi-Oh! Abridged"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "This time on Yu-Gi-Oh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to desert)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: (dips her bare foot into a river bank) Teeheeheeheeheehee. You're welcome, foot fetish fans."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Man alive! This desert is rough! If only we still had those other two slaves with us."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Don't you mean Joey and Tristan?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I don't bother to learn the names of my slaves, Téa. It only makes it harder for me to treat them with maximum disdain."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Pharaoh, those aren't your slaves, those are your friends."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Then why are they so weak and useless and only ever stand around saying how great I am?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Do you think I'm a slave?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Téa, of course not."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Okay good, 'cause--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(interrupts) Clearly, you are a handmaiden. There's a big difference."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I can't believe I showed you my feet!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to other part of desert, where a snake Joey and Tristan on the train tracks)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Aw man, that snake don't look too happy to see us! What are we gonna do, Tristan?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "If only our master, the Pharaoh, were here. He'd know what to do."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Master?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Yeah, you know, because we're his slaves."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "When did that happen?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I signed our lives away in Season 1!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "And now we're gonna die as slaves by getting attacked by a snake!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Actually, he says his name is Cornelius Jr. and he wants to play basketball just like how his father wanted him to."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You can talk to snakes?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Do you know anything about me?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(title sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to airplane)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Hey bro, are you sure it's safe for us to fly straight into that weird weather phenomenon?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Don't worry, Mokuba. KaibaCorp is partnered with United. They're pros. I'm sure everything will be--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(lights start to flicker on and off)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Oooooooooooh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Completely boned."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Behooold, the power of the Orichalcooooos!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I guess we'd better go confront whatever villain of the week that is."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to crew room, where the crew has vanished)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Oh, no! The crew has mysteriously disappeared!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Whoever did this doesn't play by the rules. Usually, my enemies just kidnap you. But this guy, he kidnapped everyone except you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "We are through the looking glass."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba, remind me to dock the flight crew's pay for the hours they missed while being magically abducted."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Kaiba and Mokuba arrive at the conference room, where Alister is sitting at the end of the table, facing away from them)"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Kaiba vs. Alister   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "They weren't just abducted, Kaiba! They were never here in the first place!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "(swivels his chair to face Kaiba and Mokuba) They were illusions created by me with the power of the Orichalcos!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "So the Orichalcos can steal people's souls, make monsters turn real, and create illusions of hundreds of people?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Welcome to Season 4, the show where the magical powers are made-up and the plot doesn't matter."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "I still haven't forgiven you for being related to someone who was vaguely associated with the death of my brother, Kaiba! Let's Duel!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "In the interest of safety, there is absolutely no smoking during this Duel. All s must be set to airplane mode."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And in the likely event that I completely own your ass at card games, there's an emergency lighting that will illuminate your way to the exit so you can get the hell out of my"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "life. (hits a switch, retracting the conference table into the floor)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "You have a button just to get rid of the furniture?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Of course I do. What kind of fool would play card games on a table? What is this, the Dark Ages?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "You tell me, Kaiba! Because once I win this Duel and takes your soul, the age of darkness is all you will know!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "(activates The Seal of Orichalcos, which expands its forcefield and knocks Mokuba into the staircase behind him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Alister screams as the entire plane fills with green light)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Pilot",
+      "text": "We appear to be experiencing some rough air, but those of you in the KaibaCorp Airline Rewards Program, we'd like to once again thank you for your patience."
+    },
+    {
+      "type": "talk",
+      "speaker": "Pilot",
+      "text": "(the Seal lifts Kaiba and Alister to the top of the plane) For those of you not in the reward program, flight attendants will be by shortly to poke you with sharp objects and make"
+    },
+    {
+      "type": "talk",
+      "speaker": "Pilot",
+      "text": "passive-aggressive remarks about your appearance."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Behold, Kaiba, for our Duel will take place in the very heavens themselves!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I imagine it would be pretty cool if I were Dueling someone I actually cared about. It's a good thing the autopilot's engaged or this could be seriously dangerous."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Mokuba in the cockpit)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Don't worry, Seto! I'll save us! (grabs the throttle levers and presses buttons) Okay, let's see, how do I fly a plane? Well, these buttons look important."
+    },
+    {
+      "type": "talk",
+      "speaker": "Autopilot",
+      "text": "Automatic pilot off. Switching to manual. Warning: plane descending too rapidly. Collision with ground imminent."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Oh God, what did I do?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Duel, where Alister is surrounded by purple mist)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Now watch as I magically force you to experience a flashback of someone else's memories, which is yet another thing the Orichalcos is apparently able to do!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "(mist creeps into arena, enveloping Kaiba)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Uh-huh. Got it. (fade to black; Kaiba wakes up in an abandoned building) What? Where am I? That smell...that disgusting, repulsive smell...I'd recognize that anywhere."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(a hatch on the ceiling opens and several kids run downstairs with supplies)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Poor Kid #1",
+      "text": "Come on guys, let's get these supplies downstairs! We scavenged the heck out of this stuff."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Poor people."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": ": Excuse me, mister, but how did you get into our secret hideout?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, I'm not really here. This is just an illusion created by some Orichalcos punk in the hopes that it'll somehow make me feel some sort of responsibility for how bad his life"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "was. Let me guess, you're supposed to remind me of Mokuba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Aaron",
+      "text": "Mokuba? No mister, my name's Aaron."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'm going to call you \"Nokuba\". And our relationship is going to be nothing like the one between me and my brother."
+    },
+    {
+      "type": "talk",
+      "speaker": "Aaron",
+      "text": "Okay, mister."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Shut up, Nokuba. (cut to Kaiba and Aaron walking outside) I can't believe what I'm seeing here. This is worse than I could have possibly imagined."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Alister must have sent me to a place far more terrifying than the . He's transported me into the plot of a young adult novel. Nokuba, answer me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "How does a group of children survive in a war-torn environment like this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Aaron",
+      "text": "We mostly get by using our street smarts and ingenuity."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, my brother Mokuba is pretty good at handling dangerous situations too."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to real world, where Mokuba is screaming while struggling to control the plane)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Alister's memories; Aaron's hideout is destroyed)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Aaron",
+      "text": "No! Our hideout! It's been destroyed! I have to save my friends!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Aaron tries to run into the wreckage, but Kaiba stops him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Nokuba, no! You have to survive so you can be in the second book! Hunger Games 2: The Divergent Maze Runner!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(KaibaCorp tanks speed on to the scene)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Aaron",
+      "text": "Oh, no! The tanks are here! They've been hitting our city with artillery fire for months and now they've found us! There's no escape! (the tanks come to a screeching halt)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Alister, you fool! Didn't anybody warn you?! (tanks fire blue energy blasts) Never bring a tank to a trading card fight! (Summons and , who take the attacks)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Alister is revealed to be standing alongside the tanks)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "So now you finally understand the pain that I felt when I lost my brother all those years ago, Kaiba. The guilt in your soul is as plain as the look on your face."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Look, I get it, okay, Alister? War is bad. Death is bad. was bad."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Now will you please stop beating me over the head with all this symbolism and end this pretentious charade already?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "The only way you're getting out of this is to face the sins of your family and accept that deep down, you and the rest of humanity deserve to be wiped out!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Or I can just Summon my and shoot my way out of here. (XYZ-Dragon Cannon blasts the tank with its cannons, ending the illusion)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yep, I guess that works just as good."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "You were supposed to have an epiphany about the evils of humanity!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well instead I had an epiphany about the awesomeness of my cards, which are awesome. Look at that, it's a robot-dragon-tank."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That alone proves that humanity is worth saving, because we made a robot-dragon-tank."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "(angrily) You've learned nothing from my heavy-handed hallucination! I guess I'll just have to beat you in a card game and take your soul! I play !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "This allows me to three of my monsters in order to summon my ultimate beast! Come forth, ! My Ziggurat is the ultimate weapon Kaiba, and it's aimed squarely at you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Are you kidding? There's guns all over the damn thing. What isn't it aiming at?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "You're just mad because my monster's design is cooler than anything you could come up with."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No, I'm mad because I never wanted to know what one of Hideo Kojima's wet dreams looked like, and now I do, so thanks for that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "This monster represents my brother Mikey's untimely death at the hands of KaibaCorp's military division!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Look, I understand how poetic this must be, forcing me to suffer the way your brother did, yadda, yadda, yadda. But listen to me: I am not responsible for your brother's death!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "KaibaCorp doesn't even have a military division anymore!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "You expect me to believe you didn't keep any of your weapons division tech lying around?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I swear on my life we didn't keep a single flying war machine of death."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(a fleet of helicopters flies over the plane)"
+    },
+    {
+      "type": "talk",
+      "speaker": "War Machine Pilot",
+      "text": "This is KaibaCorp War Machine 1 on Rescue Approach Death Squadron! How may we assist you, Mr. Kaiba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Hey Seto, I called the war machines of death to come save us!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "You lied to me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(bluntly and sarcastically) Good job, Mokuba. Real big help."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Yay! Go Team Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Alister screams in frustration, releasing shock waves that break the plane's windows and causing paper to fly out and Mokuba to lose his grip)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No! My paperwork! Also Mokuba I guess, but mostly my paperwork!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Air Fortress Ziggurat fires its cannons, causing a huge explosion; when the smoke clears, Kaiba's drops to 100)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "How does it feel to stare at the face of death, Kaiba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well, it would be way more intimidating if its face wasn't so damn adorable."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "That's the face of my brother's favorite action figure, !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, you're right; now I'm really intimidated. And speaking of your Dyna Dude, I activate ! This allows me to sacrifice two of your in order to Summon !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "What do you hope to achieve with this, Kaiba? Our two monsters are equal in thanks to the power of the Orichalcos!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "So when you attack and lose your dragon, it will be a simple matter of taking your Life Points and your soul! All thanks to the power--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(interrupts) of the Orichalcos. Yeah, yeah. You seem to have forgotten that the power of the Orichalcos is absolutely nothing compared to the power of whatever the hell trading"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "card bullshit I pull out of thin air! This time, it's my ! Who needs weapons of mass destruction when you can just use a good old-fashioned dragon?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(Blue-Eyes is equipped with Tyrant Wing and it fires a at Air Fortress Ziggurat, forming a hole in front of it and destroying it)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "No! My Air Fortress! This isn't right, Kaiba! This whole Duel was supposed to be a metaphor for the futility of war and how everybody loses when they choose to destroy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well, you got the futility and losing parts down."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Fine. But since I can't beat you in this Duel, I'm just going to leave and let you die in a plane crash."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No, no, no, hang on, don't go! You gotta keep playing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Why?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Because...you're doing so well. Look, you've got three monsters and I've got only one. You're a shoe-in."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "I don't know...seems kinda like you're goading me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Trust me. Out of all the bad guy Duelists I've ever faced, you were definitely the most likely to wipe the floor with me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Alright then. I end my turn."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "! Merge with my Blue-Eyes to form ! I should probably mention, Alister: you probably weren't close to beating me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "But you said--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That you were most likely to win? That's right; all my other opponents have had a 0% chance of beating me. You had 0.1. But it was a big .1%. Huge, really. Be proud of that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Now, Blue-Eyes Tyrant Dragon! Destroy all three of his monsters!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(Blue-Eyes Tyrant Dragon blasts a beam from its mouth, destroying Alister's monsters and reducing Alister's LP to 0)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Pilot",
+      "text": "We seem to be experiencing elevated levels of turbulence. In an emergency situation, parachutes are available for $500 a head."
+    },
+    {
+      "type": "talk",
+      "speaker": "Pilot",
+      "text": "In case of a water landing, KaibaCorp Airline Rewards Club members may use those passengers not in the rewards program as flotation devices."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Mokuba runs up to Alister)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Alister! Are you alright?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Mikey... Is that really you? (sees Mokuba as Mikey) It is! Mikey, we've been reunited."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "(in a fantasy, a young Alister hands the Dyna Dude figure to Mikey) It's all thanks to the power of the--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(in the real world, Alister has just collapsed, his soul taken by the Orichalcos)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Yeah, he's dead. Dibs on his crappy broken stuff!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "We're going to be the crappy broken stuff if we don't safely land this plane! (takes the plane's controls) Not even Microsoft Flight Simulator has prepared me for this!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "This is just like this one recurring dream I have, except in the dream, I'm saved at the last second by magical dragons."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It was the best day (Kaiba's Duel Disk glows, then flies out) Oh my God, yes; it's actually happening!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Téa and Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Téa, do you see what I'm seeing?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(overhead, and have arrived to assist Critias)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "YEEEEEEEEEES! YEEEEEEEEEEEEEEES! (Timaeus grabs the plane in an effort to keep it from crashing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "That depends; do you see three legendary dragons helping a plane land while Seto Kaiba has what sounds like he has the biggest orgasm of his life?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to the three dragons keeping the plane steady while Kaiba is having the time of his life)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "YEEEEEEEEEEEEEEEEEEEEES!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay, good; I wasn't the only one imagining that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "YES! (plane crash-lands)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Joey and Tristan arrive on the scene)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Look! It's Joey and Tristan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, hey guys. I guess we found each other."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Weren't we all in the middle of the desert like five minutes ago?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "A plane just landed exactly where we all were with the help of three legendary dragons and that is the plot hole you were all focusing on?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Did you guys notice that this episode had the exact same ending as Bee Movie?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, Tristan. We all noticed."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Kaiba holding Alister's body in front of one of the doors)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I am now a member of the mile high club! (Yami and his friends stare at Kaiba awkwardly) Why are you all looking at me like that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba, what do you think the mile high club is?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Isn't it that where you beat someone in a Duel while you're on a plane?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Actually-- (Kaiba glares at him) No, yes, you're right; that's exactly what it is."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mile high club!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(ending; A Real Hero by College and Electric Youth plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Captions",
+      "text": "[Yu-Gi-Oh Season 4 except every time they say Orichalcos, the plot gets dumber]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "http://patreon.com/littlekuriboh"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "SPECIAL THANKS TO"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Whathecheeze"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Stafan Nelson-Lindal"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "arisune"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Christopher Cooper"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Robert Roosingh"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Laura Wuenster"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "The Kauffman family"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Charles Dooley"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "obeymyshinyrod"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Lacrymosai"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Wandergirl108"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "FullmetalFlam3"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "grimmydark"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Mura Casardis"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Joe"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "4x14"
+    }
+  ]
+}

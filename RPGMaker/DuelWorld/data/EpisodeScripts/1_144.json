@@ -1,1 +1,1338 @@
-{"id": "1_144", "machine": 1, "episode": 144, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Looking Back and Moving Ahead", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 144. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Looking Back and Moving Ahead\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Looking Back and Moving Ahead"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_144",
+  "machine": 1,
+  "episode": 144,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Looking Back and Moving Ahead",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 63,
+  "abridgedTitle": "Yu-Gi-Oh Kai!",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(standard flying cards opening)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yippee! Another f*cking clip show!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Serenity and Téa walking around Domino City)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Thanks for showing me around Domino, Téa! It's a shame Joey couldn't be here."
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Joey",
+      "rivalPreset": "academy",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yeah, he said he had some important phone calls to make."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Joey's apartment. Joey dials a number on the phone and starts calling)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "ASH: (on the other end of the line) Helloooo?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, did I tell you about my super-cool Rattata?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ash",
+      "text": "Mommy, is that you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "[http://knowyourmeme.com/memes/youngster-joey It's like my Rattata is in the top percentage of Rattatas!] (hangs up)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ash",
+      "text": "How did you get my number?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "MISTY: Ash, this is a pay phone."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "BROCK: Tell me more about the Rattata."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Serenity and Téa)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Ve-ry im-por-tant."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Title sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Domino Pier)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hey, Serenity, remember when Joey Dueled Yugi right in this very spot? And it was super upsetting for everybody and almost traumatized you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Yyyyyes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Let's have a flashback about it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Oh, God."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cue flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(from The Man Who Would Be Steve)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(with the Millennium Rod) Obey me, Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(brainwashed) Yes, master."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Obey me, Téa!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(also brainwashed) Yes, master."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Obey me, glass of water! (silence; Marik throws the glass to the floor, shattering it) Curse you, glass of water! You have disobeyed me for the last time!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to a drowning Joey)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I'm drowning!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yaaaaay!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Joey being saved by Serenity)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "My sister saved me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Booooo!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(from Bakuhazard; cut to hospital with Grandpa and Florence. Florence wakes up)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Bakura! You're alive!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Grandpa is knocked unconscious)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Grandpa, you're dead!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(from Card Games At 20,000 Feet; cut to stadium)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Now, let's get on the blimp!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wait, what blimp? Oh, right, that blimp."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh, could you've picked a less efficient means of transportation there, Kwoiba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I guess I could have picked your butt!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Ooooooooohhhhhhhhhhh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "GRUBER: Zis is a really bad Nazi joke!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hans",
+      "text": "Ve aren't even German!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Here are the finalists! Me! Yugi! Some idiot! The token female lady woman! Not Marik! Marik! I-don't-know! Black Tristan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(with a dollar sign necklace, an earring and blue baseball cap) Blue Peeps Honkey Dragon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And Bakura!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(from Final Deathstination)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Bakura! How the hell did you get here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "I've killed lots of people!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(beat)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wha—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Probably going to kill you, too."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(beat)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nye—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Definitely going to kill you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(rapidly) Yugi vs. Bakura, go!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I Summon Slifer the Executive Producer!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "I don't understand why it's called that!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Nobody does, it isn't funny."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(with Florence as a spirit) Watch Adult Swim, Bakura!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "(takes Slifer's attack head-on) You're so annoying that I'm going to give up!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(after winning) Yay! I won!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(offscreen) Bakura's in a coma now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yay! I won!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(from So Long & Thanks For All The Trading Cards)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(rapidly) Joey vs. probably Marik! Go!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Gummi Bears!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Gummi Bears!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "The hell are you talking about?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Gummi Bears! (holds a pack of Gummi Bears)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You are freaking me out here, man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(thinking) I must behave totally normally. (speaking) Friends, let us make out with each other violently, just like friends do in everyday situations."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Friends do do that. (Mai glares at her)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Mega Ultra Chicken!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I don't understand why it's called that!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Nobody does, it isn't funny."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Joey is struck down by lightning)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "They're both unconscious! That's weird. When I was struck by lightning, it just made my hair look really cool."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(monotone) I stood up, so I win."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Way to be a biped, Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I am f*cking insane."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hello, Mr. Insane. May I call you \"F*cking\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Call me Melvin."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I don't understand why you're called that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Nobody does, it isn't funny."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(from Requiem For A Nyeh)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "My brother is evil."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "What tipped you off?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "He killed my father."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(flashback; cut to a younger Melvin in the Pharaoh's tomb)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(with the Millennium Rod) And for my next trick, I will make your life disappear! (after murdering Hank) Ta-da!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(from Eternal Sunshine Of The Spotless Mai)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Marik vs. Mai, go!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I wonder what cruel fate Marik has in store for Mai."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Mai trapped in an hourglass, suspended over a beach)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I'm sending her to the beach! (laughs evilly)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(in slow motion) Nooooooooooo!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(from Ishizu Explains It All)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Me vs. Ishizu, go!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "I can predict every card you're going to use."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Then you're cheating."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Um..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And you're disqualified."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Well, sh*t."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(with shades) And it looks like this meme... (puts on star-shaped shades over the pair he is wearing) is really old."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(excerpt from Won't Get Fooled Again by The Who plays, as the word \"YEEEEEAAAAAHHHH\" flies across the screen)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(end flashbacks)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "And do you remember what happened next, Serenity?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Can we go to the mall?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "We got abducted by Noah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Really wanted to go to the mall..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Which was another totally natural and non-obtrusive plot point."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Take me to the f*cking mall."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(flashback, from Beyond The Fourth Wall)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "We've been kidnapped by a small anime leprechaun with upsetting shorts!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Everybody look at my crotch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to The Big 5, each with a face from a member of [https://www.youtube.com/user/TeamFourStar Team Four Star] Photoshopped over their actual ones)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And by Team Four Star, apparently."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I'm sure their characters will be both memorable and hilarious."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[oops]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(from Penguin Ex Machina)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley #1",
+      "text": "(as Deepsea Warrior) I'm voiced by [https://www.youtube.com/user/GanXingba GanXingba]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley #2",
+      "text": "Now I'm voiced by [https://www.youtube.com/user/hbi2k hbi2k]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I don't know what any of that is."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(from The Incredible Hobson; Crump, as Nightmare Penguin, is watching Pingu on TV, and apparently masturbating to it)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "Oh... oh yeah... Pingu... Pingu! Yeah, you play with your friends."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(from Joey Wheeler Ace Attorney)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnson",
+      "text": "(as Judge Man) I am Johnson, from the law firm of Johnson & Johnson."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Johnson from Johnson & Johnson?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnson",
+      "text": "And Johnson & Johnson & Johnson & Johnson & Johnson & Johnson & Johnson... (repeats into the background as Joey screams)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(from The Death Of Tristan Taylor)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nezbitt",
+      "text": "(as Robotic Knight) Tristan, remember when I said \"I'll kill you last?\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "No?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nezbitt",
+      "text": "I lied!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(falls into a lava pit) Falling! (as a robot monkey) And now I'm a robot monkey. I'm sure this will be both memorable and hilarious."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[oops]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(from Seto Kaiba vs. The World)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba's been kidnapped! Agaaaain!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And the prom's tomorrow!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leichter",
+      "text": "(as Jinzo) The South shall rise again, Mr. Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I hate you, but I find your accent very charming!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(from O Mokuba, Where Art Thou?)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "(singing and embracing Mokuba) Touch-a, touch-a, touch-a, touch me, I wanna feel dirty..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Please stop."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Noah! Nice outfit, dork."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "I'm threatening to kill you, and that's the best you've got?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You are a dork!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(from They Saved Tristan's Brain)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "You couldn't begin to imagine what monster lurks in my Deck!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "[http://knowyourmeme.com/memes/its-over-9000 It's over nine thousaaaaand]!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I mean, [https://www.youtube.com/watch?v=zUxsVVU2PyA tell me]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the Big 5 are defeated)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "I'm banishing you all to [https://www.tumblr.com Tumblr]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Big 5",
+      "text": "(except Crump) Nooooooo!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "Yaaaaay!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(from Stepbrother's Sin)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(in Blue-Eyes White Dragon train) [https://www.youtube.com/watch?v=tKB4h9gvmm0 I like trains]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Duel between Noah and Kaiba)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "I want your body, Seto!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "At least buy me a drink first! Geez!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to a statue of Kaiba)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Kaiba's a statue!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Ha! Bird poop!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "(merged with his Deck Master, Shinato, King of a Higher Plane) Totally subtle religious imagery!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I Summon the Blue-Eyes Ultimate Dragon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(Kaiba shakes; caption reads \"http://knowyourmeme.com/memes/descriptive-noise screaming internally\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Now I want your body!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Get in line, muchacho."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(from It's a Mad, Mad, Mad, Mad Virtual World)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "GOZABURO: I am Oz, the great and powerful!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, remember Marik?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(cut to airship; Melvin destroys machinery while laughing maniacally)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(cut to Gozaburo and Kaiba)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "I want your body, Seto!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Why does everybody keep on hitting on me?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(cut to Yugi and Kaiba with Gozaburo's demonic form)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Kaiba! We have to jump in that giant swirly Star Trek thing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Only if I get to sing \"Free Fallin'\". (sings as he and Yugi jump into the vortex) Free Fallin'~!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(he stops singing; the Yugi and Kaiba in the real world wake up) Let's do that again! (re-enters his pod)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "(glowing with a yellow light) And now, a bunch of sh*t we took from Evangelion."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "Nooooo!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(Kaiba also screams in the blimp, as flames with the afterimage of Michael Bay chase the blimp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(end flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "There are way too many references in these flashbacks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hey, remember the time when Tristan did the singing voice for Russell Crowe?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(cut to the first scene from Les Misérables)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "JAVERT: (with Tristan's voice, singing to \"Look Down\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "And I am Javert"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "Do not forget my name!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "Do not forget me,"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "24601! Grrr..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(end flashback; cut to Téa and Serenity watching two kids Dueling)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Those kids are really cute."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Not really."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "(appears below Téa as she speaks the previous line) [actual 4Kids dialogue]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hey, remember when even more flashbacks happened?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(cue flashbacks; from Reservoir Steves)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Welcome to Kaiba Island! Everybody should be wearing bikinis!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(cut to tower's interior)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "We're in a 4-way!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Sex jokes!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I'm still f*cking insane!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I attack Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Dick move, bro!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(from Desperately Dueling Susan)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Winged Chicken of Ultra Mega Ra Super Chicken Bird Thing, attack!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(face-down) I seem to be dying because of card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I killed your friend, Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Dick move, bro!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(from Crowd Atlas; cut to coliseum)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Welcome to ancient Rome, apparently! Everybody should be wearing bikinis!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I guess that makes you Adoptimus Maximus."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(cut to Enemy Controller mashing the A and B buttons)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(with a remix of 'Can Can' playing in the background) B-A-B-A-B-A-B-A-B-A-B-A-B-A-Start!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(cut to Yami and Kaiba witnessing their past selves Dueling)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Holy crap! We're in Egypt! I am tripping so many balls right now!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(cut to Joey, who's feeling better, with the others)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, Yug, I'm better now!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, good, that— yes, I was worried about that! Wh-what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I lost again!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(from How Kaiba Got His Groove Back)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Let's have a Duel to decide who lost the most!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Why?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(from Muerte Pinata)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I continue to be f*cking insane!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(with Yugi's spirit chained by shadows) Yugi, watch me kick this guy's butt."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I'm dying!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, but watch me kick his butt!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Winged Dragon of Ra!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You forgot the name, I'm unsubscribing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Due to convoluted bullsh*t, I am back."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(from Winged Dragon Of Rawr!)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(as an eye) Don't give up."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(Marik places his hand on his Duel Disk, surrendering the Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I give up."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Dick move, bro! (vanishes with a pop)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(with his siblings) Now to take off my shirt— (takes his shirt off and promptly explodes)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well done, Yugi. And now to prove I'm not a sore loser, I'm going to blow up the island along with any proof that this ever happened."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(Kaiba causes the island to explode while everyone else escapes on a helicopter; Kaiba also laughs from his Blue-Eyes White Dragon Jet)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Dick move, bro."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(end flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "And remember when Pharaoh and I got married and we had lots of babies?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "That never happened."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "And remember when your parents got divorced and you had to get surgery?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(beat)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "I wanna go home."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(ending; Free Fallin' plays; a logo appears reading \"Yu-Gi-Oh! KAI the abridged series\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Captions",
+      "text": "[Joey's Rattata beat the Elite 4 before Ash]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "https://www.youtube.com/channel/UC70rfsxoChQf0xhmJ-tEEsA colridge"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(stinger; cut to Crump still watching Pingu on TV and masturbating to it)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "Oh... Pingu, Pingu! Oh, yes, so cold in the North! (ejaculates as the screen fades to black) Penguins!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(post-ending, cut to Kaiba typing on his laptop; his phone rings. He picks it up.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Hello?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, Kwoiba, did I tell you about my super-cool Ratta—"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "(Kaiba hangs up and continues typing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I wonder why I don't have any friends."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a bird poops on Kaiba's head)",
+      "text": "3x17"
+    }
+  ]
+}

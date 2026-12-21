@@ -1,1 +1,952 @@
-{"id": "1_102", "machine": 1, "episode": 102, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Freeze Play — Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 102. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Freeze Play — Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Freeze Play — Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_102",
+  "machine": 1,
+  "episode": 102,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Freeze Play — Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 49,
+  "abridgedTitle": "The Incredible Hobson",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(A half-circle meter appears with an arrow at the far left; caption underneath meter reads \"FLAT AS A BRICK\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Voice-over) Introducing the [http://yugioh-abridged.deviantart.com/gallery/#/d2yvnk2 Jiggle-o-meter!] (Jiggle-o-meter goes halfway, caption reads \"BOOBALICIOUS\") The bouncier the"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "boobies, the stronger the reading! (Jiggle-o-meter goes to end, caption reads \"FAYE VALENTINE\" in red) It's fun for all the family!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Star Fox's \"[https://youtu.be/oBD3FO6ozXc Corneria]\" plays in the background while Yugi runs through a virtual corridor."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "The Jiggle-o-meter appears in the upper right corner of the screen)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Man, this virtual world is starting to feel more and more like Tron, only with less motorcycles and more card games!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(catches breath) God, my lungs are on fire, it feels like I've been running for days!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi, it's been eight seconds. (Music stops)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(snaps back) Lay off man! I'm in pretty good shape! I play card games all the time. I'll have you know I can lift two decks at once... That's impressive, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Keep running, Yugi. The plot has to be around here somewhere..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yeah, speaking of which, weren't we in the middle of a tournament when all this crazy Noah [bleep] started? What exactly happened with all that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hmm, maybe the writers went on strike again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa... we have writers?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Title sequence: Yu-Gi-Oh! The Cancelled Series)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: Thank God I'm no longer surrounded by those loud, obnoxious creatures! (Jiggle-o-meter starts reacting at this point) It was starting to feel like an anime club down there."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(voice-over) But what am I supposed to do now? If only there were a convenient dream sequence around here that could show me the way..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Dream sequence starts)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey, Téa. Earth to Téa! Hey, are you in there? It's your convenient dream sequence."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hey, Yugi! My eyes are freakishly large today."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Mine, too! Hey, look at this card. It's the Dark Magician Girl! Remember how much you like the Dark Magician Girl?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "No, actually, I think this is probably the first time I've even seen this card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "No-no-no, you love this card! In fact, you like it so much that you once went to a Broadway show all about the Dark Magician Girl."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Critics called it the most poorly conceived musical since Pokémon Live!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Broadway show starts, \"[http://www.youtube.com/watch?v=ykXaaKqMU8E Breaking Free]\" from High School Musical plays in background."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Dark Magician Girl appears, with a censor reading \"NSFW\" over her crotch area.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Wow, at least this is better than Cirque du Soleil."
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "And now, how about a volunteer from the audience?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Téa turns into Dark Magician Girl)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh crap, I knew I should've worn (Staff takes her into air) pantiiieeeeeeesss!!! Hey, it's Yugi and Yami! And they're staring right at my good stuff!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "This is the happiest day of my— (Téa wakes up, a penguin is in front of her) —penguin!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Penguin squawks with English subtitles)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Penguin",
+      "text": "Come with me if you want to live."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hey, can you introduce me to that one penguin who's voiced by Elijah Wood? He's dreamy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Penguin",
+      "text": "You dare to mock the penguin order?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Penguins are so cute. I want one!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Penguin",
+      "text": "I will peck out your eyeballs and feed them to my kin."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Awwww, such a cute little guy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Scene cuts to virtual valley, Serenity is being chased by a \"Mad Sword Beast\"; Hans Zimmer's \"[http://www.youtube.com/watch?v=_m7NWHTOFEk Stampede]\" from The Lion King plays in"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Ahhhh! Somebody get this f*ckinging dinosaur away from me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cuts to Tristan and Duke on top of the virtual castle, watching Mad Sword Beast chase Serenity)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(marveling) What a majestic beast... (shouting) I must destroy it!! Here I come, Serenity! (jumps off the castle and lands on Mad Sword Beast's back) Oww, my scroat!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "This is for killing Littlefoot's mom, you jerk!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Duke cuts in and grabs Serenity's hand)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Hey baby, mind if I take your top off real quick?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Huh? (gets dragged off by Duke)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Serenity, look! I'm finally becoming a— (Mad Sword Beast jumps into a lake with Tristan still on its back) —maaaaan!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(resurfaces and gasps for air) It wasn't a meteor that wiped out the dinosaurs... it was Tristan Timothy Taylor!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Guitar riff from \"Slaughter\" by Billy Preston in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Captions",
+      "text": "TRiSTAN 'timothy' TAYLOR"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[that's his name, now]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cuts to Serenity and Duke holding hands)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "I'm glad I could help cure you, Duke."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Ha ha, the pleasure was all yours!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(Watching and whining from lake edge) But I killed the dinosaur!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cuts to Téa and the penguin, climbing and scaling through virtual land, while Morgan Freeman's head is narrating)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "MORGAN FREEMAN: And so, the penguin struggles on through unbearable weather conditions. Why does the penguin do this? Nobody knows."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "But we'll film it, and get Morgan Freeman to narrate the whole thing, and call it a documentary. That's the beauty of nature."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Now, if you'll excuse me, I have to go catch Kevin Spacey, with the help of Brad Pitt."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Téa ends up in an ice castle, surrounded by more penguins)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Where the mother-crap is this?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Crump's voice emanates from the room)"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Tea vs. Crump   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "Welcome, Téa Gardner, to Penguinopolis! Home of the mighty penguin empire! Isn't it beautiful? Nothing but penguins as far as the eye can see. (Penguins move to reveal a table."
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "Crump appears on it a moment later, as Nightmare Penguin.) Crump's the name, and penguins are my game. Second member of Team 4Kids and head of programming."
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "You remember Viva Piñata? That was me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "You're insane!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "You just don't understand the beauty of the penguin! They're so aerodynamically perfect. Can't you see it? The shape, the smell, (slurps) the taste of penguins."
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "Penguins, penguins!!! (echoes)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Are you finished—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "Penguins."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Stop saying penguins!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "I can't help it! I love penguins."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Eww!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "Platonically."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "And physically."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Ewwww!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "And I love the thought of having my own body even more! And so, Téa Gardner, (mumbling, reading file in hand) age 16, sneaker size 6, bra size F..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "I challenge you to a children's card game!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Wait, how did you get all that information about me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "The penguins told me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "How the hell do the penguins know my bra size?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "The penguins know everything!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Listen, you creepy old man... penguin... thing. I'm not going to duel you and that's final!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "(taunts) Friendship suuuuuucks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh, it is on, in a manner similar to that of Donkey Kong!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Téa activates the Duel Disk on her arm, while the English-dub Yu-Gi-Oh! theme plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cuts to Yugi and Yami in virtual Tron-like tunnel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "These doors must be our way out of here. I'm gonna try one of them. (Runs towards one) Here goes— (Door shocks Yugi and throws him back) —owwwww!! Urgh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And that, Yugi, is what happens when you try to do things on your own."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "That door just bitch-slapped me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, that door may be our greatest foe yet. And I'm not even kidding."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Look, the doors all have symbols above them. One star, two stars, three stars, and four stars."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(Logo of [http://www.youtube.com/user/TeamFourStar Team Four Star] appears above the fourth door)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(unenthusiastically) Oh lovely, a rejected puzzle from a Professor Layton game. That's just fan-tucking-fastic."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "OK, there's only one way to solve this problem— by challenging the door to a duel! (activates his Duel Disk)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(unenthusiastically) Of course."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cuts to Kaiba and Mokuba watching their younger memories in Gozaburo's mansion)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Not long after we were adopted, Gozaburo took us to live with him in his mansion."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "Hobson tells me that you haven't been keeping up with your studies."
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "Oh, you mean the giant-faced mutant you have posing as a butler?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hobson",
+      "text": "(Appearing over Young Kaiba) HOBSON SMASH!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "(As if talking to a dog) HOBSON!! No Smash! No! Smash bad! Smash very bad!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hobson",
+      "text": "Hobson sorry!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "That's better. Now go tend to the silverware."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hobson",
+      "text": "(under breath) Hobson not really sorry."
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "Why do you even have me doing all this work? I'm already a child prodigy, what more do you want?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "I want you to become every bit as cold-hearted as me. I want to project every last bit of my hatred onto you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "(Under his breath, said quickly) But-most-of-all-I-want-you-to-become-the-vessel-of-my-other-dead-son."
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "Nothing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "No seriously, what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "(in falsetto) Nothing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "No seriously, it sounded like you said something—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "HOBSON! How's that silverware coming?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hobson",
+      "text": "(Offscreen) Hobson polishing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cuts to Chibi-Mokuba in his room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Mokuba",
+      "text": "The way they treat Seto stinks. But I know how to make him smile."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hobson",
+      "text": "(talking to himself, while young Mokuba is in the hallway) One day Hobson smash everything! Then Hobson make them do silverware!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Mokuba",
+      "text": "Hey Hobson, can you give this textbook to Seto?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hobson",
+      "text": "Hobson suppose."
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Mokuba",
+      "text": "Thanks, Hobson! You're the best!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hobson",
+      "text": "You nice to Hobson. Hobson not smash you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cuts to Chibi-Kaiba resting on the sofa in his room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "Man, what a day. I don't even wanna look at another textbook."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hobson",
+      "text": "Hobson have textbook for Seto."
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "Go [bleep] yourself, Hobson."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hobson",
+      "text": "(short pause) Hobson doesn't know how to."
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "Wait! This book has trading cards inside! Mokuba must have sent them to me. (Finds crude sketch of Blue-Eyes White Dragon) And look! It's a Blue-Eyes White Dragon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "Mokuba made me a \"Blue-Eyes\" card. One day, I know I'll have the real thing in my deck."
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "And then, when I'm rich, I'll create a Duel Academy where every kid can go to learn how to play card games! ...Nah, scratch that idea; it's stupid."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cuts to Kaiba and Mokuba watching from balcony)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Urgh, I want that Blue-Eyes card. Mokuba, take it from him!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "But, Seto, that's you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Just do it, Mokuba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cuts to virtual ice valley where Téa and Crump are battling; Kesha's \"Tik-Tok\" plays in background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I choose the Dark Magician Girl as my Deckmaster!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "Ahh, now that's what I call a DMILF."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "A DMILF?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "A Dark Magician I'd Like to F—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yuck! God, what is wrong with you, you perverted old creep?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "Allow me to tell you an unnecessarily explicit detail. When I was a young boy, the only pet I ever wanted was a penguin. I loved penguins. I respected penguins."
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "I worshiped penguins. Penguins were everything to me. And now that I'm all grown up, guess what I want to be..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "A penguin?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "A woman!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Ahhh!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "That's right. When I take your body, I'll be free to live out my fantasy of being a young teenage girl... in Japan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "The only person who's going to take my body is Yugi and/or Yami!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cuts to Yugi watching the duel from inside a glacier)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yami, look! It's Téa! And she's playing a card game with a penguin. That's not fair! She's never even played Duel Monsters! (bangs on ice)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Uhh, what about the time she dueled against Mai Valentine... and won."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "She's never played Duel Monsters! (bangs on ice twice)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Or the time she dueled Joey in episode 2... and won."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(voice-breaking) She's never played Duel Monsters!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "It's useless, Téa. When I fire off my Penguin Torpedo, your Life Points will be reduced to 0! And your shapely teenage girl body will be all mine! Whahahahahahahaha! I..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "[bleep]ing... love... penguins!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "OK, Téa, this is where all your years of experience finally pay off!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(in distance) You've never played Duel Monsters!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I summon Graceful Charity in Attack Mode!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Music stops)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "Graceful Charity is a Spell Card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh... ummm, Mirror Force?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "No."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Uhh... okay... uh... duh... just... hang on... give me a minute here... I'll— I'll think of—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Torpedo hits Téa before she gets to finish, Life Points hit 0)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "WHAHAHAHAHAHAHAHAHA! HAHAHAHAHAHAHAHAHAHA! PENGUINS!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Téa blacks out, battle is over, Yugi heads over to her)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Téa? Téa? Can you hear me? Are you all right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "(in Téa's body) Oh Yugi! My hero! I missed you so much! Waaaah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Uhh, Téa, are you feeling okay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "I am now that you're here, Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well, that's good. Anyway, We should probably get going—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "By the way, Yugi, do you like penguins?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Jiggle-o-meter goes away)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Penguins?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Dramatic music plays as camera zooms into Téa's left eye, revealing Crump in it)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "(voice-over) WAHAHAHAHAHAHHAHAHAHA! PENGUINS..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Ending: George Clinton's \"Walk the Dinosaur\" from the Super Mario Bros. Movie plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[the word 'penguin' just lost all meaning]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Stinger: the Yugi from Season Zero appears)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You're lying! I never hit you! You're tearing me apart, Lisa!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Post-Ending:)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Penguin",
+      "text": "(again squawking with subtitles) Tune in next time for our 50th episode anniversary!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "\"Joey Wheeler - Ace Attorney\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Penguins not included."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "3x03"
+    }
+  ]
+}

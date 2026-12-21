@@ -1,1 +1,1087 @@
-{"id": "1_152", "machine": 1, "episode": 152, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "My Freaky Valentine – Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 152. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"My Freaky Valentine – Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "My Freaky Valentine – Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_152",
+  "machine": 1,
+  "episode": 152,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "My Freaky Valentine – Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 69,
+  "abridgedTitle": "Age-Sex-Life Points",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "This is a Joey episode! If you're not from Brooklyn, we recommend watching with subtitles."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to destroyed gas station)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(SexyBack plays in background) Whoa, what happened here? I've made women's ovaries explode before, but this is something else."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uhuhuhuhuhuh. Maybe somebody farted. Uhuhuhuhuh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah, heheheheheh. Or maybe there was a fire. Fire, fire, yeah! Heheheheheh-heheheheheh-heheheh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "That seems like a logical conclusion."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah, heheheh. Logic rules!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Duke glances over to a card in the middle of a motorcycle wreckage)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Whoa, a Duel Monsters card. Yugi must have been here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uh, but like, everyone in our world plays card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Heheh, yeah, that could have been anybody."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "No, it had to be Yugi. I know the back of his cards like I know the back of the last girl I was with."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Wait, how come you know the back of--oh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rex and Weevil start laughing as they and Duke leave the scene)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(opening sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Industrial Illusions, in the middle of Joey's and Mai's Duel. Mai has Summoned two Harpie Ladies)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Mai, come on, I don't wanna Duel you! You're my friend! And when I beat you, that means you lose your soul."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "What makes you think you'd win?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Well, to be fair, you don't exactly have the best track record with card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "She's lost more games than I have, and I've only played one. Also, I died in the middle of it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I've won plenty of card games. My victories just never happen onscreen, is all."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Now, Mai, you know the rule: if it didn't happen onscreen, it didn't happen."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "So in other words, since we've never seen your balls drop, we can assume it hasn't happened."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(enraged) Hey, hang on!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(whispering) Is that true, guys? Did Joey's balls not drop yet?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: I've seen no evidence to suggest otherwise, so yeah, probably."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "That suuuucks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Why is everyone talking about my balls?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Now imagine spending three seasons with everyone talking about your breasts. \"Mai's breasts this, Mai's breasts that.\" It's infuriating!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I'm more than an impressive pair of ha-ha's. I'm Mai Valentine, and I'm going to rip your soul from your cold, dead, balls."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Again with the balls!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(appears next to Yugi as a spirit) I'm super-special worried about Joey, Pharaoh. What if he goes through with this and ends up losing his soul?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Eh, souls aren't real."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Come again?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I've been around a long time and I've never seen anything to suggest souls are a thing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You're kidding, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Look, if you believe in the concept of a soul, Yugi, that's cool, I respect that, but it's dumb and you are also dumb for thinking it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Quit stalling, Wheeler! The sooner my Harpie Ladies and Harpie's Pet Dragon finish you off, the sooner I can move on with my life."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wait, your Harpies have a pet dragon?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Harpie's Pet Dragon)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "10 out of 10 for observation. I've had that card for, what, four seasons now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What kind of self-respecting dragon lets itself be owned by a freakin' Harpie?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I don't know. What kind of self-respecting dragon lets itself be owned by a loser like Kaiba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Heh, you got a point there. Kaiba's a dork."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Kaiba flying his Blue-Eyes White Dragon jet with Mokuba)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba, my douche-senses are telling me that Joey is mocking me somewhere."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Should I remind you to tell him to go f*ck himself when we get there?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "See that you do."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Yami and Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "If souls aren't real, how are you standing right here 5,000 years after you died?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Lots of stamina."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Stamina?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yup. Got oodles of it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "But you're from ancient Egypt. Didn't you all believe in that wacky stuff?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, way to paint my entire culture with one broad stroke, Yugi. We didn't all believe in life after death. If anything, it was comforting not to think about it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Imagine how pissed my slaves would be in the afterlife."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I guess you're right. Some of the stuff you guys believed in was pretty nuts."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You guys probably would have believed that a God was, I don't know, half-crocodile, half-hippopotamus, and half-lion."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't you insult Ammut. He will eat you with his crocodile face."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Come on, Mai! Take Wheeler's soul down under! To hell, I mean! Not Australia, which is where I'm from!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "You know you're supposed to be British, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "In the original dub, he was trying to do like, a Cockney thing, but everyone thought it sounded Australian, so it was confusing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "But I had so many more jokes about koalas!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Really? You prepared a lot of koala jokes?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Well, okay, one joke."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "What was it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Well, I'm not telling it now, am I?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Mai, snap out of it! I refuse to accept that this is the new you! Except the sexy leather outfit; I can accept that just fine, but the whole being evil thing? Unacceptable!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "You better get used to it, hun. Because this is me now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "But why? What happened to make you turn to the dwork side?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I'll tell you, since you took an interest in something other than my chest for once. (flashback; Mai activates Fairy's Hand Mirror, then equips Harpie Lady with Cyber Shield."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "It attacks and destroys the opponent's Tri-Horned Dragon) After Battle City, I tried making a name for myself on the Duel Circuit."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I took on all comers and knocked them on their asses. Thousands upon thousands flocked from miles around to watch me play what was essentially an elaborate game of Uno."
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "And the winner by means of spamming the sh*t out of an OP like Mirror Force: Mai Valentine!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Mai leaves)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "(narrating) But it wasn't enough. People mocked me! Me! Someone who dedicated their life to being kind of good at a trading card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to bystanders)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Male Bystander",
+      "text": "I can't believe you got your ass kicked by Mai Valentine!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Opponent",
+      "text": "I know! She couldn't even beat Joey Wheeler! And he's shit!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(voiceover) Okay, did you have to include the part of the story where they insulted me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "(voiceover) It's integral to the story."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(voiceover) Fine. Continue."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "(narrating) I was at the end of my rope. All I had was money, fame, friends, and more money. But I felt so empty... except for my wallet; that was still cram-full of money."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Mai braces herself as a motorcycle light flashes in front of her)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Crikey, love! What you doin' hangin' out back here like some daft pommie bastard?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Leave me alone!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Not likely! Giving up is for chumps like that shithead Joey Wheeler! I'm taking you to Dartz. He'll show you true power, you dag!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(voiceover) Hey, come on, enough with the slander already!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Dartz's lair)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "(narrating) He took me to his master. He promised to make me one of the most powerful Duelists known to man. At least I... THINK he did."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "I pwomise to make you one of the most powaful Duelists known to mayn, mayn. Way better than that wookie, Joey Wheewer. He's such shyet."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(flashback interrupted; beat as Joey stares)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "You're not gonna complain this time?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Why, did he mention me or somethin'?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(continue flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "I bestow unto you the gift of the Orichalcamalos! And now your journey towards the dark side is compwete. (laughs as he initiates Mai into the Orichalcos)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(end flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Dartz made me stronger, sexier, and even better at card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, did he give you even more expensive perfume to spray on your Deck?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "That was one time. Besides, last I heard, you've been using that strategy ever since."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I can neither confirm nor deny that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hey! That explains what keeps happening to all my perfume!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(offscreen) And that explains why you stink so bad!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "We just walked through a desert, Tristan! A little swamp pass is forgivable!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Deserts aren't swamps! You're stupid, Téa."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Duke, Rex, and Weevil arriving at Industrial Illusions)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Here we are. Industrial Illusions. You know, I came here five years ago with my Dungeon Dice Monsters game and they rejected it, saying it would never be as popular as Duel"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Monsters, but I went out and did it anyway. And guess what? I sell at least five copies of the game every month, so who's laughing now, Pegasus? (runs into the building)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Rex and Weevil overwhelmed, laughing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Roadhead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Hey, guys! What's going on in there?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Joey and Mai Valentine are playing a card game, and the winner takes the loser's soul."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "You know, for the record, there hasn't been a single person sent to the Shadow Realm as a result of playing Dungeon Dice Monsters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "That's 'cause no one plays it. Also, it's the same exact game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "No, Tristan! Because it's not! Dungeon Dice Monsters uses dice!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I activate my Trap Card, Skull Dice, a card that very specifically requires a dice to play it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Oh, God, look at the time; I have to be somewhere. (runs away crying)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Now I activate Harpie Lady Phoenix Formation! (Mai's card destroys Joey's Panther Warrior and Sheep Tokens)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(everyone gasps, starting from Joey, Téa, Tristan, and finally Valon)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "[http://knowyourmeme.com/memes/idgaf IDGAF]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "It's over, Wheeler. Just like the Harpie Ladies, I will rise like a phoenix from the ashes of my life and burn away all ties to my weak, so-called \"friends\", starting with you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(thinking) Aw, man. (glances at his Duel Disk, which reads that he has 200 LP left) I don't have a monster in my Deck that could possibly help save both my soul and Mai's."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "DARK MAGICIAN GIRL: Yes you do, Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "No, I don't!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician Girl",
+      "text": "Yes, you do! (Joey's Deck glows)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I don't!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician Girl",
+      "text": "Dude, just freakin' look at your Deck already."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wheh? (is transported to the castle in the Duel Monsters Spirit World) What is this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(is transported to the same place with Joey) What happened? Is somebody taking the hobbits to Isengard?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Where the crap is this place?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "This is the dominion of the beasts, Joey. Only the spirits of monsters live here. And occasionally, half-naked busty blondes who dress like wizards. Sexy wizards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, a sword. I can stab people with this. (grabs the sword and tries to pull it off)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician Girl",
+      "text": "You are the one, Joey! The one to hold power over The Claw of Hermos! (Hermos frees himself from his crystal prison)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "A dragon?! I can't stab people with that! (Joey returns to the real world) And now, I Summon my new friend, Hermos!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "What?! Hermos?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "He wha—? He shouldn't even have that card!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "You shouldn't even have that voice."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "And now I'm gonna use my Time Wizard to transform my Hermos into an even more powerful monster! (Hermos absorbs Time Wizard as all bystanders gasp, except for Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I still don't give a f**k."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the light fades, revealing the new fusion as a toy mallet)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What the hell is this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey, Pharaoh, you should say, \"Is that a mallet in your pocket, or are you just happy to see me?\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "But there is nothing in Joey's pocket."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "No, right, but it'll be funny."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I fail to see the humor in misplaced woodworking equipment."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It's just a wisecrack, Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Next time Yugi, a little more wise, and a little less crack."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Duke in the control room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Looks like this is the control room. If I can trick their security system into having cybersex with me, it probably won't notice me unlocking the doors."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(Duke types into a Skype chat with Industrial Illusions Security System) \"Hey, baby, Age Sex Location.\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "The joke's on you, Mai! My Fiend Megacyber uses my stupid cartoon mallet thing to break a hole in the space-time continuum, causing all your monsters to get sucked through a black"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "hole and allowing me to attack you directly! And the best part is, I have no idea how I did any of this."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Do you even read the descriptions on your cards?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wait, there are words on these things?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "I can't koala bear to watch Mai lose her soul!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Seriously? That was your one koala joke?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "(leaps from the balcony) Tie Me Kangaroo Down, Sport! I call upon the power of the Orichalcos to break the seal!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[ANCIENT ATLANTEAN LASER BEAMZ!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Valon succeeds in breaking the seal, knocking Téa and Tristan back)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I continue to don't give a f**k."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to an unconscious Mai)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Don't worry, Mai. You're okay. Much like Australia, the place I come from, which has the second highest human development index in the world."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "You're still supposed to be British."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Rack off, mate! Now 'urry up and get us outta here before they 'ave time to ask us why we need motorcycles when we can teleport!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "(Rafael uses his Orichalcos stone to teleport himself and his allies out of the building)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Curses! Just as I was about to ask about that! (he and his friends cover their eyes in front of the blinding light) (standing in front of an unconscious Joey, thinking) Joey's"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "hurt. And somebody should probably go to him and make sure he's okay. Oh, God, do people expect it to be me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Everyone must be staring at me thinking, \"Why doesn't Yami go over and check on his best friend, Joey?\" Eh... fine."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(walks up to Joey) I guess I'll-- (he takes a step, but Tristan and Téa are the first to run to Joey)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Joey, old pal! Are you okay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Check his pulse, Tristan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, thank God, someone else is doing it. (Téa and Tristan check on Joey)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "For the record, that still counts as me winning the Duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "For the record, Wheeler, you don't count for anything."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Kaiba and Mokuba enter the building)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba! When did you get here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I don't know. Mokuba, check my schedule."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Already did. By the way, it's time for your 4 o'clock telling Joey to go f*ck himself."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Good point. Hey, Wheeler."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Beh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Go f*ck yourself."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Deh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'm nothing if not punctual."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(ending; Respect by Aretha Franklin plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[nah, but seriously, Joey ain't a"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "great duelist]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(over music) Aw, come on, I just won! Kinda."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(stinger; cut to Duke having cybersex with the security system)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(speaks as he types) \"...into your USB drive.\" Huh. It's asking me if I know any erotic games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "edited by [https://www.youtube.com/user/Nowacking Elite3]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "\"Do you know how to play Dungeon Dice Monsters?\" The game that's just like Duel Mons-- Okay, how do I unplug this thing?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(fade to black, further credits)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[Thanks to our $50+ tier Patreon pledgers]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "obeymyshinyrod"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Charles Dooley"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Okeedoku"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Ben Barker"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "rukatofan"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "fedexfan1993"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Vicky Emm"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "James Smith"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Wandergirl108"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Victor Dettlaff"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Chandra"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Luke Vermulm"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Robert Roosingh"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[You can help us make more content at"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "www.patreon.com/littlekuriboh"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "or by continuing to be awesome!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Thanks!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "4x06"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match2",
+      "text": "Mai vs. Second challenger (flashback)   /   Memory Duel unlocked"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Mai vs. First challenger (flashback)   /   Memory Duel unlocked"
+    }
+  ]
+}

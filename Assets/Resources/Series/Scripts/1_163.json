@@ -1,1 +1,874 @@
-{"id": "1_163", "machine": 1, "episode": 163, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Self Destruction", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 163. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Self Destruction\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Self Destruction"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_163",
+  "machine": 1,
+  "episode": 163,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Self Destruction",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 74,
+  "abridgedTitle": "Right In The Feels",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(a graphic similar to that seen in Game of Thrones appears)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "Previously On Card Games"
+    },
+    {
+      "type": "talk",
+      "speaker": "Narrator",
+      "text": "Previously, on Yu-Gi-Oh!..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to the previous episode, when the train falls off the tracks with Yami and Téa on board)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "We're falling!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "There's absolutely no plausible way we can survive this!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the Game of Thrones-style graphic reappears)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "Now On Card Games"
+    },
+    {
+      "type": "talk",
+      "speaker": "Narrator",
+      "text": "This time, on Yu-Gi-Oh!..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to train wreckage, where Yami and Téa have apparently survived)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Holy crap, we survived!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(opening sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami wakes up in a shelter)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "By the many abdominal muscles of ! I dreamed that instead of holograms, all card games were played using virtual reality technology! And they called it...\"\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I don't even think that's a word; such a silly dream."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Téa wakes up)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "And I dreamed that the show actually explained how we survived that train crash."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "How did it go down in your dream?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Well, you see, what happened was, at the last second-- (a wolf attacks her)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Egyptian Jesus!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "( enters the shelter)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kriss",
+      "text": ", down girl!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Who are you, and why are we suddenly in the Alpha and Omega franchise?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kriss",
+      "text": "My name's Kriss, and this here is Skye. She was the one who found you and we can be all best friends. Yay!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Téa, are you certain we didn't die and wake up in one of your fan fictions?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Huh, that does check out. We did start out in bed together and- (Skye attacks Téa again)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Regular Jesus! (Yami and co. approach near a river bank) Oh good, another mysterious side character. That's just what this season needed. More of that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "Welcome, Pharaoh. My name is Ironheart."
+    },
+    {
+      "type": "duel",
+      "speaker": "Pharaoh",
+      "opponent": "Yugi",
+      "rivalPreset": "king",
+      "deck": "menkheru"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Your parents must have been huge fans of Care Bear Cousins. Everybody remember them? Nope? Just me then."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "(hands Yami's to Yami) I believe I found something that belongs to you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "My cards! What are the odds that they would have scattered from the train and landed flawlessly in a neat little pile without any sign of damage?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "Turns out pretty darn unlikely. I couldn't help notice you having one of the cards, . The only one of its kind."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's true. But you should keep it. I am not deserving of its power. You, a random old guy I just met, totally deserving of it. Oh, God, I miss Yugi so much!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I feel like I've lost a part of myself."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "If the loss of another has caused you pain, I may be able to help you. There is a valley nearby that allows you to commune with the souls of others."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "It would be just like talking to your old friend, except you won't be actually doing it unless there's a good chance of you being torn apart by evil spirits."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, that sounds like the exact opposite of what I need right now. Let's do it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "By the way, wasn't there another kid who fell off the train? He's short, bluish-green hair, doesn't have a soul..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "Doesn't have a soul?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, I took it from him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "Why would you do that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "He was asking for it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "Maybe we should go looking for him before we leave on our adventure."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Or we can wait five seconds to see if we can forget about it. (beat) Well, we certainly tied up that loose end."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "Okey-dokey, off we go."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kriss",
+      "text": "We're going to disturb the spirits of the dead! Yay!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the group leaves the river bank; cut to them traveling on a cliff face)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "So, this valley of lost spirits...it's just a short ways out San Francisco?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "Yes. It is inhabited by ancient spirits from a time long past who wander blindly, with nothing to do but walk the same paths over and over, and imagine themselves as they once"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "were in life. Getting out may require you to gamble everything you have."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Are you certain we're not just going to Vegas?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the group arrives at the valley)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "Here it is, the valley of lost spirits."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What will I find down there?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "Only what you take with you. And also, a bunch of really scary ghosts. They're gonna scare the shit out of you, man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Rafael sliding down the cliffside near the train wreck)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Witcher 3! (lands) Dartz told me to retrieve the Pharaoh's soul, so I better find him quick. (cut to train's interior, which is flooded) Hey Pharaoh, are you in there, or not?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "(beat; cut back to Rafael) Well, looks like I was too late. I guess that means I'm the new ."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(off-screen, as an echo) No, it doesn't."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Aha! Found you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Yami at the valley; the ghosts of the Paradox Brothers appear behind him, then vanish)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(thinking) These spirits are testing me. They're forcing me to confront all of my strongest opponents. And also Arkana is here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami travels through the valley as various spirits appear and disappear around him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "BANDIT KEITH: Booooh...in America!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "STEVE THE MARTIAN: Boo, man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arkana",
+      "text": "Dark !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Hug!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Heh-heh-heh-heh. Well, Yugi, now it's time to faced the guilt you felt after taking my soul and sentencing me to an eternity of--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami walks past Weevil, causing him to vanish)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Nah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Téa, Kriss, and Ironheart standing on a cliff, above where Yami is walking)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kriss",
+      "text": "Behold, the denizens of the afterlife are transgressing into the mortal realm! Your friend's spirit is arriving to pass dark judgment upon the Pharaoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yugi's spirit appears in front of Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Zzz...no Grandpa, you can't sleep at the foot of the bed tonight."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi...is it really you? I'm so excited I could just throw my arm at you at a totally unnatural fashion!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(reaches out to touch Yugi, but phases through his body) How very unexpected!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "That's right, Pharaoh. I'm a spooky ghost now. I'm like Danny Phantom, only without the whole being alive part."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I do not know this \"Danny Phantom\" of which you speak, but Yugi, you must listen! I came here to apologize. I wasn't thinking when I d . It was short-sighted of me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I used to be the King of Games, but now standing here before you, all I am is the King of Shames."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You know what? Rafael was right about you. You ARE evil."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Think about it, Pharaoh. All this time, we thought you were the big hero, that you were going to save the world and make everything okay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(leaves Yami's side) Then you crossed a line that should never be crossed."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I apologized for using The Seal of Orichalcos."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Not that. You tried to . And nobody, (a appears on Yugi's arm and Yugi activates it) and I mean nobody, treats my trading card waifu like that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Where did you get that Duel Disk?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I summoned it from the spirit realm."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Does this mean Duel Disks have souls as well? What, is Kaiba sacrificing virgins to make these things?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Seems like the only person with a history of sacrificing people is you, Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "So...you're a virgin."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Is that what you seriously got from that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Téa, Ironheart, and Kriss watching Yami and Yugi from the cliff)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "This is a moment that will echo throughout history. The fate of the world rests on the Pharaoh overcoming his guilt, and learning to embrace all that he has done."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "God, I hope they make out."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "Téa..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Sorry; I mean, I hope they make up...by shoving their tongues down each other's throats."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey, Pharaoh. Know what time it is?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, I don't have a watch on me, but judging by the position of the sun in the sky, I'd say it's around 2 in the--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It's time to Duel!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Aw, come on; how did I not get that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Duel starts)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I this and end my !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "! his face-down monster! (Gazelle attacks Yugi's face-down monster, which turns out to be another copy of Gazelle, and destroys it) Wait, your card was also a Gazelle?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "That's right. Our s are identical because we are identical! (Yugi's hand contains , Dark Magician Girl, , , and )"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Do you know what this means, Yugi?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It means you can't beat me. Because for once, you're playing against an opponent that you can't outsmart!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No, it means we forgot to . Aren't you supposed to shuffle before you Duel someone? We forgot to do that bit."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Uh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You want to start over?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "No need. Not if I play ! Now I can and a new one altogether, kind of like how you discarded me, huh, Pharaoh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "All I did was activate a card that required me to give away your soul and then--oh okay, yeah, seeing it now; pretty much bang-on, yeah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Look at you. Always playing the hero. You weren't just playing with cards this time, Pharaoh. You were playing with people's souls. People's lives."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "So what kind of a hero does that make you, huh? How do you justify what you did back there in that Duel?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well I'm sure the fandom has several theories as to why what I did was perfectly okay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Really? Well, here's a theory I came up with. I call it, \"what happens when Yugi Muto activates The Seal of Orichalcos?\" (activates the card)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, the title seem a little on the nose, but...wait, no! Yugi! You mustn't do this!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kriss",
+      "text": "Yugi activated The Seal of Orichalcos! If the Pharaoh loses, his soul will remain trapped with Yugi's soul for eternity!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "God, I hope their souls make out."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the Seal appears on Yugi's forehead)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Now I'm the main character, motherf*cker!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi, no! This isn't like you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "What can I say, Pharaoh? I guess after all these years of being inside my body, you finally rubbed off on me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to a blushing Téa)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Teeheeheehee."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I the even Darker Magician Girl and the Brainwashed Celtic Guardian!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Celtic Guardian",
+      "text": "I'm so whatever he just said!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Just one more attack and your soul becomes a prisoner of the Orichalcos! Just. Like. Mine."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Alright, I admit it. I'm the worst. I've done terrible things in the past. I cheated at card games. I've allowed my partner to lose his soul to the Orichalcos."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I've even cameoed in Naruto: The Abridged Series. And I feel terrible for all of it. But do you really think all of that just goes away if you just destroy me right now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "All I can do from this point on is try harder. To be a better person. But if you take my soul away, then nobody wins. Please, Yugi! Give me a chance to fix this!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Let me...save both of us."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, hey. I guess there was one card you had that I didn't know about. Humility. Shame that you played it about two Duels too late. Now, attack, Dark Magician Girl!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yugi Tributes Dark Magician Girl for the effect of )"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "This is it, Pharaoh. If I lose this, I lose everything. Yugi, my soul...but if there's one thing I refuse to lose, it's my dignity."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(he screams and activates a face-down card, redirecting the attack with a tornado accompanied by a bounce sound effect from Sonic the Hedgehog)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You did it, Pharaoh! ! That turns that attack back on me and doubles its power! You figured out how to beat The Seal of Orichalcos! This is super-special--agh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(the attack connects, defeating Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami runs to Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi! Don't go into the light, Yugi! (cradles Yugi in his arms) It's probably just and it will make you unable to attack for three turns!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh...I'm proud of you. By winning this children's card game, you've overcome the darkness within your heart."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Truly, winning this Duel has made up for any and all bad stuff you might have done, including sacrificing my soul because you really, really wanted to beat a guy that you just met."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi...don't go..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It'll be alright, Pharaoh. And hey, at least we won't be definitely having a Duel and be separated again next season."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "That would just make this whole character arc completely superfluous, wouldn't it? (vanishes)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(after sobbing for several moments) What the f*ck even is this season?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(ending; theme song of Shaman King plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[so we're just never gonna"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "talk about the fact that"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "there's a portal to the"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "afterlife in California? no?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "okay then.]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "SPECIAL THANKS TO"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Laura Wuestner"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Charles Dooley"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "obeymyshinyrod"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Alice Smith"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Lacrymosai"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Danilo Suarez"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Chandra"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Wandergirl108"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Alisa Fritz"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "grimmydark"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Mura Casardis"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Benjamin Harding"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Joe"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Patreon"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "patreon.com/littlekuriboh"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "4x11"
+    }
+  ]
+}

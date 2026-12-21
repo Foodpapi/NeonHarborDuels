@@ -23,6 +23,8 @@ namespace NeonHarbor
             public string map;
             public int x, y, episode, scene;
             public int sceneOrder;
+            public string beforeFlashback;
+            public int beforeX,beforeY;
 
             // Earlier visits counted a removed line immediately after the walk objective.
             public void UpgradeSceneOrder(int machine, int length)
@@ -126,6 +128,21 @@ namespace NeonHarbor
             data.version=CurrentVersion;
             return data;
         }
+
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        // Keep the normal save object and path intact even when domain reload is off.
+        internal static System.Action BeginPlaytest()
+        {
+            var previous=Current;
+            string oldPath=PathOverride;
+            bool seed=Exists && !previous.ReadOnly;
+            PathOverride=Path.Combine(Application.persistentDataPath,"playtest.json");
+            Current=File.Exists(PathOnDisk) ? Load() :
+                previous.ReadOnly ? new SaveData() : FromJson(JsonConvert.SerializeObject(previous));
+            if(seed && !Exists) Current.Save();
+            return () => { Current=previous; PathOverride=oldPath; };
+        }
+#endif
 
         static SaveData Load()
         {

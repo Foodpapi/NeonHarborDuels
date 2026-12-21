@@ -1,1 +1,1086 @@
-{"id": "1_108", "machine": 1, "episode": 108, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Settling the Score — Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 108. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Settling the Score — Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Settling the Score — Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_108",
+  "machine": 1,
+  "episode": 108,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Settling the Score — Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 52,
+  "abridgedTitle": "Seto Kaiba vs. The World",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Standard Flying Cards Opening. Cards include the creators of Naruto Abridged on a roller coaster, Rebecca Black, Mike Haggar, Conker, and Leonardo DiCaprio)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yu-Gi-Oh! is now 10 years old! That's around twice as old as the average fan of this show!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to Kaiba and Mokuba looking at \"Tristan\", who is on a rooftop)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Hey, I know that guy! Yeah, that's the funny guy who says the funny things. Hey funny guy! Say some funny things!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "\"TRISTAN\": I'm going to kill youuuuuuuu! (jumps down and hits ground with a wooden stick; Kaiba jumps away just in time)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Ohohohohoho. Man, you are funny. The way you tried to kill me and all. Haha. Ah. Hey, do the line about your voice—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Aaaaaaahhhhhh— (keeps swinging, Kaiba keeps dodging)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(While dodging) God, you're funny! Ohohoh— Okay hold on. (throws a card at Tristan's stick)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It's Tristan! He's alive! And he has a stick!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Tristan! Put down the stick! Remember what happened with the scissors?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I'm not Tristan, you fool! I am ... Evil Tristan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(dramatic music sting plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(emerges from the bottom-right corner of the screen) [http://www.youtube.com/watch?v=bMEAU2AGQRU Snot him!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Opening Title Sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I don't think that's really Tristan, you guys. He seems ... different, somehow."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You're right, Duke. Just look at his hair! It's so pointy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "No, that's always been like that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh. Right. Well, just look at his vacant expression!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Again Yugi, it's always been like that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "But his voice is so weird!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Yugi, do you pay any attention to your friends?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, of course I do! ...uh... um... uh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Duke—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Duke! Right. I knew that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Reconsider this, Kaiba! Hyyyaaaaaahhh! (lunges again)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Grabbing a pipe. (grabs metal pipe and holds it in front of him) Come at me, bro."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Evil Tristan knocks pipe out of his hand, the pipe clatters to the ground)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well, that was highly improbable."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Perhaps you should have reconsidered your choice of weapon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Ohhhh, it's Nezbitt. What, are you still not over the whole \"blowing up your research lab\" thing?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "The circle is now complete. When I left you, I was but the learner. Now I am the guy kicking your ass with a stick. The irony—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "ROBOT MONKEY: That's my line, you thieving robot jerk!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Joey, use Tackle!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Joeyjoeyjoeyjoeyjoeyjoeyjoey Joey! (\"Tristan\" is kicked through a wall) I warned him, using a stick is just asking for trouble."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Joey, you just shoved him through a building."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "So?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "So... are you on steroids? If so, could I have some?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(\"Tristan\" appears riding a motorcycle)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, is that a Honda?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "No, his name's Tristan."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "No, I mean— oh, never mind."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Evil Tristan grabs Mokuba)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Oh hey Tristan— (\"Tristan\" hits Mokuba) Gack! (Is knocked out)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I'm taking your brother for a ride, Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You don't know what you're doing, Nezbitt! Mokuba gets travel sick really easily!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Mokuba vomits offscreen)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(Offscreen) Aw come on, I just got this body."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Don't worry Kaiba, we'll get your brother back, all we have to do is stick together..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Kaiba reappears riding a motorcycle)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Eat it, nerds! (Motorcycle speeds out of sight)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Ok, since when did this show become amazing?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to Kaiba riding his motorcycle, singing along to the lyrics of \"You're Not Me\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "♪Dooooooooon't say if I were you, (Say if I were you)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Or tell me what to do, (Tell me what to do)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "How things would be if you were in my shoes,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "'Cause you're not me!♪"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Motorcycle takes a hard turn and blows up, Kaiba appears unharmed) Ugghh! It's a good thing I'm Seto Kaiba, or that might've actually hurt me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Guys, it's so good to see you again! I missed you so mu— (revealed to be actually making monkey sounds)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "What the hell is this thing?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(shouting) Well, one thing's for sure. It definitely isn't Tristan. Because he is in the Shadow Realm. Or dead. One or the other."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Wait, why can't you guys understand what I— (monkey sounds)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(Still shouting) But since Tristan isn't here, let's all talk loudly about the things that we hated about him. That way we'll be honoring his memory, and laughing at his expense."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Just like the old days."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "You guys, I'm right here!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(Still shouting) Shut up, robot monkey! I hate you almost as much as I hated Tristan, which is a lot!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(scene cuts to Leichter, in a longcoat wearing glasses and a hat, and Kaiba, with \"Big 5 Leichter Theme\" playing in the background, and a wall of fire separating them)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "(cackles) Well I say, it looks like we meet again, Mr. Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh look, another person I'm supposed to care about."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "Mr. Kaiba, I do declare, you have a worse memory than my grandpappy's goldfish! Boy, I say boy! Boy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh hey, it's Leichter. I'd recognize those unnecessary Southernisms anywhere. Let me guess, you're one of Noah's Seven Evil Ex-Boyfriends."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "Don't, I said don't play dumb, Mr. Kaiba! I was your father Gozaburo's right-hand man, and newly appointed Head of Localization."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Don't you mean Americanization?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "It's called \"Localization\", Mr. Kaiba. Because I do declare, there is only one country that matters when it comes to translating stuff, and that's: Americalanavania..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "I mean America. Let me give you an example. (Rice ball appears in bottom-right corner of screen) You see this rice ball? (Rice ball turns into a hamburger) Now it's a burger."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "(Turns into cheeseburger) And now it's a cheeseburger! You see, Mr. Kaiba, it's the added dairy that makes it truly American."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Huh, that reminds me. Whatever happened to Bandit Keith?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cuts to Bandit Keith in a bar, with \"Don't Stop Believing\" by Journey playing in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "BANDIT KEITH: (snores) In America..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cuts to Mokuba passed out on a couch)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Rise and shine, Mokuba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(groans) Ok, who kidnapped me this time? Wait, it's Season 3 so it must be—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "(laughs sadistically) Me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Noah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "That's right, Mokuba. I've captured you and there's no escape!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "'Kay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "That's it? Just \"'kay\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Well, I'm kinda used to it by now. Hey, d'you have any snacks in here? Aha, I like food."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "No ... I don't—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Well, all my other kidnappers gave me snacks. Pegasus took me on a picnic, Marik gave me pizza..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "You're supposed to be begging for mercy, not snacks!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(shrugs) I guess you're just not as cool as all the other kidnappers."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "(Glances distractedly) I think I might have some week-old doughnuts in the fridge..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Awesome! Now this is a kidnapping!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cuts to Kaiba and Leichter, now in the form of Jinzo)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Duel me, you... (looks at Leichter's Jinzo body in confusion) uh... weird... cyborg... kind of... burn victim person."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "Very well, Mr. Kaiba, but I don't suppose you're aware of Jinzo's special effect now, are ya?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Enlighten me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "Let's say you had your motorcycle, Mr. Kaiba, and for the sake of argument, imagine we were both dueling while riding said motorcycle. How'd you describe that situation?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Uh... I don't know. Card games on motorcycles?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Jack Atlas pops in)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Jack",
+      "text": "CARD GAMES ON MOTOR— (Leichter shoots laser beams out of his eyes, Jack explodes) WHAT THE—?! AAH!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "(chuckles) I have been waitin' a whole year for that!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh no! Jinzo has the power to destroy Internet memes! But my deck, it's almost completely filled with Internet jokes and references!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "Boy, I say boy, Mr. Kaiba! I do declare, it looks like the rules... just screwed you! (points dramatically and cackles)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Uh, that doesn't even work."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cuts to Noah and Mokuba watching Kaiba duel Leichter)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Now, Mokuba, do you see how pointless it is to resist my—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "This is boring! Can we switch over to SpongeBob?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "SpongeBob?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "My other kidnappers always let me watch cartoons. And they let me stay up till midnight!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Fine, you can watch SpongeBob."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Yay! (munches on doughnut) Best kidnapping ever!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cuts to Yugi and friends in a truck)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "♪ 99 Duel Monsters cards on the wall, 99 Duel Monsters cards! Take one down, trade it around, 98 Duel Monsters cards on the wall! ♪"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Guys, I hate this song!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cuts to Kaiba and Leichter)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "Now, I summon my magical Moe Missile Maiden! And ain't she cuter than a teddy bear wrapped in puppies?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "God, I hate cute."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "Boy, I say boy, Mr. Kaiba! I hafta ask, how's it feel knowin' you're about to lose everything?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I never lose, Leichter!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey Kaiba, are you losing? I mean, I know how much you hate when that happens. After all, I've beaten you so many times. So are you losing right now? Is that what's happening?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Did you already lose and you're just too embarrassed to admit it? Is the other guy winning? Kaiba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I never lose!! Not since I defeated my stepfather in a game of wits when I was only a child."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(voiceover) So are you losing or not?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "GOZABURO: Seto, I don't want you to think I'm an unreasonable man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Too late for that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "SHUT YOUR MOUTH YOU LITTLE INGRATE!! ...I mean, beloved son of mine. Tell me, Seto, what would you do if I were to put you in charge of KaibaCorp?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well, the first thing I'd do is ... (Like a Boss starts playing in the background, and scene repeatedly cuts to footage befitting Kaiba's lyrics)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "Screw the rules! (Like a boss)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "Summon a dragon! (Like a boss)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "Invent a Duel Disk! (Like a boss)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "Jump out the window! (Like a boss)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "Rescue my brother! (Like a boss)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "Hang up the phone! (Like a boss)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "Impressed by rocks! (Like a boss)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "Collect the God Cards! (Like a boss)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "(Obelisk's mouth moves with the line \"Like a boss\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "Fly a jet!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(in passenger seat) Like a boss!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Write a cheque! (Like a boss)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "(Cheque also reads \"Like A Boss\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "Land in a jetpack! (Like a boss)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "(Cut back to Chibi Kaiba)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "Be an asshole! (Like a boss)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "Well, Seto, your song parody has not fallen on deaf ears. I'm giving you the opportunity to prove that you can run this company. Hobson, give Seto his gift of ten million dollars."
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "What am I supposed to do with this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "This time next year, I want you to pay me back ten times the amount I'm giving you. Only then will you earn a place in the club of corporate scumbags."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hobson",
+      "text": "(Sounding like The Hulk) Hobson recommend investing in Internet stock."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "(Cuts to Chibi Mokuba and Chibi Kaiba talking)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "What are you gonna do, Seto?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'm going to buy 51% of the shares in a company that treats its employees like family."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "You mean like Disney?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No, Mokuba, nothing like that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "Dreamworks HQ"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dreamworks Executive",
+      "text": "Are you out of your mind?! You're asking me to buy the company from you for ten times the amount it's actually worth!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That's right."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dreamworks Executive",
+      "text": "Why would we ever agree to that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Because if you don't, I'll force your company to produce lame uninspired animated movies starring B-list celebrities that blatantly rip off vastly superior Pixar movies."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dreamworks Executive",
+      "text": "But we already do that!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh! (beat) Umm... (Pulls out a gun, speaks quickly) Gimme the money."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "(Cuts to street with money raining over Chibi Kaiba)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(voiceover) Even though I successfully bullied that company into giving me the money, it wasn't enough. I had to go after KaibaCorp itself."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "(Cuts to Chibi Kaiba speaking with Gozaburo)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "This company will belong to me, old man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "That's where you're wrong, Seto! You don't have enough shares to take over my company."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Think again, Gozaburo! I'm giving my shares to my big brother."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba, you don't have any shares."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I don't?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Of course not, you're like five! The only other shareholder is—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hobson",
+      "text": "Hobson give shares to Seto!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "Hobson, how could you do this to me? After I picked you up from the gutters—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hobson",
+      "text": "Hobson regret nothing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Now, I'm the owner of KaibaCorp. My first order of business: Build the ultimate theme park! All I need is a name..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hobson",
+      "text": "Hobsonland!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(Quickly) Yeah, I'll think about it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hobson",
+      "text": "Yaaaaaay!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "(End flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And that, Leichter, is why I always win!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(off-screen) Did you lose yet?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Shut up, Yugi!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "You turned your back on your own brother, became a corporate scumbag—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, okay, I'm an asshole. What's your point?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "My point, I say, my point is you have nothing left to defend yourself. Your deck is a useless mess of memes. And my Satellite Cannon is almost fully charged, Mr. Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "(Cut to left half of screen having half of Leichter's real face, and the right half having Jinzo's face) It is time to say good night."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I don't think so. You see, while I was distracting everyone with that flashback, I went on the Internet and started posting this everywhere."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(A Lolcat picture appears, with the caption \"I CAN HAS RIZEBALL?\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "Mr. Kaiba, I say, what is that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It's the new Internet meme I created; I call it \"Lolcalizations\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "All you have to do is (One Piece scene appears in the card Kaiba holds up) take a picture and then (4kids version of same scene appears in its place) \"lolcalize\" it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "(nervously) But that's my job!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Not anymore, Leichter, now it's the Internet's job."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "But that means—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That's right; you, Leichter, are an Internet meme!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Man, Kaiba \"lolcalized\" the crap out of that guy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Heh heh heh, \"lolcalizations\" for the win! (Joey's face turns into an emoticon) Kittyface!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "(scared) No! Mr. Kaiba, please, stop! If you keep using it, it'll go viral!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Check the video comments, Leichter; it already has!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "(steams and falls down) NO! I was so close to finally escaping this digital dungeon! You'll never see your brother again, Mr."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lector",
+      "text": "Kaiba; however, (becomes digitalized) I'll be baaaaaaack!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Duh, winning!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "(Ending: Reprise of \"You're Not Me\", without Kaiba singing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Captions",
+      "text": "[hobson pursued his dream of becoming a professional wrestler]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "[it turns out most of them aren't nearly as articulate as him]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "[https://twitter.com/hashtag/kaibaswinning #kaibaswinning]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "(Fade to black, after a while, [http://www.nyan.cat Nyan-Cat] plays with Joey as Nyeh Cat, \"Nyeh\" being said along with the tune.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "NON-STOP NYEH CAT!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "(Post Ending: Bandit Keith still drunk at the bar, \"America\" by Neil Diamond playing in background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bandit Keith",
+      "text": "(incomprehensible) ...Coming to America... I love this song..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "(fade to black)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[blooper]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Pegasus took me on a picnic... Pah bah poop... Marik took me on a pizza— whaaat, no, he didn't do that!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Flashback to Kaiba's childhood)",
+      "text": "3x06"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Kaiba vs. Lector   /   Memory Duel unlocked"
+    }
+  ]
+}

@@ -1,1 +1,956 @@
-{"id": "1_149", "machine": 1, "episode": 149, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Deja Duel! – Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 149. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Deja Duel! – Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Deja Duel! – Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_149",
+  "machine": 1,
+  "episode": 149,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Deja Duel! – Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 67,
+  "abridgedTitle": "Toon Pangs",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "This episode features a lot of angst and whining. In other words, it's a Kaiba episode!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(a car is moving down the highway)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TRISTAN: I can't believe we're in London! The Tower Bridge sure is pretty!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: Tristan, you know full well that's the Golden Gate Bridge."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Don't be ridiculous. Magneto killed that bridge in X-Men 3: The Last Stand."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, Téa. Too soon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Eh, that bridge is overrated. It takes too long to get anywhere. And it's not even that funny."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(telepathically) As Pharaoh, I created the original bridge. It was terrible and barely worked. But it was the only one around, so everyone loved it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Man, bridges sure have come a long way since then, huh, Yami?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Nah, they've all been replaced by Let's Players."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Bridges are SO 2006."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(title sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Kaiba flying his Blue-Eyes White Dragon Jet)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I have to beat Pegasus in a card game so that he'll stop making fun of me. Also, to save my company's stock, but mostly the other thing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Uh, hey, bro? We accidentally flew over a Third World country back there."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "The local inhabitants saw us and mistook us for a vengeful dragon god, so now they're burning everything to appease us."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Tell them their dragon god demands an offering of trading card booster packs."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the jet lands at the balcony of Pegasus Castle)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "U-uh, they don't have any radios, Seto."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Improvise, Mokuba. Improvise. (jumps out of his jet) Dramatic exit! Using my technical skills, I designed the perfect jet plane."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Then I got bored with that and designed this absurdly expensive toy instead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "And to think, people call you a deluded egomaniac."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(a compartment on the jet's side opens, then ejects Kaiba's briefcase)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, check it out. The head doubles as storage for my briefcase. How useless is that? I am literally flying around inside an action figure!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(the castle doors open) Dramatical entrance! Being back at Pegasus's castle reminds me of Season 1, (he and Mokuba walk through the castle corridors) back when our writing was"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "much better and we didn't make any stupid, childish jokes like we do now. (both arrive at Pegasus' Dueling arena)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Spice Girls!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "BANDIT KEITH: Ben Affleck!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Shut up, Mokuba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I'm a furry."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And I'm gay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(end flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "We were far more subtle back then."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Yeah, you're right about that, Se--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Shut up, Mokuba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Pegasus enters)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Well, well, well. If it isn't the adorable little billionaire and his pathetic runt of a brother."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "How dare you talk about Mokuba like that?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "I wasn't talking about Mokuba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That's not possible! I'm the adorable one!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Keep telling yourself that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Kaiba-Boy, you haven't changed. You were always so easily riled up."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'm not easily riled up."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Then you won't mind me telling you that once I win this Duel, I plan to turn KaibaCorp into a company that specializes in children's trading cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It already does tha--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "For actual children."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "How dare you, Pegasus! You're a maniac!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Are you ready for the rematch of the century, Kaiba-Boy? Seto Kaiba. Maximillion Pegasus. Fox only. No items. Final Destination."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "See what I mean about the writing these days?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Yeah, we never did that before."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'll take you on, Pegasus! But first, let me update my iTunes. (pulls a cable out of his Duel Disk and attaches it to his side of the arena)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Why do you have iTunes on your Duel Disk?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, you know, just in case a cheesy montage breaks out and I need some terrible '90s teen music to play through it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Your taste in music is as bad as your taste in Duel Monsters cards, Kaiba-Boy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "If you wanna be my lover, you gotta get with my Blue-Eyes White Dragon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Is that a promise?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No, I was just cleverly turning the lyrics of your favorite song against you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "(plays Toon World) Your shiny beast certainly is impressive, Kaiba, but as you well know, only a Toon-Type monster can destroy one of my Toons."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[actual 4kids dialogue]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'm not going to let a technicality stop me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Oh, a technicality, like, the rules of the game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, those things are annoying."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Well then, maybe this will stop you. (All Star by Smash Mouth plays) I activate the Shrek [https://www.youtube.com/watch?v=auEA9Ay6G0o is love, Shrek is life] card!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Looks like this card game is ogre before it even began."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(his Duel Disk reads \"Shrek\" instead of his LP count) I told you my '90s music would come in handy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "And now I Summon Blue-Eyes Toon Dragon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You turned my dragon into a cartoon! Now nobody will be able to take it seriously!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Didn't you arrive here in a ridiculous dragon-shaped jet plane?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I don't know what you'--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "And aren't your bedsheets Blue-Eyes White Dragon themed?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I can neither confirm nor deny--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "And don't you like to secretly play dress-up and call yourself Blue-Eyes White Dragon Man? (holds up the Kaibaman card, with mirrored artwork)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It's Kaibaman! And I don't even do that, ever! So shut up!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "(wags a finger tauntingly) You may like to pretend to be Kaibaman, Kaiba, but you'll always just be Kaiba-Boy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Grr, that does it! I activate Charm of Lamentation! This allows me to draw cards any time I attack and fail to destroy one of your monsters, which means I can just keep drawing"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "cards until I win!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Won't you lose if you draw all your cards?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "God damn it, stop bringing up the rules! It's like this game matters to you, or something."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Toon Blue-Eyes, attack Kaiba-boy's Life Points directly!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I activate Negate Attack! Negate Attack is a card that, when activated, prevents your monster from being able to--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Are you... explaining Negate Attack to me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, I mean, do you even know what it does?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Everyone does. It's right there in the name. It negates an attack."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Don't try n' fool me with your psychic mumbo-jumbo, Pegasus!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "(with Blue-Eyes Toon Dragon laughing) I don't have to be psychic to know what f*cking Negate Attack does."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'll negate your face in a second!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Not before you're done explaining it to me for three hours, I'm sure."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Speaking of explanations, I think I'm owed one. You brought me out here to the middle of nowhere to Duel me under bizarre circumstances."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And now you've spent the whole Duel Summoning the same monsters you used back in Season 1. You're a lot of things, Pegasus, but predictable isn't one of them."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Ooh, Kaiba-Boy, you've found me out! I've been a bad little boy! Naughty, naughty Pegasus!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Subtle isn't one of them either."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Get ready for a surprise, Kaiba-Boy! (tears off his clothes to reveal himself as Alister)"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Kaiba vs. Alister   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Finally, I can stop doing that ridiculous voice!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I don't know who you are, but that's a still more impressive reveal than Kylo Ren."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "The name's Alister. And I'm about to drop you like a bad habit!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "From the sounds of your voice, that's not all that's about to drop!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Behold, The Seal of Orichalcos! Not only does it give my monsters the strength they need to defeat you, but now whoever loses this Duel will also lose their soul!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Neat; did you come up with all that for your third grade creative writing class?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "No."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, my bad. Second grade?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "I never had the chance to go to school! Because you took that from me, Kaiba! (clutching a burned Dyna Dude figure) Just like you took my my little brother."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[actual 4kids dialogue]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(slurred speech) Explain yourself now!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "(slurred speech) Okay, I will! (flashback; cut to a town being blown up by tanks) Seven years ago, my country was at war with another country!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(interrupts flashback) Hold on. What countries are you even talking about?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "It doesn't matter."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Um, it actually kind of does! Otherwise, how am I supposed to know where you were or what was happening?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Look, there was a vague conflict between two rival nations! That's all you need to know!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Your backstory is already too confusing and convoluted! You're an anime villain, alright."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[actual 4kids dialogue]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "The enemy wouldn't give up. Not till they won."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Did the enemy have a name?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "(continue flashback; the tanks still reign destruction)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Stop asking for important details and just let me tell my stupid, heavy-handed story!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "(cut to a war camp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Okay, sorry!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Man, I really wish that random country wasn't attacking our random country."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mikey",
+      "text": "If only we knew what country it was. Then we could ask them to stop."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Don't worry, Mikey. One day, when my voice finally breaks, I'll have the power to stop this war and bring peace to wherever the hell this is!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "(explosion; refugees flee)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mikey",
+      "text": "The enemy's attacking!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "(grabs Mikey and runs) Come on, Mikey! I'll get you to safety!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "(cut to soldier piloting a tank)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Soldier",
+      "text": "Hey, kids. Ever ridden in a tank before?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Eh, it seems kind of dangerous."
+    },
+    {
+      "type": "talk",
+      "speaker": "Soldier",
+      "text": "I'll let you sit in front and blow the horn."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "I don't think tanks have a--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mikey",
+      "text": "I wanna blow the horn!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Mikey, no!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "(a fleet of military helicopters fire missiles at the tank Mikey is in, destroying it in an explosion and knocking Alister away from it)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "He never even got to blow the horn. It was on that day that I swore vengeance upon the country that murdered my brother."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Then I realized that I had no idea which country was attacking us. So instead, I decided to blame it on the first person I saw: Gozaburo Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "(end flashback) Because war, war never changes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And neither does your voice."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Because of your stepfather, my brother was killed! Also, the explosion caused my testicles to retreat back inside my body. And now I sound like this forever!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "At least you had a brother! I don't even know where mine is!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I'm up here, Seto!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Sometimes I can still hear his shrill, annoying voice."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Seto, I can't find the bathroom!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I miss him so much."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I'm just gonna pee over the edge, okay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "You'll be missing more than that when I use your very own Blue-Eyes White Dragons to wipe out your remaining Life Points!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Damn it! You know, around this time, I bet Yugi would tell me to believe in the heart of the cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "(Kaiba gets ready to draw his next card)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "DARK MAGICIAN GIRL: Kaiba! You must believe!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yugi! You sound even girlier than usual. (is transported to the castle at the Duel Monsters Spirit World)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician Girl",
+      "text": "You have been chosen, Kaiba! You shall champion the mighty dragon, Critias!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Normally, I refuse to listen to magical disembodied voices on principle, but since there's a dragon involved, I'll break that rule this one time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician Girl",
+      "text": "Now, Kaiba! Become one with the almighty beast!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(grabbing the sword plunged into the crystallized Critias) Don't mind if I do."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "(cut to close-up of Kaiba's eye as Careless Whisper by George Michael plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician Girl",
+      "text": "Uh, no! No, no, I just--I just meant bond with it spiritually--ugh, jeez, why does everybody want to have sex in front of me?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "(cut back to Yugi and his friends; Yugi's The Eye of Timaeus card glows)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "What the-- This thing is a shiny? I'd better update my online auction."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "(cut back to Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Now I use Fang of Critias to merge my dragon with my Crush Card Virus!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Wait a moment, did you just fuse a Trap Card with a monster?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, so?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "That's against the rules, isn't it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Screw the rules, I have a Doom Virus Dragon! (beat; coughing in the background) Oh, shoot, did I just kill that joke?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "(slurred speech) Just like you killed my brother!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I didn't do that! But I will kill your Life Points! Attack, Doom Virus Dragon! (Doom Virus Dragon attacks)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Sorry, Kaiba! But I activate Contagion of Madness, causing us both to lose!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "(Kaiba is knocked back, landing on his butt)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Ow, my butt!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Seto, your butt hurt again!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That's my secret, Mokuba. I'm always butthurt. Now that I have this card, I can finally beat Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician Girl",
+      "text": "Uh, Kaiba, you must use the dragon Critias to save the world."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(looking back at The Fang of Critias) Hmm... defeat Yugi or save the world. Defeat Yugi... save the world. Hmmmmmmmmmmmmmmm..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "(ending; War by Edwin Starr plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "[Thanks to our $50+ tier Patreon pledgers]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "Dan Timmins"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "Daniel Nye"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "Jaber Al-Eidan"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "Wandergirl 108"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "Charles Dooley"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "[You can help us make more content at"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "www.patreon.com/littlekuriboh"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "or by continuing to be awesome!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "Thanks!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "(stinger; cut to Kaiba still contemplating on what to do with his new card)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "...mmmmmmmmmmmmmmmmmmmm..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "created by littlekuriboh"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "edited by [https://www.youtube.com/user/Ezekieru ezekieru] and [https://www.youtube.com/user/1KidsEntertainment 1kidsentertainment]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena rises up)",
+      "text": "4x04"
+    }
+  ]
+}

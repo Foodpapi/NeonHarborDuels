@@ -399,7 +399,7 @@ namespace NeonHarborDuels.Bootstrap
 
         // -------------------------------------------------------------- helpers
 
-        private void ShowScreen(string name, Color background, Func<Transform, IGameScreen> build)
+        private void CloseScreen()
         {
             if (currentScreen != null)
             {
@@ -412,7 +412,28 @@ namespace NeonHarborDuels.Bootstrap
                 UnityEngine.Object.Destroy(currentScreenObject);
                 currentScreenObject = null;
             }
+        }
 
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        internal bool JumpForPlaytest(int machine,int episode)
+        {
+            if(!NeonHarbor.DebugTools.DeckDebugAccess.Enabled || SaveData.Current.ReadOnly ||
+                Resources.Load<TextAsset>($"Series/Scripts/{machine}_{episode}")==null) return false;
+            CloseScreen();
+            if(!NeonHarbor.Crown.Simulation.SeekEpisode(SaveData.Current,machine,episode)) return false;
+            NeonHarbor.Series.YugiWorldScreen.ResetVisit();
+            SacredRpg.Boot();
+            SacredRpg.EnsureSave();
+            SaveData.Current.Save();
+            if(machine==1 && episode==1) ShowYugiWorld();
+            else ShowSeriesWorld(machine);
+            return true;
+        }
+#endif
+
+        private void ShowScreen(string name, Color background, Func<Transform, IGameScreen> build)
+        {
+            CloseScreen();
             currentScreenObject = UIFactory.CreatePanel(uiRoot, name, background);
             currentScreen = build(currentScreenObject.transform);
         }

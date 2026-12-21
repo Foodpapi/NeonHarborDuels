@@ -23,6 +23,7 @@ namespace NeonHarbor.Series
         [Serializable] sealed class Scene
         {
             public string type, speaker, text, opponent, deck, label, to, rivalPreset, map, memoryId;
+            public int sourceIndex = -1;
             public bool advanceOnLoss = false, shadow = false;
         }
 
@@ -60,6 +61,7 @@ namespace NeonHarbor.Series
         Button nextButton;
         GameObject walkMarker;
 
+        EpisodeTrack track;
         Episode episode;
         int sceneIndex, episodeNumber;
         SaveData.Visit visit;
@@ -100,6 +102,19 @@ namespace NeonHarbor.Series
                 visit.UpgradeSceneOrder(machine, Simulation.Length(machine-1));
                 if (machine == 1 && episodeNumber == 2 && visit.sceneOrder < 2)
                     visit.scene = 0; // The old three-duel template has no equivalent checkpoints.
+                if (track != null && visit.sceneOrder < 3)
+                {
+                    int original=visit.scene;
+                    visit.scene=Math.Max(0,Array.FindIndex(episode.scenes,x=>x.sourceIndex>=original));
+                    for(int i=visit.scene;i>=0;i--)
+                        if(episode.scenes[i].type=="travel")
+                        {
+                            visit.map=episode.scenes[i].map;
+                            visit.x=visit.y=0;
+                            break;
+                        }
+                    visit.sceneOrder=3;
+                }
                 // An old final checkpoint may already be past the last duel.
                 if (visit.scene == episode.scenes.Length && episodeNumber == Simulation.Length(machine-1))
                 {
@@ -116,7 +131,7 @@ namespace NeonHarbor.Series
 
         void Remember()
         {
-            visit.sceneOrder = 2;
+            visit.sceneOrder = track == null ? 2 : 3;
             visit.map = map.id;
             visit.x = Mathf.FloorToInt(playerCenter.x / TilePx);
             visit.y = Mathf.FloorToInt(playerCenter.y / TilePx);
@@ -132,6 +147,16 @@ namespace NeonHarbor.Series
             episode = asset == null ? null : JsonConvert(asset.text);
             sceneIndex = 0;
             walkMap = episode?.scenes != null && episode.scenes.Length > 0 ? episode.scenes[0].map : null;
+            track = machine==1 && episode?.scenes!=null ? EpisodeTrack.Get(number) : null;
+            if (track!=null)
+            {
+                if (track.count==episode.scenes.Length) StageEpisode();
+                else
+                {
+                    Debug.LogError("Rebuild StageMachineOne.py for changed episode "+number);
+                    track=null;
+                }
+            }
             // Old exports repeated one generic conversation and often targeted an absent NPC.
             // Keep authored scenes intact. Give each placeholder a reachable contact before its match.
             if (episode?.scenes?.Length == 5 && episode.scenes[0].text?.Contains("machine drops you") == true)
@@ -179,6 +204,60 @@ namespace NeonHarbor.Series
                     episode.scenes[2]
                 };
             }
+        }
+
+        static string TaskLabel(EpisodeStage set,string target) => target switch {
+            "Videotape"=>"Play the videotape", "Puzzle piece"=>"Recover the Puzzle piece",
+            "Life ring"=>"Grab the life ring", "Rooftop stairs"=>"Find a way down",
+            "Bell rope"=>"Ring the church bell", "Receiver"=>"Pick up the receiver",
+            "Joey Wheeler" when set.place=="sea"=>"Swim out to Joey",
+            _=>(target==set.goal?"Inspect ":"Talk to ")+target
+        };
+
+        void StageEpisode()
+        {
+            var staged=new List<Scene>();
+            var original=episode.scenes;
+            EpisodeStage prior=null;
+            for(int j=0;j<track.stages.Length;j++)
+            {
+                var set=track.stages[j];
+                int end=j+1<track.stages.Length ? track.stages[j+1].at : original.Length;
+                if(prior!=null && !prior.flash && !set.flash)
+                    staged.Add(new Scene {type="walk",map=prior.Id(episodeNumber),to="Exit",
+                        label=episodeNumber==3 && prior.place=="pier" ? "Board the liner" :
+                            episodeNumber==3 && set.place=="sea" ? "Dive in after Joey" :
+                            episodeNumber==3 && prior.place=="sea" ? "Return to the ladder" :
+                            "Go to "+set.title,sourceIndex=set.at-1});
+                staged.Add(new Scene {type="travel",map=set.Id(episodeNumber),sourceIndex=set.at});
+                for(int i=set.at;i<end;i++)
+                {
+                    if(set.tasks.TryGetValue(i,out string target))
+                        staged.Add(new Scene {type="walk",map=set.Id(episodeNumber),to=target,
+                            label=TaskLabel(set,target),sourceIndex=i});
+                    var line=original[i];
+                    if(line.type=="travel" || track.skip.Contains(i)) continue;
+                    if(track.overrides.TryGetValue(i,out var speech))
+                    {
+                        line.speaker=speech.speaker;
+                        line.text=speech.text;
+                    }
+                    line.sourceIndex=i;
+                    if(line.type=="talk" && !track.speakers.ContainsKey(line.speaker??""))
+                    {
+                        string cue=(line.text??"").Trim(' ','(',')','.').ToLowerInvariant();
+                        if(cue is "flashback" or "end flashback" or "flashback ends" or "end flashbacks"
+                            or "intro" or "end" or "back to present" or "back to present day"
+                            or "flashback starts" or "flashbacks end" or "on deck") continue;
+                        line.speaker=set.title;
+                    }
+                    staged.Add(line);
+                }
+                prior=set;
+            }
+            // Leave the closed sets on a connected map even when the last event was a duel.
+            staged.Add(new Scene {type="travel",map="yugi_classroom",sourceIndex=original.Length});
+            episode.scenes=staged.ToArray();
         }
 
         static readonly Dictionary<int,string> interludes = new Dictionary<int,string>();
@@ -288,6 +367,10 @@ namespace NeonHarbor.Series
             map = RpgMap.Load(id) ?? RpgMap.Load(startMap);
             if (background != null) UnityEngine.Object.Destroy(background);
             background = RpgArt.Render(map);
+            bool pier=map.tileset=="LinerPier";
+            var box=dialoguePanel.GetComponent<RectTransform>();
+            box.anchorMin=new Vector2(.05f,pier ? .59f:.03f);
+            box.anchorMax=new Vector2(.95f,pier ? .94f:.38f);
             mapImage = CreateRaw(worldRoot, "Map", background,
                 new Vector2(map.width * TilePx, map.height * TilePx), Vector2.zero);
 
@@ -309,16 +392,32 @@ namespace NeonHarbor.Series
                     new Vector2(CharacterSize, CharacterSize),
                     new Vector2(spawn.x * TilePx + TilePx * 0.5f, spawn.y * TilePx + TilePx * 0.5f)
                         - new Vector2(CharacterSize * 0.5f, CharacterSize * 0.5f));
-                Label("NpcName", spawn.name, 17, new Color(1f, 0.95f, 0.8f), TextAnchor.MiddleCenter,
+                if(map.tileset=="LinerSea" && spawn.id.StartsWith("actor"))
+                {
+                    image.uvRect=new Rect(0,.32f,1,.68f);
+                    image.rectTransform.sizeDelta=new Vector2(CharacterSize,CharacterSize*.68f);
+                }
+                if(spawn.id=="exit" && map.tileset?.StartsWith("Liner")==true)
+                {
+                    image.rectTransform.pivot=new Vector2(.5f,.5f);
+                    image.rectTransform.anchoredPosition+=Vector2.one*(CharacterSize*.5f);
+                    image.rectTransform.localRotation=Quaternion.Euler(0,0,map.tileset=="LinerDeck" && spawn.y==7 ? -90:90);
+                }
+                else Label("NpcName", spawn.name, 17, new Color(1f, 0.95f, 0.8f), TextAnchor.MiddleCenter,
                     0f, 30f, 24f, 170f, image.rectTransform);
                 chars.Add(new CharView { id = spawn.id, name = spawn.name, x = spawn.x, y = spawn.y, image = image });
             }
 
-            playerImage = CreateRaw(worldRoot, "Player", RpgArt.Character(spriteKey),
+            playerImage = CreateRaw(worldRoot, "Player", RpgArt.Character(map.stage?.hero ?? spriteKey),
                 new Vector2(CharacterSize, CharacterSize), Vector2.zero);
+            if(map.tileset=="LinerSea")
+            {
+                playerImage.uvRect=new Rect(0,.32f,1,.68f);
+                playerImage.rectTransform.sizeDelta=new Vector2(CharacterSize,CharacterSize*.68f);
+            }
             int px = Mathf.Clamp(spawnX, 0, map.width - 1);
             int py = Mathf.Clamp(spawnY, 0, map.height - 1);
-            if (!map.Walkable(px, py)) { px = map.startX; py = map.startY; }
+            if (!map.Walkable(px, py) || chars.Exists(c=>c.x==px && c.y==py)) { px = map.startX; py = map.startY; }
             playerCenter = new Vector2(px * TilePx + TilePx * 0.5f, py * TilePx + TilePx * 0.5f);
             SaveData.Current.seriesMachine = machine;
             SaveData.Current.seriesMap = map.id;
@@ -327,6 +426,7 @@ namespace NeonHarbor.Series
             PlaceWalkMarker();
         }
 
+        Coroutine transition;
         IEnumerator FadeThen(Action mid)
         {
             fading = true;
@@ -340,7 +440,7 @@ namespace NeonHarbor.Series
             fading = false;
         }
 
-        void GoToMap(string id, int x, int y) => game.StartCoroutine(FadeThen(() => LoadMap(id, x, y)));
+        void GoToMap(string id, int x, int y) => transition=game.StartCoroutine(FadeThen(() => LoadMap(id, x, y)));
 
         // ---------------------------------------------------------------- loop
 
@@ -387,9 +487,22 @@ namespace NeonHarbor.Series
             if (x == 0f && y == 0f) return;
             if (Mathf.Abs(x) > Mathf.Abs(y)) x = Mathf.Sign(x); else y = Mathf.Sign(y);
             if (machine == 1)
-                playerImage.texture = RpgArt.Character("Yugi",x > 0 ? 1 : x < 0 ? 2 : y > 0 ? 3 : 0);
-            Vector2 next = playerCenter + new Vector2(x, y) * MoveSpeed * TilePx * dt;
-            if (!Blocked(next)) playerCenter = next;
+                playerImage.texture = RpgArt.Character(map.stage?.hero ?? "Yugi",x > 0 ? 1 : x < 0 ? 2 : y > 0 ? 3 : 0);
+            float speed=map.tileset=="LinerSea"?MoveSpeed*.66f:MoveSpeed;
+            var delta=new Vector2(x,y)*speed*TilePx*dt;
+            if(map.tileset?.StartsWith("Liner")==true)
+            {
+                // Short, separate axis steps keep the sloped gangway traversable.
+                int steps=Mathf.Max(1,Mathf.CeilToInt(delta.magnitude/(TilePx*.25f)));
+                for(int step=0;step<steps;step++)
+                {
+                    var dx=Vector2.right*(delta.x/steps);
+                    var dy=Vector2.up*(delta.y/steps);
+                    if(!Blocked(playerCenter+dx)) playerCenter+=dx;
+                    if(!Blocked(playerCenter+dy)) playerCenter+=dy;
+                }
+            }
+            else if(!Blocked(playerCenter+delta)) playerCenter+=delta;
         }
 
         bool Blocked(Vector2 center)
@@ -401,7 +514,7 @@ namespace NeonHarbor.Series
                 float cy = center.y + ((i & 2) == 0 ? -half : half);
                 int tx = Mathf.FloorToInt(cx / TilePx), ty = Mathf.FloorToInt(cy / TilePx);
                 if (!map.Walkable(tx, ty)) return true;
-                foreach (var c in chars) if (c.x == tx && c.y == ty) return true;
+                foreach (var c in chars) if (c.x == tx && c.y == ty && c.image.gameObject.activeSelf) return true;
             }
             return false;
         }
@@ -415,10 +528,22 @@ namespace NeonHarbor.Series
             worldRoot.anchoredPosition = new Vector2(-camX, -camY);
             playerImage.rectTransform.anchoredPosition = playerCenter - new Vector2(CharacterSize * 0.5f, CharacterSize * 0.5f);
 
+            if(map.tileset=="LinerSea")
+            {
+                float bob=2.5f*Mathf.Sin(Time.time*3.4f);
+                playerImage.rectTransform.anchoredPosition+=Vector2.up*(9+bob);
+                foreach(var actor in chars)
+                {
+                    if(actor.id=="exit") continue;
+                    var r=actor.image.rectTransform;
+                    r.anchoredPosition=new Vector2(r.anchoredPosition.x,actor.y*TilePx+(actor.id=="inspect"?bob:9-bob));
+                }
+            }
             var c = Nearby();
             bool show = c != null && !Busy;
             if (show != promptVisible) { promptVisible = show; promptText.gameObject.SetActive(show); }
-            if (show) promptText.text = "E   Talk to " + c.name;
+            if (show) promptText.text = map.stage==null ? "E   Talk to "+c.name :
+                c.name==CurrentScene()?.to ? "E   "+CurrentScene().label : "";
 
             if (!Busy)
             {
@@ -429,16 +554,21 @@ namespace NeonHarbor.Series
                     GoToMap(exit.target, exit.spawnX, exit.spawnY);
                     return;
                 }
-                CheckWalkTarget();
+                if (map.stage==null) CheckWalkTarget();
             }
         }
 
         CharView Nearby()
         {
             int px = Mathf.FloorToInt(playerCenter.x / TilePx), py = Mathf.FloorToInt(playerCenter.y / TilePx);
-            foreach (var c in chars) if (Mathf.Abs(c.x - px) + Mathf.Abs(c.y - py) == 1) return c;
+            foreach (var c in chars)
+                if (Mathf.Abs(c.x - px) + Mathf.Abs(c.y - py) == 1 &&
+                    (map.stage==null || c.name==CurrentScene()?.to)) return c;
             return null;
         }
+
+        bool MatchesTarget(CharView c,Scene scene) => map.stage==null
+            ? c.name.IndexOf(scene.to,StringComparison.OrdinalIgnoreCase)>=0 : c.name==scene.to;
 
         void Interact()
         {
@@ -447,11 +577,12 @@ namespace NeonHarbor.Series
             if (c == null) return;
             var scene = CurrentScene();
             if ((walkMap == null || map.id == walkMap) && scene != null && scene.type == "walk" && !string.IsNullOrEmpty(scene.to)
-                && c.name.IndexOf(scene.to, StringComparison.OrdinalIgnoreCase) >= 0)
+                && MatchesTarget(c,scene))
             {
                 NextScene();
                 return;
             }
+            if (map.stage!=null) return;
             BeginDialogue(c.name + " talks with you about " + (episode == null ? "the duel" : episode.title) + ".");
         }
 
@@ -477,11 +608,45 @@ namespace NeonHarbor.Series
                 objectiveText.text = "Ep. " + episodeNumber + "  /  " + episode.title;
                 hintText.text = "E   Next     Esc   Pause";
             }
-            mapImage.color = scene.shadow ? new Color(.48f,.42f,.8f) : Color.white;
+            mapImage.color = scene.shadow ? new Color(.48f,.42f,.8f) :
+                map.stage?.flash==true ? new Color(1f,.83f,.60f) : Color.white;
+            foreach(var person in chars) person.image.color=Color.white;
+            if (map.stage!=null)
+            {
+                moneyText.text=map.displayName;
+                moneyText.fontSize=20;
+                if(map.tileset=="LinerSea")
+                {
+                    var ring=chars.Find(c=>c.id=="inspect");
+                    if(ring!=null) ring.image.gameObject.SetActive(scene.sourceIndex<77 || scene.to=="Life ring");
+                }
+                foreach(var person in chars)
+                    if(person.id=="exit") person.image.color=scene.to=="Exit" ? Color.white :
+                        map.tileset?.StartsWith("Liner")==true ? Color.clear : new Color(1,1,1,.25f);
+            }
             switch (scene.type)
             {
                 case "travel":
-                    LoadMap(scene.map,0,0);
+                    int tx=0,ty=0;
+                    if(track!=null)
+                    {
+                        var destination=RpgMap.Load(scene.map).stage;
+                        if(destination?.flash==true && map.stage?.flash==false)
+                        {
+                            visit.beforeFlashback=map.stage.place;
+                            visit.beforeX=visit.x;
+                            visit.beforeY=visit.y;
+                        }
+                        if(destination?.flash==false && map.stage?.flash==true)
+                        {
+                            if(destination.place==visit.beforeFlashback)
+                            {
+                                tx=visit.beforeX;ty=visit.beforeY;
+                            }
+                            visit.beforeFlashback=null;
+                        }
+                    }
+                    LoadMap(scene.map,tx,ty);
                     NextScene();
                     break;
                 case "memory":
@@ -505,9 +670,11 @@ namespace NeonHarbor.Series
                     break;
                 case "walk":
                     walkMap = scene.map ?? walkMap;
-                    objectiveText.text = "Ep. " + episodeNumber + "  /  " + scene.to;
+                    objectiveText.text = scene.label ?? ("Ep. " + episodeNumber + "  /  " + scene.to);
                     hintText.text = (walkMap == null ? map.displayName : RpgMap.Load(walkMap).displayName)
                         + "    /    Move with WASD    E to talk    Esc for menu";
+                    if (map.stage!=null)
+                        hintText.text="Playing as "+map.stage.hero+"     WASD   Move     E   Interact     Esc   Pause";
                     PlaceWalkMarker();
                     break;
                 default:
@@ -523,7 +690,7 @@ namespace NeonHarbor.Series
             if ((walkMap != null && map.id != walkMap) || scene == null || scene.type != "walk" || string.IsNullOrEmpty(scene.to)) return;
             foreach (var c in chars)
             {
-                if (c.name.IndexOf(scene.to, StringComparison.OrdinalIgnoreCase) < 0) continue;
+                if (!MatchesTarget(c,scene)) continue;
                 walkMarker = UIFactory.CreatePanel(worldRoot, "WalkMarker", new Color(1f, 0.82f, 0.3f, 0.85f));
                 var r = walkMarker.GetComponent<RectTransform>();
                 r.anchorMin = Vector2.zero; r.anchorMax = Vector2.zero; r.pivot = new Vector2(0.5f, 0f);
@@ -539,7 +706,7 @@ namespace NeonHarbor.Series
             if ((walkMap != null && map.id != walkMap) || scene == null || scene.type != "walk" || string.IsNullOrEmpty(scene.to)) return;
             int px = Mathf.FloorToInt(playerCenter.x / TilePx), py = Mathf.FloorToInt(playerCenter.y / TilePx);
             foreach (var c in chars)
-                if (c.name.IndexOf(scene.to, StringComparison.OrdinalIgnoreCase) >= 0
+                if (MatchesTarget(c,scene)
                     && Mathf.Abs(c.x - px) + Mathf.Abs(c.y - py) <= 1) { NextScene(); return; }
         }
 
@@ -585,6 +752,14 @@ namespace NeonHarbor.Series
             var character = chars.Find(c => !string.IsNullOrEmpty(speaker) && c.name.IndexOf(speaker,StringComparison.OrdinalIgnoreCase)>=0);
             speakerImage.gameObject.SetActive(character != null || speaker == protagonist || speaker == "Yami Yugi");
             speakerImage.texture = character == null ? RpgArt.Character(spriteKey) : character.image.texture;
+            if(track!=null)
+            {
+                bool hasSprite=track.speakers.TryGetValue(speaker??"",out string art);
+                speakerImage.gameObject.SetActive(hasSprite);
+                if(hasSprite) speakerImage.texture=RpgArt.Character(art);
+                foreach(var person in chars)
+                    if(person.name==speaker) person.image.color=new Color(1f,.91f,.58f);
+            }
             nextButton.gameObject.SetActive(true);
         }
 
@@ -695,6 +870,7 @@ namespace NeonHarbor.Series
 
         public void Shutdown()
         {
+            if(transition!=null) game.StopCoroutine(transition);
             memories.Shutdown();
             if (tick != null) game.StopCoroutine(tick);
             if (background != null) UnityEngine.Object.Destroy(background);

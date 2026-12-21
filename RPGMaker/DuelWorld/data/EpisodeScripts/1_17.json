@@ -1,1 +1,598 @@
-{"id": "1_17", "machine": 1, "episode": 17, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Arena of Lost Souls, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 17. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Arena of Lost Souls, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Arena of Lost Souls, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_17",
+  "machine": 1,
+  "episode": 17,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Arena of Lost Souls, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 12,
+  "abridgedTitle": "Duel of the Dead",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[intro]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No Duel Monsters were harmed in the making of this episode - except for Kuriboh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Joey is dreaming, and being chased by the Blue-Eyes White Dragon"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Help! I'm being chased by the slowest dragon in the universe! Think of all the card games I'll never play!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "He turns around to see a giant Kaiba behind him"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh no, it's Kaibazilla! I knew he'd come for me one day."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "If you think this is huge, then you should see my ego. Now, sit at your master's feet like the dog that you are."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "But I don't wanna be a furry."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Shut up and bend over."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yes, master."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "\"Love to Love You Baby\" plays with the subtitle [the imagery speaks for itself]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Joey wakes up, they're all in a forest"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh! Man, what a nightmare. That was almost as bad as that dream I had where Kaiba beat me in a card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Actually, Joey, I think that really happened."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It was a dream!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hey, Yugi, Mai Skankentine told me to give you this letter. (she gives Yugi a note covered in pink smudges)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "How the hell am I supposed to read this? It's just a bunch of pink smudges!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Yugi's got a girlfriend!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "That does it. Tristan is so getting a mind crush."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Title sequence"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Check it out, I've been working on my dance moves! I call this one the \"Joey\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Joey, that's the worst dance I've ever seen."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Keith's goons are spying on them"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You're just jealous."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "Braaains! (subtitle: what a cool dance!)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zygor",
+      "text": "You said it, Zombie Boy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sid",
+      "text": "Oy, isn't that Yugi? The only person on this island who's hair is more ridiculous than ours?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "Braaains. (He looks like a bobblehead doll.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sid",
+      "text": "Let's go do more cliche henchman things."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zygor",
+      "text": "Okay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "they go to see Bandit Keith"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "Excellent work, my fellow Americans! It sounds like those kids are about to fall right into my trap... in America!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sid",
+      "text": "Oy, boss, you know we're not actually in America, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "I don't understand a word you just said. Try speaking American, it's the only language I understand."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "in the forest"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I gotta go take a whiz."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Too much information, Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "in a cave"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "That graveyard arena should be around here somewhere. These sunglasses sure make it difficult to see in the dark, but I refuse to take them off because I'm an American, and"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "Americans always wear sunglasses. Now it's time for my favorite Shakespeare quote. \"Alas, poor Yorick, I knew him.. In America!\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "Braains? (I dropped out of zombie school for this?)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "At a waterfall, Joey is washing his hands"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Ain't nothing like gettin' out what ya gotta get out. (Zygor appears behind him) Hello, did you enjoy watching me pee?"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zygor",
+      "text": "Rise and shine, dweeb."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, where the heck are we?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "Braaains!! (It's time to duel!)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh no, it's a GOTH!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I wonder what's keeping Joey? If he's gone much longer, we'll have to give his screen time to Bakura."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Let's ditch the tosser!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Score, a wallet! Finders keepers! (she opens it to reveal a picture of Serenity)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, that's Joey's fine-ass sister! I'd recognize that \"come hither\" look anywhere."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Let's all wander blindly into that cave over there."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What do you people want from me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "Your star chips, dweeb! I have a score to settle with Pegasus, so Zombie Boy here's gonna beat you in a card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Why didn't ya just take my star chips when I was unconscious?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "Shut the hell up! It's time for Zombie Boy to sing the American national anthem.. IN AMERICA!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "(singing) Brains Brains Brains Brains Braaaains... (Oh, say can you see...)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zygor",
+      "text": "He has the voice of a zombie angel."
+    },
+    {
+      "type": "talk",
+      "speaker": "At the graveyard arena",
+      "text": "in the cave"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "We can't find Joey anywhere. This is so totally the opposite of Super Special Awesome - whatever that is."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Look, a couple of coffins! These'll come in handy when we kill Joey for making us look for him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(opens one of the coffins and a skeleton falls on her) Oh no, a supermodel!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Stop trying to make out with Téa! That's my job!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yugi touched me. That means we're engaged."
+    },
+    {
+      "type": "talk",
+      "speaker": "At the graveyard arena",
+      "text": "Graveyard arena, Michael Jackson's \"Thriller\" plays as Zombie Boy's Zombies attack Joey"
+    },
+    {
+      "type": "talk",
+      "speaker": "At the graveyard arena",
+      "text": "Back in the cave"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey what happened to Bakura?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Maybe they finally wrote him out of the show!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Help! This supermodel's one of my fangirls!! (runs onscreen with a skeleton on his back)"
+    },
+    {
+      "type": "talk",
+      "speaker": "At the graveyard arena",
+      "text": "TÉA, TRISTAN AND YUGI: Not a fangirl! (run)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Come back here and help me, you wankers!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(crushes its skull) Egh! Who's smexy now, bitch?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "We should be okay, as long as you guys don't trigger any more obvious traps."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "(triggers an obvious trap) Oh, smeg."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Is everyone from England a total spaz, Bakura?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Pretty much."
+    },
+    {
+      "type": "talk",
+      "speaker": "At the graveyard arena",
+      "text": "A giant boulder rolls towards them and the Katamari Damacy theme plays. They all scream and run"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Gangway! Women and shemales first! (trips) Oh, bollocks! (gets crushed by the boulder)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It got Bakura!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Good!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I shall avenge his death! My voice gives me super strength! (stops, turns and punches the boulder, which promptly explodes) Holy [bleep], it really does!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, it was just a balloon with a speaker inside. I guess I wet my pants for nothing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "(lying on the ground traumatized) Somebody... tell my fangirls... I love them..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Looks like Bakura's scarred for life again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I sure wish Yugi were here. How am I supposed to prove my independance without his help?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Graveyard arena",
+      "text": "Yugi and the others arrive"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Don't worry, Joey, we're here to rescue you! Wait a second, have you been playing a card game? We were worried sick about you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, I'm trying to regain my self esteem here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You hang out with us. You don't have any self esteem."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh yeah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "Seems you're out of luck, dweeb. Zombie Boy's monsters are about to wipe out your life points."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Lemme guess: In America, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "I wasn't going to say that! ..in America.."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Joey you can still win! Just remember your love for Serenity and you can do anything!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You're right, Yug! That was my favorite Joss Whedon movie! This is for cancelling Firefly, ya Goth bastard!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "Braaains... (WTF?)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well Joey, it looks like you learned an important lesson. The only way to kill a zombie is to destroy the brain."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I also learned that I'm secretly a furry."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Once again, too much information, Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Let's get out of here before we get eaten by a grue."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sid",
+      "text": "They'll never be able to get past this cardboard cut-out of a boulder. (he, Zombie Boy and Zygor are pushing a boulder in front of the entrance)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "Another victory for America."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the cave entrance",
+      "text": "inside the entrance"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(he and the others are trying to push the boulder away) It's no use, it's made of solid cardboard!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I can't believe I'm trapped in a cave with four guys."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Fancy a shag, Téa?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oops, I mean three guys."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the cave entrance",
+      "text": "End. The Gonk plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[ i'm bringing smexy back ]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the cave entrance",
+      "text": "Stinger:"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(as Chris Griffin, to Yami) Get out of my head, get out of my head!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside the cave entrance",
+      "text": "1x12"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Joey vs. Bonz   /   Memory Duel unlocked"
+    }
+  ]
+}

@@ -69,6 +69,14 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 ## 3. Status dashboard (UPDATE EVERY SESSION)
 
+Session 44. MainDebug playtest controls compiled and verified offline. No milestone gate changes.
+
+Session 43. Episode 3 ocean liner maps implemented. Unity playtest pending. Milestone counts unchanged.
+
+Session 42. LK_STANDARD.md and the offline evidence desk cover 86 imported episodes. Gameplay milestone counts unchanged.
+
+**Session 41** Machine 1 staging covers 86 imported episodes. No milestone gate changes pending Unity playtesting.
+
 **Session 40, 2026-12-21** Two authored opening episodes, 64 Machine 1 replay entries including provisional later matches. Milestone gate counts unchanged.
 
 **Last updated:** 2026-12-21 by Hy4 flash Free, Session 32 (machine 1 is now a walkable Yugi RPG, verified in a worktree).
@@ -96,7 +104,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 **Session 32 state (2026-12-21).** The episode-select approach was rejected by the user and superseded. Machine 1 now opens a **walkable RPG**: you are Yugi Muto in Domino City, with a classroom (Joey, Kaiba, Tea), an after-school street, and Grandpa's card shop. Episode one unfolds through talking and walking; duels offer Yugi's story deck or the player's deck; Esc → Leave machine returns to Nico. New maps are in `HarborMap.cs`, the screen is `Assets/Scripts/Series/YugiWorldScreen.cs`, five generated character sprites are in `Assets/Resources/Sprites/Actors/`, and a main-menu button reaches it directly. Verified: batchmode compile (0 errors) and 124 PlayMode tests (118 passed, 0 failed, 6 skipped) in an isolated worktree; three new `YugiWorldTests` pass. Machines 2–8 still use the old episode list. Nobody has played the Yugi world by hand.
 
-**Next action:** Test Episode 2 and memory returns using EPISODE_DESIGN_LOGIC.md. Playtest new and migrated saves in Unity, including outside losses and the tower. Audit Machine 1 match timing and replace the other seven machines' repeated encounters with authored scenes.
+**Next action:** Playtest Episode 3 flashbacks and returns in Unity. Test Episode 2 and memory returns using EPISODE_DESIGN_LOGIC.md. Playtest new and migrated saves in Unity, including outside losses and the tower. Audit Machine 1 match timing and replace the other seven machines' repeated encounters with authored scenes.
 
 ---
 
@@ -117,6 +125,14 @@ Cloud sandbox note: the agent sandbox used in Session 1 is Linux with no Unity. 
 ---
 
 ## 5. Architecture
+
+DeckDebugMode in MainDebug enables F10 episode selection, F6/F7 navigation and F9 or continuous wins in Editor and development builds. SaveData.BeginPlaytest isolates playtest.json.
+
+EpisodeStage.Liner supplies 40 x 23 collision grids and actor slots. RpgArt.Render uses full map artwork from Series/Art/Liner*.png. Episode 4 reuses the promenade.
+
+BuildLKStandard.py compiles Docs/LK_Explorer.html and evidence indexes from local scripts, staging, transcripts and Docs/LK_Readings.tsv.
+
+StageMachineOne.py builds Series/Blocking.json from imported data. EpisodeStage.Build makes runtime maps. See EPISODE_DESIGN_LOGIC.md.
 
 Machine stories use travel, talk, walk, memory and duel scenes. See EPISODE_DESIGN_LOGIC.md for catalog fields, checkpoint migration and replay flags.
 
@@ -253,6 +269,10 @@ Districts run west to east on row 12, connected both ways. NPC tiles below.
 | homecoming | Postgame |
 
 ## 8. Milestones and checklists
+
+- [~] Episode 3 boarding, promenade, cabin and swimming layouts. Check dialogue placement, gangway and ladder in Unity.
+
+- [~] Staged imported routes and playable flashbacks. Check the Episode 3 sea rescue and multi-cut returns in 74 and 144 in Unity.
 
 - [~] Episode 2 and machine-only Memory Duels compiled and checked offline. Verify pause, reverse, resume, Pegasus and Episode 3 handoff in Unity.
 
@@ -419,6 +439,14 @@ Engine/host/state, verified by real duels.
 
 ## 9. Known issues and risks (keep current)
 
+Playtest the MainDebug GUI and native duel cleanup inside Unity. Episode jumps reset selected-machine progress only and retain optional replay unlocks.
+
+The liner room and lower-deck scene share an interior. The art assumes current actor slots and cue IDs. Recheck before changing the imported cast.
+
+LK evidence tags are lexical candidates. Source labels, wiki links and dialogue splitting require editorial review. Verify anchor indexes after reimports.
+
+Generated maps share theme layouts. Minor roles use generated sprites. Review inferred staging and rebuild after script changes.
+
 [~] Session 40. Unity PlayMode pending for Memory Duels and Episode 2. Later catalog winners and decks remain provisional. Legacy in-progress Episode 2 restarts at school.
 
 - Outside story and all eight machine routes need Unity PlayMode verification. Machines 2-8 still reuse encounters. Machine 1 has provisional match and deck data. See STORY_DESIGN.md section 8.
@@ -515,6 +543,7 @@ Add every new dependency here with its license and where it is used.
 | 2026-12-19 | The game boots to the **main menu** again (Continue/Load, New Game, Pegasus duel, standalone modes), superseding the 2026-12-18 "overworld is the entry screen" decision. | The user asked for a New Game / Load Game choice on every run of Main and MainDebug; Continue still resumes the campaign from the save. |
 | 2026-12-20 | **Override §2.3 / §14**: the eight simulation machines use the real Yu-Gi-Oh anime series, protagonists and full episode catalog instead of original stand-ins. | The user explicitly chose "Override, use real anime" when asked about the conflict (§0.1.4: follow the user, then record the change). Scope set in the same exchange: all episodes playable, story decks approximated with existing codex presets, and **retheme machines only** — the nine-room Crown narrative (Luca/Gia, keepsakes, puzzles, crossings, Sorn) stays unchanged. |
 | 2026-12-21 | **Superseded the episode-list approach.** A machine must drop the player into a full playable RPG where they *are* the protagonist and walk around living the anime; picking "Episode N" and duelling is not the game. | The user rejected the 1,215-row episode menu outright: "This isn't a select episode 1 and duel then select episode 2 then duel. I'm talking about 8 full RPG's in one RPG." Machine 1 is now a walkable Yugi world (classroom → Joey → Kaiba overhears → walk to Grandpa's shop); the other seven machines still use the old list until converted. |
+| 2026-12-21 | **LK standard**: machine-1 episode content (3+) is sourced from the Yu-Gi-Oh Abridged wiki transcripts, applied by anime-episode numbering (an Abridged episode anchors at the first anime episode it parodies). | User instruction: "This website gives full transcripts for Yugioh the abriged series... apply the dialogue and plot to the scenes instead of assuming. Do this for all seasons... This will be known as the LK standard." Anime numbering keeps the existing continuity locks (Rebecca in 41), the Matches.txt catalog and the hand-authored episodes 1, 2, 41 and 42 consistent. |
 | 2026-12-21 | Author the series worlds in **RPG Maker MZ** (the installed tool, not MV) and export tiles/sprites/maps into Unity; use Wikipedia episode titles to write **original** RPG event scripts rather than downloading copyrighted transcripts. | User asked to use their RPG Maker install "as much as possible" and to find a script for every episode. Web search was unavailable (402); Wikipedia was reachable via webfetch. Only factual titles were kept (CC BY-SA, attribution recorded); all RPG dialogue is newly written. |
 
 ---
@@ -599,11 +628,16 @@ Add every new dependency here with its license and where it is used.
 | 33 | 2026-12-21 | Hy4 flash Free (OpenCode) | Write the story design document the user asked for | Added `STORY_DESIGN.md`: restates the user's walkthrough (New Game as Nico, letter/family, shop + 8 machines, machine swap into the protagonist, 8 full RPGs in one RPG, story-vs-my decks, leave machine at any time, Sorn after all 8), the machine table, the "episode = lived scenes, not a menu" rule, honest built/not-built status, and open questions. README points to it. | Document only; no code changed. | User review: confirm the doc matches what they told me. |
 | 34 | 2026-12-21 | Hy4 flash Free (OpenCode) | Make RPG Maker tiles/sprites and one event script per episode | Added `RPGMaker/DuelWorld` MZ project (48px tilesets, 4x2 spritesheets for Yugi/Joey/Kaiba/Tea/Grandpa, three map JSON), `BuildRpgMakerProject.py`, `ExportFromRpgMaker.py`, `FetchEpisodeSources.py` (1,213 Wikipedia titles + attribution), `BuildEpisodeScripts.py` (1,215 original talk/walk/duel scripts), Unity `RpgMakerMap.cs` renderer, exported art/maps/scripts, and a script-validation PlayMode test. README/STORY_DESIGN updated. | Unity 2022.3.55f1 batchmode PlayMode: **127 tests, 121 passed, 0 failed, 6 skipped** in an isolated worktree; the new RPG Maker map/sprite/script test passes. | Human play of the MZ tiles and sprites; scripts are data only - machines 2-8 do not execute them yet. |
 | 35 | 2026-12-21 | Hy4 flash Free (OpenCode) | Build machine 2 (GX/Jaden) as a script-driven walkable world | Added generic `SeriesWorldScreen.cs`: loads exported RPG Maker maps and per-episode scripts, runs talk/walk/duel scenes, story-vs-my deck duels, leave-machine, save progress. Added GX sprites (Jaden/Alexis/Chazz/Zane/Bastion/Syrus) and three GX maps to the MZ project/export, changed walk scenes to target a named character, added SaveData series fields, `GameBootstrapper.ShowSeriesWorld`, machine-2 hook in the park, and a PlayMode test. | Unity 2022.3.55f1 PlayMode in isolated worktree: **128 tests, 122 passed, 0 failed, 6 skipped**; GX world/script test passes. | Human play of the GX world; machines 3-8 still use the temporary duel entry. |
+| 36 | 2026-12-21 | Hy4 flash Free (OpenCode) | Recreate machine-1 episodes 3+ from the Abridged transcripts (LK standard) | Fetched all five Abridged season listings and 89 transcripts from the ygotas wiki into `Docs/EpisodeSources/abridged/` (`FetchAbridgedSources.py`, CC-BY-SA attribution added). New `BuildAbridgedEpisodes.py` parses each transcript into talk/travel scenes, maps locations to existing maps, inserts cataloged duels/memories, and writes scripts by anime-episode anchor; `BuildEpisodeScripts.py` now protects authored episodes via the generated manifest and keeps the index count at the real total. Fixed `EveryEpisodeHasAnRpgScript`, which hardcoded a stale scene index for the authored episode 1. | Unity 2022.3.55f1 PlayMode in an isolated worktree: **139 tests, 133 passed, 0 failed, 6 skipped**. All 86 Abridged-anchored scripts load, no markup remains, no forbidden cast names or pre-debut Rebecca mentions. | Human play of the transcript scripts; 4 Abridged-covered anime episodes (e.g. 5) keep templates because one transcript anchors to the first episode only; episodes 197+ still use templates. |
 | 36 | 2026-12-21 | Codex | Machine 1 fan art and tiles | Machine1Cast.png cropped from supplied WebP for four actors, directional Yugi and speaker art. Map tiles.png mapped to classroom, shop and street. Grandpa kept existing art. Checked 16 frames and 900 tile placements offline. Assemblies compiled. Unity PlayMode unverified. |
 | 37 | 2026-12-21 | Codex | Nico outside story and machine progression | Eight outside chapters, tower and epilogue, 24 maps, 8 echoes, 64 machine story beats, Machine 1 draft with 115 encounters and 144 interludes. Unity Roslyn compiled both assemblies. Seven isolated Mono tests passed. Offline validation covered all map routes, echo positions and 224 Machine 1 slots. PlayMode unverified. |
 | 38 | 2026-12-21 | Codex | Isolate machine narratives and rename Solomon Moto | Removed clue and dialogue overlays, old tower callbacks, pause text and outside portrait leak. Updated generators and saved scene indexing. Both assemblies compiled. Eight isolated tests passed. Scanned 1,215 scripts in each export, 24 maps, matches and interludes. Unity PlayMode unverified. |
 | 39 | 2026-12-21 | Codex | Episode one and Hawkins continuity | Rebuilt Episode 1 with two playable duels, card reveal, night call, KaibaCorp and hospital. Rebecca debuts in 41. Egypt gift explained in 42. Both assemblies compiled. Checked 1-42 continuity and five routes offline. No PlayMode run. Tristan uses named dialogue without art. |
 | 40 | 2026-12-21 | Codex | Memory Duels and Episode 2 | Added machine pause archive, individual reverse wins, classroom, shop, TV room and Pegasus aftermath plus EPISODE_DESIGN_LOGIC.md. Both assemblies compiled. 11 standalone tests passed. Checked four map routes and catalog keys. Unity PlayMode pending. |
+| 41 | 2026-12-21 | Codex | Playable imported scenes and flashbacks | Added staging track, 90 location definitions, 147 flashback scenes and fan-art crops. Both assemblies compiled. Offline C# checked 1396 walking objectives, 2992 reachable targets and all 83 duel events. Unity PlayMode pending. |
+| 42 | 2026-12-21 | Codex | LK Standard and script analysis | Added LK_STANDARD.md, 86 selected readings, offline explorer and evidence indexes. Verified all 15566 source entries and 4657 parsed links. Node logic checks passed with mock DOM. No visual browser test. |
+| 43 | 2026-12-21 | Codex | Episode 3 ocean liner | Adapted supplied drawing into four location backgrounds with tile collision. Both assemblies compiled. Offline route harness checked 1396 objectives and 83 duel events. No Unity PlayMode session. |
+| 44 | 2026-12-21 | Codex | MainDebug playtest controls | Both assemblies compiled. 12 standalone progression tests, route checks, save isolation and single RPG win callback passed. No live Unity UI or native duel test. |
 | 34 | 2026-12-21 | Codex | Simplify the RPG title screen | Three choices, overwrite confirmation and PlayerPrefs options. Added menu round-trip test. Game and tests compiled using Unity Roslyn. PlayMode blocked at licensing. |
 | 35 | 2026-12-21 | Codex | Replace Crown campaign with invitation and park | Nico opening, park, DP shop, machine checkpoints, temporary next-duel prompts and gated Sorn. Both assemblies compiled. Five SimulationTests passed under Mono with isolated Unity path/log stubs. PlayMode blocked by licensing. |
 

@@ -1,1 +1,993 @@
-{"id": "1_122", "machine": 1, "episode": 122, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Back to Battle City — Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 122. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Back to Battle City — Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Back to Battle City — Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_122",
+  "machine": 1,
+  "episode": 122,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Back to Battle City — Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 57,
+  "abridgedTitle": "Reservoir Steves",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Standard flying cards opening)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I don't always make abridged series, but when I do, I get banned from YouTube!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Finally, the [https://yugioh.fandom.com/wiki/Virtual_World tedious filler arc] is over! Now we can get back to what makes this show so awesome: tedious card games!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(as a ghost beside Yugi) Yugi, could I use your body for a moment? I have to go number 1!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Come on, Pharaoh! Last time I gave you permission to use my body, you gave yourself a wedgie and then immediately switched back."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "This time, I am serious."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, really?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Is this not the face of a man who seriously needs to go number 2?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You just said it was number 1!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Now it's number 3."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "What the hell is a number 3?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I don't know, but I have to do one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It isn't even a thing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Give me your body!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "TÉA (with Tristan and Duke): Look guys, Yugi's arguing with his imaginary boyfriend again!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I have one of those too! I call him Duke!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(glances at Tristan; [https://en.wikipedia.org/wiki/SexyBack SexyBack] is not playing in the background) What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "(Title sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "(Cut to Ishizu sitting alone in her room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "I spy with my little eye, something beginning with \"C\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(enters the room) Let me guess: is it \"corpse\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "It was \"cloud\", actually."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Oh, darn. Close, but no cigar."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "There aren't even any corpses in here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Give it time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "What do you want, Melvin?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I want you to tell me the future."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "I'm afraid I gave my [https://yugioh.fandom.com/wiki/Millennium_Necklace Millennium plot device] to Yugi for safekeeping."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "[https://www.youtube.com/watch?v=KN3nohBw_CE Pretty sneaky, sis]. Well, then let me tell you the future instead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I'm about to walk out there and send all your little friends to the [https://yugioh.fandom.com/wiki/Shadow_Realm Shadow Realm]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "And then I'll come back in here and see that the same thing happens to you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(holds the [https://yugioh.fandom.com/wiki/Millennium_Rod Millennium Rod] up to Ishizu's cheek) Then you'll have all the time in the world to play \"I Spy\". (chuckles evilly)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Why, Melvin? Why are you doing this to us?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Because shut up. (leaves Ishizu's room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "(Cut to [https://yugioh.fandom.com/wiki/Alcatraz KaibaCorp Island], where Yugi, Joey, Tristan, Téa and Duke are staring at the [https://yugioh.fandom.com/wiki/Duel_Tower Duel"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "Tower])"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I spy with my little eye, something beginning with \"phallic\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, I think Kaiba might be compensating for something here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What's he cwompensating for, Joey?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, you know. I think he's cwoompensating for his low self-esteem."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "That doesn't seem very phallic!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Just picture that tower in your head. And now picture it inside Kaiba's pants. And much smaller."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(screams like a girl in horror)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I happen to have a bigger self-esteem than all five of you combined."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I don't have a self-esteem!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That explains why you're hanging out with these losers. Now, I spy with my little eye something beginning with \"get the f*** into the Duel Tower\"!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's Melvin! No doubt he's going to say the most fiendish and heartless thing you've ever heard!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "What a lovely day!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Take that back, you fiend!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "In order to decide who will be facing who in the semifinals, I've arranged a [https://yugioh.fandom.com/wiki/Battle_Royal one-of-a-kind four-way Duel]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "A four-way? I've never even been in a three-way before! How am I supposed to know what to do?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't worry, Joey. Four-ways are simple. Just pretend you're in a two-way and focus on me. Your instincts will do the rest."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Okay, does everything have to be a sex joke with you guys?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, Kaiba's just mad because he's only ever been in a one-way."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Ha-ha, virgins!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Whenever one of us loses [https://yugioh.fandom.com/wiki/LP Life Points], we rise towards the top of the tower."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And the first two people to reach the top will face each other in the finals."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I don't know how you managed it, Kaiba, but you've made this game even more unnecessarily dramatic and complex! Kudos!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Look, I know you're mocking me, but I just killed my own father, so I'm in way too good a mood to let it bother me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I know that feel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, Téa. Have you been feeling any different since you were possessed by that old guy?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Don't worry, Tristan, there's nothing wrong with my penguins."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I mean, there's nothing penguins with my brain."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I mean, there's nothing penguins with my penguins."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Oh, okay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Good luck, everybody. Let's have a nice, fun card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Take that back, you fiend!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Do any of you guys watch Sesame Street?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I do!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I do!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I like it more than he does."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Then there's a little song I'd like to sing for you. (starts singing, to the tune of '[https://muppet.fandom.com/wiki/One_of_These_Things One of These Things]')"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "One of these things is not like the other."
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "(cut to four-way split screen of Yami, Joey, Kaiba and Melvin)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "One of these things just doesn't belong."
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "Can you tell me which thing is not like the others?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "Before I finish my—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(interrupts) It's Joey! Because he sucks at card games!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yug! What the hell?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm sorry, Joey. The song compelled me to answer."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "[https://yugioh.fandom.com/wiki/Vorse_Raider Vorse Raider], [https://yugioh.fandom.com/wiki/Direct_attack attack his Life Points directly]! I hope you like heights, Wheeler."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, what am I even saying? You were already extremely high when you thought you could win this tournament!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I activate the [https://yugioh.fandom.com/wiki/Trap_Card Trap Card], [https://yugioh.fandom.com/wiki/The_Regulation_of_Tribe Cockblock]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "This card gives me the ability to [https://en.wiktionary.org/wiki/cockblock cockblock] you, Kaiba! It's the Cockblock card! That's what it does."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, I got that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Its special effect is cockblocking—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(interrupts) Stop explaining the card!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yug! You protected me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's right, Joey! You're my friend, and everyone knows that friendship is about activating Trap Cards to prevent other people from potentially losing a trading card game!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yaaaaay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "That's not what friendship is about at all!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "(Cut to Ishizu visiting a comatose Odion)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "If I had only known our brother was going to grow up to be evil."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "You'd think him going totally mental and killing our father would have tipped me off, but no, apparently it didn't."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "(flashback') I remember when he first began stealing the [https://yugioh.fandom.com/wiki/Egyptian_God Egyptian God] cards with the help of his Rare Hunters."
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "(Steves are standing in front of a vault)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve #1",
+      "text": "Man, look at that vault! There must be something really valuable inside. What do you think it is?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve #2",
+      "text": "Maybe it's gold!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve #3",
+      "text": "Maybe it's diamonds!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "(Marik comes in)"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Joey, Kaiba and Marik",
+      "rivalPreset": "boss",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Foolish Steves! What lies in there is way more valuable than gold or jewels! What waits for us inside that vault is... a children's trading card!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve #1",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve #2",
+      "text": "Oh, sh*t."
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve #3",
+      "text": "I didn't sign up for this! [https://en.wikipedia.org/wiki/Aliens_(film) Game over, man!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Silence! I command you to chill the frig out while I check to make sure the coast is clear! (glances to his right) Nobody on the right."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(glances to his left) Aaaaand nobody on the left; okay, we're good."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "I cannot let you do this, Marik!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Ishizu! You're an Egyptian God card? Since when?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "You must cease this foolishness, Marik! Come home with me and we'll pretend this never happened."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "How do I [https://yugioh.fandom.com/wiki/Summon summon] you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Marik, I am not a trading card! Now come home with me this instant!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Is your special effect being a total bitch? Because that's what you're being!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "I'm not a God card!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "That's exactly what a God card would say. Steves! Seize her!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "(Soldiers come in, armed with guns)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "I'm sorry it had to come to this, Marik."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "An Egyptian standoff. The second [https://en.wikipedia.org/wiki/Mexican_standoff most racist standoff] of them all."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "I paid a lot of money for soldiers who use visible guns. So hand over the Rod and come quietly, Marik, or else."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Hey, Steve."
+    },
+    {
+      "type": "talk",
+      "speaker": "Soldiers",
+      "text": "Yes?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "(Marik activates his Millennium Rod, making the soldiers fall unconscious)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Soldier",
+      "text": "I feel asleep..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "What the—?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "And that was your first mistake, Ishizu! Everyone knows that the Steve ratio in the Egyptian militia is absurdly high."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Especially for a country where Steve isn't even a very common name!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Marik, why are you doing this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Why? I'll show you why! (removes his robe to reveal [https://yugioh.fandom.com/wiki/File:Marik%27sBack.jpg the tattoo] inscribed on his back) I spent my whole life slaving away in"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "the Cave of frigging Wonders, and all I got out of it was this incredibly sexy tattoo! It elevated me from a 9 out of 10, to a 9 and a half out of 10."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "But that's just not good enough! The only way for me to be a 10 out of 10 on the sexy scale is to become the most evil villain of all time!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Marik, you're not evil! You're just an angry child. Evil people do things like stroke cats while sitting in revolving chairs, or blow up buildings and escape into the night while"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "laughing maniacally."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Yeah, about that..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "(The back window explodes and Marik escapes, laughing maniacally)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Marik, no! Come back! Odion?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "(on a motorcycle) Hey, Ishizu. Sorry for almost killing you back there. Master Marik promised me [https://en.wikipedia.org/wiki/Gummi_Bears Gummi Bears]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I command you to eat my dust, Ishizu! Odion, take us to the nearest [https://en.wikipedia.org/wiki/Walmart Walmart]! I require a revolving chair and a kitten."
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Yes, Master Marik."
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "(Odion and Marik drive off, with the Steves running behind)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve #2",
+      "text": "Master Marik, can we ride with you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "No! Get your own friggin' motorcycles! Meet you guys at Walmart!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "How am I related to him?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "(End flashback; cut back to Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba, listen to me! You must disqualify Melvin at once!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And... why is that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Because he's [https://youtu.be/f1iTwTdHx7I?si=IGjqJh4wD8btdKqf&t=223 pure dag nasty evil]! He put Mai into a coma!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Last I checked, you did the same thing to Bakura."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, but that's different!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "How, exactly?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "He had it coming."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I'm going to slaughter every single one of you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yug, aren't you going to tell him to take that back?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Actually, I had no problem with that one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "[https://yugioh.fandom.com/wiki/Gearfried_the_Iron_Knight Gearfried]! Attack Kaiba directly!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Ugh, I'm gonna pretend this never happened, alongside most of [https://yugioh.fandom.com/wiki/Yu-Gi-Oh!_GX GX], some of [https://yugioh.fandom.com/wiki/Yu-Gi-Oh!_5D's 5D's] and"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "all of [https://yugioh.fandom.com/wiki/Yu-Gi-Oh!_ZEXAL ZEXAL]."
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "(Kaiba is lifted up the tower)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, Kaiba, what's the weather like up there?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "(Kaiba spits onto Joey's face)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It's raining."
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "GRUBER: Ze semifinal matchups have been decided! First Joey Wheeler shall duel Melvin!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Hello, Susan. I look forward to murdering you in the near future."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "My name ain't Susan, man. It's Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I think I know a Susan when I see one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I'm telling you man, I'm not Susan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "You will be, when I'm done with you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What does that even mean?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't be difficult, Susan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gruber",
+      "text": "Und Herr Kaiba shall be dueling Yugi Muto!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I spy with my little eye, something beginning with \"L\"!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Is it \"loveable fellow\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It's \"loser\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's not right, Kaiba! You can't even see Joey from this angle!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Better fasten your seat belts, guys, 'cause we're headed for the top!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay, which button is the seat belt? (is sent rocketing towards the top of the tower) Aaaaaaaaaahhhhh! Oh, God! I think I just found out what going number 3 means!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "(Ending: 'Stuck in the Middle with You' plays.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[i spy with my little eye something beginning with card games]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "(Stinger: cut to Téa looking toward a burning building)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "[https://youtu.be/zGxwbhkDjZM I woke up to go get me a cold pop. Then I thought somebody was barbecuing. I said, \"Oh Lord Jesus it's a fire!\" And then the smoke got me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I got bronchitis. Ain't nobody got time for that!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "(Post-ending: cut to Yami, Jaden, Yusei and Yuma in a four-way split screen, with Kaiba singing 'One of These Things' again)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(singing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "One of these things is not like the other."
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "One of these things just doesn't belong."
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "Can you tell me which thing is not like the others?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "Before I finish my song?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's Jaden! Because he sucks at everything!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Jaden",
+      "text": "Aw, come on!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Sorry, Jaden. I calls it like I sees it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room on the blimp)",
+      "text": "3x11"
+    }
+  ]
+}

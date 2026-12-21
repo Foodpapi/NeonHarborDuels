@@ -1,1 +1,623 @@
-{"id": "1_29", "machine": 1, "episode": 29, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Duel Identity, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 29. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Duel Identity, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Duel Identity, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_29",
+  "machine": 1,
+  "episode": 29,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Duel Identity, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 17,
+  "abridgedTitle": "We Interrupt This Broadcast",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(this line voiced by Dan Green) Last time, on Yu-Gi-Oh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Static, as on a TV. Cut to commercial of elephant using an iron with its trunk.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Commercial",
+      "text": "Black & Decker's automatic shut-off iron. (Elephant stops using the iron, which is left upright and beeping, as a caption reads \"10 minutes later.\") Because even those with the"
+    },
+    {
+      "type": "talk",
+      "speaker": "Commercial",
+      "text": "best memories can forget to turn their irons off. (Closeup on iron, which has a glowing green light that disappears with a click, as another caption reads \"2 minutes later.\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(More static)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "ALAN PARTRIDGE: (next to a car, points his finger toward the screen) In America!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(More static)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "VICTOR KIAM: (sits in an office desk) I was so impressed, I bought the company."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(More static)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Space Ghost taps his cards on his desk)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(More static)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to original Japanese \"Yu-Gi-Oh Duel Monsters\" eyecatch, an animation of a spinning Millennium Puzzle in front of scrolling hieroglyphs, which is shown before and after"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "commercial breaks, while \"Kawaita Sakebi\" is heard. A small \"CARDGAMES\" channel logo bug, also containing a Millennium Puzzle, stays on the bottom right corner of the screen for"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "the rest of the episode until the end.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "Yooou're watching the Card Game Channel! Where we bring you all the hottest dueling action from across the globe."
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "(Cut to views of Domino City) Tonight, we're bringing you live coverage of the Duelist Kingdom semifinals! I can barely contain my excitement! Who will be the next King of Games?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "(Japanese eyecatch is shown again) We'll find out, right after this commercial! Don't you go anywhere, now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Another commercial starts with Marik caring for an ailing Bakura. \"1-800-DUELINSURANCE\" appears at the top of the screen for the entire ad."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "The song \"Fake Wings\" by Yuki Kajiura plays throughout.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Commercial 2",
+      "text": "Have you been injured in an accident during a card game that wasn't your fault?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Commercial 2",
+      "text": "(In a forest, Bandit Keith walks away, leaving behind Bonz and Sid lying on the ground in a daze) Suffered damages at the hands of your opponent?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Commercial 2",
+      "text": "(In a dark, cloudy place, Yugi, Tea, Joey and Tristan fall, dazed, in front of Evil Bakura) Do you like to blame other people for your clumsiness?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Commercial 2",
+      "text": "(Evil Bakura is seen in a wild blaze of flames, with his Millennium Ring dangling around his neck) If so, give us a call at 1-800-DUELINSURANCE, (In a street alley, a boy is"
+    },
+    {
+      "type": "talk",
+      "speaker": "Commercial 2",
+      "text": "sprayed with silly string from Weevil's bug gun) and we'll fix the problem by throwing lots of money around."
+    },
+    {
+      "type": "talk",
+      "speaker": "Commercial 2",
+      "text": "(In a hospital, Tristan, Téa and a nurse carry an ailing Grampa in a mobile hospital bed) Duel Insurance, because nothing heals pain quite like money."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Japanese eyecatch is shown again. \"Kawaita Sakebi\" is heard again as well.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "We're back, and the Duelist Kingdom semifinals are already underway."
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "(cut to duel arena inside Pegasus' castle, where Yami and Mai face each other) It looks like Yugi Moto is struggling to defeat Mai Valentine, and who can blame him?"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Mai Valentine",
+      "rivalPreset": "performer",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "Mai Valentine is a seasoned competitor with a long list of victories. Let's take a look at her dueling history."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Music stops; cut to graphic showing a large picture of Mai to the left, and three smaller, equally sized pictures of Joey, PaniK, and Téa to the right.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "First, she faced Joey Wheeler...and lost. (The word \"LOST\" in red appears above Joey's picture) Then she went up against PaniK...and lost."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(\"LOST\" in red appears above PaniK's picture) Her last match before entering the finals was against Téa Gardner, which, of course, she must have won. Oh, my mistake."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "She surrendered. (\"LOST\" in red appears above Tea's picture) I think I speak for everyone when I ask, (\"WTF?\" appears in red above Mai's picture) \"What's wrong with this picture?\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I summon Harpie's Pet Dragon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You wanna play rough? Okay...say hello to my little friend! (He summons Kuriboh)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "This could be a critical misjudgment on the part of the young up-and-comer with the ridiculous hairdo. (Mai looks confused) Mai's dragon could destroy that Kuriboh with ease."
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "I wonder what her next move will be?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "(puts hand on her deck) I surrender..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami looks shocked)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "(sarcastically) Yeah, that Mai Valentine. She's a great duelist, all right."
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "(Cut to view of Pegasus' castle, with stormy clouds above) We take you now to a pre-recorded interview with one of the top players in the Duelist Kingdom tournament-- Mako Tsunami."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Mako is shown in front of an ocean)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Reporter",
+      "text": "(offscreen) Mister Tsunami, Mister Tsunami! Is there any truth to the rumor that Yugi Moto refused to duel with you because you're a freaky fish guy?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "(an onscreen graphic labels him as \"Local Fisherman/Freaky Fish Guy\") I am NOT a freaky fish guy! And for your information, I fed his Dark Magician to my Fiend Kraken!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "It was just like the ending to Pirates of the Caribbean 2, except this was actually satisfying!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Reporter",
+      "text": "(offscreen) In that case, why is he entered into the finals while you're out here on the beach talking to yourself?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "I'm not talking to myself. I'm talking to the ocean."
+    },
+    {
+      "type": "talk",
+      "speaker": "Reporter",
+      "text": "(offscreen) Oh... OK."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "The ocean and I are getting married. (turns to ocean) Isn't that right, ocean?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Ocean, labeled as \"Large Body of Water\", remains silent)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "The ocean says yes."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "We're back to live-action, and Bandit Keith's Barrel Dragon is causing Joey Wheeler big problems!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I summon Copycat! It gives me the power to copy your catchphrase... (he puts his pointer finger up) in America!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "Hey, that's my joke! It only works when I say, \"In America\". It loses all meaning when you say it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeeeeh? What's that? I couldn't hear you. I was too busy being American."
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "You're not American! You're not even wearing a flag on your head!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You're right! I must have left it back home... (closeup on Joey's face) in America!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Cut to duel arena)",
+      "text": "(Keith struggles as he is taken away by two guards)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "Uh-oh! It looks like Bandit Keith has snapped, and he's being forced to abandon the duel!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "(singing in the background) And the rocket's red glare, the bombs bursting in air..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Cut to duel arena)",
+      "text": "(Bakura and Téa watch from above)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Hooray! Joey won! Lashings of ginger beer for everyone! ...I'm British, you know."
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "(runs back into the arena) I won't go down without a fight! Pegasus, I pledge allegiance to your death, (points at Pegasus) you sorry excuse for an American!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "I learned this trick from watching Excel Saga. (activates a trapdoor)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "(falls out through a hole outside below the castle, falls into water) Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahhhhhhhhhhhhhhhhhhhhhhhhhhhhh! ...In America. (splash)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "And on that note, let's go to a commercial."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Cut to duel arena)",
+      "text": "(The next ad resembles a promotion for a soap opera. It begins with the \"Zorc and Pals\" logo animating onto the screen, in front of Zorc stomping around a dark place."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Cut to duel arena)",
+      "text": "The song \"Dearly Beloved\" from Kingdom Hearts II plays throughout the commercial.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Commercial 3 Announcer",
+      "text": "Next week, on a very special episode of Zorc and Pals..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Zorc, what's wrong? Why haven't you destroyed the world?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zorc",
+      "text": "(his mouth doesn't move) Because I have a terminal disease."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "But you can't DIE! What about our adopted daughter? Who's going to take care of her when you're gone?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zorc",
+      "text": "She ALSO has a terminal disease."
+    },
+    {
+      "type": "talk",
+      "speaker": "Commercial 3 Announcer",
+      "text": "Don't miss this very special award-winning episode of Zorc & Pals, because we really need the ratings."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Cut to duel arena)",
+      "text": "(Japanese eyecatch plays again, as well as \"Kawaita Sakebi\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "You're watching the Card Game Channel. We show card games, and that's about it. (Cut to duel arena) This match will decide everything!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "One of these men will return home with either three million dollars in prize money or the prestige of being the new King of Card Games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "(Music stops; cut to Joey looking down at the cards in his hands) But no matter who wins this duel, in the end, they're both losers. I mean winners. Yeah, winners."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "This is it, Yug. Only one of us can win this tournament. And even though you're my best friend, I'm not gonna hold back. I'm gonna give it my all."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "And what's more, I'm gonna beat you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Like hell!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Face it, Joey, you're a terrible duelist! You only got this far because I've been telling you how to win all the time!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(He points in front of the screen) I mean, come on, you've got Baby Dragon in your deck. (Baby Dragon is shown) Baby freaking Dragon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Cut back to Yami) You probably don't even remember why you entered the tournament in the first place!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Sure I do! I entered because...uh...you told me to?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It was your sister, you silly little man! She needs an operation!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Why? Is she sick?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No, but YOU will be. MIND CRUSH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeeeh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "And now for a word from our sponsors."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(voiceover) [https://youtu.be/dq9M9qc42JA Your own personal deck - ten dollars. A brand spanking new Duel Disk system - thirty dollars."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Bribing the school bully so he won't beat you up for playing card games - fifty dollars."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Activating Sword of Revealing light so your opponent is unable to attack your Life Points directly, leaving him wide open for a frontal assault on all his monsters - priceless."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "There are some things money can't buy. For everything else, there's KaibaCorp.]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Cut to duel arena)",
+      "text": "(The KaibaCorp logo appears at the end of the commercial.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Cut to duel arena)",
+      "text": "(Cut to view of castle, while \"Kawaita Sakebi\" plays.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "We now return to our live feed from the Duelist Kingdom, and it looks as though the finalists have something to say to each other."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Cut to duel arena)",
+      "text": "(Music stops)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(hands Yugi a card representing the tournament prize money) Here, Yug. Since I lost the match, it's only right that you get the prize money."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(pushes back the prize money card) No, Joey. You take it. How else are you going to afford professional therapy after suffering such a humiliating defeat at my hands?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(tears flow from his eyes as he sobs looking down at the prize money card) Nyeeh... Nyeeh, this is the happiest moment of my life. Sniff...nyeh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "If only my sister were alive to see me now. Sniff...nyeh-heh-heh!..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duel arena",
+      "text": "(Cut to view of castle)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "The semifinals are over, but the final round of the tournament is just around the corner! Don't touch that remote!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "We'll be right back with more card game action, right after this commercial!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duel arena",
+      "text": "(End. Static again. A logo appears: Yu-Gi-Oh! The Abridged Series)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duel arena",
+      "text": "(More static)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[mai valentine... worst duelist ever]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duel arena",
+      "text": "(More static)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duel arena",
+      "text": "Stinger: Yami Marik imitates the Hypnotoad from Futurama"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duel arena",
+      "text": "Post-ending: in front of the ocean. Wagner's \"Bridal Chorus\" plays."
+    },
+    {
+      "type": "talk",
+      "speaker": "Priest",
+      "text": "(offscreen) Do you, Mako Tsunami, take the ocean to be your lawfully wedded wife, till death do you part?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "I do!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Priest",
+      "text": "(offscreen) And do you, ocean, take Mako Tsunami to be your lawfully wedded husband, till death do you part?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duel arena",
+      "text": "(Wedding music stops. Ocean remains silent for a long pause.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "(offscreen) The ocean says yes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duel arena",
+      "text": "1x17"
+    }
+  ]
+}

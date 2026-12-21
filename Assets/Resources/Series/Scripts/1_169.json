@@ -1,1 +1,1414 @@
-{"id": "1_169", "machine": 1, "episode": 169, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Fighting for a Friend – Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 169. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Fighting for a Friend – Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Fighting for a Friend – Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_169",
+  "machine": 1,
+  "episode": 169,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Fighting for a Friend – Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 79,
+  "abridgedTitle": "YGO Kiwami",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(previous episode)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: (I'll Be There for You plays in background) Previously on Friends..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Now we know where to find Dartz. Let's just hope Wheeler doesn't do anything stupid like rush off to find him before we get back."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Joey running down an alley)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, guys, guess what I'm doing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "This time... on popular Friends spin-off, Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TRISTAN: Joey, stop running! There are bikers everywhere! If they see you traveling on foot, they'll attack you for displaying weakness."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What is that? (an appears) I am Brooklyn confused. It's like regular confusion only more aggressive and in your face."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's so slow and avoidable! Let's run away in a panic!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Tristan noises!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(they both start to run, but stop right away as a passing motorcyclist almost hits them)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Motorcyclist",
+      "text": "Hey, watch it! (turns right and speeds off) Good thing I'm riding a motorcycle, the safest vehicle in the-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(motorcyclist crashes into the soldier off-screen)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I guess it wasn't that safe after all."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Tristan, a man is dead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "So just play ."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Tristan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "He's gotta be in the before we can do that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Oh, geez, you're right. How insensitive of me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(title sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to alley, the soldier continues to chase Joey and Tristan)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "More Tristan noises!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Screw this running crap, I'm gonna attack. (the soldier closes in on Joey) My Brooklyn accent gives me super strength! (he throws a punch, and the soldier disappears)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Joey, no!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It's fine Tristan, it's gone."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Yes, but you had to steal my catchphrase to do it! Is nothing sacred to you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Valon appears on his motorcycle)"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Joey vs. Valon   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Sorry to burst your bollocks mates, but I've got a date with the attractive blonde."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Leave Mai Valentine alone, you creep!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "I wasn't talking about Mai. (turns his motorcycle around and speeds off)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nobody calls me attractive and gets away with it. (runs to a motorcycle)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Joey, wait! He might've been talking about me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It's a good thing every character in this show knows how to ride one of these for some reason. (he speeds off, leaving Tristan behind)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "No, Joey! I guess it's true what they say: You either die a hero or live long enough to see yourself playing card games on motorcycles."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to truck and trailer; Duke, Mokuba, and Rebecca are standing outside waiting)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(seeing Yami and Kaiba walking towards them) Yugi! Seto! You're back. Are you guys OK?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "We were attacked by monsters and I crashed another plane. So you know, pretty average Friday."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wait, didn't we used to have more people in our group?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yeah, we used to hang out with Miho, but then the creators decided that one girl was enough."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No, not that. Someone else. Someone cheerful and friendly who was always there for me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What, like a pet dog or something?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "You guys, Joey's gone!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Nailed it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Joey could be in serious danger. According to the local news, Dartz has summoned an army of Orichalcos soldiers the world over in order to harvest souls in preparation for the"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "arrival of ."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Makes you wonder why he needs an army of bikers if he could've just done that the whole time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Let's go save Joey. I'll drive."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Couldn't we just put up notices that say \"Lost Dog. If found, call owner?\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba, get in the trailer."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That is the single most offensive thing anyone has ever said to me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Valon and Joey)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "I've gotta admit, I'm impressed, Wheeler. I didn't reckon you'd be able to manage a bike without training wheels."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, I know, I was surprised too. That's the first time I ever... I mean, motorcycles don't have training wheels. Obviously I knew that. Do they?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "I suppose you'll be wanting to Duel me on account of you deluding yourself into thinking you can make Mai like you again. Newsflash wank-stain: she's WAY out of your league!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Well, yeah, she's an adult woman and I'm in high school. And aside from that, what makes you think that she's in YOUR league?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You had to freakin' brainwash her to even get her to talk to you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Oh, here we go again. Look, gov, we didn't brainwash your bird. She came to us of her own volition. What makes you think we had to hijack her mind to do that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I don't know, maybe the fact that your entire plan revolves around brainwashing people or taking their souls? That tends to set off a few alarms."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Well, if you fancy being Mai's white knight, then by all means, let's Duel, dickhead. (activates his )"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You got it, pal. (activates his ) And once I win, I'll prove that I was a better friend to Mai then you ever were."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "By not involving her in any of this and assuming she doesn't feel the way that she says she's feeling."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "You're a prick."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to truck and trailer driving through an alley)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I've never ridden in a trailer before Seto. This is fun!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "We must never speak of this to anyone."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Tristan, who is squaring off against another Orichalcos soldier)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "This looks like a job for Tristan Taylor, demon slayer!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Go, Obnoxious Kill Stealing Guardian!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Celtic Guardian",
+      "text": "[http://knowyourmeme.com/memes/it-would-be-a-shame-if-something-happened-to-it That's a nice kill you've got there. It'd be a shame if someone stole it]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Celtic Guardian",
+      "text": "(he punches the soldier and it disintegrates)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Téa and Duke are now standing by Tristan)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Tristan! How the hell did you get separated from the group?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Beats me. A second ago, I was with you and then I was with Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "It's like you teleported or something!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Yeaaaah. Or something. (thinking) They must never know my mutant power."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami and Rebecca join the group)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "OK, children, from now on, everybody uses the Buddy System. When I say \"Go,\" I want you all to choose a buddy and form an everlasting and inseparable bond between them 'till death"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "do you part. OK, go!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I pick Duke."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Aw, I wanted Duke!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "I pick Yugi! But not the Yugi that isn't Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And I pick Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I don't need your stupid Buddy System. Not when I have my own buddy with me at all times. (walks off; Mokuba joins him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Tell 'em, bro."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I am of course talking about technology."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Oh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "With 's advanced satellite tracking system, I know where all my buddies are at all times."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "How hard could it really be to find \"no buddy\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Nice one, Yugi. In fact, it was so nice that I'm just gonna take my satellite tracking system and leave without telling you where Joey is."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, come on, Kaiba. Let us use your expensive and highly invasive tech to find our stupid friend that you hate."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, but how could my software possibly match up to the efficiency of the Buddy System? Later, ."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Can't believe he wouldn't let us use his billions of dollars worth of software."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What a dick."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Joey and Valon's Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Have a gander at me first card! !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Heh, you just ed a monster with 0 points! Now you look really dumb."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "What was your monster again? (cut to ) An alligator with a sword? Well then, seems like we have a classic case of \"the pot calling the kettle a twat\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I don't think that's the-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "my , ! This allows me to up to four 4 s to the field, constructing my very own suit of armor!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, yeah? My alligator has a sword."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "My robot suit allows me a bunch of advantages. For starters, my heads-up display gives me constant updates on what's happening in the Duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Heads-Up Display",
+      "text": "Hello, Valon. You are currently dueling Joey Wheeler."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "You see? It just told me that I'm dueling you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Y-you mean you didn't know that already?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "It also tells me the likelihood of you ing me on your next turn."
+    },
+    {
+      "type": "talk",
+      "speaker": "Heads-Up Display",
+      "text": "Probability of opponent attacking: 100%."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Why the heck would I attack you now that I know you made your last move assuming I would?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Oh, what, are you going to let the odds tell you what to do? Since when has that ever worked?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Valon's right. If I let the likelihood of success dictate my strategy, I wouldn't even have have the cards that are in my Deck."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I just gotta go all-in and give it all I've got, like always! (speaking) Alligator's Sword! Attack his freakin' !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Valon counters the attack of Alligator's Sword with a punch)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Sorry, mate, but you just activated me , , automatically ing all monsters on your ! (Alligator's Sword is destroyed while Joey's LP falls to 2500)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, man! If only I'd been given some kind of indication that it wouldn't have worked!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Valon's armor vanishes at the end of the turn)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "You're a muppet!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to trailer; Tristan, Yami, and Tea are standing outside of it)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Oh, why are we just standing around? Joey's in danger! We gotta help him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[actual 4kids dialogue]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Tristan, you must chill. Rebecca's breaking into the KaibaCorp satellite system as we speak. She's an expert hacker so I'm sure she'll find Joey in no time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to inside of trailer; Rebecca is typing on a laptop)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "111111. (buzzer; display reads Error) Darn it! 111112. (buzzer) Darn it. 111113."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I don't care what she's doing. I refuse to chill."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "But, Tristan, you MUST chill!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "NEVER!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back outside; Duke joins)",
+      "text": "(cut back to Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "I suppose you'll be wondering why I signed on with Dartz and his lot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Not really, but I'm guessing there's a 100% probability that you're gonna tell me anyway."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Too right, mate. It were back in the day when I just a little sprug."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back outside; Duke joins)",
+      "text": "Joey: (thinking) I swear, most of these words gotta be made up."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back outside; Duke joins)",
+      "text": "(flashback; cut to church with its bell ringing; Valon continues)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Always dishing out lumps at some bitz's church when I learned a valuable lesson."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back outside; Duke joins)",
+      "text": "(cut to front of church sanctuary, where a younger Valon is sitting aside a nun on the steps)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nun",
+      "text": "Valon remember, whatever happens, you mustn't become an evil little sh*thead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "All right mate."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back outside; Duke joins)",
+      "text": "(the church doors open; four thugs enter and walk towards them)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Thug",
+      "text": "Sorry to interrupt, we're with the local Yakuza, and we'll be using this church for one of our super violent video game style fight scenes later."
+    },
+    {
+      "type": "talk",
+      "speaker": "Nun",
+      "text": "Please, Majima-san. Last time, you somehow used one of our crucifixes as a makeshift baseball bat and broke all of our stained glass windows insisting you'd hit a home run."
+    },
+    {
+      "type": "talk",
+      "speaker": "Thug",
+      "text": "Well, it beats Pachinko. (he pushes her to the ground)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Try me on for size, you knob gobler!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nun",
+      "text": "Valon! You mustn't become an evil little s*h*thead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Me dad used to tell me I should always listen to random nuns."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "(cut to younger Valon and several other kids watching the church burning down) Unfortunately, it was kinda hard to hear what she was saying over the sounds of her church burning"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "to the ground. (Valon becomes furious)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Thug",
+      "text": "(alongside the kids singing) Root, root, root for the home team. If they don't win, it's a shame. For it's 1, 2, 3 strikes, you're out at the old ball game."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back outside; Duke joins)",
+      "text": "(as the hug finishes singing, the flashback cuts to an alley, where a distraught Valon is seen with a pipe in his hand and several dead people scattered on the ground)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "I had to take it out on them. I had to become the one thing they always feared: an evil little sh*thead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "(cut to prison) They tried sending me to prison, but it turned out the prison was secretly owned by Dartz, who was using it as a testing ground to find Duelists strong enough to"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "use . So once I took the souls of all the other inmates, the man himself showed up to invite me to enlist in the army of the Orichalcos, least I assume that's what he said."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "I won't lie, most of his language is lost on me."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back outside; Duke joins)",
+      "text": "(end flashback; cut back to Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "But hang on. Surely, you can't blame all of humanity for what a small group of criminals did to that church."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Oh, I don't."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "But you're with the Orichalcos. Surely you want to wipe everyone off the face of the earth too."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Sure I do. But it ain't because I think humanity's evil or something. That's ridiculous."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Then why?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Simple mate. I just f*cking hate people. Now watch as I activate The Seal of Orichalcos! (Valon activates The Seal of Orichalcos, surrounding both Duelists in it)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I am mad at you for both activating The Seal of Orichalcos and for having the most reasonable motive for being evil so far."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_shop"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Are you sure we're OK to just take one of these, bro?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Kaiba and Mokuba in a car shop)",
+      "text": "(Kaiba and Mokuba both get into a red sports car)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba, it's just a sports car. How much could it be, $20?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Kaiba and Mokuba in a car shop)",
+      "text": "(a cars salesman approaches the brothers)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Salesman",
+      "text": "Excuse me, do you have a receipt for this vehicle?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I don't know, do you have a receipt for that outfit? 'Cause you should probably return it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Sick burn, Mokuba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Salesman",
+      "text": "Are you boys here with your parents? Preferably your rich parents?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "We're our own rich parents. Show 'em Seto!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Kaiba and Mokuba in a car shop)",
+      "text": "(Kaiba hums as he reaches into his jacket to pull out his checkbook and a pen. He then writes on the top check, rips it off, and hands it to the salesman)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "There, that should cover it."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I hope you get the part of the game show host you're trying out for!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Salesman",
+      "text": "I sure hope they left me a nice tip. (he then looks down at the check; it reads \"All of Joey Wheeler's Money\") I don't know what this means."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "You know what bro, this sure beats taking the bus."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "The hell is a bus?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Looks like my hardware just got upgraded to well 'ard-ware!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Eh-de-nyeh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "\"Well 'ard\" is British for \"tough\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, OK. (thinking) Man, Valon's armor looks real dangerous. Good thing it's all a hologram."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Stitch this, ya git! (punches Joey in the face)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Geez! Why do they even call them \"hollow\"-grams!? That didn't feel hollow at all!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "(Joey starts glowing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "'kin' 'ell! What's goin' on?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Ha! Looks like you activated my Trap Card! Which I have definitely always had, but has only ever come up this one time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "You wha'!?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Heads-Up Display",
+      "text": "Armor analysis complete. Probability of Duel turning into a bunch of anime robot bullsh*t: 85%"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "And now, I activate !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Joey's just become the single most badass character in Yu-Gi-Oh! Nothing makes any sense anymore!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Gundam Raaaaaaaaaage! (transforms into )"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "(cut to trailer)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "If my calculations are correct, Joey can be found at these coordinates. You should be able to locate him using this map. (hands Yami a non-detailed map)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay. Rebecca, you and your grandfather stay here with Duke in the only vehicle we've got. Me, Tristan and Téa will, for some inexplicable reason, try to find him on foot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Even though time is obviously of the essence and Joey could move at any moment."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Good Idea, Yugi! This way, you'll have no way to contact us and get updates on Joey's current location!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm glad we all agree that my ideas are the best ideas."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "(cut back to Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "I can't believe I'm losing to a runt like Wheeler! But, at least nobody I care about is here to watch me fail."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "(Mai comes riding in on her motorcycle)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Valon, you absolute failure!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Oh, me and my big gob!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Dramatic hair flip! What the hell do you think you're doing!?I told you, Wheeler's ass belong to me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Don't you worry, Mai! I was plannin' to drop his ass any second now. You can pick it back up once I'm done with it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Well, then, you might want to look up."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Why what's-? GORDON BENNET!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I AM SUDDENLY AMAZING AT THIS GAME FOR SOME REASON! (yells dramatically)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Alright then, ya daft sod! (jumps) HAVE IT, YA WANKER!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Why are men always fighting over me in robot suits? Is it something I'm putting out there?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "(cut to random alley)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hold up, guys, did you hear that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hear what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "It sounded like a huge explosion off in that direction! Maybe it was Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Téa, this is America. Things explode here all the time. I'm sure if we stick to the plan of running together in a straight line, we are bound to find him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Can I stop to pee, first, guys?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Tristan, this is, like, your third rest stop; did you drink an entire bottle of water before you left?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Well, I gotta hydrate, Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "(cut back to Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I can't watch. No matter who wins, I lose someone I care about. Joey, my old friend from Duelist Kingdom, or Valon, the guy I might have had one entire conversation with."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "How am I supposed to choose between them? At least Joey isn't trying to punch his way out of the problem for once."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I activate and combine it with Big Bang Blow so I can punch my way out of this problem!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "'AVE ANOTHER GO AT IT, IF YA THINK YER 'ARD ENOUGH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "(Valon and Joey yell dramatically and their punches connect, sending a beam of light into the sky)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "(cut to another alley)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Okay, now that's gotta be where Joey is."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "We'll go check it out in a minute, Téa. First let the Pharaoh try his plan of asking his cards what to do."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Tell me, trading card, where is Joey? (Eye of Timaeus is silent) Trading card? (brief pause) Trading card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(brief pause) Would it help if I brought you something that smelled like him?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "(cut back to Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "(Joey sends Valon back, defeating him and breaking his armor)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "You did it, mate. You proved you're more worthy of Mai than I am..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Um... Hello? Right here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "...By beating another man in a trading card game. She's all yours mate."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Again, right here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I have learned a valuable lesson! If the other guy has a suit of robot armor, make sure you have another suit of robot armor that is better than his."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I'm glad that's over with. One love triangle is enough for this show. Two was really pushing it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wait, love triangle? Oh, you mean between Yugi, The Pharaoh and Téa?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Actually, I meant Yugi, The Pharaoh, and Kaiba, but now that you mention it, there's way too much lovey-dovey crap in this show for my liking."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "(inserts her Deck into her Duel Disk and activates it) So I guess I'll have to take you out."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Are you gonna play The Seal of Orichalcos if I accept?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Immediately."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "And if I beat you, will you be nice again?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I'll probably die."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Then, clearly, I have every reason to accept your challenge!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh, my God! The Seal of Orichalcos! (onscreen, in another random alley) That must be where Joey is!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Téa, you must chill. It's probably just some random, unimportant person getting their soul taken. Maybe Tristan."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I'm right here!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, sorry, Tristan, I keep forgetting."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "That's OK, so do I."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "(cut to Mai's and Joey's Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh man, I can't believe I gotta play two card games in a row. One of the most physically exhausting things a person could do! But I know I can do it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "If not for myself, then for Mai. (speaking) I Summon a- (thinking, as his vision starts to get blurry) Oh, nevermind, losing consciousness."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Joey! (running to Joey) Joey no! He lost his soul! (crying) I instantly regret literally everything I was doing this season! What a strong arc for my character this was!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "(thinking, as she takes The Claw of Hermos) And now, since I have rediscovered how much I care about Joey, I'm gonna leave him unconscious in this random back alley where nobody"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "can find him. (starts her motorcycle and takes off) I'll be the best friend I can be, right after I make a quick stop for revenge."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "(Yami, Tristan and Téa show up where Joey Dueled)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Aha! There he is. And it only took us the better part of three full episodes to find him on foot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Oh, no! Joey, he's asleep! And it's only 8:30! His internal clock is going to be all messed up now!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "TRISTAN, YOU MUST CHILL!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "(ending)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "CAPTIONS:"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "[ that's tristan's secret. he has no chill ]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "http://patreon.com/littlekuriboh"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "SPECIAL THANKS TO"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "Stefan Nelson-Lindal"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "Robert Roosingh"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "Laura Wuestner"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "The Kauffman family"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "ds0656"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "lana kellogg"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "Charles Dooley"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "obeymyshinyrod"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "Lacrymosai"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "Wandergirl108"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "FullmetalFlam3"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "Mura Casardis"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "Joe"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to car speeding down the street)",
+      "text": "4x16"
+    }
+  ]
+}

@@ -28,6 +28,11 @@ series = [
     ('8_go_rush', 'Yu-Gi-Oh! GO RUSH!!', 'Yudias Velgear', 'Zuwijo', 'gia'),
 ]
 
+# Machine 1 episodes authored by hand or from the Abridged transcripts (LK standard).
+protected = {1, 2, 41, 42}
+manifest = Path('Docs/EpisodeSources/abridged/authored.json')
+if manifest.exists(): protected |= set(json.loads(manifest.read_text(encoding='utf8')))
+
 meta_template = Path('Assets/Resources/Crown/Episodes.txt.meta').read_text(encoding='utf8')
 old_guid = re.search(r'guid: ([0-9a-f]{32})', meta_template).group(1)
 
@@ -36,9 +41,9 @@ for m, (key, label, hero, rival, deck) in enumerate(series):
     known = {e['number']: e['title'] for e in titles.get(key, [])}
     for n in range(1, counts[m] + 1):
         title = known.get(n, 'Episode %d' % n)
-        if m == 0 and n in (1, 2, 41, 42):
-            # These hand-authored scripts live in the RPG Maker project.
-            scenes = json.loads((root / ('1_%d.json' % n)).read_text(encoding='utf8'))['scenes']
+        if m == 0 and n in protected:
+            # Authored by hand or from the Abridged transcripts; never overwrite them.
+            continue
         else:
             scenes = [
                 {'type': 'talk', 'speaker': hero, 'text': '%s — episode %d. The machine drops you into the middle of it.' % (label, n)},
@@ -61,5 +66,6 @@ for m, (key, label, hero, rival, deck) in enumerate(series):
             meta.write_text(meta_template.replace(old_guid, uuid.uuid4().hex, 1), encoding='utf8')
         written += 1
 
-(unity / 'index.json').write_text(json.dumps({'count': written}, indent=1), encoding='utf8')
-print('crafted', written, 'episode scripts')
+total = len([p for p in unity.glob('*.json') if p.stem != 'index'])
+(unity / 'index.json').write_text(json.dumps({'count': total}, indent=1), encoding='utf8')
+print('crafted', written, 'episode scripts;', total, 'total')

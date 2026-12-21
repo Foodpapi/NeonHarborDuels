@@ -1,0 +1,113 @@
+{| style="text-align:center;" class="wikitable" width="100%"
+! width="6%"  | Nº
+! width="1%" | Screenshot
+! width="35%" | Title
+! width=""    | Release Date
+! width="15%" | Original Ep.
+|-
+| <span style="font-size:110%">'''047'''</span>
+| [[File:YGOTAS047.jpg|125px]]
+| {{Listed episode title|Beyond The Fourth Wall}}
+| May 25, 2010
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 098|098]]
+|-
+| <span style="font-size:110%">'''048'''</span>
+| [[File:YGOTAS048.jpg|125px]]
+| {{Listed episode title|Penguin Ex Machina}}
+| August 3, 2010
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 099|099]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 100|100]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 101|101]]
+|-
+| <span style="font-size:110%">'''049'''</span>
+| [[File:YGOTAS049.jpg|125px]]
+| {{Listed episode title|The Incredible Hobson}}
+| September 16, 2010
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 102|102]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 103|103]]
+|-
+| <span style="font-size:110%">'''050'''</span>
+| [[File:YGOTAS050.jpg|125px]]
+| {{Listed episode title|Joey Wheeler Ace Attorney}}
+| November 1, 2010<br />(Youmacon: October 31, 2010)
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 104|104]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 105|105]]
+|-
+| <span style="font-size:110%">'''051'''</span>
+| [[File:YGOTAS051.jpg|125px]]
+| {{Listed episode title|The Death Of Tristan Taylor}}
+| March 30, 2011
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 106|106]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 107|107]]
+|-
+| <span style="font-size:110%">'''052'''</span>
+| [[File:YGOTAS052.jpg|125px]]
+| {{Listed episode title|Seto Kaiba vs. The World}}
+| April 29, 2011
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 108|108]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 109|109]]
+|-
+| <span style="font-size:110%">'''053'''</span>
+| [[File:YGOTAS053.jpg|125px]]
+| {{Listed episode title|O Mokuba, Where Art Thou?}}
+| July 24, 2011
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 110|110]]
+|-
+| <span style="font-size:110%">'''054'''</span>
+| [[File:YGOTAS054.jpg|125px]]
+| {{Listed episode title|They Saved Tristan's Brain}}
+| February 6, 2012
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 111|111]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 112|112]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 113|113]]
+|-
+| <span style="font-size:110%">'''055'''</span>
+| [[File:YGOTAS055.jpg|125px]]
+| {{Listed episode title|Stepbrother's Sin}}
+| May 4, 2012
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 114|114]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 115|115]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 116|116]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 117|117]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 118|118]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 119|119]] (beginning)
+|-
+| <span style="font-size:110%">'''056'''</span>
+| [[File:YGOTAS056.jpg|125px]]
+| {{Listed episode title|It's a Mad, Mad, Mad, Mad Virtual World}}
+| July 20, 2012
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 119|119]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 120|120]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 121|121]]
+|-
+| <span style="font-size:110%">'''057'''</span>
+| [[File:YGOTAS057.jpg|125px]]
+| {{Listed episode title|Reservoir Steves}}
+| November 8, 2012<br />(Armageddon Expo: October 13, 2012)
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 122|122]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 123|123]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 124|124]]
+|-
+| <span style="font-size:110%">'''058'''</span>
+| [[File:YGOTAS058.jpeg|125px]]
+| {{Listed episode title|Desperately Dueling Susan}}
+| December 15, 2012
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 125|125]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 126|126]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 127|127]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 128|128]]
+|-
+| <span style="font-size:110%">'''059'''</span>
+| [[File:YGOTAS059.jpeg|125px]]
+| {{Listed episode title|Crowd Atlas}}
+| July 2, 2013
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 129|129]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 130|130]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 131|131]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 132|132]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 133|133]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 134|134]]
+|-
+| <span style="font-size:110%">'''060'''</span>
+| [[File:YGOTAS060.jpeg|125px]]
+| {{Listed episode title|How Kaiba Got His Groove Back}}
+| September 1, 2013
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 135|135]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 136|136]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 137|137]]
+|-
+| <span style="font-size:110%">'''061'''</span>
+| [[File:YGOTAS061.jpeg|125px]]
+| {{Listed episode title|Muerte Pinata}}
+| March 4, 2014
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 137|137]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 138|138]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 139|139]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 140|140]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 141|141]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 142|142]]
+|-
+| <span style="font-size:110%">'''062'''</span>
+| [[File:YGOTAS062.jpg|125px]]
+| {{Listed episode title|Winged Dragon of Rawr!}}
+| September 15, 2014 (TeamFourStar)<br />September 29, 2014 (YouTube)
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 143|143]]
+|-
+| <span style="font-size:110%">'''063'''</span>
+| [[File:YGOTAS063.jpg|125px]]
+| {{Listed episode title|Yu-Gi-Oh Kai!}}
+| November 10, 2014 (TeamFourStar)<br />November 17, 2014 (YouTube)
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 144|144]]
+|}
+
+{{Abridged}}
+[[Category:Yu-Gi-Oh: The Abridged Series]]
+[[Category:Episode listings]]

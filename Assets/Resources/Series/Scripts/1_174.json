@@ -1,1 +1,1318 @@
-{"id": "1_174", "machine": 1, "episode": 174, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Grappling with a Guardian – Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 174. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Grappling with a Guardian – Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Grappling with a Guardian – Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_174",
+  "machine": 1,
+  "episode": 174,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Grappling with a Guardian – Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 80,
+  "abridgedTitle": "Roof Raph",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(standard flying cards opening)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hair Guy",
+      "text": "(narrating) Attention, Duelists! My hair is showing you what previously happened on Yu-Gi-Oh!."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to the end of the previous episode)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: They took Joey's soul."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The Orichalcos claims yet another victim. I can only imagine the trouble Kaiba must be having."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Kaiba and his )"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "YES! Take them all down, my Blue-Eyes! (Blue Eyes disintegrates a row of Orichalcos soldiers with ) Oh man, first I get a free car, and now I can summon a real Blue-Eyes to fight"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "on my behalf even when I'm not playing a card game. The only way this day could get any better is if Joey Wheeler somehow lost his soul."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Hey bro, there's still a few Orichalcos soldiers left."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well, you know what they say: If at first you don't succeed, then you're probably not Seto f*cking Kaiba! (Blue-Eyes attacks more Orichalcos soldiers)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to standard flying cards)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hair Guy",
+      "text": "Attention, Duelists. My hair is inviting you to watch what happened this time on Yu-Gi-Oh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Joey, who is unconscious on the ground)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I can't believe we lost Joey. One of the finest men I've ever met. I shall never forget the time when he said \"Nyeh.\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Pharaoh, he said that like a million times."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And that is why I won't forget it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(looks at an unconscious Valon, then turns back to Yami) We can't hang around. Dartz's henchmen could show up here any moment."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TRISTAN: I'm not leaving my best friend in some back alley. We're taking him with us."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Tristan, how are we going to-?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(interrupts) We'll carry him. Together. We'll prove that the bonds of friendship are strong enough to shoulder any burden. Even literal ones."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You guys pick him up. I'm gonna go stretch my legs real quick, then I'll help out."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Tristan and Téa both lift Joey up alongside the fence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "OK Téa, you grab that side and I'll just get this part of--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(overlapping Tristan) OK yeah, I got it. Now just a--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(they both stop speaking as they see Yami running away from them)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Did he just friggin' ditch us?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Téa! The Pharaoh would never abandon us like that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(running) Suckers! Consider yourselves ditched. Like I'd ever be seen carrying another person. Not in a million years!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(opening sequence)"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(thinking) It's a good thing Dartz's headquarters are just a short sprint away from wherever Joey was."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Yami stops at an elevator entrance) And from the look of things, someone's already on their way down to challenge me. But I'm ready."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(elevator bell dings and its doors open) And nothing is going to stop me from getting to Dartz."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(Mai Valentine's figure appears in the elevator)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(speaking) Mai! I saw what you did to Joey. It's time to- (Mai, unconscious, falls into Yami's arms) Wait, hold on. I'm very flattered Mai."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "But I never make love before a card game. Or after. The ideal time for love making is during one."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(cut to Yami getting on the elevator)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(thinking) I wonder which floor I'm being taken to. (elevator door closes behind Yami, he then takes out his cards) Well if any other anime in existence has taught me anything,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "most of the drama tends to happen on... (elevator floor display flashes \"R\") ...the roof."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(elevator doors open to reveal Rafael)"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Rafael",
+      "rivalPreset": "menkheru",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Nice of you to join me, Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Rafael! I was half-expecting to find Dartz waiting for me up here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Master Dartz would never stoop to such a level."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, I guess it is asking a lot to have some sort of direct interaction with this season's antagonist before I Duel him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "You probably met your old friend Mai on the way up. Of course you may have struggled to recognize her without her soul."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You solo stole the soul of one of the sole remaining members of your whole soul-stealing society?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Mai was weak. Without her soul, she serves our cause better than she ever did as a member of our ranks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Mai was one of the strongest Duelists I ever faced. Why, she even defeated . And then nobody else ever after that. But she took out Jean-Claude Magnum, man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "You claim to have a high opinion of your friend. And yet you couldn't even be bothered to carry her up with you. What's wrong, can't spare a shoulder to lean on?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "My shoulders are for two things only: rolling them seductively at my opponents to confuse them during card games and glancing backwards over them at my friends in a dramatic"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "fashion. NOT for carrying people. I wouldn't be seen dead carrying anybody."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Fitting, then. (he arms his ) As once I'm done Dueling you, you won't be seen doing it alive either."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Technically, I've not been alive for several thousand years."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Duel!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh yes, Duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(cut to Têa and Tristan searching for Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "When we catch up to the Pharaoh, I'm gonna give him a piece of my ass!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Don't you mean \"mind?\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I know what I said, Tristan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(cut to sports car screeching to a halt)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Seto, stop the car! It's Téa and Tristan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(the car stops a few feet behind Tea and Tristan)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Fiiiiine..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Mokuba! What are you guys doing here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[actual \"dialogue\"]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Just my luck. Dork Fest continues."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Actually, Dork Fest is in October."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Oh, no! Look! (cut to an army of red eyes approaching the gang) Dartz has hilariously possessed an army of rats in an effort to subdue us!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Holy sh*t on a sh*t sandwich, except hold the sh*t! (Joey slumps away from Tristan's shoulder; Kaiba catches him with one hand)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Careful; you almost dropped Joey. We gotta get to safety. Also, don't tell anybody about how I just touched Joey, okay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(he and the others run to a fire escape and climb up on it while the rats run past them) This fire escape would be a good place to not talk about touching Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "We have to find the Pharaoh before those rats do!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Good idea, Téa!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Look, can everyone just stop talking about how I touched Joey? Get over it already! It was one time!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(cut back to Rafael's and Yami's Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Let's see if you learned anything about respecting your monsters from the last Duel, Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Nobody respects them more than I do, Rafael! So get ready, because--hang on. (cut to with and ) Jack's Knight, what--what are you even doing?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You're clearly a whole inch out of formation. I thought we went over this in practice. By the gods, you make me sick with your constant failure to listen."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You're worthless to me, Jack of Knights! So anyway, where was I? Oh, yes. I my sh*tty, stupid Jack's Knight to Summon the fabulous Kuriboh !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Behold, as they cavort about in their entertaining manner! (the Kuriboh brothers stack themselves into a tower, then roll as swallows , , , and Kuriboh, accompanied by Pac-Man"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "sound effects)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "What am I even watching?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's some good cavorting, Kuriboh brothers! Now, combine to form ! (its is displayed as \"666\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kuribabylon",
+      "text": "Do-da-la-la-la-la-la-SATAN!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Okay, now I think I understand why you don't respect your cards. Most of them are f*cking ridiculous."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(Kaiba, Mokuba, Tristan, Tea and unconscious Joey arrive at the place of the Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Here we are at Dartz's upscale San Francisco condo, or whatever."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Let's hope we're not too late to see Rafael inevitably activate the-"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(brusque cut to Rafael)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Jeez Téa, way to jinx it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh I see, so when you use the Seal of Orichalcos everything's hunky-dory, but when I do it I'm just exposing my true nature as an inherently evil Egyptian Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Taking people's souls is one thing, but I draw the line at double-standards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Unlike you, Pharaoh, I don't intend to use the Seal of Orichalcos to sacrifice my monsters, I intend to keep all of my monsters outside the Graveyard for this entire Duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Uh, the ."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's called the GY now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Why did they do that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "I didn't even know these things had text!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, soon they'll be abbreviating all the commonly used Dueling terms. Imagine how ridiculous that would be: now I my KBs and them to the GY in order to to my side of the !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kuribandit",
+      "text": "Do-da-arr-arr-arr-arr!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And with that I'm fairly certain that we've exhausted every variation on that joke."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "No matter what you do, Pharaoh, I won't let you my . Hell, you can't even destroy my front-line to get to her."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "And if you can't take out my monsters as well, your fate is all but sealed."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, I see what's going on! This whole Duel is a metaphor for your inability to accept that your family is dead!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, see: you refuse to let any of your monsters go to the GY because you believe preserving the memory of your family as you knew them in life will make you stronger, when in"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "actual fact you're denying yourself the chance to mourn and as a result you've rooted yourself in the past, never allowing yourself to move on from that tragic day when you were"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "forced to replace your dead family with trading cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "You have no idea what you're talking about, Pharaoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No! I actually really do! Accepting the mortality of those around you is an important step to becoming a more complete person. Just ask Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Why, just last season he literally murdered his own father in order to move on!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It's true! I highly recommend it! A+ experience (cut to the whole group), it even worked for Mokuba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I miss Noah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba, you and your imaginary friends..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(cut back to Rafael)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Look, you're reading waaay too much into this Duel. These cards are not my family!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "In that case you won't mind if I my with my in order to destroy [https://yugioh.fandom.com/wiki/Guardian_Eatos Guardian Eatos]! (Dark Magician and Timaeus destroy Eatos)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "MOMMY, NO!! I mean, [https://yugioh.fandom.com/wiki/Guardian_Eatos Guardian Eatos]! No!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Rafael, if it helps just think of this Duel as an elaborate and extremely painful therapy session. No charge."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "You want pain, Pharaoh? Well, here is a card that will provide plenty. Say hello to my ."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "By the knobbly knees of Ramses! What being of purest edge is this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "You're right to be afraid, Pharaoh. My Dreadscythe is going to carve your monsters and your soul into tiny pieces! (Dreadscythe is equipped with )"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No! It's got a scythe. The deadliest farming implement known to man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "For every monster that's in my Graveyard-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(interrupts) GY."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "(agitated) For every monster that's in my Graveyard, Dreadscythe gains ATK power."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "So now I'm going to sacrifice all my monsters in order to make Dreadscythe the most powerful monster on the field."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "(as Rafael speaks, his other monsters all disintegrate; Dreadscythe's ATK goes up from 3500 to 5500)."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wait, hold on. his This whole Duel you've been adamant that you'll protect all your monsters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "But I get rid of one of them and suddenly, you do a 180 and decide to kill all of them yourself?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Yup. Plans change."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Plans change? You spent all of our previous Duel telling me what an awful person I was because I was willing to sacrifice my monsters. How is this any different?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Look, not everything is so black and whi-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(interrupts again) Because I didn't realize that Orichalcos was Latin for \"Giant F*cking Hypocrite.\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "(growls) Dreadscythe! Destroy his !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I activate s!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Ah, Magical Pigeons! (two pigeons fly out of a red cloud) No one's ever been able to activate him."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(cut to Kaiba watching the Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking) I can't believe Yugi risked using Magical Pigeons. I mean Exodia is one thing, but Magical Pigeons? Is he insaaaaaaaane?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(cut back to Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Magical Pigeons turns [https://yugioh.fandom.com/wiki/Dark_Magician_Girl Dark Magician Girl] into a pigeon. And then next turn, she changes back."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "But for now, she's a magical pigeon. And now I activate !"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(a rumbling is heard and a black cloud starts to rise in the form of a dome over the field)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wait, what's going on here? Is this more of your nonsense Rafael?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(cut to Kaiba and the rest of the gang as they watch the cloud dome form)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh no! The Pharaoh and Rafael are stuck in there!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I hope this duel wraps up soon. I gotta get to Dork Fest's opening ceremonies."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(cut to inside the clouded dome)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "By the underratedness of DreamWorks' The Prince of Egypt, where are we?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "We appear to be in some kind of Graveyard."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "GY."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Look, no matter how many times you correct me, I am not saying that."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(a sinister laugh is heard behind the duo)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "(continues) I think I know where we are. (thunder is heard and it starts to rain) This is a memory from my past. This is the first time I met Dartz."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(cut to memory)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Now you wisten to me, baby Wafael. I am forming my vewy own Owichalcamalos army made up of bikahs and wats. Gonna use the wats once. Doesn't weally matter."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "And I see gweat potential in you, potential for duewing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Zug zug?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Oh right, this is before I relearned to talk."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "But it seams that your thoughts still winger on your famiwy. The onwy way to unwock your potential...is to forget about them, mane!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Zugzug?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "If they weally woved you, then they wouldn't be dead, ya know what I mean? So let those bygones be bygones, agwee to disagwee (#selfcare) and join the family of the Owichalcamalos."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(cut back to Yami and present Rafael)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You see Rafael? Dartz preyed on you when you were young and vulnerable so that he could more easily brainwash you into doing his bidding."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "I don't know what you're talking about. Master Dartz is a wise man who has treated me with nothing but respect."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(cut back to memory)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Now Wafael, go dig a hole in the gwound with your bare hands, like the dawg you are. (past Rafael starts to dig) Yeeeah, get in there. Scoop it good."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(cut back to Yami and present Rafael)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(sarcastically) That's some kind of respect."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(the memory now shows a time-lapse of Rafael gradually digging a wider, deeper hole)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Master Dartz made me dig for hours. Endlessly digging. Until I finally unearthed my very own Orichalcos style Duel Disk."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Now we gonna have a hilarious relationship. That we are, man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(offscreen) Wait, how long ago did all this happen?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "I dunno, 3 or 4 years?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "But Kaiba didn't invent the Duel Disk as we know it until Season 2 of this show! How is there just a bunch of random duel disks buried in this random Graveyard?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Random ass GY."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't you start-"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(end of memory; off-screen, the clouded dome dissipates)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Look guys, they're back!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, it appears we have returned from the backstory dimension or whatever that was."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Yami pulls a card out of his Duel Disk) Just in time for me activate and bring back your [https://yugioh.fandom.com/wiki/Guardian_Eatos Guardian Eatos] on my side of the field."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Mommy, no! I thought I was your favorite. (ATK displays 2500) I mean, that sure is a training card you summoned. I clearly have no personal attachment to it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I combine Joey's with my Queen's Knight to form Goddess Bow! This gives Eatos enough ATK power to combat your Dreadscythe!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(her ATK doubles from 2500 to 5000) And every time she attacks, you are forced to lose card after card in order to protect yourself."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(as Yami is talking, all 5 of Rafael's remaining cards disappear as he watches in shock)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Say farewell to your [https://yugioh.fandom.com/wiki/Guardian_Eatos Guardian Eatos] as she carries all of your eternal pain into the heavens with her (Eatos slowly retreats into"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "the sky) This heavy-hearted metaphor was brought to you by Da, a subsidiary of Doy, Inc."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(Rafael groans and collapses to the ground)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Rafael, now do you understand? Dartz tricked you. He made you think you could heal your broken heart by killing every living thing on the planet."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "When it turns out the solution was not doing that thing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "You're right, Pharaoh. And now all that remains is for me to activate to Summon all my monsters back from the Graveyard..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The GY."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "...depleting me of all my remaining in the process. (his LP falls from 1200 to 0)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(The Seal of Orichalcos symbol shrinks to encompass where Rafael is laying on the ground)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Rafael! NO! What are you doing?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "I know. The Seal of Orichalcos will take my soul. But I'm ready now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No, not that. I'm upset because you didn't let me make the finishing move. That's total BS man. And after I lost to you before and everything."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(cut to sky, Eatos descends to the ground as a heavenly chorus is played in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Mom! I mean, Mom...ster card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "OK, this is also total BS. When I came back from the dead, I didn't get a chorus of heavenly music and a light show."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "My monsters. They've all returned to me in my final moments. You know, I'm just glad that my family wasn't here to see me join a cult that tried to murder everybody."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "RAFAEL'S SISTER: Rafael!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "RAFAEL'S BROTHER: We saw everything."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Oh dear."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "RAFAEL'S SISTER: But don't worry. We won't judge you."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "RAFAEL'S BROTHER: We'll leave that to God."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Mother. Father. I don't have the words to tell you how grateful I am. So instead I'll just say... zugzug. (Rafael's Orichalcos stone disintegrates)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(it's now daybreak, the sun begins to rise over Dartz's HQ)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Rafael! What in Osiris' name gives here? (Téa and Tristan run up behind Yami) Why aren't you screaming and convulsing in agony?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "My soul. I think I still have it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Maybe because Rafael was able to accept the flaws within himself, the Orichalcos spared him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Or maybe the real Seal of Orichalcos were the friends we made along the way."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(the ground begins to rumble, and Dartz's HQ begins to shake)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "AH, DAMN IT! I knew that girl's friendship speeches were going to kill me one day!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(the building's roof begins to crack, and the building is sliced in half)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "This is why I hate coming to San Francisco."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(the earthquake destroys Dartz's radio satellite dish)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(over loud speakers) Mr. Kaiba! We're here to retrieve you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Look, it's one of my many omnipresent helicopters."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(the helicopter from Binary Sunseto lands on the collapsing building)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Everyone get on board before we get totally smashed."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(everyone runs towards the helicopter)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Roland, inform all the other passengers to stop talking about how I touched Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Where's Pharaoh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(Yami carries Rafael on his back up the steps)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Better not tell anyone I did this for you, alright? Because if I hear even one word about-"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(Rafael throws Yami upwards towards the top of the building)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I can see my pyramid from here! By the Egyptian reference of some other Egyptian reference, Rafael, what are you doing?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Take this. (throws a card to Yami) That'll take you to Dartz."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "(as Yami examines the object, the ground below the helicopter begins to crack and collapse) Pharaoh, I'm sorry I misjudged you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "But more than anything, I'm sorry for beating you in a children's card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well you know we really don't need to bring that up right now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "(holding on to the edge of the cracked building with one hand) I mean, I really owned you. It wasn't even close."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Rafael, can we please move on from-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Just a very one-sided Duel really. I probably could've won with one hand tied behind-"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(the ledge collapses and Rafael falls to the ground)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(deadpan) Oh, no. Rafael. Come back."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(the helicopter flies by Yami with its door open)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Pharaoh! We came back for you. Quick, jump on board!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I'm just here for the food!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(Yami jumps into the helicopter and it flies away, just as the rest of the building collapses)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(thinking) Rafael, I can't believe I lost my shoulder virginity to you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Look guys. Dartz's headquarters collapsed and there's something else on the inside."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(as the dust settles, a different building slowly become visible)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It looks like the evil building was hiding another even more evil building inside itself."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What a random and super unnecessary plot twist."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey look! Something's moving down there."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(Rafael emerges from the dust carrying an unconscious Mai in his arms)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "It's a good thing I'm so buff or that fall would've killed me."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "(ending)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "CREDITS:"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "[If only Joey had been more buff]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "PATREON @ patreon.com/littlekuriboh"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "SPECIAL THANKS TO:"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "Kyle Amato Robert Yuetter Stefan Nelson-Lindall Jaber El-Eidan Robert Roosingh, The Kauffman Family Iana Kellogg Charles Dooley FireMunc obeymyshinyrod Lacrymosai Wandergirl108"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "Gavin Markee FullmetalFlam3 Mura Casardis Joe."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Dartz's headquarters)",
+      "text": "4x17"
+    }
+  ]
+}

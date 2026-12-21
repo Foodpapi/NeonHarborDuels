@@ -1,1 +1,877 @@
-{"id": "1_151", "machine": 1, "episode": 151, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "An Unexpected Enemy", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 151. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"An Unexpected Enemy\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "An Unexpected Enemy"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_151",
+  "machine": 1,
+  "episode": 151,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "An Unexpected Enemy",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 68,
+  "abridgedTitle": "Mad Mai",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "This studio audience is filmed before a live episode of Yu-Gi-Oh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to limousine driving through a desert)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "JOEY and TRISTAN: (singing) ♪ 98 Duel Monsters cards on the wall, 98 Duel Monsters cards! Take one down, trade it around, 97 Duel Monsters— ♪"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Mai Valentine vs. Joey   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(limo stops and driver leaves)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey, hold on; where's the driver going?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Doesn't he know it's rude to drive a bunch of teenagers into the middle of the desert and leave them there to die?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Maybe he went to get us some booze from that gas station."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(group exits the limo)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Joey, don't be ridiculous. This is California. He's probably just buying us some weed."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: It's a good thing we left all our travel information with Yugi's grandpa. If anything happens to us, we can rely on him to bail us out."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Kame Game)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "With Yugi gone, I can do whatever I want! I know! I'll close the game shop early and go cruise for chicks!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "Later..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Solomon on a stretcher)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "For some reason, cruising for chicks has caused me to become severely injured."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(title sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to the gas station)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "There's no sign of the driver anywhere."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It's like he vanished due to plot convenience or somethin'."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Guys, am I supposed to poop in all the restroom stalls?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "How many times do we gotta tell you, Tristan? You only use one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Too late."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hold on guys, I hear somethin'."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Sounds like a large number of motorcycles driving our way."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(group runs to the middle of the road)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Quick! Let's all run into the middle of the road and hope we don't get mowed down in a violent wreck!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I see nothing wrong with this idea!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bikers",
+      "text": "We're bikers. We're bikers. We're bikers. We're bikers. We're bikers... (repeats into the background) who ride on motorcycles."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Who are you people?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Head Biker",
+      "text": "We... are bikers."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You guys just travel around just announcing that you're bikers?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Biker",
+      "text": "Yeah, usually we like to drive around the city polluting the place with our noise. But since this is the desert, we have to be extra loud and obnoxious to have the same effect."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Why do all your voices sound the same?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Biker",
+      "text": "I don't know what you're talking about."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, you've all got like the same quiet, gruff kind of voice deal going on."
+    },
+    {
+      "type": "talk",
+      "speaker": "Bill (Biker)",
+      "text": "Sounds like you might have a hearing problem."
+    },
+    {
+      "type": "talk",
+      "speaker": "Biker",
+      "text": "You tell 'em Bill."
+    },
+    {
+      "type": "talk",
+      "speaker": "Biker",
+      "text": "Nice one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Biker",
+      "text": "Yeah, don't let 'em talk to us bikers that way."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Did more than one of you just talk? 'Cause I can't tell."
+    },
+    {
+      "type": "talk",
+      "speaker": "Head Biker",
+      "text": "That was, like, four different guys."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "That must get confusing, especially with you all dressed the same like you are."
+    },
+    {
+      "type": "talk",
+      "speaker": "Head Biker",
+      "text": "We all have distinct personalities. Wilfred over there likes black motorcycles, whereas Jennifer over there—she likes dark gray motorcycles. She is... out there."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Sounds like an interesting dynamic you guys have."
+    },
+    {
+      "type": "talk",
+      "speaker": "Head Biker",
+      "text": "We're bikers."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, I got that impression."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yugi's Millennium Puzzle glows)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(from the Puzzle) Hey, Yugi, tag out. I've got a great one-liner that will make these guys look like fools."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yu-Gi-Oh! (lets Yami take over his body)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Bikers? More like idiots!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(from the Puzzle) You said you had a good one-liner, Pharaoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, no, I just wanted your body back so I could ride in the limo."
+    },
+    {
+      "type": "talk",
+      "speaker": "Head Biker",
+      "text": "I can't believe he said that about us. Now I feel foolish."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You guys should back off! We have trading cards and we're not afraid to use them!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I don't think they're gonna listen, Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Head Biker",
+      "text": "I guess the spiky-haired kid's the smart one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(simultaneously) Thank you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to cliff)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "It's a good thing we were able to hire that limo driver to betray those kids, and then subsequently hire a bunch of random bikers to kill them for us while we watch from a"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "distance. (cut to Yugi and his friends fleeing from the bikers) Oi, Raf."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Why does our plan make absolutely no sense?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Anime."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Oh, yeah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Biker 1",
+      "text": "(brandishing a pole) We carry these poles around all the time just in case we need to beat someone to death."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Why not just run us over?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Biker 1",
+      "text": "Come on man, we're not gonna get blood on our bikes. We're bikers."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Is it inappropriate for me to poop myself right now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Very inappropriate."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Too late."
+    },
+    {
+      "type": "talk",
+      "speaker": "Biker 1",
+      "text": "Have a faceful of pipe! (is about to attack, but gets knocked out)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Biker 2",
+      "text": "What happened to Jennifer?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Biker 3",
+      "text": "I don't know. Things that aren't motorcycles confuse us."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(a female biker riding a red motorcycle emerges from the rocks)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Female Biker",
+      "text": "Go, my Harpies! Take out these clods! (attacks the bikers by throwing her cards at them)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "While she's giving those guys herpes, we can make our escape!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I don't think that's what she said, Tristan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It's Mai! And she's throwing her Duel Monsters around like ninja stars! I'd be so turned on if that wasn't such a huge waste of trading cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Biker",
+      "text": "(throws a chain at Mai) I am awaited in Valhalla!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Mai catches the chain with her Chaos Duel Disk)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Mediocre, hun. (throws the biker off)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Biker",
+      "text": "Witness me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(at the limo, holding the door open) Quick, Joey! The Mad Max references are reaching critical mass! If we make one more, this whole place might explode!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(running for the limo) Get us out of here, Tristan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What a lovely day!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(gas station explodes; limo drives away)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Dammit, Tristan, what did I just say?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "I don't know who that sheila was, but she had some crackin' bazoomas! Which is Australian for \"boobs\"! I'd like to spread some Vegemite on those things!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "...Why?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to limo with an overheated engine)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Good one, Tristan! Now the engine is overheated and we gotta walk the rest of the way!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, man, that car was weak! I was just doing what nature would have done eventually."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "That car was our only way out of this!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "That car was working for the enemy and you know it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Come on, guys. If you're going to argue, at least play a card game to determine the winner."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Look, guys, a truck."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You know what we have to do, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Use my body to seduce the driver into stopping?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I was going to say to use my body to seduce the driver into stopping, but sure, your thing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Truck Driver",
+      "text": "I sure hope the backwards baseball cap never goes out of style. (sees Téa, who gives a thumbs-up and winks)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hi~!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Truck Driver",
+      "text": "I have a comical erection! (stops the truck in front of Téa) Hey! Wait, what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami, Joey, and Tristan sheepishly emerge from the rock next to Téa)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Four seasons in, and finally, Téa is useful!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(truck driver grumbles as he drives Yami and co. on the back of his truck)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "That trucker sure is mad that he couldn't have sex with an underage girl."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hey, Joey. Who was that obviously Mai Valentine person riding the motorcycle?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Surprisingly, it was Mai Valentine."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I can't hardly believe it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to somewhere in the city; a thief has stolen from Rex and Weevil)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Stop, thief!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "That racist stereotype stole our money!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(a die is thrown and hits the thief, causing him to drop the wallet and run away)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Thief",
+      "text": "Hell, nah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(SexyBack plays in background as he picks up the wallet)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "I brought your money back."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Yeah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "That no-good hoodlum"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "don't know how to act."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Heh-heh. Take us to the bridge!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to somewhere in San Francisco; SexyBack plays in background as Duke drives Rex and Weevil in his car)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Well, there's the bridge. Hope you guys like my car. I got it from the 1950s. The same place I got my attitude towards women. So, you guys are friends with Yugi, huh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uhuhuh. No way! Yugi sucks—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "(pushes Rex aside) ...our dicks! Heh-heh. Yugi sucks our dicks!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Whoa, now that I gotta see. Next stop: wherever the hell Yugi is. (makes a right to exit the bridge)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Industrial Illusions)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wherever the hell are we?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wherever it is, it's very post-modern."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I like the pretty lights."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Guys, this is Industrial Illusions, the company that created Duel Monsters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(appears as a spirit next to Yami, speaking telepathically) While we're here, we should tell them about that new rule we thought of. What did you call it, Pharaoh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pendulum Summoning?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Eh, it'll never catch on."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(gates close)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Oh, no! The store is closing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "We're trapped in here!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami tries to break through the gates)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I command you to open! (shakes the gates) Do not disobey the word of the Pharaoh! (tries again) Guys, the bars are disobeying the word of the Pharaoh; what do I do?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Mai leaps off the upper floor on her motorcycle and lands)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Starting to think whoever made this show had a motorcycle fetish."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Mai removes her helmet)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Mai, what are you doing here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Sorry, boys. But I'm not the Mai you used to know."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You're telling me! What the heck happened to your voice? You sound all weird and stuff."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I sound like a woman now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "And it's weird and stuff. For some reason, I'm less attracted to you like this!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Valon and Rafael from another floor)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "What's the matter, Wheeler? Mai too much for you to handle?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Look, it's that Aussie fellow and the guy from Obelisk Blue!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Um—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Way to be proud of your education, man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Mai, don't tell me you fell in with these jerks. We used to be best friends."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "You left me on a blimp with a known psychopath while I was in a coma, so you could play video games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Best friends, Mai."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's too late, Joey. She's a woman, so her emotions are unpredictable. That's why she's evil now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Actually, it's because I'm under the control of the Orichalcos. (shows the group that she imprisoned Pegasus in a card)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And under the control of your hormones, no doubt."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "(groans) Idiots. But I'll admit, not all stereotypes about women are inaccurate. For example, right now, I have a strong urge to clean."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "See now, that's the Mai we all know and kinda like."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "...The floor with you losers, when I beat you in a card game and take your souls! (activates The Seal of Orichalcos)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Whoever Duels Mai risks taking her soul and looking like a giant woman-hater in the process. You got this, Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, um... nyeh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(ending; \"Bicycle Race\" by Queen plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Captions",
+      "text": "[Thanks to our $50+ tier Patreon pledgers] Suny Gill Luke Vermulm rukatofan Charles Dooley Rem Rebekah Okeedoku Ben Barker James Smith obeymyshinyrod"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[You can help us make more content at [http://www.patreon.com/littlekuriboh www.patreon.com/littlekuriboh] or by continuing to be awesome! Thanks!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(post-ending; cut to Yami still angry at the gates)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Captions",
+      "text": "created by littlekuriboh"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "edited by [https://www.youtube.com/user/Ezekieru ezekieru] & [https://www.youtube.com/user/1KidsEntertainment 1kidsentertainment]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You win this round, window. But when you least expect it, I shall come at you with a ferociousness the likes of only which the gods have seen. (shakes the gates) Open, damn you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "4x05"
+    }
+  ]
+}

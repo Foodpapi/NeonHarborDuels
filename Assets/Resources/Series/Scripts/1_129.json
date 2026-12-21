@@ -1,1 +1,1287 @@
-{"id": "1_129", "machine": 1, "episode": 129, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Clash in the Coliseum — Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 129. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Clash in the Coliseum — Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Clash in the Coliseum — Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_129",
+  "machine": 1,
+  "episode": 129,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Clash in the Coliseum — Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 59,
+  "abridgedTitle": "Crowd Atlas",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Running Time",
+      "text": "12:19"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Flying cards opening)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You know, sometimes people ask me if I play Pokémon. (laughs) I don't."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_hospital"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In the hospital)",
+      "text": "SERENITY: Joey, please wake up. Open your eyes."
+    },
+    {
+      "type": "talk",
+      "speaker": "(In the hospital)",
+      "text": "TÉA: Doctor, you have to save him. Quick! Inject him with 40 [https://en.wiktionary.org/wiki/cubic_centimetre#English ccs] of friendship!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Doctor",
+      "text": "I'm sorry. We've done everything we can. Only a miracle can save your friend now."
+    },
+    {
+      "type": "talk",
+      "speaker": "(In the hospital)",
+      "text": "TRISTAN: (grabs the doctor by the collar) Then why aren't you using one of those?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I'm sorry, guys. There's some sort of electrical interference preventing us from contacting the nearest hospital. It could be days before we get help for Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "(offscreen) He doesn't have days."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(surprised) Ah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "In his current condition, Joey could die at any minute."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh, my God! Ishizu! Where did YOU come from?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "I've been here the whole time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh... I didn't notice you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "We're trying really hard to get Joey some help, but in the meantime, if you guys—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "You're not trying hard enough, young man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "But we're doing everything we can."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Don't you sass me, boy. Now go to your room!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I don't have a room. Seto makes me sleep in the ship's exhaust port. It smells really funny in there."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Do not worry, my friends. Soon the Pharaoh will be victorious and all will be well again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Holy sh*t! Where did you come from?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "I've been here the whole time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Weird, I totally didn't see you. Hah! Scared the crap out of me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Yes. So anyway—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "AAAAAAAAAAAAAAAHHHHHHHHHHH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In the hospital)",
+      "text": "(Title sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(crying at Joey's bed) Joey was counting on us... and we let him down. It's our fault. It's all our fault."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No more crying, Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No more crying. I can't have you crying during my duel with Kaiba. It will be very distracting. Or else, we won't be able to defeat Melvin."
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Seto Kaiba",
+      "rivalPreset": "king",
+      "deck": "menkheru"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No doubt, he's already hard at work plotting his next cruel scheme."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(looking at his reflection in the bathroom mirror) Would you f*ck me? I'd f*ck me. I'd f*ck me hard."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(punches the wall) Damn you, Melvin. You killed Joey, and now you broke my hand. Are there no limits to your evil?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In the hospital)",
+      "text": "(Cut to Yami and Yugi in the elevator. Yami is humming along to the [https://en.wikipedia.org/wiki/If_You_Leave_Me_Now elevator music]. Yugi sniffles.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Very distracting! No more of that. Rude."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yugi! At last, it comes to this. You and me. Rival versus rival."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "One last epic duel to decide which one of us is truly worthy of the title \"[https://yugioh.fandom.com/wiki/King_of_Games_(title) King of Games]\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I've been waiting so long for this moment."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Didn't I already beat you like a gajillion times?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That's not a real number."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, you see, they had to invent that number because that's how many times I've beaten you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Shut up!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Eheheh."
+    },
+    {
+      "type": "talk",
+      "speaker": "(At the top of the Duel Tower)",
+      "text": "GRUBER: Ze duel between Herr Kaiba and Yugi Muto is about to begin! Activating ze holographic field!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(At the top of the Duel Tower)",
+      "text": "(A holographic colosseum appears, with [http://www.youtube.com/watch?v=ZZ5LpwO-An4 HEYYEYAAEYAAAEYAEYAA] playing in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "[https://en.wikipedia.org/wiki/What%27s_Up%3F_(4_Non_Blondes_song) Hey, what's going on?]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Behold, Yugi, the duel arena! The location of your ultimate defeat!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(At the top of the Duel Tower)",
+      "text": "('We Will Rock You' by Queen plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(singing):"
+    },
+    {
+      "type": "talk",
+      "speaker": "(At the top of the Duel Tower)",
+      "text": "Yugi, you're a fool"
+    },
+    {
+      "type": "talk",
+      "speaker": "(At the top of the Duel Tower)",
+      "text": "Winning big duels, trying to play it cool, buddy, I'm gonna screw the rules."
+    },
+    {
+      "type": "talk",
+      "speaker": "(At the top of the Duel Tower)",
+      "text": "You got mud on your face, big disgrace,"
+    },
+    {
+      "type": "talk",
+      "speaker": "(At the top of the Duel Tower)",
+      "text": "Seto Kaiba's gonna put you back into your place."
+    },
+    {
+      "type": "talk",
+      "speaker": "(At the top of the Duel Tower)",
+      "text": "Sayin', we'll play, we'll play card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(singing):"
+    },
+    {
+      "type": "talk",
+      "speaker": "(At the top of the Duel Tower)",
+      "text": "Kaiba you're a man, you've got no fans."
+    },
+    {
+      "type": "talk",
+      "speaker": "(At the top of the Duel Tower)",
+      "text": "Beat me if you can, try to summon your [https://yugioh.fandom.com/wiki/Blue-Eyes_White_Dragon blue dragon]."
+    },
+    {
+      "type": "talk",
+      "speaker": "(At the top of the Duel Tower)",
+      "text": "It's gonna end just the same. King of Games."
+    },
+    {
+      "type": "talk",
+      "speaker": "(At the top of the Duel Tower)",
+      "text": "Then somebody's gonna put me in the Hall of Fame."
+    },
+    {
+      "type": "talk",
+      "speaker": "(At the top of the Duel Tower)",
+      "text": "Sayin', we'll play, we'll play card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "(At the top of the Duel Tower)",
+      "text": "(In the airship)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "What's happening out there, Duke?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(looking out the window; [https://en.wikipedia.org/wiki/SexyBack SexyBack] plays in the background): I think they're singing... Yep, pretty sure they're singing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "It's f**king weird."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Despite the grandiose environment I placed us in, this is going to be a very simple, by-the-numbers duel. Mano-a-mano. One ordinary duelist versus another."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And may the best pharaoh win!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Don't start with that already. It's like you actually think you're from Ancient Egypt or something."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "[http://knowyourmeme.com/memes/bitch-i-might-be Bitch I might be]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I [https://yugioh.fandom.com/wiki/Activate activate] [https://yugioh.fandom.com/wiki/Enemy_Controller Enemy Controller]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(As Enemy Controller appears, a small \"BETTER WITH [https://en.wikipedia.org/wiki/Kinect KINECT] SENSOR\" icon is shown on the bottom right corner)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wait, I thought you had to be online to play with that thing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "With this card, I can unlock hidden extras that make the game even easier for me. Watch: Up-Up-Down-Down-Left-Right-Left-Right-B-A-Start!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What does that do?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It gives me unlimited cards!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay, but how does that help?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Won't that just make it harder for you to draw the card you want?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No! It... it... I have unlimited cards now! You only have forty! That is much less than what I have!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Forty, eh? Isn't that how many times I beat you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No, you beat me like three ti— Wait, no!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Eheheh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "All right, you asked for it! Take this! A-B-A-C-A-B-B-Start!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(Yami and Kaiba now have enlarged heads)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay, I'll bite. What mode is this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "[https://fictionalcrossover.fandom.com/wiki/Donkey_Kong_X_James_Bond DK Mode]. It makes our heads considerably bigger."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "For what purpose, exactly?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'm not quite sure."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Your cheat codes are a fine-ass madness, Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(appears in the wall of the colosseum) Did somebody say \"fine-ass madness\"? Ehahah! Oh look, the babies are fighting again! Looks like somebody needs to get a smacked bottom."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Or maybe I'll just tear out their throats. Wouldn't be the first baby I've killed today."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "C'mon, bro, take it to the hoop!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[actual 4kids dialogue]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Now I sacrifice my [https://yugioh.fandom.com/wiki/XYZ-Dragon_Cannon XYZ-Dragon Cannon] to summon my [https://yugioh.fandom.com/wiki/Egyptian_God God Card], Obelisk the Tormentor—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(interrupts) Go, [https://yugioh.fandom.com/wiki/Lightforce_Sword Lightforce Sword]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(Lightforce Sword stabs Kaiba's card, impaling it into the ground)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What... did you just throw a sword through my f**king card?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Looks like you should've... ADOPTED... a new strategy, Kaiba. Eh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Did you just—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Losing that card must have felt like abandoning your own child. But of course, YOU must know how that feels. Eh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Stop that..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You know, I ORPHAN get told that I'm a better duelist than you. Eh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Say that I'm adopted one more time. See what happens."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You're right, I shouldn't make fun of you. After all, your daddy must be very proud of you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Don't you even—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "WHOEVER THAT IS!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That does it! I activate this card! (activates [https://yugioh.fandom.com/wiki/Interdimensional_Matter_Transporter Interdimensional Matter Transporter])"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, I activate this card!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Then I activate this card! (summons [https://yugioh.fandom.com/wiki/Y-Dragon_Head Y-Dragon Head])"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Then I activate this card! (activates [https://yugioh.fandom.com/wiki/Soul_Rope Soul Rope])"
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(Yami and Kaiba continue to activate cards in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Geez, everywhere I go, people are always fighting over which one of them gets to be murdered by me. Joke's on these guys, I'm gonna kill 'em both. My treat."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I activate this card! (summons [https://yugioh.fandom.com/wiki/Z-Metal_Tank Z-Metal Tank])"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I activate this! (activates [https://yugioh.fandom.com/wiki/Exchange Exchange])"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well, I activate this!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And I activate [https://en.wiktionary.org/wiki/yo_momma#English your mama]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Then I activate... WHAT?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You heard me, Kaiba. Your mama. I activated her."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Tch."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, you can stop searching, Kaiba. After all these years, it turns out I'M your daddy."
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(Kaiba growls in frustration)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Eheheh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That does it, Muto! You've stalled for too long! Now, allow me to be the first one to introduce you to my very own Egyptian God—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(interrupts) Too late, I'm summoning mine!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What?! No! That's not FAIR! You can't possibly be about to summon your God Card before mine!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Bitch I might be. Behold! I give you Slifer the Executive Producer! In all his executive glory!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh... my... money."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't you mean \"God\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You worship your thing, I'll worship mine."
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(Cut to [https://yugioh.fandom.com/wiki/Domino_City Domino City], where several spectators including Espa Roba, Rex Raptor, Weevil Underwood and Mako Tsunami are watching the Duel"
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "on a large screen)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "It looks like Yugi's got Kaiba on the ropes. He's going to have a hard time beating that God Card, folks!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uhuhuhuhuh. \"Beating\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah. Hehehehe. And \"hard\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "I haven't seen a beast THAT massive since I harpooned that [https://en.wikipedia.org/wiki/Kraken kraken] off the coast of Japan."
+    },
+    {
+      "type": "talk",
+      "speaker": "Woman",
+      "text": "That was a [https://www.forbes.com/sites/allenelizabeth/2021/04/28/the-origin-of-the-dolphin-safe-tuna-label/?sh=4b9d5bc63c11 baby dolphin], murderer."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "Well, it looked like a kraken! Tasted like one, too."
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(Cut back to Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I hope you believe in God, Kaiba. Because he's about to kick you in the tushy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I don't think so. Time to find out which of our God Cards is truly the strongest! I summon the all-powerful Obelisk the Tormentor!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, my various Gods."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I hope you enjoyed being called King of Games, Yugi. Because you're about to become the Duke of Dorks!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Hey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "This is the moment of truth, Yugi. You like to talk about fate, destiny, friendship..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(thinking) Oh, good, this again. I just love his douchey monologues."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Now go, Obelisk! Attack Yugi directly!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Not so fast, Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(speaking extremely slowly) Gooo, Oooobelisk, attaaaack Yuuugi..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No, I mean, hold on a second."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, right. Yeah, that makes way more sense."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I activate [https://yugioh.fandom.com/wiki/Card_of_Sanctity Card of Sanctity], causing both our God Cards to have the same attack points, cancelling out the attack!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(Cut to Ishizu praying at Odion's bedside)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "By the Gods themselves, the battle between Kaiba and the Pharaoh is threatening to damage the very fabric of existence!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "If only I could be there to experience such an epic battle of wits."
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(Cut back to Kaiba and Yami dueling)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "AAAAAAAHHHHHHHHHHHHHHH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "AAAAAAAHHHHHHHHHHHHHHH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "AAAAAAAHHHHHHHHHHHHHHH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "AAAAAAAHHHHHHHHHHHHHHH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[actual 4kids dialogue]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "AAAAAAAHHHHHHHHHHHHHHH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "AAAAAAAHHHHHHHHHHHHHHH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(Obelisk and Slifer destroy themselves in the attack)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "AAAAAAAHHHHHHHHHHHHHHH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "AAAAAAAHHHHHHHHHHHHHHH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "AAAAAAAHHHHHHHHHHHHHHH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "AAAAAAAHHHHHHHHHHHHHHH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "AAAAAAAHHHHHHHHHHHHHHH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(A ball of white light envelops Yami and Kaiba; cut to both of them floating beneath an upside-down pyramid in Ancient Egypt.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What the—what's happening? Where are we?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Behold, Kaiba! The Gods are showing us the truth about our past! I give you our sexy ancient Egyptian ancestors!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Why are they white?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I mean, they're Egyptian, right? Why are they white?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Why would you choose to focus on that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And for that matter, aren't we supposed to be Asian? Why are WE white?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba, stop activating the [https://en.wiktionary.org/wiki/race_card race card] and listen! They are about to say some really important things... in ancient Egyptian, no less."
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(Cut to [https://yugioh.fandom.com/wiki/Pharaoh_Atem the Pharaoh] and [https://yugioh.fandom.com/wiki/Priest_Seto Priest Seto] dueling, speaking in \"Egyptian\"..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "which is just English playing in reverse)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Pharaoh",
+      "text": "[ I like chicken, I like liver, Meow-Mix, Meow-Mix, please deliver! ]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "Priest Seto, your reign of terror is at an end!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Priest Seto",
+      "text": "[You should follow the official [http://www.youtube.com/user/TeamFourStar TeamFourStar] [http://officialteamfourstar.tumblr.com Tumblr account]!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "It is your terrible reign that is going to be ending!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(offscreen, singing '[https://en.wikipedia.org/wiki/Circle_of_Life Circle of Life]' from The Lion King)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "Big Brother! Is it time for my ancient Egyptian cameo yet?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Priest Seto",
+      "text": "[.abukoM ,pu tuhS.]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "Shut up, Mokuba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I hate it when they make you watch with subtitles."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "See, Kaiba? This bizarre and confusing hallucination proves that we are destined to play a card game with each other, like we are doing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "This proves nothing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Proves you're a dick!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(Cut back to Duel; Melvin's Millennium Rod activates)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "What's this? What the frig, Millennium Rod? Why aren't you obeying me? Have you been sleeping with somebody else? I thought we had something evil!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well that was weird."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'll give you one thing, Kaiba. You're one of the strongest opponents I've ever faced."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The only person who ever came close to being as manly and virile as you is Maximillion Pegasus."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Are you taking the piss?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No. How would I even do that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Pegasus wasn't manly. He was a fop. A fruit. A fruity foppish fruit-fop. Comparing me to him is an insult. I'm a very down-to-earth serious guy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Hey, Seto, the interior decorators called! They want to know what color wallpaper you want in your new office!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Make it blue and covered in cartoon dragons!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't be ridiculous! Pegasus was a very macho guy, full of testosterone and confidence! He was a true man's man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, he was a man's man, alright. He was that man's man, and that man's man, he belonged to all kinds of men."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I don't follow."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Are you telling me you seriously didn't pick up on any of the signs?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(Various flashbacks begin)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Oooooh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(Cut to [https://yugioh.fandom.com/wiki/Duelist_Kingdom_(island) Duelist Kingdom], with Bandit Keith pointing a gun at Pegasus' head)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Oooooh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(Cut to Yami dueling Pegasus through the TV)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Oooooh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(Cut to Pegasus standing in front of a helicopter)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Oooooh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(Cut to Pegasus with Kaiba)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Oooooooooh, Kaiba-boy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What are you, gay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Bitch I might be."
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(End flashbacks; cut back to Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Now, Yugi, face the wrath of my [https://yugioh.fandom.com/wiki/Blue-Eyes_Ultimate_Dragon Blue-Eyes Ultimate Dragon]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It is highly unlikely that you have the only card that can stop me from— oh, God, you have it, don't you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I activate [https://yugioh.fandom.com/wiki/De-Fusion De-Fusion]! Oh, where are my manners, would you like me to tell you what it does?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I know what it does."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Are you sure? Because you might need a reminder."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No, I've— I've played this game for a very long time. I know what all the cards do."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay. But only if you're certain."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'm 100%—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "De-Fusion allows me to defuse your Ultimate Dragon into the three monsters that created it, making my [https://yugioh.fandom.com/wiki/Dark_Paladin Dark Paladin] stronger than any"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "of the monsters on your side of the field!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(shouting over Yami's explanation) Shutupshutupshutupshutupshutupshutupshutupshutupshutupshutupshutupshutupshutupshutupshutupshutthef*ckup!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(During this, Blue-Eyes Ultimate Dragon separates into three Blue-Eyes White Dragons, followed by Yami destroying all three monsters and causing Kaiba to lose the Duel.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "In summation, Kaiba: you suck. I win. You lose. Take care now. Bye-bye, then."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yugi, you may have beaten me, but I'll have my revenge in the movie, probably. Maybe. Eh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Good luck with that, you skinny bastard! You may be rich beyond your wildest dreams, and in charge of the biggest corporation in the world, but I am the vaguely titled King of"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Games. And in the end, isn't that far more valuable?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, Yug. I'm alive again!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "How did that happen, Joey?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I just woke up while I was offscreen."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Neat."
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(Ending; HEYYEYAAEYAAAEYAEYAA plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[the baby Melvin killed was Espa Roba's]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(Stinger, from \"Pilot\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(voiced by Eric Stuart) Draw your last pathetic card so I can end this, Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(voiced by Dan Green) My grandpa's Deck has no pathetic cards, Kaiba. But it does contain..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(he reveals [https://yugioh.fandom.com/wiki/Exodia_the_Forbidden_One Exodia the Forbidden One] in his hand) the unstoppable Exodia!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(with Michael Scott's voice): [https://knowyourmeme.com/memes/no-god-please-no Noooooooo! God! No, God, please, no! No! No! Noooo!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(Post-ending: cut to Flash animation made by [http://crikeydave.tumblr.com CrikeyDave])"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Oooooooooh, Kaiba-boy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What are you, gay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Yeh."
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "(Kaiba is left with a disgusted expression)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(On top of the Duel Tower)",
+      "text": "3x13"
+    }
+  ]
+}

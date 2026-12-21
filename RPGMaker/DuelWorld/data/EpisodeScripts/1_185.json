@@ -1,1 +1,2367 @@
-{"id": "1_185", "machine": 1, "episode": 185, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Unwanted Guest, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 185. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Unwanted Guest, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Unwanted Guest, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_185",
+  "machine": 1,
+  "episode": 185,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Unwanted Guest, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 83,
+  "abridgedTitle": "A Grand Day In",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(in a forest)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Ah, another beautiful day to be . Hey there, little squirrel friend. Do you wanna play some Duel Monsters? (squirrel squeaks) Yeah, that's what I thought. Bitch."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(leaves; arrives at the foot of a lake) Things really couldn't be better right now. I feel like singing. (singing) The hills are alive with the sound of card games!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(appears as a ghost next to Yugi) 'Sup?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh hey, Pharaoh. I was just thinking."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I know."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Soon, we're gonna go home and unlock the secrets of your forbidden memories. I'm so excited to learn what your real name is."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hang on, I thought my real name was \"Yami\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "No, that's a placeholder. Actually, I've always thought of you as \"my other me.\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "\"Other me?\" What am I, some sort of Metroid spin-off game that nobody wanted?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "All we have to do is return home, go to the museum, and then something, something, your memories will be unlocked."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I hope my real name is something sexy, like Brad Pitt."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It's not gonna be Brad Pitt, Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I know. I said SOMETHING like Brad Pitt."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I'm just glad that we didn't forget to tie up some loose ends."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to )"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Hahahahahaha! This is it. Over a decade of waiting and I'm finally ready to unleash my bloody vengeance!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Now with a simple tip of the scale of fate, I shall conduct the symphony of the Pharaoh's destruction! And there's absolutely nothing anybody can do to prevent my--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Narrator",
+      "text": "(off-screen) But first, there's gonna be a filler arc!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Wait, who the bloody hell said that?! Hello? Wait, was that the narrator from Dragon Ball Z Abridged?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Narrator",
+      "text": "Yeah, I'm kinda out of work right now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(title sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Yugi and his friends eating lunch in front of the Hawkins' trailer)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: This food is scrum-diddly-umptious!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Good call, Yug. This is the perfect way to memorialize Duke's theme music."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yes, Duke's theme music was taken from us way too soon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(Tristan starts beatboxing to SexyBack in the background) The YouTube copyright system just got too smart for us. Now I have Tristan do the theme music for me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "It's just not the same."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "A moment of silence for Duke's theme music. (Tristan continues beatboxing as his friends pay their respects in silence) Tristan, c'mon, be respectful."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Sorry."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "This vacation has been fun and all, but I really think we should be getting back to help the Pharaoh unlock his hidden memories."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "C'mon, Yug. What kind of better memory would be better sitting out in the middle of nowhere sharing quality time with your friends and live in an RV?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well, he was a pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "An RV, Yug. C'mon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(phone rings in background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "ARTHUR: That's probably one of my relatives calling me to tell me they're not speaking to me. (gets up and leaves)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I'm just saying, he used to live in a palace."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, but did that palace get 10 miles to the gallon?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "No."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Then he's not missing nothin'."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Arthur, where he picks up the phone)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Hawkins residence. Sort of."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Foolish mortal. Soon you and the Pharaoh will know what it's like to suffer the wrath of Bakura!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "I'm sorry, who did you say this is?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "It's Bakura."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Are you one of Jimmy's kids?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "No. I'm a child of vengeance."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Doesn't ring a bell. Was he at Thanksgiving last year?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "That depends. Was everybody dead?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Only on the inside."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Look, just tell Yugi that when he's done with his bloody filler arc that I'll be waiting. (he hangs up)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Righty tighty roony roo! Will do."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "...and that's the story of how Joey and I met."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "That was the most insane thing I've ever heard."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "OK, I'm back."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Who was on the phone Professor?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "What phone? Oh... blast it! Completely slipped my mind."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "(a helicopter flies overhead)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Look! It's one of Kaiba's helicopters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "How can you tell?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "He had them all designed so they sound like him when the chopper blades go round!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "(cut to the gang outside the parked chopper. Mokuba appears)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(in a raspy voice) Hey guys! You look like you could use a- (he coughs)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Whoa! What's going on with your voice there Mokuba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(in normal voice) Sorry. My throat gets pretty dry when we reach high altitudes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Are you here to take us home, Mokuba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I sure am!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh thank God! I was afraid if we stayed in one place too long we'd get roped into yet another card game tournament with vague and confusing stakes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Yeeeeeah, you're gonna wanna sit down."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "(the group and Mokuba return to the table. A hot beverage is poured for Mokuba)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "A tournament?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "That's right. We figured it'd be the perfect way to promote the grand opening of our new theme park: !"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "REBECCA: But Kaiba Land's been open since Season 1. That's where Yugi and I had our first date."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Date Duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I'll allow it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "We're not letting a little thing like continuity get in the way of another exciting tournament arc."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Why is Kaiba hosting a tournament? Are there some more God cards he's trying to mooch off of someone?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Nah, he got over those. It all started a few days ago..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "(we cut to a flashback, where Kaiba is crying)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Bro, you can't just stand there crying all week just because you didn't get the God cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "But I wanted them!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "ROLAND: Mr. Kaiba. Ever since last season, 's stock has been tanking."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "Apparently being easily hacked by a lisping guy from ancient Atlantis isn't going over too well with the investors."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "This wouldn't be happening if I had the God cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Seto, I'm bored. Can I go to Kaiba Land?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Good point, Mokuba. If we host a completely arbitrary tournament at Kaiba Land, then that will definitely draw in enough interest to fix our stock problem."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "What are we gonna call it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That part's easy. It'll be called... (the text appears as Kaiba speaks) ...the Fantastic Incredible Legendary League of Elite and Rare Accolades Regional Championship®."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "That seems a bit long."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You're right. Roland, any ideas? Something iconic. Something you'd look at and think, \"Yup. That's Seto Kaiba's new card game tournament."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That has the Kaiba brothers written all over it.\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Um..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "(the flashback ends, we cut back to the present)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "So we're going with the KaibaCorp Grand Prix. (he pronounces 'prix' with a short 'i' and the 'x')"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You're a grand prick."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I think it's pronounced 'grand prix' (he pronounces it correctly)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(ignoring Yugi) You're a grand prick."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Roland was very insistent that it would lose something if we went with the original pronunciation."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "(Yami appears to Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Did you hear that, Pharaoh? A tournament! You suppose we'll win?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well I've won every other tournament in the show and nobody else stood a chance. But hey, maybe this time we'll be different."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You think?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Nah, we're a shoo-in. (he retreats)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Who are all the grand pricks that'll be in this grand prix Mokuba? (pronouncing 'prix' like Mokuba did)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Only the best Duelists from all over the world. You have to be the elite of the elite in order to qualify for entry."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "And that includes me. Joey Wheeler."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "For some reason, yes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "And don't forget about me, Rebecca Hawkins. The Duel Monsters prodigy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Yeah, even though you've never actually won a Duel on screen, you are also invited."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Be honest, Mokuba. Kaiba just threw a bunch of names in a hat and blindly drew them, didn't he?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "No... he had ME do it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Kaiba's gonna need a hat to hide his dumb rich face once I clean the floor with his Deck."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Seto's not gonna be in the tournament. He's too busy with his own subplot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Too busy to play card games? That doesn't sound right."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, he's only the CEO of one of the biggest corporations in the entire world. What could possibly be distracting him?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "(upbeat music plays, cut to a castle)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "?: Ooh, hoo hoo hoo hoo hoo hoo hoooo! Soon Herr Kaiba, you will experience zi rache of ZIGFRIED Von Schroeder. Ze heir to ze von Schroeder legacy."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "Then you will suffer as I slap you in the face with my sweet retribution. Yes, I will slap you good and proper like this."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "(takes a flower, and throws it at a picture of Kaiba against the computer screen, exploding into petals) Poof. Ooh hoo hoo hoo hoo hoo!"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Luke vs. Duel computer   /   Memory Duel unlocked"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Duel computer",
+      "rivalPreset": "synthetic",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "Except it will be more metaphorical, but I slap you with this slopping."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "(the helicopter flies over Kaiba Land)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Check it out guys, Kaiba Land. Get wet riding the Blue-Eyes Whitewater Rapids or experience the thrills of the Railroad!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "It's just like the Wizarding World if it were created by a cold heartless human being. In other words, it's just like the Wizarding World."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "This is where Yugi and I made out with each other for the first time."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "(the helicopter lands)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You mean where we played card games with each other."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Can't hear you over the helicopter, Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "(cut to outside a costume shop, where and mascots interact with children)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Boy",
+      "text": "Kaiba hates these monsters. Why would he have you dress up like them?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician Mascot",
+      "text": "Shut up and buy a balloon, kid."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "(cut to a ride similar to a Paratrooper)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kids",
+      "text": "Yay! Motion sickness!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "(cut to a roller coaster)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kids 2",
+      "text": "We're in danger! (as they ascend the lifthill)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "(cut to the group inside the main hall of one of the major buildings)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Every ride is based on a different Duel Monster, so they'll all be completely out of date in about two years. You guys want to see the coolest part of the park?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I bet it's the teacup ride except instead of teacups, it's ."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "[https://knowyourmeme.com/memes/pot-of-greed Pot of Greed? What does it do?]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "It prevents this joke from being funny."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to outside Hawkins' trailer)",
+      "text": "(cut to an arena with the front of its roof the shape of Blue-Eyes White Dragon)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Here it is... The Kaiba Dome!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You have got to be f*cking kidding me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "It makes my love-nasium look like a regular sex dungeon."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "All Kaiba Land guests will be able to come here to play card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "You know the thing that they can do literally everywhere else in this universe, but now they can do it in an arena."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(a security camera watches the group as they descend upon the Duel stage)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "That's cool I suppose getting to Duel your friends in a unique setting like this."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Oh no. They can only play against a computer."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "It's really exciting. Watch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(A boy stands at the dueling platform, with active on his side of the field against the )"
+    },
+    {
+      "type": "talk",
+      "speaker": "Luke",
+      "text": "Go, Gagagigo! Attack their !"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Gagagigo leaps into the air and kicks the Blade Knight, destroying it.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Luke",
+      "text": "I end my turn!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kc Dueltek 760",
+      "text": "My turn. Calculating. . Calculating. . Calculating. . . . Calculating. ."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Isn't this the best!?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "This is wrong! Duel Monsters is supposed to be full of action and adventure! This is just watching people stand around and think for long periods of time while nothing happens!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, this ain't no Yu-Gi-Oh I'm familiar with!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kc Dueltek 760",
+      "text": "Calculations complete. Activating in order to ."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh no, it's the Big Five! They're back!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Get out of there, kid! They're going to try and take over your company! And also, possibly do perverted things with your body involving penguins!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kc Dueltek 760",
+      "text": "Commencing attack. GTFO noob."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Five-Headed Dragon attacks and destroys Gagagigo, depleting Luke's LP to zero.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Luke",
+      "text": "*sigh* If I wanted to pay $200 to lose to an AI, I could've played"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(The platform begins to lower Luke's platform back down, as does the KC DuelTek 760 on the other side of the arena)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "It's been five hours, let someone else have a turn!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Fan 1",
+      "text": "Wait a minute. . Is that Yugi Muto?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Fan 2",
+      "text": "Actually his name is pronounced \"Yugi Moto\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Fan 1",
+      "text": "We'll see about that."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(The other kids all swarm around Yugi and Rebecca)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Fan 1",
+      "text": "Hey Mr. Muto, how is your name pronounced?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It's pronounced \"back the hell off and give me some breathing room\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "LEON: Oh, hi, Yugi. My name's Leon! Leon Von Schhhhh. .Wilson. . Leon Wilson! It's not a made-up name!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hello, Leon! Last time I immediately gave someone my trust, they threw my Exodia into the ocean! You're not gonna do that, are you Leon?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "That depends. Do you have Exodia?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Not anymore."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Then no, I'm not going to do that."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Yugi shakes Leon's hand.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Then I immediately trust you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rick",
+      "text": "Excuse me, Mr. King of Games? Could you take a look at my deck? No matter how hard I try, I can't seem to win with it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Sure, I'll give you some pointers on-"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Yugi looks through Rick's Deck, which is full almost completely of Normal Dragon-Type monsters; , , , and are among the cards)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Okay, what the f*ck is this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You ever heard of a , kid?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rick",
+      "text": "I filled my deck with dragons! Dragons are the best!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Yeah, but you also need to balance your monsters with other types of cards. Otherwise, you'll never be able to compete."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rick",
+      "text": "Yeah, but it has lots of dragons. Dragons are the best!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Listen, kid. . Your deck f*cking sucks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rick",
+      "text": "Dragons are... the best?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "This deck is the single worst Deck I've ever seen. And I've seen Tristan's Deck!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "My favourite card is the ! It has 750 attack points and does nothing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Tristan, you make us all so sad."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Yugi hands Rick a card)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Here. This one Spell Card should fix all the problems with your awful deck."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rick",
+      "text": "What's this? \"Heart of the Giant Bitch\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yep. That card is special to me, because it reminds me of one of my closest friends."
+    },
+    {
+      "type": "talk",
+      "speaker": "Luke",
+      "text": "Woah! Yugi gave you his \"Heart of the Giant Bitch\"!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey Yug? Who does that d'ere \"Heart of the Giant Bitch\" remind you of anyways?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hmm, I'll tell you later. ."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "It's Joey, isn't it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yeah of course it's f*cking Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Rick eagerly runs over to the dueling platform)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rick",
+      "text": "I'm gonna go use it right now against one of my friends!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "No dueling against friends allowed! You can only duel the computer!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rick",
+      "text": "Fine, I'll duel the stupid computer. . This theme park sucks."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(upbeat music plays, cut back to the castle from earlier)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Ooh, hoo hoo hoo hoo hoo hoo hoooo! What Herr Kaiba doesn't understand is that I, ZIGFRIED von Schroeder, am a master software hacker, and I shall secretly sneak into his servers"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "using my software skills! Like so!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(ZIGFRIED clicks his mouse. A progress bar appears on his computer.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Clicking the mouuuse and. . there it is! The progress bar! She is so pink! And now to get back to my game of Minesweeper! I'm such a naughty schweinhund!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(cut back to the Kaiba Dome as Rick prepares to go up against the KC DuelTek 760)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rick",
+      "text": "Okay, it's time to Duel!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kc Dueltek 760",
+      "text": "Duel mode engaged. Commencing..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(The voice trails off as the Duel arena is suddenly deactivated, and the lights suddenly all go out in the Kaiba Dome.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wow kid your Deck was so bad, it killed the computer."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Mokuba begins tapping through a screen on the duel arena.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Something's wrong! The system isn't responding. It must be broken."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Can't you just shut down the dome and give everyone free tickets as compensation?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Duke, this is Kaiba Land. There are literally no free rides here. Ever."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(The duel arena suddenly lights up again and the lights in the arena suddenly come back on.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey look, the lights came back on!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kc Dueltek 760",
+      "text": "DRAW YOUR FIRST CARD. YOU HAVE 20 SECONDS TO COMPLY."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Someone's hacked into the Duel computer's AI! This doesn't make sense. My bro would never create technology that could be manipulated against him! Even though it always happens."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Rebecca pushes past Mokuba and connects her laptop to the Duel Computer using a cable)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Step aside, Mokuba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, Rebecca, not for nothin' but uhh. . Why'd you bring a computer with you to a theme park?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Last I checked, you guys are always carrying around super expensive s."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, but that's 'cause we gotta play a card game sometimes! What use could a computer possibly be?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "It looks like the only way to get out of here is to beat the computer at Duel Monsters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I saw this in WarGames, starring Matthew Broderick! The only way to win is to not play."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Tristan, that goes against everything this show stands for."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I guess we're stuck here until that kid defeats the computer."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rick",
+      "text": "Hey, guys? How do I summon a six-star monster?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeaah, I think we're going to be here for a while."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rick",
+      "text": "I'm sorry, I just really like Dragons!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Yami's spirit appears alongside Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi, we have to do what we do best!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "What's that, partner?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Interfere in other people's business and show them how much better at gaming we are than them!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Yami leaps up into the air and lands on the platform alongside Rick) UNNECESSARY ANIME STYLE LEAPING! Hey kid, I couldn't help but notice you were sucking at card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rick",
+      "text": "Well, how did you jump all the way up here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I didn't. I had Tristan throw me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Fast ball special, Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Now if you don't mind, I'll be taking your spot in this Duel so I can show this computer why they call me Pharaoh! And also some other things that are not my name."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rick",
+      "text": "But how are you going to beat a computer?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I have a long history of Dueling opponents that don't display emotions. I faced Kaiba like three times. So don't worry. I got this."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Careful, Yugi! That computer's been programmed to play like some of the best duelists in history!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, and I've defeated all the best Duelists in history so that shouldn't be a issue."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "But you haven't beaten them all at the same time! That's what this computer is!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Look, if all of them Dueled me at the same time, they'd be awful. None of their strategies would work together. So if anything, it means this computer is going to be a doddle."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "It's not a doddle, Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "A doddle, I say!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to KaibaCorp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Mr. Kaiba! Some of the guests are currently trapped inside the Kaiba Dome!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba! Who did this to you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "We're not sure what happened, but right now it appears as though the Duel Arena's artificial intelligence you designed is the one calling the shots."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "So wait, my technology is responsible for this. Something I created has kidnapped Mokuba?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Yes, sir."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I should have known. You either die rescuing Mokuba, or you live long enough to be the one who kidnaps him."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(cut back to the castle)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Assistant",
+      "text": "Your flugzeug is waiting, sir."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Splendid. As soon as I shoot off into the sky, I shall start savoring my sweet victory over Seto Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "My squad of french maids ensures that you take care of the castle while I am gone. Ooh, there are so many of you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(ZIGFRIED steps outside the castle, where a pink jet is waiting on a runway for him.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Ooooohohoh! The plane! She is so pink!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Assistant",
+      "text": "Yes sir. It cost us many euros, but it is as you requested."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "It's sooo super! Okay, let's get on the plane and go. I hope the in-flight movie is something with Sarah Silverman!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(cut back to the Kaiba Dome as the hacked KC DuelTek 760 summons \"\" in Attack Mode.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kc Dueltek 760",
+      "text": "COMMENCING TURN. SUMMONING THE GIANT F*CKING MONKEY."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Its duel techniques are just so good! Look at that monkey! It's like a really big monkey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to Yami and Rick on the other side of the field, Rick cowering behind Yami.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rick",
+      "text": "Mr Yugi, I'm scared!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't worry, small child! Just cling tightly to my tone Egyptian buttocks and you'll be fine. Now I summon in Defense Mode! . . (To Rick, unimpressedly) Seriously, Petit Dragon?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rick",
+      "text": "Dragons are the best!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Unless they are \"Slifer\" and/or \"Curse of\", I can assure you they are not."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to Téa on the ground watching the duel amongst the others)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kid",
+      "text": "I want my mommy and daddy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Don't cry, little girl! If your mommy and daddy loved you, they wouldn't have left you by yourself in a theme park!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(all the kids behind Téa simultaneously begin to cry loudly as Téa turns towards one on them and grabs her shoulders)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "WHY AREN'T YOU COMFORTED BY ME!?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kc Dueltek 760",
+      "text": "ATTACKING LUSTER DRAGON WITH GIANT F*CKING MONKEY."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Berserk Gorilla attacks and destroys Luster Dragon, causing Yami's LP to drop to 500)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kc Dueltek 760",
+      "text": "LUSTER DRAGON IS DESTROYED. ENDING TURN."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Ah yes, everyone knows giant monkey's are a dragons natural enemy. I should've been more prepared."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rick",
+      "text": "Don't worry, Mr Yugi. I just know you'll draw one of my best monsters soon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "With your Deck, best is a extremely relative term. But hey you've got this I suppose. Summoning Cave-Dwelling Dragon in Defense Mode!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rick",
+      "text": "Yeaaah dragons!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You know, you'd actually have to dwell in a cave to think that this Cave-Dwelling Dragon was any good."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I'm so nervous! My yaoi hands are tingling with concern!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I don't know, Tristan. It looks like Yugi might have a handle on this."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Tristan turns towards Duke and grabs him by his chest)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "But Duke, my yaoi hands!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to Yami holding \"Heart of the Underdog\" which he then activates.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Aha! It's the card I put in this useless kid's useless Deck! Now I activate the Spell Card \"Heart of the Pathetic Loser\"!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Again, this card reminds me of a dear friend whose name rhymes with \"Blowy Smeeler\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I don't get it. Who is this friend that Yugi keeps talking about?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Duke, Mokuba, Téa, Tristan and Rebecca all laugh at the same time as a oblivious Joey looks back at them in confusion.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "DUKE, MOKUBA, TÉA, TRISTAN and REBECCA: Tee hee hee hee hee hee hee hee!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Just ask yourself who Yugi's dumbest friend is..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "...and pretend Tristan doesn't exist."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I'm so bewildered, who can it be?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(Annoyedly runs over to him ) It's you! It's literally you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It could be anybody!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Heart of the Stupid Dumbass\" allows me to draw from my Deck and if I draw a monster, I get to keep drawing cards! And since this kid's deck is nothing but dragons. ."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rick",
+      "text": "Dragons are the-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes yes, they're the best. . I now have six dragons in my hand, raising my ATK to 7000! Now, Spirit Ryu! Attack my opponent's and wipe out their remaining Life Points!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Spirit Ryu attacks and destroys Jinzo, depleting the KC DuelTek 760's LP to 0)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wait, that computer has Jinzo? Does that mean it has Espa Roba's Deck strategies installed into its... computer thing?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Yeah, we put as many Duelists in there as possible."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Does it have Rafael from Season Four in there?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I think so?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "In that case, I just beat Rafael. Got my win back, everybody! Still the King!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to outside as Rick holds up \"Heart of the Underdog\" to Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rick",
+      "text": "Thanks for letting me keep your \"Heart of the F*cking Idiot\" Yugi! I guess my Deck wasn't so bad after all!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes. So long as you put your heart into your Deck, you could even challenge someone as good as me."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Rick eagerly runs off down the steps of the Kaiba Dome and runs offscreen)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rick",
+      "text": "Oh boy! Mom, Dad! Yugi said I'm just as good at Dueling as he is!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And this is why I never talk to children."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Joey looks back at Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "So Yug. About that Spell Card, who does it remind you of again?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(As Yami nervously tries to find an answer, Yugi's spirit appears behind him with his hands behind his head.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh crap... Well you see.. there's this one guy... (He glances back towards Yugi.) Hey partner, why don't you field this one?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(In a sudden jumpcut, Yami's spirit is now behind Yugi, looking away with his arms folded. Yugi turns to him with a blush.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Huh? Yami, you little [bleep]! You son of a [bleep]ing [bleep] [bleep] [bleep]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(Téa overhears) I'm gonna tear off your [bleep] and shove them right up your [bleep] [bleep] and then [bleep] [bleep] [bleep] on your [bleep] [bleep] [bleep] [bleep] with [bleep]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "[bleep] [bleep] [bleep] and [bleep] [bleep] [bleep] [bleep] your [bleep] [bleep] [bleep] [bleep] [bleep] so then you'll have to [bleep] sideways! (slight pause) [Bleep]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Joey walks over to Yugi and wraps his arm around his neck)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "There's only one person that card could remind you of... It's Bakura, isn't it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Uhh... Sure. Yeah, Joey. When i think \"Heart of the Human Garbage Pile\", I think of Bakura."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Y'know what's a good card? The Cyber Commander! It has 750 attack-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nobody asked you Tristan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(A KaibaCorp helicopter, complete once again with Kaiba noises lands in front of the Kaiba Dome, as Kaiba steps out.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "That must be Seto!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I can't believe I travelled here in an aircraft that wasn't shaped like a dragon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "Joey, Yugi and the others run over to Kaiba)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Kaiba! I'll have you know that we were stuck in your stupid Kaiba Dome for like a hour! What are you gonna do about it, man?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh no, you guys were stuck inside my awesome theme park attraction? How awful for you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "In the meantime, my company suffered a cyber attack from a unknown hacker who is clearly trying to destroy my reputation and ruin my life!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, but... we were mildly inconvenienced and stuff."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(To Roland) Roland. Triple all Kaiba Land security measures. I want you to personally oversee the park's entry points and make sure nobody suspicious gets in. Do it now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "But sir, I'm supposed to be on break."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Roland, this is Kaiba Land. This isn't the place to relax and have fun."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Yes, sir."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Roland leaves)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Anyone who is late for registration will be disqualified. Mokuba, make sure Wheeler is late."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "We don't have registration for this tournament bro. The brackets are already set up."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Then create a registration process and make Wheeler late for it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "But what about all the TV networks that have been promoting the big match-ups?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba, go to all the TV networks and make them erase all that footage and then create a registration process and then make Wheeler late for it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "But what about all the promotional materials we already sent out everywhere?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba, go collect all the posters and commercials and internet ads and put them in a big pile and then set fire to the pile, and then go to the TV networks and tell them to erase"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "all that footage and then create a registration process and then make Wheeler be late for it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "But bro--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I don't know how much more simple I can make this for you, Mokuba."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to a giant fancy dining room filled with people)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Whoa man, look at all the press coverage! I guess we better start yug'in, schmooze."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to the viewpoint of a camera as Tristan steps in front of it, smiling and waving)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey there! My name's Tristan Taylor, and I think there needs to be more unnecessary violence in media!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Shut up, Tristan."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut away from the camera as Joey runs forward and puts Tristan into a headlock, before looking up at the camera)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Brooklyn Headlock!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Mrrgh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh heh, sorry about that folks! Tristan only knows how to make it harder for himself."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut back to the viewpoint of a camera as Duke steps in front of Joey and Tristan for the camera.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "And speaking of making it harder, this broadcast is now rated R. And it's brought to you by the letter \"D\". . for Duke Devlin."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I thought it was for dic-"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Immediately cut away to Yugi, as runs over to introduce herself to him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "Could it be? It is! Yugi Moto!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Uh... Hi there... Are you one of the people I'm going to absolutely destroy in this tournament?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "Vivian excitedly takes Yugi's hand)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "*sigh* I should be so lucky!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to Rebecca and Téa nearby who both watch Vivian talking to Yugi offscreen)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Mmmmmmmmmmmhhhhhhhhhggh-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "But Yugi's only supposed to be passively disrespectful to me. ."
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "My name's Vivian Wong! Tell me Yugi, is it true what they say about guys with big hair?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yeah. . We've got really big combs."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Vivian laughs and pulls Yugi into a sudden hug, rubbing his face against his head back and forth with a squeaking noise)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "You're such a tease!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I think I just Special Summoned my ..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to Kaiba talking to Roland)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Roland, did you do what I asked?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Yes sir, I increased security in the \"Fluffy Wuffy Rainbow\" play area."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Good. If any of those five-year-olds try to ruin my tournament, they'll be sorry."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(ZIGFRIED walks up to Kaiba)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Sooo Seto Kaiba, we meet face to face for the first time! A pleasure to make your acquaintance."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Pegasus! I knew you'd show your face sooner or later. It was only a matter of time before you-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Was? Nein, nein! I am not this \"Maximillion Pegasus\"! Ich bin ZIGFRIED von Schroeder, und it is my destiny to steal your title as number one CEO-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, you're not fooling anyone Pegasus! Summon all the Toon Monsters you have in your Deck, it's not gonna help you this time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Look, just because I am this rich flamboyant businessman with the gorgeous long-flowing hair and a silly voice who has taken a fascination with your company and I live in a castle"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "and I'm always giving you the sex eyes while trying to eusurp your role doesn't mean. . OK I guess why I can see why there is the confusion."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to the dining hall as the lights go out and the stage is lit up by a spotlight, Roland standing in front of a microphone.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Ladies and gentlemen, boys and girls, children of all ages. ."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Seto Kaiba and the Kaiba Corporation proudly bring to you the chosen duelists participating in the KaibaCorp Grand Prix!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You're a grand prick!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "First off, he's a child who is really good at children's card games, and for some reason that makes him unique in this world, he's clearly going to be important to the subplot or"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "they wouldn't have bothered introducing him already. . ."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(cut to Leon Von Schroder as a spotlight shines over him, who smiles and waves)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "I give you... Leon Wilson!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to , standing with his hand hovering over a crystal ball)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "This guy uses a crystal ball, even though we established that magic is bullshit unless it's Egypt magic. Fortune Salim!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to , who has his hat over his face)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "If you think a dueling cowboy is a dumb idea, you obviously haven't watched , because that sh*t is the bomb! Shane Jordan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(Shane Jordan lifts his hat) Seriously, watch Yu-Gi-Oh 5Ds."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to Sergei Ivanoff, posing and flexing for the crowd)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Taking a break from his busy schedule of not wrestling, it's Brock Lesnar!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sergei",
+      "text": "[https://www.youtube.com/watch?v=wtCHdZ-yFok Let's... Do... Thiiiss!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to , looking back at the camera.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "And yes, Sherlock Holmes. The actual Sherlock Holmes is taking part in this card game tournament for some reason."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "( jumps up in front of Paul, startling him and causing him to fall over backwards in fright)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Abe",
+      "text": "HEEAH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "He just randomly attacked a elderly gentleman, it's Abe! The Monkey Man! (Abe does a backflip on stage) Somebody please call the ASPCA."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to , standing with his gloved hands in the air as two nurses stand behind him.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "He's missing several emergency surgeries to be here today, it's Dr Detroit!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dr Detroit",
+      "text": "No need to look, I'm not in the book."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to Yami and Joey looking at him offscreen)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Man, imagine having to walk around with a mask on your face all the time. Heh, glad we don't have to do that!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to , who waves around a magic wand)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Next up it's Balfry Ginger, the magic specialist! Once again, I have been asked by Mr Kaiba to remind you that magic is made up and this person is living a lie!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(Balfry disappears in a puff of pink smoke, but ends up coughing from his own haze as he reappears.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to Totani lalos, who spits out a orb-shaped object, fiddles with it in his hands and releases a bird that flies off)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "And in case you weren't sick of basic magic acts posing as a personality, it's Totani Ialos! . . Scraping the bottom of the barrel at this point folks."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to , who throws a punch out in the air in front of him.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Coming to you from a bootleg version of \"Fist of the North Star\", it's Ethan Shark! No relation to Shark from ."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut back briefly to Roland on the microphone.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Speaking of Yu-Gi-Oh! ZEXAL, remember to watch Yu-Gi-Oh! 5D's!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut back to the stage where Jaraf Shin is sitting on the ground with his head bowed and his hands together.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "He employs a strategy of passive resistance, which is to say he sucks at card games, !"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to Vivian Wong, who steps out on the stage preforming a few karate poses.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "She's always thirsty on main, it's Vivian Wong!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to Téa in the crowd, watching.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hmm, I finally met someone I don't wanna be friends with."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut back to the stage as Rebecca runs out, waving her hands proudly with a smile.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "And the other side of a love-triangle nobody asked for, it's Rebecca Hawkins!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to Joey Wheeler, doing a weird pose with his creepy chin face.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Hailing all the way from Brooklyn, Japan, he was the inspiration for the Spell Card \"Heart of the Limp D*cked Beta Cuck\", Joey Wheeler!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "[https://knowyourmeme.com/memes/joey-wheelers-creepy-chin My face is a meme!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut briefly to Roland, before cutting to Apdnarg Otum, holding up two peace-signs with his hands.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "And coming to you from parts unknown, the masked Duelist, Ekaf Enam!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf",
+      "text": "How do you do fellow kids?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to Yami Yugi and the spirit of Yugi looking over at Ekaf in surprise)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "OK, who let him out of the basement?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut briefly to Roland, before cutting to Zigfried Von Schroeder, who holds a rose in his mouth before tossing it dramatically.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "And from somewhere in Germany, his accent makes it pretty hard to pin down, Zigfried Von Schroeder!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Salutations, my sexy supporters!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to Kaiba in the crowd, watching.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Pegasus."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut back to the stage as Yami steps forward.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "And finally, the reigning duel monster champion, the King of Games himself, Yugi Moto!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Mr Kaiba also asked me to remind you that it is canon that Yugi's win / loss record is the worst out of all the Yu-Gi-Oh protagonists."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "That doesn't reflect on this tournament or anything, Mr Kaiba just thought you should all know this bit of trivia. He's far worse than Jaden Yuki even!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Can we move along please?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut back to Roland)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Which of these contestants will win the KaibaCorp Grand Prix?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You're a grand prick!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cuts to each of the tournament participants as camera lights offscreen flash on them.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Everyone has an equal chance at victory! All we can say for sure is that it probably won't be that monkey guy because that would be weird."
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Cut to Joey and Yugi.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey Yug! I think I finally figured out who that card reminds you of! It's Kaiba, right? It's gotta be Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No, Joey, the person I'm thinking of likes to dress in a dog-suit and thinks \"Baby Dragon\" is a legitimate card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Heh heh, of course! . . Wait you think Téa is a giant bitch?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Ending: Extended version of Tristan's custom beatboxing of \"Bringing Sexy Back\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[Sorry for the wait - Zigfried hacked our youtube channel]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "(Stinger, a shot of Espa Roba in Kaiba Land)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roba",
+      "text": "This theme park doesn't deserve a spot in my deck! But it might make a good rollercoaster for a drink!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(inside the arena)",
+      "text": "5x01"
+    }
+  ]
+}

@@ -1,1 +1,927 @@
-{"id": "1_106", "machine": 1, "episode": 106, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Mechanical Mayhem — Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 106. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Mechanical Mayhem — Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Mechanical Mayhem — Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_106",
+  "machine": 1,
+  "episode": 106,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Mechanical Mayhem — Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 51,
+  "abridgedTitle": "The Death Of Tristan Taylor",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Standard Flying Cards Opening)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yu-Gi-Oh! is the official product of 4Kids Entertain— Wait, what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(In a grassy field)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TRISTAN: What a beautiful day! I don't think I've ever felt so good about life!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "(unseen) Triiiiiiiiiistaaaaaaaaaaan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "You guys hear that? The birds are singing! Isn't it beautiful?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "Triiiiiiiiiistaaaaaaaaaaan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's just the kind of thing that makes me happy to be alive!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "You're gonna die, Tristaaaan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey! Wait a minute. (Holds a travel-size Monopoly) Who wants to play Monopoly?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(\"SexyBack\" plays in the background as he speaks): Only if I can be the dog!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I'm ALWAYS the dog!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Okay. I'll be the car."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(Grabbing Duke's shirt) I'm ALWAYS the car!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Okay, then. I'll be the annoying douchebag."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I'm ALWAYS the annoying douchebag!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "SERENITY: Suddenly, I miss being blind."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I'm ALWAYS the blind!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cue title sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(At the end of the title sequence) I'm ALWAYS the opening title sequence!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut back to the field)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "(Disguised as a door) Triiiiiiiiiistaaaaaaaaaaan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(Thinking) That door knows my name."
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "Open me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Uhhhh, what'll happen if we open you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "You'll enter a world of deep, unending pain and torment. Oh, and uh, ponies."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "We don't care about your pon—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Ponies! I LOVE ponies!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Serenity, no—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Serenity opens the door, which then cuts to [http://www.youtube.com/watch?v=NFZPhf5p-BU Ghostbusters])"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zuul",
+      "text": "ZUUL, MOTHER F**KERS! ZU—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut back to Serenity, who shuts the door)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "That didn't sound like no pony!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "You must have startled it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Yah, I'm not buying it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "Open me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Can we RIDE the pony?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "...sure."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Tristan, it's going to kill us!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "But Duke! Free pony ride!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "There isn't even a pon—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Ponies! I LOVE ponies!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Serenity, no—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cue [http://www.youtube.com/watch?v=9QQ0hH4MYsk Iron Man] whilst Tristan, Serenity and Duke are teleported)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Huh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "(Disguised as Robotic Knight with an electronic voice) Greetings, lower life-forms! I am Mecha Nezbitt, master of the 4Kids merchandise department!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "I control the horizontal, the vertical! Compared to me, you are nothing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "You're not a pony!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "Negative. I am a robot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's not even a robot pony. We can't ride this guy, what a rip."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Oh, we can ride him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "You three are by far the least marketable characters in the entire series!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "When I have acquired your bodies I shall turn you all into superior character designs with hip accessories like sunglasses and skateboards, plenty of attitude."
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "(giving a thumbs-up) That's what appeals the kids these days. Your action figures will sell by the truckload!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "You'll never get away with this, Ne— Wait, will we have Kung-Fu grip?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "No."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "You'll never get away with this, Nezbitt!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "Initiating duel mode! (Cue [http://www.youtube.com/watch?v=sFZjqVnWBhc Robot Rock] while Duel Disk appears on Nezbitt's arm) If any of you try to help each other in this duel, you"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "will forfeit the game, and be sent plummeting to your untimely virtual death! (echo resonates in Tristan's head) DEATH! DEATH! DEATH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(thinking) Oh, my God! ...I think Duke farted."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Tristan! I've never even played this game before!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's all right Serenity, it's just like playing Dungeon Dice Monsters!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "No, it isn't!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "I've never played that either!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Oh, you're BOTH idiots!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to desert)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Big brother, I don't wanna be on Tatooine! People might mistake me for a Jawa!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "JAWA: (pops up from bottom-left corner of screen): Utinni!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking) What the? That looks like Nezbitt's old research lab! But how can this BE? I shut that thing down years ago..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cuts to a flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(spins on his chair) Wheeeeee. I'm shutting down your research lab, Nezbitt."
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "Mr. Kaiba! I beg you to reconsider!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "'Kay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Research lab explodes)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "But you said you'd reconsider!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I did. I WAS going to have the building renovated after I shut it down."
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "But why did you—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I reconsidered."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cuts back to Tristan, Duke and Serenity)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "(flying across the room) Aaaaarrrrrgggghhhh! Ow!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Serenity, the duel hasn't even started yet!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "I'm okay, Tristan. I'll just follow your lead and we should be fine."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What? But I suck at this game!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "You told me you taught Yugi everything he knows about Duel Monsters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I said no such thing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "What's your favourite thing about trains, Tristan?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Well, if I had to think about it, I'd have to say that I taught Yugi everything he knows about Duel Monsters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Flashback ends)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "..in my defence, I thought that you were permanently blind. That... kinda... makes it... much worse, doesn't it? With any luck you're still blind and I can get away with it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "...are you blind now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "No."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Damn it! I mean, hooray!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "This is why robots are far superior to humans: your emotions will always get the better of you! Also, I have rocket-powered fists."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Oh, come on, you don't have rocket-powered fi— (Gets hit by his rocket-powered fist) Aaarrrrgggghhhh! I stand corrected..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "This is the most disappointing three-way I've ever been part of."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to Yugi, Joey and Téa)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeeh! We gotta get outta this cave, man! Otherwise we'll be attacked by gay vampires!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Err, Joey, don't you mean vampire bats?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh, I know what I said!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut back to Nezbitt)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "I shall now attack the female!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Oh, no! He's going to attack Duke!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "Negative. I said I was attacking the FEMALE!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Don't worry Duke, I'll save you! Go, Super Roboyarou! Intercept the attack!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Tristan! You saved my life!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I did? But I was trying to save Du—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "That's the bravest thing anyone's ever done for me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "And it was TOTALLY on purpose!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Uh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "With your Deck Master destroyed, your virtual life is over, (gives a thumbs-down) and your body belongs to me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Noooo! Tristan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Death of a President by Brian Tyler begins to play)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's okay, Serenity. I've lived my life as nothing but a side character, fit only for spouting brainless quips and catchphrases."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "But now, I get to die the way I've always wanted: falling, screaming like a girl, into a pit of boiling hot lava, flesh being seared from my bones."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "If I do survive, I'll probably be unrecognisable. But if I do die, it'll be as a main character. It's funny; I used to think my voice gave me super strength."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "But now, I know the truth. And it's that my love for you is what really gives me super-strength."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Oh! Duke Devlin is gonna throw up! But it'll still be very sexy. Somehow."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "I love you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I know. (The trap door opens up and Tristan falls through) Arrrrrgggghhhh!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Tristan! NOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO!!!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Aaaaaahhhhh! I'm falliiiiiing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "(She starts to cry) He was the only man I ever really loved!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Hey! What about Duke Devlin?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "I mean EMOTIONALLY, not physically."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Oooooh, right. That's cool."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Duke! Serenity! Are you guys okay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Tristan's dead!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "And the bad news?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "\"TÉA\": (Still controlled by Crump) Hey Duke! Remember me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Duke Devlin could never forget a body like yours!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Humminahumminahumminahummina (Voice changes) humminahummina (Voice changes back) humminahumminahumminaaaaaaaaaaaaaa! (licks her lips)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I'd still hit it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "You humans and your mating rituals. It's disgusting!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I'm not a human! I'm a PENGUINNNNN!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "...what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I mean, I'm a man... woman... girl... A sexy, sexy teenage girl! Mmmmmmm, tentacle porn... (licks lips)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "We're going to beat you and get Tristan back!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "Easier said than done, especially after I transform into Super Giga Mecha Nezbitt, complete with my own theme music!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cue Super Giga Mecha Nezbitt (which is the [http://www.youtube.com/watch?v=K0KOfTV1dbc Mighty Morphin' Power Rangers] theme music dubbed with Super Giga Mecha Nezbitt) whilst he"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "changes into Perfect Machine King)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to Noah)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Silly Nezbitt, you're not a real robot. Actually, it's quite sad. Deep down, you're just a scared little man. What a digital dummy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cuts back to the others)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Theme music battle! Go! (plays [http://www.youtube.com/watch?v=JgCewti5orE playdoughboy bootleg radio mix of his own theme, SexyBack])."
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "(Hand gesture while Super Giga Mecha Nezbitt plays)."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(Continues playing SexyBack whilst looking angry)."
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "(Clenches fist while Super Giga Mecha Nezbitt continues to play)."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "(Looking sad plays [http://www.youtube.com/watch?v=QmJvHILyeOo My Little Pony])."
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "(Continues playing Super Giga Mecha Nezbitt and fires missiles at Duke)."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Aarrrrggghhh! Right in my sweet ass!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "Try bringing sexy back now, human! You can't, because there's nothing sexier than a giant robot with rocket-powered fists!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh! Come on! he doesn't have rocket-powered f— (gets hit by his rocket-powered fist) Gaaaaahhh!!! I stand corrected..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "How are we going to beat him? He's just too powerful!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Serenity! the only way to defeat a robot is by overloading his logic circuits! You'll have to confuse it to death."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Okay, Nezbitt! Which came first: the chicken, or the egg?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "The rocket-powered fist!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "But that wasn't one of the optio— (gets hit by his rocket-powered fist) Bdaaaaaaaahh! I stand corrected..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(holds up picture of Yuma Tsukumo) You know, you could always just show him the picture of the new Yu-Gi-Oh! protagonist."
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "That picture is clearly a fake!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Uh-uh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "Seriously?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "'Fraid so, metal man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Nesbitt",
+      "text": "Does not compute... Design... too... illogical... Cannot... comprehend... hairstyle... NOOOOOOOOOOOOOOO!!!! (Self-destructs)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well, it looks like that's the last we'll be seeing of Nezbitt. But no matter what, we can't forget the tremendous loss we've suffered today."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Ya! We can NEVER forget my sweet ass!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Uh, yeah, but I was thinking more along the lines of Tristan. You know how he kinda died."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Oh. Right. Ya, that was pretty sad too."
+    },
+    {
+      "type": "talk",
+      "speaker": "Jawa",
+      "text": "(pops up from bottom-left corner of screen): Utinni!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Ending: \"The Humans are Dead\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[chicken take that, science]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Stinger)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "[http://www.youtube.com/watch?v=NT2eOGZzRGI I'm gonna send that bitch a smiley face. Bitches LOVE smiley faces.]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Post-Ending"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Total darkness)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Wha... What is this place? Where am I? Is this... heaven?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Tristan Taylor... RISE!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Music fromStar Wars is played. Tristan finds himself in the mirror as a robot monkey.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "No-o-o-o-o-o-o-o-o-o-o-o-o-o-o-o—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cuts to black)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "3x05"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Tristan, Duke and Serenity vs. Nesbitt   /   Memory Duel unlocked"
+    }
+  ]
+}

@@ -1,1 +1,1659 @@
-{"id": "1_196", "machine": 1, "episode": 196, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Sinister Secrets, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 196. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Sinister Secrets, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Sinister Secrets, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_196",
+  "machine": 1,
+  "episode": 196,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Sinister Secrets, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 89,
+  "abridgedTitle": "Yami Supreme",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Establishing shot of Blue-Eyes Castle."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Thanks for letting us stay at your swanky five-star Blue Eyes hotel, Mokuba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Actually, Blue Eyes is [https://yugioh.fandom.com/wiki/Level eight stars]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Huh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Sorry, that's a card game joke."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh, I didn't think we did those."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "They all look toward the balcony below, while the audience gathered at the foot of the castle cheer and clap rhythmically."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I hope Yuge is ready for his duel against a ten-year-old German kid."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Dissolve to Yugi walking up the stairs to the castle balcony."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(off-screen, continued) Clearly his greatest challenge yet!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "All his billions of dollars and Kaiba can't even spring for a f**king elevator? (Yami's spirit appears next to Yugi.) Pharaoh, do you wanna switch?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I feel like I've been walking for twenty minutes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Now, now, Yugi. Only the biggest bitch who ever bitched would bitch about having to climb a few measly steps. Can you imagine? But yeah, move over."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm gonna show these stairs who's boss. (The Millennium Puzzle glows and Yami takes Yugi's place.) King of stairs, baby!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Cut to Leon walking through the castle."
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Leon",
+      "rivalPreset": "performer",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "(thinking) I could be making so many Super Mario Vier­und­sechzig references right now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Ziegfried appears to Leon holding a card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "Oh! Hello zer, Leon Vilson, who I have no idea who he is or vat he is doing! You know vat vould be really cool?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "If you use zis children's trading card in your imminent duel vit Yugi Mewww-to!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "(Leon reaches for the card repeatedly, but doesn't take it, while a cartoon sound effect plays.) Vy are you having such trouble taking ze card from me? Vat is this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "I'm just einen little guy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "(while Leon keeps reaching for the card) Oh my God, just take ze freaking card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[Title sequence]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Roland appears on a large screen in a city street announcing the duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Ladies and gentlemen! Are you ready for this [https://tvtropes.org/pmwiki/pmwiki.php/Main/Filler filler arc] to finally DIE?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(beat) I mean, are you ready for the exciting conclusion to this impossible-to-follow tournament?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(The audience at the base of Blue-Eyes Castle cheers.) Defending his title, it's the man who somehow makes total indifference look undeniably sexy. It's Yugi Muto!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Yami steps out onto the balcony."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(indifferent) I have no strong feelings about any of this."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "And the challenger! Straight out of [https://en.wikipedia.org/wiki/Child_prodigy Wunderkindergarten], it's Leon Wilson!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Leon walks out onto the balcony and turns to Yami."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "I have always dreamed of challenging you to a children's card game, Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "\"Always\"? I only started playing the game, like, a year ago."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Ever since I vas a child, I have imagined this moment."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Leon walks away and takes his position on the other side of the balcony."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "So, like, since yesterday then? You were imagining it last night? Yeah, me too, I suppose."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "You can cut the tension with a knife! But the knife would have to be invisible due to censorship, of course. And now to hand things over to the man of the hour!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "The reason we're all here-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "A camera focuses on Joey, who mugs to it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Ey, man! It's Joey Wheeler here! Ehhhh, hope you're enjoyin' the Grand Pricks!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Mokuba enters the shot and shoves Joey aside."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "You're a grand prick!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Make way for the grandest prick of them all..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Kaiba enters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(off-screen) Mr. Setoooo Kaibaaaaaaaaaaaaaa!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "For the record, my prick is way grander."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "We're gonna have to take your word for it, Duke."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Nah, he's right."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I have gathered the biggest group of nerds in the entire world into one place! But enough about Yugi and his friends."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It's time to determine who will be the new royalty of recreation! It's like \"King of Games\", but way cooler, I think you'll agree."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It doesn't sound that cool to me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Sorry, can't hear you, Wheeler. I'm too busy presenting my upsetting waistline!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Kaiba spreads his arms out and shows off his unnervingly thin waist to Yugi's friends."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh God, are you okay, man? What's goin' on down there?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "The duel begins, and Leon draws a card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Ich bin mein move! I summon... [https://yugioh.fandom.com/wiki/Forest_Wolf the Big Bad Volfen]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Forest Wolf howls."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, I think I met that guy at [https://en.wikipedia.org/wiki/Anthrocon Anthrocon]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Gee, Grandma, what lame monsters you have. Now allow me to show you a real one by activating the Spell Card, [https://yugioh.fandom.com/wiki/Polymerization Polymerization]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "([https://yugioh.fandom.com/wiki/Gazelle_the_King_of_Mythical_Beasts Gazelle the King of Mythical Beasts] and [https://yugioh.fandom.com/wiki/Berfomet Berfomet] appear on Yami's"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "field before [https://yugioh.fandom.com/wiki/Fusion_Summon fusing together].) In order to summon [https://yugioh.fandom.com/wiki/Chimera_the_Flying_Mythical_Beast Chimera the"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Flying Mythical Beast]! (Chimera appears and growls.) And now I'm gonna huff and I'm gonna puff and I'm gonna blow your fairy tale bulls**t to smitherines!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Forest Wolf howls in fear as Chimera charges at it and ultimately eats it and destroys it, with a cartoon chomping sound effect playing over it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Why was the wolf's mouth so upsettingly big?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "All the better ta [https://www.urbandictionary.com/define.php?term=yiff yiff] you with, my dear."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Got any more [https://en.wikipedia.org/wiki/Into_the_Woods \"Into the Woods\"] rejects in there?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Well, as a matter of fact, ja. (Leon Normal Summons [https://yugioh.fandom.com/wiki/Little_Red_Riding_Hood Little Red Riding Hood].) I summon Rotkäppchen in Attack mode!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Ain't dat da [https://darkstalkers.fandom.com/wiki/Baby_Bonnie_Hood one chick] from [https://en.wikipedia.org/wiki/Darkstalkers Darkstalkers]?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Summon [https://darkstalkers.fandom.com/wiki/Morrigan_Aensland Morrigan], you cowards!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Yugi's spirit appears beside Yami."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Something's wrong. Leon isn't acting like his usual self."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "We've known him for less than a day, and he's a child."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yeah, but he's so out of character!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I honestly forgot he even was a character. He's been in, what, like, two-and-a-half episodes?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "We owe it to him to try and find out what's wrong."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The only thing I owe his ass is a whoopin', and I'm fixing to pay my debts."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Yami Normal Summons [https://yugioh.fandom.com/wiki/Obnoxious_Celtic_Guard Obnoxious Celtic Guard].) I summon the Discombobulated Celtic Guardian!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Celtic Guardian",
+      "text": "I have no f**king clue what's going on."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Awww yeah! We're gonna see Yuge murder an innocent child! It's Season 0 all over again, baby!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Celtic Guardian! Channel all the power of your abdominal muscles into destroying that tiny girl!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Little Red Riding Hood screams - making a stock woman's scream sound effect - as Celtic Guardian strikes at and destroys her.) That was for"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "[https://en.wikipedia.org/wiki/Hoodwinked! \"Hoodwinked!\"], bitch."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Leon draws a card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Destroying zat monster allows me to summon my [https://yugioh.fandom.com/wiki/Forest_Hunter Forest Hunter]..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "(Forest Hunter appears on Leon's field.) ...in his upschettingly short skirt."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, wow. (A wolf whistle sound effect plays as it cuts to an unflattering shot of Forest Hunter from behind.) Forest Hunter, could you at least put on some underwear?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I can totally see the wood for the trees."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Forest Hunter! Make Chimera ze Mythical Beast even more mythical than before!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Forest Hunter destroys Chimera."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Annoying."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Cut to close-up of Yugi's friends as debris of Chimera flies around them."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Gaaah! (gags and sputters) Got bits of Chimera hologram in my mouth."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Ever since I vas a little boy, I've imagined zis moment."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "So again, like, what? This morning?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "And yet I cannot even enjoy myself, for I have a job to do."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Uh, you're actually legally required to enjoy yourself at my [https://yugioh.fandom.com/wiki/Kaiba_Land theme park]. Every child signs a contract upon entry that states as much."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Go read the fine print, you pint-sized punk."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "A [https://yugioh.fandom.com/wiki/Fuguta KaibaCorp agent] frantically approaches Kaiba with a piece of paper."
+    },
+    {
+      "type": "talk",
+      "speaker": "Fuguta",
+      "text": "Mr. Kaiba! This piece of paper has something very important to tell you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Grab! (He says as he takes the paper and looks at it.) You know, this really could have been an email."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "In fact, it is an email that you wrote out and then printed and...brought to me for some reason. Just send an email, man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Fuguta",
+      "text": "Sir, it just seemed very important."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah. So email it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Ziegfried is seen standing nearby leaning against a wall."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "Oh-ho-ho-ho-ho-ho! Schilly Scheto Kaiba getting all scheissed up over a schilly piece of paper!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What do you want, you pink-haired fuck?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "Oh, you schvore so schcandalously! I'm schurprised the chensors didn't schtop you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, they would've. But one, I'm Seto Kaiba; and two, if I was censored, people would have thought I said an entirely different, way more offensive f-word; and three, I'm Seto"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "fucking Kaiba! Now what is it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "Oh, nothing. No big deal. I'm just here to explain zat you have been totally [https://en.wikipedia.org/wiki/Punk%27d punked] by me! Ziegfried von Schroeder!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "AKA, ze new [https://en.wikipedia.org/wiki/Ashton_Kutcher Ashton Kutcher]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, we dealt with that. You're done."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "I don't zink I am. You see, Leon Vilson isn't who you zink he is. He's actually... (singsong) meinen little broooooozeeeeerrrrrr!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "Und he's here to ruin your tournament, just in case I vasn't able to seal ze deal!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh my God, is anyone in this tournament not pretending to be somebody else?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I'm Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, unfortunately. Explain your deal, Ziegfried!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "Mit pleasureeeee. My brozer, Leon, is going to win your tournament and make it so SchroederCorp's new gaming system becomes ze new hot-seller! Isn't zat right, Leon von Schroeder?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Ja, mein Bruder! I've vaited for zis moment since ze day I vas born!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "So, like, last week?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Hang on. Why would your kid brother winning my tournament increase your gaming system sales?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You don't see [https://en.wikipedia.org/wiki/Shigeru_Miyamoto Miyamoto] be like, \"Hey, buy the new [https://en.wikipedia.org/wiki/Nintendo Nintendo] because my brother won a"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "[https://en.wikipedia.org/wiki/Beyblade Beyblade] contest at some point!\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "But vouldn't zat make you really vant ze Nintendo?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No, it would just make me wanna play Beyblade, which is something I'd usually never admit to."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Leon von Whatever, I'mma call you the [https://en.wikipedia.org/wiki/Berlin_Wall Berlin Wall] because I'm about to bring you down!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Go, mein [https://yugioh.fandom.com/wiki/Iron_Knight_(anime) Black Knight]! Destroy his Obnoxious Celtic Guardian!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "(Iron Knight charges at Celtic Guardian.) More like ze f**ked Celtic Guardian."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Iron Knight's lance destroys Celtic Guardian's sword and defeats him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Celtic Guardian",
+      "text": "I'm so f**ked!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Man, everyone is swearing today. Leon said the f-word, Kaiba said Beyblade. We're really giving [https://en.wikipedia.org/wiki/Vivienne_Medrano VivziePop] a run for her money."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Yugi's spirit appears beside Yami."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's weird that we've existed long enough to make that reference."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Und now, it's time for mein tragic backstory."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Here we go, this is always very juicy! Yu-Gi-Oh antagonists always have some pretty messed up situations that explain their actions altogether."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "I vas a child living in luxury. (Cut to flashback showing Leon as a child.) Und I liked to play card games, but my family vas like, \"Hey, don't play those card games.\" But I did"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "it anyvay, and I got really good at it. (chuckles) Hmhm!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Back to present day."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That...that's it? No...dead wives or anything?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Vell, my only friends vere the fairy tale creatures from ze stories I would read to myself every night."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "A children's card game enthusiast with no friends? That doesn't make any sense."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Und I have trained mein whole life to defeat you-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Few months, then."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "-und to bring honor to ze von Schroeder family!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The only way to truly bring honor to you or your family is to take a look in the mirror and recognize your own faults. I learned that the hard way."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(beat) But if you want to try the easy way, I'll be more than happy to activate [https://yugioh.fandom.com/wiki/Mirror_Force Mirror Force]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Yami activates Mirror Force to destroy [https://yugioh.fandom.com/wiki/Iron_Hans_(anime) Iron Hans] as it strikes at him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Mein Gott! I zought my brother was fabulous, but Yugi is all ze colors of the rainbow!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Yami is bathed in multi-colored light from Mirror Force."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Behold as I become more [https://en.wikipedia.org/wiki/Woke woke] than you can possibly imagine!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Mirror Force! That's one of the most powerful cards in all of Duel Monsters! ...Right, Solomon?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Huh??"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Remember? When you'd always say \"Oh, that's the most powerful card in all of Duel Monsters!\" Except this time, it-it really kind of is."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Eh. Mirror Force isn't all that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "It's so sad to see him slowly lose his mind."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Yami holds up [https://yugioh.fandom.com/wiki/Watapon Watapon]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And now I bring out this card!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Look out! He's got a Watapon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Ah, Leon's screwed now!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "[https://yugioh.fandom.com/wiki/One_Turn_Kill OTK] comin' up."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And I [https://yugioh.fandom.com/wiki/Tribute sacrifice] it in order to summon [https://yugioh.fandom.com/wiki/Dark_Magician_Girl Dark Magician Girl]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Dark Magician Girl poses cutely."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What is he thinking? He had a perfectly good Watapon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, is he stupid or somethin'?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "No fair! Summoning such a sexy lady? Now I have no choice but to destroy her."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I know what ya mean, kid."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I think he means destroy, like, in battle, Duke."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Oh. (pause) I guess I don't know what you mean, kid."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "I draw!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Leon draws a card and looks at it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Zis is ze card mein Bruder entrusted to me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "Schummon it, Leon! Schummon zat card right now, and show every-vone ze true glory of a von Schroder!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "Vit accompanying vocals by [https://en.wikipedia.org/wiki/Elton_John Sir Elton John]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Leon activates the [https://yugioh.fandom.com/wiki/Golden_Castle_of_Stromberg_(anime) Golden Castle of Stromberg] Field Spell Card, and as the castle appears around the field, a"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "PNG cutout of Elton John appears from the left side of the screen and sings a parody of the song \"El Dorado\" from [https://en.wikipedia.org/wiki/The_Road_to_El_Dorado The Road to"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "El Dorado]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Elton John",
+      "text": "♪ And made El Dorado! It's a movie...by [https://en.wikipedia.org/wiki/DreamWorks_Animation DreamWorks]! And there's a [https://dreamworks.fandom.com/wiki/Chel hot chick] in it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Elton John",
+      "text": "There's a hot chick...in this movie! And that's all-l-l any-y-y-body-y-y bri-i-i-ings u-u-up! ♪"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You know, [https://ygotas.fandom.com/wiki/Porno_For_CEOs I finally believe you aren't Pegasus]. Even he was more subtle than this."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "Behold! My golden Germanic castle!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Dude, you can't just talk about your golden Germanic asshole! There's children present!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "My Germanic castle is indestructible! Go ahead. Do whatever you vant to my Germanic castle. It can take it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Hang on! That card isn't supposed to be in circulation. It never left the prototype stage because it was so broken. What is the meaning of this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "Ja-ja-ja-ja-ja-ja-JA, Herr Kaibaaaaa! I secretly stole zis card und hacked KaibaCorp's mainframe in order to allow its use in ze duel!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That sentence alone violates so many rules. And you know what a stickler I am for those."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "Use my Germanic castle, little brozer! Vith is insurmountable influence, you are guaranteed to vin and become ze new King of ze Games!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't do it, Leon! You've been dreaming of defeating me in a duel, right? Where's the glory in doing so with someone else's card that makes you win automatically?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Uh-uh, so about that Exodia victory you have over me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Nope. Nope. Nope. That one still counts. Take it up with the judges that weren't there if you don't like it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "Don't listen to him, Leon. Zese friends of Kaiba just vant to help him save face. Zey don't really care about you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Wait, who is my friend? What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, wait. Wha-who are you talking about?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Nein. I don't vant to be known as ze little boy who usurped the title of King of Games using underhanded tactics. I surrender."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "Up-up-up-up-up-up! It's not going to be zat easy. I'm afraid if you surrender, ze virus I put directly into my Germanic castle vill be impossible to schtop."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You put a...virus...in the...castle??"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "Ja, Herr Kaiba! Und as ve speak, it is decimating your databanks! All your most confidential client information und company schecrets are being viped clean."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Huh. Well, that's pretty concerning."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "Und all of your dragon pornography is also being deleted."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "MOKUBA, WE HAVE TO GO."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "But Seto, the duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "This is a serious situation, Mokuba! I don't have time for children's games!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "But that's usually all you have time for."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Kaiba urgently walks away."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba, you'll understand when you're older, and hornier, and lonelier."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "We have to destroy that castle, or Ziegfried will destroy KaibaCorp! Thanks to Ziegfried's manipulation, it's immune to Spells and Traps."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kinda makes you wonder why he didn't just change the card to have it say, \"I win the game when I play this.\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Maybe one of our monster effects would do the trick."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I was just thinking that. (pause) Or maybe you were saying it in my head and I heard you. Either way, I'll happily take the credit."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Yami Tributes [https://yugioh.fandom.com/wiki/Queen%27s_Knight Queen's Knight] to Special Summon [https://yugioh.fandom.com/wiki/Royal_Straight_Slasher Royal Straight Slasher].)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Behold! Easily the straightest monster in my deck: the Royal Straight Slasher! By sacrificing monsters with star-levels 1 through 5, I can activate his special effect!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "1: Kuriboh, the loneliest that you'll ever do! 2: [https://yugioh.fandom.com/wiki/Old_Vindictive_Magician Vindictive Magician]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I have no idea what this is and I'm pretty sure I've never used it. 3: [https://yugioh.fandom.com/wiki/Giant_Soldier_of_Stone Giant Soldier of Stone]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "This guy f**ked up the moon once. 4: [https://yugioh.fandom.com/wiki/Big_Shield_Gardna Big Shield Gardna]! Téa Gardner's cousin or something."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "No relation."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And 5: [https://yugioh.fandom.com/wiki/Curse_of_Dragon Curse of Dragon]! You can see me ride this one in the Season 1 intro, but I never actually do anything that cool."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Royal Straight Slasher's sword glow and his effect activates.) Now I can activate Slasher's ability to destroy all cards my opponent controls!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Leon's side of the field is engulfed in an explosion, but when the dust clears, the Golden Castle of Stromberg is still standing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "Mmmmm unfortunately, no. It's immune to monster effects as vell."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Come on, man. You let me go through all of that and now you tell me? I got rid of, like, a bunch of my cards! Like, several of them. Not cool."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "Und I'm afraid you're going to keep losing them. As in order to keep my Germanic castle active and regular, Yugi must discard half his deck at the schtart of every turn!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "By the pointy parts of the pyramids, are there any other crazy rules with this castle you wanna tell me about before we keep going?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Oh dear! This golden castle truly does appear to be one of the strongest cards in all of Duel Monsters! (pause) Right, Solomon?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "It's okay, I guess."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Oh, it's so depressing what's happening to him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Cut to inside a KaibaCorp control room with two women sitting at a command console. Kaiba, Mokuba, and Fuguta enter."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Listen up, cyborg lesbians! There's a virus attacking KaibaCorp's database, and I need you identical women to take care of it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Woman 1",
+      "text": "Don't know why Mr. Kaiba insists on calling us cyborgs. We're just normal identical women who all work at the same place."
+    },
+    {
+      "type": "talk",
+      "speaker": "Woman 2",
+      "text": "Do love me some minge, though."
+    },
+    {
+      "type": "talk",
+      "speaker": "Woman 1",
+      "text": "Yes. Minge is pretty great."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba! I need you to set up a secure digital perimeter in order to contain the virus and protect our primary data systems."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Is it okay if I just play Roblox?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "...Uh, sure."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Yeah! Roblox!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "LET'S GO, CYBORG LESBIANS!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Cut back to Yami and Leon's duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Und now I transfer [https://yugioh.fandom.com/wiki/Glass_Slippers_(anime) Cinderella's glass slippers] to the Dark Magician Girl!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Dark Magician Girl's boots are replaced with glass slippers as Leon equips her with his Glass Slippers Equip Spell Card, giving us a shot of Dark Magician Girl's bare feet which"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "was [https://tvtropes.org/pmwiki/pmwiki.php/Main/FetishFuel clearly very important to the plot]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Is this...helping you win the game??"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "I have no idea, but it's giving me very new and interesting feelings."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "Now zat Leon's turn is conclusioned, it's time for you to pay ze paper und send half your deck to ze Grave-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Sorry, can't. Only got one card left."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "Eh, spreken ze vat??"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Yami holds up his Duel Disk, showing he indeed only has one card left in his Main Deck."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, seems I'm unable to discard half my deck when there's only a single card left. Which means your Germanic castle is now wiped...clean off the field!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "The Golden Castle of Stromberg disappears from the field."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "Ohhhh, if I had only taken basic mathematics into account."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Now zat the castle is kaput, I must surrender and make zings right."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Leon, no! You owe it to yourself...to continue this duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "But you only have one card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Whatever happens next, I would rather face it head on than shy away from it. Even if it means losing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "But if you surrender, you'll always be asking yourself if you deserved victory against me. Part of you will always wonder if you could have been the King of Games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "So please, Leon, for the sake of your dignity and self-respect, let's keep playing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Alright. I vill."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Very good. Now I Special Summon my ace card, [https://yugioh.fandom.com/wiki/Dark_Magician Dark Magician]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Music from [https://en.wikipedia.org/wiki/Weebl's_cartoons \"Magical Trevor 5\"] plays.) And use [https://yugioh.fandom.com/wiki/Diffusion_Wave-Motion Diffusion Wave-Motion] to let"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "him attack all your monsters one by freaking one! (laughs evilly) Hahahahahaha! (Dark Magician destroys all of Leon's monsters, and Leon's Life Points drop to 0.) Yeah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "[http://gg-ez.urbanup.com/15606980 GG EZ]! Dark Magician, [https://www.urbandictionary.com/define.php?term=no+diff no diff]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Yugi, it's...it's an honor to lose to you. (Leon starts tearing up.) I've been dreaming of losing to you-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Since you were born a few minutes ago. Yes. [https://yugioh.fandom.com/wiki/Battle_City Now hand over your rarest card]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Uh, I don't think that's a rule in this tournament."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Who said anything about rules? I want that castle. Gimme!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Oh, Yugi. (sobs) I..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Leon clings to Yami and cries into his chest."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh. Um...there, there? Is this help- (stammers) -is this what I'm supposed to do? Am I saying the right things?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Ziegfried walks onto the field."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "I don't care zat you lost, Leon. I schtill took my vengeance upon Scheto Kaiba! It vill take years to replace all of ze data my virus has corrupted!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Nope. (Cut to Kaiba and Mokuba on the balcony.) Turns out I had all that dragon porn on a separate hard drive. And on another backup hard drive. Aaaand it's all on my phone."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Point is, everything is okay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "But vat about ze sensitive data related to your company?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Cyborg lesbians took care of it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ziegfried",
+      "text": "...Vat??"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You heard me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Ladies and gentlemen! It is my great honor to announce that this filler arc is finally, and mercifully, over!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(The crowd cheers off-screen.) Now, please vacate the premises without flinging your feces at any of the employees."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "That's not for anybody specific, but I am looking at you, [https://yugioh.fandom.com/wiki/Abe_the_Monkey_Man Abe the Monkey Man]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Cut to Yugi and his friends preparing to depart at the airport."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Goin' home to Domino City, baby!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I call it Dommy Mommy City, on account of all the sadistic women that live there."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I'm going to work on getting some new theme music that won't get immediately flagged by YouTube every single time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "May I recommend... [https://www.youtube.com/watch?v=6jJkdRaa04g \"Bow bow, trip, trippa triggaaa\"]?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I was actually thinking about a cover of [https://en.wikipedia.org/wiki/Blurred_Lines Blurred Lines]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "WE'LL BLUR YOUR LINES!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Joey and Tristan strangle Duke."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "[https://knowyourmeme.com/memes/jokes-on-you-im-into-that-shit Joke's on you, I'm into this s**t]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Blurred lines are all I ever see in my vision tests, but I refuse to tell the optometrist."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "The moral of the filler arc is...even when the tournament isn't remotely important to the plot, Joey still isn't allowed to win."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Now get ready for the exciting filler arc about Grandpa and Arthur, where we drive racecars and solve crimes!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Let's go, partner- (As Grandpa turns to leave, his back gives out and a cartoon poking/ping sound effect plays.) AAAAH! OH NO, MY SPIN-OFF POTENTIAL!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Not the first time I've watched your back get blown out, Solomon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Yes, I'm a total slut."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well, Rebecca, pretty sure this is your last appearance, so in order to pay off all the romantic tension, I'm gonna offer you the cold bucket of water that is this handshake."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Yugi extends his hand out toward Rebecca."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Uh-uh. Come here, you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Rebecca hugs Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Gaaah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "SHE TOUCHED MY [http://blorbo.urbanup.com/17188777 BLORBO]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "I may not have my evil teddy bear, but I'm still a little devil."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Okay, so can we please have this bitch exorcised?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Hey! My big brother says he hopes you enjoy your all-expenses-paid flight on a jumbo jet with first-class service, and nothing but empty seats."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh, that's actually really nice of him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Ha! It's sarcasm. He knows you won't enjoy it because [https://yugioh.fandom.com/wiki/Blue-Eyes_White_Dragon_jet the plane doesn't look like a dragon]. Sucks to be you guys!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Cut to Yugi and his friends on the jet as it takes off."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Huh. Kaiba wasn't foolin'. This really is a first-class jumbo jet."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Can't believe he thought we wouldn't like it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You know, I do kinda wish it looked like a dragon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Kaiba watches them take off from his office."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That's right, Yugi. Now you'll always know how disappointing it is to fly a plane that isn't dragon-shaped. At long last, my revenge is complete."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[A snippet of the \"El Dorado\" parody from earlier plays over the end card. On-screen text reads:]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Special Thanks to our $50+ Patreon Pledgers!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Jack Katz"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Chazz Princeton"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Molly Franklin"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Kuriqa Sukunami"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* spektralnilpferd"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* StefanieSunshine"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Kaspar Inferno"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Tom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Teagan H"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Aemil Sobhan"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Thalandor46"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Wandergirl108"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Joe Ferri"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Vespertilogem"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[created by littlekuriboh]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[Happy 20 Years of Yu-Gi-Oh Abridged!]"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match2",
+      "text": "Leon vs. Tournament opponent (flashback)   /   Memory Duel unlocked"
+    }
+  ]
+}

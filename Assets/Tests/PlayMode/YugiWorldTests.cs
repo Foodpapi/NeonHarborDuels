@@ -7,6 +7,58 @@ namespace NeonHarbor.Tests
     /// <summary>Guards the RPG Maker export/import path and the machine-1 RPG.</summary>
     public class YugiWorldTests
     {
+        [Test] public void LinerUsesBoardingRampAndSeparateRescueWater()
+        {
+            foreach(string sheet in new[]{"LinerPier","LinerDeck","LinerSea","LinerCabin"})
+                Assert.IsNotNull(Resources.Load<Texture2D>("Series/Art/"+sheet),sheet);
+            var pier=RpgMap.Load("yugi_take_3_42");
+            Assert.AreEqual("LinerPier",pier.tileset);
+            Assert.IsFalse(pier.Walkable(17,8));
+            Assert.IsTrue(pier.Walkable(28,6));
+            Assert.IsTrue(pier.Walkable(30,8));
+            Assert.AreEqual("LinerDeck",RpgMap.Load("yugi_take_3_70").tileset);
+            Assert.IsFalse(RpgMap.Load("yugi_take_3_70").Walkable(26,5));
+            Assert.AreEqual("LinerSea",RpgMap.Load("yugi_take_3_75").tileset);
+            Assert.AreEqual("LinerCabin",RpgMap.Load("yugi_take_3_81").tileset);
+            Assert.AreEqual("LinerDeck",RpgMap.Load("yugi_take_4_0").tileset);
+        }
+
+        [Test] public void ImportedScenesHaveReachableObjectivesAndMatchingScripts()
+        {
+            var tracks=Newtonsoft.Json.JsonConvert.DeserializeObject<System.Collections.Generic.Dictionary<int,EpisodeTrack>>(
+                Resources.Load<TextAsset>("Series/Blocking").text);
+            Assert.IsTrue(System.Array.Exists(tracks[3].stages,s=>s.flash && s.place=="pool"));
+            foreach(var pair in tracks)
+            {
+                var src=Newtonsoft.Json.Linq.JObject.Parse(Resources.Load<TextAsset>("Series/Scripts/1_"+pair.Key).text);
+                Assert.AreEqual(((Newtonsoft.Json.Linq.JArray)src["scenes"]).Count,pair.Value.count);
+                foreach(var stage in pair.Value.stages)
+                {
+                    var m=stage.Build(pair.Key);
+                    var reachable=new System.Collections.Generic.HashSet<int>();
+                    var queue=new System.Collections.Generic.Queue<int>();
+                    queue.Enqueue(m.startY*m.width+m.startX);
+                    while(queue.Count>0)
+                    {
+                        int pos=queue.Dequeue();
+                        if(!m.Walkable(pos%m.width,pos/m.width) ||
+                            System.Array.Exists(m.npcs,a=>a.y*m.width+a.x==pos) || !reachable.Add(pos)) continue;
+                        queue.Enqueue(pos-1); queue.Enqueue(pos+1);
+                        queue.Enqueue(pos-m.width); queue.Enqueue(pos+m.width);
+                    }
+                    foreach(var actor in m.npcs)
+                    {
+                        int pos=actor.y*m.width+actor.x;
+                        Assert.IsTrue(m.Walkable(actor.x,actor.y) && (reachable.Contains(pos-1) ||
+                            reachable.Contains(pos+1) || reachable.Contains(pos-m.width) ||
+                            reachable.Contains(pos+m.width)),m.id+" "+actor.name);
+                    }
+                    foreach(var target in stage.tasks.Values)
+                        Assert.IsTrue(System.Array.Exists(m.npcs,a=>a.name==target),m.id+" "+target);
+                }
+            }
+        }
+
         [Test] public void EpisodeTwoHasTwoMemoriesAndOneOutcomeIndependentStoryDuel()
         {
             var script = Newtonsoft.Json.Linq.JObject.Parse(Resources.Load<TextAsset>("Series/Scripts/1_2").text);
@@ -95,7 +147,9 @@ namespace NeonHarbor.Tests
             var scenes = (Newtonsoft.Json.Linq.JArray)script["scenes"];
             Assert.GreaterOrEqual(scenes.Count, 5);
             Assert.AreEqual("duel", (string)scenes[2]["type"]);
-            Assert.AreEqual("walk", (string)scenes[4]["type"]);
+            bool walk = false;
+            foreach (var scene in scenes) walk |= (string)scene["type"] == "walk";
+            Assert.IsTrue(walk, "episode 1 must walk to a character");
         }
 
         [Test] public void RebeccaDebutsInEpisode41AndTheGiftIsExplainedIn42()

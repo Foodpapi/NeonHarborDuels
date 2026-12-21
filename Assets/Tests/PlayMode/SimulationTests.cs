@@ -6,6 +6,37 @@ namespace NeonHarbor.Tests
 {
     public class SimulationTests
     {
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        [Test] public void PlaytestJumpCanRewindEveryMachineWithoutAwardingPoints()
+        {
+            var save=new SaveData {simPoints=73};
+            save.SetFlag("outside.done.0");
+            for(int m=1;m<=Simulation.Machines;m++)
+            {
+                int last=Simulation.Length(m-1);
+                save.visits[m]=new SaveData.Visit {episode=3,scene=19};
+                Assert.IsTrue(Simulation.SeekEpisode(save,m,last));
+                Assert.AreEqual(last-1,Simulation.Progress(save,m-1));
+                Assert.IsFalse(save.visits.ContainsKey(m));
+                Assert.IsTrue(Simulation.SeekEpisode(save,m,2));
+                Assert.AreEqual(1,Simulation.Progress(save,m-1));
+                Assert.IsFalse(Simulation.SeekEpisode(save,m,0));
+                Assert.IsFalse(Simulation.SeekEpisode(save,m,last+1));
+                Assert.AreEqual(1,Simulation.Progress(save,m-1));
+            }
+            save.SetFlag("yugi.called");
+            save.SetFlag("series.1.1");
+            Assert.IsTrue(Simulation.SeekEpisode(save,1,1));
+            Simulation.Migrate(save);
+            Assert.AreEqual(0,Simulation.Progress(save,0));
+            Assert.AreEqual(1,Simulation.Progress(save,1));
+            Assert.AreEqual(73,save.simPoints);
+            Assert.IsTrue(save.HasFlag("outside.done.0"));
+            Assert.IsFalse(save.HasFlag("yugi.called"));
+            Assert.AreEqual("yugi_classroom",save.machineMap);
+        }
+#endif
+
         [Test] public void PegasusAcceptsBothResultsButWithdrawalIsNotAResult()
         {
             Assert.IsTrue(Simulation.AdvancesStory(true,true));

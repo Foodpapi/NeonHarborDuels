@@ -1,1 +1,1031 @@
-{"id": "1_135", "machine": 1, "episode": 135, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Battle for the Bronze — Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 135. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Battle for the Bronze — Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Battle for the Bronze — Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_135",
+  "machine": 1,
+  "episode": 135,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Battle for the Bronze — Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 60,
+  "abridgedTitle": "How Kaiba Got His Groove Back",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yu-Gi-Oh! contains trace amounts of maltodextrin. Please consult a doctor before consuming Yu-Gi-Oh!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "It won't be long now until the Pharaoh and my brother's dark side do battle. I only hope that Melvin hasn't found a way to regain control over his Millennium Rod."
+    },
+    {
+      "type": "talk",
+      "speaker": "(at the blimp in front of the Duel Tower)",
+      "text": "(cut to Melvin calling tech support. \"WILD DRIVE\" plays in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Operator",
+      "text": "(from the phone) Thank you for calling the Millennium Item Tech Support Hotline."
+    },
+    {
+      "type": "talk",
+      "speaker": "Operator",
+      "text": "All of our agents are currently busy playing card games, so please remain on hold and we'll get to you soon enough. We assure you, your call is very important to us."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "No! Curse you automated tech support hotline! You have put me on hold for the last time!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(beat) You see, it's exactly this kind of bull[bleep] that makes me want to murder everybody."
+    },
+    {
+      "type": "talk",
+      "speaker": "(at the blimp in front of the Duel Tower)",
+      "text": "(title sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Since I seem to have fully recovered from my life-threatening coma, I'm gonna challenge Kaiba (Brooklyn accent makes it sound like \"Koiba\") to a card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Wasn't playing a card game what put you in a coma in the first place?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, but like my dad said right before he died of alcohol poisoning: \"What doesn't kill ya only makes ya stronger.\" Hey, Kaiba (\"Koiba\")."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "My name is not \"Koiba\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Since we both lost in the semi-finals, we should Duel to see which of us deserves to win the bronze medal."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(laughs) Win the bronze medal? Ohoho, that's cute. I like it. (cut to an angry Joey, then back to Yami) Hilarious. You're a funny guy, Joey."
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Seto Kaiba vs. Joey   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Joey's right. There are no real losers in Duel Monsters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Ha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Ha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Ha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Tristan, why are YOU laughing?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Your hair looks like a box."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Look, all I wanna to know is whether I got what it takes to beat you after all this time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Pfft, I'd be surprised if you have what it takes to beat Mokuba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I would kick your ass, white boy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Play nice, Mokuba."
+    },
+    {
+      "type": "talk",
+      "speaker": "(at the blimp in front of the Duel Tower)",
+      "text": "(Mokuba growls angrily)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Quit disrespecting me, Kaiba! (\"Koiba\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "My name is not \"Koiba\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Duel me! Or are you just a chicken?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You tell me. You're the furry."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "My brother's gonna murder you, white boy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Down, Mokuba! Very bad!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(at the blimp in front of the Duel Tower)",
+      "text": "(Mokuba whimpers)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Win the bronze medal. Classic Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "(at the blimp in front of the Duel Tower)",
+      "text": "(cut back to Melvin, still on the tech support line. \"WILD DRIVE\" plays as he waits)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Come on, pick up the friggin' phone before I stab someone out of boredom, as opposed to the many other reasons for which I tend to stab people."
+    },
+    {
+      "type": "talk",
+      "speaker": "Jerry",
+      "text": "(from phone) This is Jerry from Millennium Tech support. What seems to be the problem?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "It's this rod. Ever since Yugi and Kaiba Dueled, it hasn't been obeying me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Jerry",
+      "text": "Okay, first off, have you tried turning it off and on again?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Have I what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Jerry",
+      "text": "(speaking slowly) Have you tried turning it off and on again?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Since when did this thing have a friggin' on/off switch? It's a magical artifact!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Jerry",
+      "text": "Have you changed the batteries recently?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Are you listening to me? This is a piece of ancient Egyptian history! It's a mystical relic handed down through the ages—!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Jerry",
+      "text": "Sir, sir, sir!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "What?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Jerry",
+      "text": "Sir?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "What?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Jerry",
+      "text": "Calm down, okay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Okay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Jerry",
+      "text": "Calm down."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Okay, I'm calm."
+    },
+    {
+      "type": "talk",
+      "speaker": "Jerry",
+      "text": "We're calm."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "We're calm."
+    },
+    {
+      "type": "talk",
+      "speaker": "Jerry",
+      "text": "We're calm."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "We're calm."
+    },
+    {
+      "type": "talk",
+      "speaker": "Jerry",
+      "text": "Okay, did you try turning on its Wi-Fi capability function?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(shouting angrily) Why the frig would it have a—!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It's time to Duel, Kaiba! (\"Koiba\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "My name is not \"Koiba\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Poo-o-o-o-or Joey. Koiba is going to slaughter him. I'd be surprised if he even broke a sweat."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "How would playing a card game make you sweat?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Clearly you have never played the Dark Magician Girl."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Don't go easy on me, Kaiba. Just 'cause I was in a coma and probably suffered extensive brain damage, that doesn't mean I'm not gonna give it my all."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Trust me, Wheeler. Even if you did have brain damage, I'm sure none of us would treat you any differently."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Good. Wait, what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(in Téa's mind) While these FOOLISH FOOLS are being distracted by this dong measuring contest, I, the evil Marik Ishtar, shall take control of their friend, Tea (pronounced like"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "\"tee\") Gardner, and force her to do my bidding. But first, I must come up with a plausible excuse for leaving the area. (now speaking through Téa) Oh, no!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I, Tea Gardner, am having my period! I had better go insert several tampons inside my vagina, or else I might get pregnant!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You do that, Tea. (also pronouncing \"tee\") Nobody wants YOU to get pregnant."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Least of all, me, Tea Gardner. (laughs evilly and leaves the Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Her voice gets less convincing by the day."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Ishizu!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Téa! What are you doing here? And why does your face seem even more vacant than usual?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Sister, it is I, Marik! I have taken control of Tea Gardner's body so that I can defeat my evil half!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Putting yourself in the body of a helpless girl, so that you can defeat the ultimate evil... that's pretty stupid, even by your standards, Marik."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Thank you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Wait, are you wearing a bra?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "No, I took that thing off. It was getting in the way of my girls."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Marik! I command you to put a bra on this instant!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I refuse! My melons were meant to be free!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Marik, cease this foolishness!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(singing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Joey's and Kaiba's Duel)",
+      "text": "I can jiggle if I want to, I can leave my bra behind. 'Cause my boobs don't bounce and if they don't bounce, well they're no boobs are mine. (runs off towards the Duel Tower)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Marik, come back!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I don't know why I told you any of this, bye!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(SexyBack plays in background) Joey and Kaiba's mutual hatred of each other is making this Duel hard to watch."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I summon Gearfried in Attack mode, ya son of a bitch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I activate Enemy Controller, you ass clown!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Rich boy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Hecker-wuss!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Money-bags!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Idiot with blond hair!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I hate you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I hate you a slightly larger amount!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Just [bleep] already!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Joey's and Kaiba's Duel)",
+      "text": "(cut back to Melvin still on the hotline)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Wait a minute, are you even Egyptian?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Jerry",
+      "text": "No sir, I'm from New Jersey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I demand to speak to someone from Egypt!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Jerry",
+      "text": "I'm sorry sir, but all our call centers are outsourced to America."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Joey's and Kaiba's Duel)",
+      "text": "(Melvin throws the Millennium Rod to the floor in anger, only for it to land in front of Téa's feet)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Friggin' typical! No wonder he wasn't any help."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Joey's and Kaiba's Duel)",
+      "text": "(Marik, still possessing Téa, picks up the Millennium Rod)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Take your filthy hands off of my shiny rod!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Well, if it isn't Dora the Explorer!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Where? I mean, no, it's me, Marik."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I know. I'd recognize those boobies anywhere. Have you finally come to claim your hug?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "No. I've come to claim your life!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Joey's and Kaiba's Duel)",
+      "text": "(Melvin grabs Marik/Téa's arm and throws him a short distance away)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "You dumb mother[bleep]er! Don't you know that even if you succeeded in killing me, you'd be losing the only chance of regaining your body?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(points the Millennium Rod at Marik/Téa) It would just be like killing yourself."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Curses! Out of all the air-tight plans I've created, this just had to be the one to fail."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I'm going to enjoy carving you into a thousand tiny pieces."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "But wait, what about what you said before? \"It'd be like killing yourself?\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "What can I say? I'm die-curious."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(off-screen) Just [bleep] already!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(does a somersault over Melvin's head and lands on the other side of the arena) I'm glad I'm not wearing a braaaaaaaaa! They don't call me Tea Gardner for nothing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Wi-Fi mode, on! (sends Marik/Téa sprawling backward on the floor with the Millennium Rod)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "No, my brain! Think of all the stomach-exposing tops I'll never get to wear!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Leave my brother alone, brother!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Ishizu."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "I see you got your Rod working again? Let me guess: tech support?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Yes, although apparently using it as a murder weapon voids the warranty. And speaking of \"void\", prepare to be introduced to it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Joey's and Kaiba's Duel)",
+      "text": "(cut back to Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Give it up, Wheeler. This Duel is as good as over. You're just as worthless as ever."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, well say what you will about me, Kaiba, but at least I'm not—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "If you're about to make a comment about my being adopted, save it. I'd rather have no parents than live a single day in your shoes, Wheeler. You're a joke."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Your father was a drunk. And your mother was smart enough to walk out on your ass when you were too young to start poisoning the world with your stupidity!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "But by all means, call me \"adopted\". Go on, do it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I was gonna call you a dork."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well, what was about as scathing as a YouTube comment."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It looks like Téa has gone missing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Why do you care?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "She has my keys! (runs towards the Duel Tower) I have to rescue them!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Say hello to the Shadow Realm, Marik!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Hello, Shadow Realm."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "How did I even spawn from your mind?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, Téa, can I have my keys back— wait, what's going on here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Pharaoh, you shouldn't be here! It's too dangerous! Melvin is about to destroy all of us!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "But are my keys okay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Your... keys?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes. I require them to open things."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Welcome to the party, Yugi. We were just about to play Twister. It involves me twisting your neck until it goes \"snap\". We were also going to play Snap. It has similar rules."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I usually enjoy parties that have unconscious women on the floor, Melvin, but this party is just BAD. You should really think about hiring a magician next time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Or at least a piñata."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Don't worry, Pharaoh. When we Duel, I'll give you more piñatas than you could possibly imagine. (laughs evilly and leave the tower)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I don't know how he did it, but he made that sound bloody threatening."
+    },
+    {
+      "type": "talk",
+      "speaker": "(at the top of the Duel Tower)",
+      "text": "(Téa is unconscious on the floor, talking to herself)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh, my God, that's right, Pharaoh... Friend me! Friend me! Friend all over my face! Oh, that's so friendly of you. Oh, you're such a good friend. Make friends with my vagina!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Téa, wake up!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(wakes up, startled) Oh my God! I didn't say anything weird, did I?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh, Pharaoh! You came to rescue me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Actually, I came for my keys."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wait a minute, (checks his pocket) they were in my pocket all along! Way to waste my time, Téa!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(off-screen) Just [bleep] already!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(at the top of the Duel Tower)",
+      "text": "(cut back to Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Now, I bring forth my Blue-Eyes!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(with onscreen caption reading \"[actual 4kids dialogue]\"): No way! Old Blue-Eyes is back?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(at the top of the Duel Tower)",
+      "text": "(cut to [http://www.youtube.com/user/takahata101 Takahata101] slow clapping to Duke's quote, unimpressed)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Blue-Eyes! Wipe out Joey's remaining Life Points!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeeeeeeeeh! (falls to his knee) Man, I lost again! But at least I held my own for a while, huh, Kaiba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "We were still on the first turn."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I hope you learned a lesson from all this, Wheeler. Never try to do anything, ever. You'll only fail and look like a [bleep]ing idiot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Big brother, quit being so mean!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I think Yugi was right when he said that you have nothing but hate inside your heart!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(at the top of the Duel Tower)",
+      "text": "(flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You have nothing but hate inside your heart, Kaiba. Also, you dress funny."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Ah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(at the top of the Duel Tower)",
+      "text": "(end flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Ah! Dress funny?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Don't be silly, Mokuba. Eh, Kaiba's a good guy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Yeah. And even though he doesn't want to admit it, deep down he knows he's our friend."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Eheheh. Okay. Let me make this simple for all of you. You're losers. I don't mean that in an endearing way. It [bleep]ing hurts me that I have to interact with all of you so much."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Duke, you're a lecherous pervert with a failed game store. Congrats."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Uh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Wheeler. The only reason anyone even acknowledges you is because your best friend is the King of Games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You'll probably end up in jail in about five years with bills coming out of your ass because you have absolutely no real life skills."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And you're a giant parasite on society and everyone around you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You don't have to be so rude, Kaiba. (\"Koiba\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And my name... is not... \"Koiba\"!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And Tristan. TRISTAN. You are the single most worthless human being I've ever met. (holds up two fingers on each hand and waves them) Deuces."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(leaves behind a depressed Joey, an unimpressed Duke and an excited Tristan)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hooray! I'm friends with Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(at the top of the Duel Tower)",
+      "text": "(ending)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[for all your cursed artifact questions, call millennium tech support remember to ask for jerry]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(at the top of the Duel Tower)",
+      "text": "(stinger, Téa and Yami at the arcade)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "[https://vine.co/v/hB5pJn3tXZu Do you want to dance with me?]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Go and [bleep] yourself."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Why won't anyone dance with me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Because I wanna [bleep] you."
+    },
+    {
+      "type": "talk",
+      "speaker": "(at the top of the Duel Tower)",
+      "text": "(post-ending; Takahata101's attempts at the slow clap)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(at the top of the Duel Tower)",
+      "text": "(fade to black)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "bloopers"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I usually enjoy parties that have unconscious— (falters mid-sentence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And your mother was smart enough to walk out on your ass before you were too young to [bleep]. That's not the right line."
+    },
+    {
+      "type": "talk",
+      "speaker": "(at the top of the Duel Tower)",
+      "text": "3x14"
+    }
+  ]
+}

@@ -20,7 +20,9 @@ The machine-1 world uses the project's RPG Maker MZ install (`C:\Users\Peter All
 
 **Machine 2 is now a walkable world too:** `SeriesWorldScreen.cs` is a generic, script-driven RPG engine. Enter machine 2 from the park and you are **Jaden Yuki** in Duel Academy, walking the campus, arena and dormitory. Episode scripts (talk → walk → duel scenes) drive the story; duels offer the story deck or your own deck. The RPG Maker project now includes Jaden, Alexis, Chazz, Zane, Bastion and Syrus sprites plus the GX maps.
 
-`FetchEpisodeSources.py` pulls episode titles from Wikipedia (facts only, CC BY-SA — see `Docs/EpisodeSources/ATTRIBUTION.txt`). `BuildEpisodeScripts.py` then crafts **one original RPG event script per episode** (1,215 files) in `RPGMaker/DuelWorld/data/EpisodeScripts/`, exported to `Assets/Resources/Series/Scripts/`. Copyrighted transcripts are not downloaded or stored; the spoken lines are newly written. Episode 1 of machine 1 remains the hand-authored scene in `YugiWorldScreen.cs` (classroom → Joey → Kaiba → walk to Grandpa's shop).
+`FetchEpisodeSources.py` pulls episode titles from Wikipedia (facts only, CC BY-SA — see `Docs/EpisodeSources/ATTRIBUTION.txt`). `BuildEpisodeScripts.py` then crafts **one RPG event script per episode** (1,215 files) in `RPGMaker/DuelWorld/data/EpisodeScripts/`, exported to `Assets/Resources/Series/Scripts/`. Episode 1 of machine 1 remains the hand-authored scene in `YugiWorldScreen.cs` (classroom → Joey → Kaiba → walk to Grandpa's shop).
+
+**LK standard (machine 1, episodes 3+):** `FetchAbridgedSources.py` caches the Yu-Gi-Oh Abridged season listings and transcripts from the ygotas wiki (CC-BY-SA), and `BuildAbridgedEpisodes.py` turns each transcript into its anime episode's script, keeping the dialogue and order, mapping scene locations to maps, and placing the cataloged duels where the episode mentions them. Machine episodes use the anime numbering, so a transcript is anchored at the first anime episode it parodies. Episodes 1, 2, 41 and 42 stay hand-authored. Episodes with no Abridged source keep the generated template.
 
 ## Legacy project notes
 
@@ -281,3 +283,12 @@ editor restart.
 ## Episode authoring and Memory Duels
 
 Follow [EPISODE_DESIGN_LOGIC.md](EPISODE_DESIGN_LOGIC.md) for the first two episodes and future scripts. Play story duels as the lead. Inside a machine, open Esc and choose Memory Duels after a side match resolves. A win unlocks the other side of that matchup. Episode 2 continues after either completed Pegasus result.
+
+## MainDebug playtesting
+
+Open Assets/Scenes/MainDebug.unity in the Editor and press Play. Focus the Game view. These controls also work in a development build of this scene.
+
+- F10 opens the panel from the menu or during play. Choose machine 1-8, type the episode number and press Start episode. Re-select an episode to restart it.
+- F6 and F7 start the previous or next episode on the current machine. Finish an active duel first.
+- F9 wins the current duel, including its opening hand game. Auto-win every duel stays on until unticked or you stop playing. Memory Duel wins use their normal reverse unlock.
+- MainDebug uses playtest.json. The first session copies the regular save if present. Later sessions use the separate debug file. Jumping rebuilds the selected machine's completion flags and resets its checkpoint without granting skipped rewards. Inventory, optional memory flags and outside story state remain in the debug save.

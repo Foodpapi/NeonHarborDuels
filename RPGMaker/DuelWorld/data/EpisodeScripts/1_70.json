@@ -1,1 +1,813 @@
-{"id": "1_70", "machine": 1, "episode": 70, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Double Duel, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 70. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Double Duel, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Double Duel, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_70",
+  "machine": 1,
+  "episode": 70,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Double Duel, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 34,
+  "abridgedTitle": "Dork Side Of The Moon",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yu-Gi-Oh Abridged! We update almost as frequently as VG Cats."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Train Station"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(talking to Serenity on the phone) Hey, Serenity, guess what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "The doctors told me your blindness subplot was only temporary after all, because the writers want you to become a regular character! That means you're gonna be able to see again!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_hospital"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "That's awesome, Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hang in there, sis. I'll have somebody stop by later to pick you up."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Please tell me it isn't going to be--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hello, lover."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "...Tristan."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "(Title Sequence: Kawaita Sakebi being sung by LittleKuriboh with beat boxing in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "(Marik is shown carrying an injured Bakura.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh my god, it's every fangirl's dream come true!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Somebody call an ambulance! This limey needs urgent medical assistance. Apparently, he has wanker's cramp."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, no! Bakura, speak to me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Wanker's cramp, the most deadly of British diseases!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Don't worry, I'll take him to the hospital."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Good idea. While you're at it you might wanna get that harpoon injury taken care of."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "What harpoon injury?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "(Blood squirts on Joey's chin.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, innocent bystander, thanks for helping out our friend."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "May I just interject so that I can say hummina-hummina-huminna!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Silence, fools! I... I mean, you're welcome. (thinking) Excellent, my vague evil plan is going perfectly!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You seem like a swell dude. What's your name, pal?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Crap in a bucket! I didn't plan for this! Think of a fake name, think of a fake name! (aloud) Um, my name is uh, um, Mmmmmmmmalik."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Malik, huh? That sounds kinda like Marik, the guy we're trying to defeat in this season."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Yeah, I get that a lot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hummina-hummina-hummina!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I also get that a lot. Those fools have no idea that it's really I, the evil Marik Ishtar, who plans to turn them against their best friend Yugi Muto so that I can rule the world!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Malik, we can kinda hear everything you're saying."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Oh, [EFF!] it. Minions, beat their collective asses!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh, no! We're being attacked by Steves!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "(black screen, punching noises in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[obvious edit!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Man, I love a good 4Kids fight sequence. You can be as violent as you want, so long as nobody sees what you're doing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "(black screen, more punching noises)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[obvious edit!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(She has been caught by one of the Steves): Somehow I have been captured!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "(another black screen, Wilhelm Scream is heard in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[obvious edit is obvious!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(he hits the ground): It is implied that I am being punched!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Doesn't this sort of thing usually happen to Mokuba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "(Cut to Mokuba working on his laptop)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I can't believe that I've almost gone an entire season without being kidnapped. Wait till Seto hears about this!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steves",
+      "text": "(on top of the building just behind Mokuba): Surprise!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Oh, me and my big adorable mouth!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "(Cut to Yami and Kaiba walking through the city, not noticing Steves Lumis and Umbra watching from above)"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi and Kaiba",
+      "opponent": "Lumis and Umbra",
+      "rivalPreset": "menkheru",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "Look at them, Steve. They have no idea that we are flipping them off underneath our cloaks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Umbra",
+      "text": "Yeah, man! I'm doing it with both hands and they have no clue!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "In fact, they do not even know we exist."
+    },
+    {
+      "type": "talk",
+      "speaker": "Umbra",
+      "text": "That's 'cause we're awesome!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "Yes. Now behold as I swoop down upon them like a ninja, and then proceed to rob them of all hope, again like a ninja."
+    },
+    {
+      "type": "talk",
+      "speaker": "Umbra",
+      "text": "Do it, man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I still don't know why we couldn't take the Kaibacopter. You know how much I hate traveling by foot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Quit your eternal bitching, fancy-pants."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "Greetings, Earthlings."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Earthlings?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "Bow down and worship your digital ruler, Seto Kaiba. For we have kidnapped your next-of-kin. The Mokuba Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That figures..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Whoa! I think I'm going to throw up!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "We also have your friends Joey and Téa. If you refuse to duel us on top of that huge-ass building, their lives shall be forfeit."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "Do not keep us waiting, for we get bored very easily."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "(He jumps up a building with Mario jumping sounds)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Couldn't he have just used the stairs like a normal person? I mean, is it really that hard?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "Inside a building"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve",
+      "text": "Enjoy your new home, girly."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "You Steves aren't going to get away with this! My boyfriend plays card games and he'll kick all your butts! Damn it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Every time I meet a guy he's either gay or a villain in disguise."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "Skyscraper roof"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "Prepare to face the wrath of your doom."
+    },
+    {
+      "type": "talk",
+      "speaker": "Umbra",
+      "text": "Yeah! You guys are going down!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "Correct, Steve. Because in this duel the loser will face a one-way trip to the Shadow Realm, right through the ceiling."
+    },
+    {
+      "type": "talk",
+      "speaker": "Umbra",
+      "text": "Oooh, what a feeling! When you're falling through the ceiling!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "As foretold by Lionel Richie."
+    },
+    {
+      "type": "talk",
+      "speaker": "Umbra",
+      "text": "Damned straight it was!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Who the hell are you guys supposed to be, anyway?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "We are the Mooninites, and we are here to rob you of your Egyptian God Cards. In the name of the moon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Umbra",
+      "text": "Better recognize!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You want my God Card? You'll have to pry it from my cold dead fingers! Stand back, Yugi! I'm going to beat these freaks with one hand tied behind my back."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No, Kaiba! You need me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I highly doubt that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't you get it, Kaiba? This is the episode where we put aside our differences and work together to combine our strengths."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "This is sounding dangerously close to a slash fic."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Look, Kaiba, we probably hate each other about as much as Konami hates Upper Deck. But unlike them, we actually respect one another. So just this once, let's duel as a team."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Fine. Just so long as I don't have to draw a smiley face on my hand or any of that bullsh**."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "Backlot"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Let me go, you creeps! Ow! My adorable nose is shattered!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Now to make my escape disguised as a simple cardboard box!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve 1",
+      "text": "Hey, Steve, why's that girl wearing a cardboard box on her head?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve 2",
+      "text": "Beats me, Steve. You wanna go play racquetball later?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Geez! How does Solid Snake always make it look so easy?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey! What's the big idea? Let me go, you big palooka!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Certainly. But first, we'd like to sign your name on this contract. Then, you are free to do as you will. (Holds up a \"slavery contract\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Fine, I'll sign your thing. But then you gotta let me go, okay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(thinking) Now that Joey Wheeler has signed that binding contract, he has unwittingly agreed to have his name legally changed to Steve. His mind is now mine to manipulate. Ahahaha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "(Joey's eyes grow dark)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh? (monotone) I will obey... Master Malik..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "It's MARIK, you fool!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Whateva..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "Rooftop"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "You have no chance against our supreme decks, for all of our monsters have been modified with power-boosting mask cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Umbra",
+      "text": "Smokin'!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "On the moon, we have evolved beyond your primitive Earth card games. A typical Moon card game can last up to five millennia."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Actually, that's not much longer then our card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "Shut up. Also, our card games take place in a zero gravity environment without any oxygen. The losers all die of ASPHYXIATION."
+    },
+    {
+      "type": "talk",
+      "speaker": "Umbra",
+      "text": "Asphyxiation, man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "That's what I said, Steve. Asphyxiation. The winners also die."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You guys are..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Look at the size of that nose! It's like the animators didn't even care."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "Backlot"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Mokuba, you have to get out and warn the others about the army of Steves and their evil plot. Also, try and see if you can get Malik's phone number for me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Fat chance, cootie breath."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "(Metal Gear Solid 3 Theme, Snake Eater plays in background. The Steves meet up.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve 1",
+      "text": "How the hell did that kid get past our defenses?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve 2",
+      "text": "He was wearing a bright yellow vest. You'd think we'd be able to spot him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve 3",
+      "text": "Aww! We must be the worst Steves ever!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "(The Steves split up, not noticing where Mokuba is hiding; he runs off.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "Rooftop"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "After four grueling episodes, I have at last summoned Obelisk the Tormentor!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And it's all thanks to teamwork, right, Kaiba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Save it, Yugi! We both know I'm never going to believe in that heart of the cards crap! At least not until the final episode anyway."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Heart of the what now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "Your Obelisk the Tormentor is no match for our secret weapon: the quad-laser."
+    },
+    {
+      "type": "talk",
+      "speaker": "Umbra",
+      "text": "Suck on that, nerds!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "Firing in three, two, one... Quad-laser, go!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "(The \"quad-laser\" is a giant, slow-moving pixel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "Beholdeth and be transfixed by its trajectory."
+    },
+    {
+      "type": "talk",
+      "speaker": "Umbra",
+      "text": "Yeah-heh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "(pause)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Exactly how long is this going to take?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "Just give it a minute. Soon it will connect with its target."
+    },
+    {
+      "type": "talk",
+      "speaker": "Umbra",
+      "text": "Yeah! It'll go right up your butts!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "I said what-what."
+    },
+    {
+      "type": "talk",
+      "speaker": "Umbra",
+      "text": "In the butt!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "I said what-what."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I've had it up to here with your nonsense! Obelisk, attack their Life Points directly!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "Impossible! Nothing can defeat the quad-laser, and any attempts you make to do so will only serve to amuse us--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "(Obelisk's attack connects.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis And Umbra",
+      "text": "Ah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Now we both have six locator cards, which puts us in the finals. It's only a matter of time before we face off again in the duel arena, Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, then I'll get to kick your sorry butt for about the fiftieth time. Sounds like fun."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "God, you are so... idiot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Seto!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba! I thought you were kidnapped!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I managed to rescue myself, and I flew all the way over here so we can go and save Yugi's friends."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba! That's incredible! I'm genuinely impressed! For the first time in your life you've made me proud to call you my brother."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Kay, thanks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Let's go and save my friends."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "(in the helicopter)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, God damn it! I wanted the window seat."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "Ending"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[avoid wanker's cramp - know your limits!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "Stinger"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Leave Britney alone! She's a human!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "Post-ending"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lumis",
+      "text": "(flipping off in public) I hope he can see this because I am doing it as hard as I can."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hospital",
+      "text": "2x12"
+    }
+  ]
+}

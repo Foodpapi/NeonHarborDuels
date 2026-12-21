@@ -93,6 +93,7 @@ namespace NeonHarbor.Series
         public YugiWorldScreen(GameBootstrapper game, Transform root)
         {
             this.game = game;
+            SaveData.Current.seriesMachine=1;
             this.root = root;
 
             BuildViewport();
@@ -266,6 +267,7 @@ namespace NeonHarbor.Series
             moneyText.text = SaveData.Current.simPoints + " DP";
         }
 
+        Coroutine transition;
         IEnumerator FadeThen(Action mid)
         {
             fading = true;
@@ -281,7 +283,7 @@ namespace NeonHarbor.Series
 
         void GoToMap(string id, int x, int y)
         {
-            game.StartCoroutine(FadeThen(() => LoadMap(id, x, y)));
+            transition=game.StartCoroutine(FadeThen(() => LoadMap(id, x, y)));
         }
 
         // ---------------------------------------------------------------- loop
@@ -448,7 +450,7 @@ namespace NeonHarbor.Series
 
         void Transition(Action change)
         {
-            game.StartCoroutine(FadeThen(change));
+            transition=game.StartCoroutine(FadeThen(change));
         }
 
         void Overheard()
@@ -676,6 +678,7 @@ namespace NeonHarbor.Series
 
         public void Shutdown()
         {
+            if(transition!=null) game.StopCoroutine(transition);
             memories.Shutdown();
             if (tick != null) game.StopCoroutine(tick);
             if (mapTexture != null) UnityEngine.Object.Destroy(mapTexture);

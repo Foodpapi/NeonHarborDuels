@@ -1,1 +1,576 @@
-{"id": "1_58", "machine": 1, "episode": 58, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Espa Roba — The ESP Duelist, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 58. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Espa Roba — The ESP Duelist, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Espa Roba — The ESP Duelist, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_58",
+  "machine": 1,
+  "episode": 58,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Espa Roba — The ESP Duelist, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 29,
+  "abridgedTitle": "The Not-So-Super Roba Bros",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(intro)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The duelists you are about to see are trained professionals. Do not try this at home."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_hospital"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "And that's when I finally came to terms with my identity as a woman. Anyway, thanks for listening to me Tristan. It's strange, I feel really comfortable with you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "It's like I can tell you anything. Since my parents got divorced, no one's really been there for me, and now that I have you, well, I feel like I'm falling in love with y--"
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(rustle, toilet flushing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Huh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I'm back! Sorry, I had to go take a dump while you were talking. I don't even remember eating half the stuff that came out of me. So, what did I miss?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Are you still blind and stuff? Serenity? Hey, Serenity! Joey's hot sister!? Oh, great, now she's gone deaf too."
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(title sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(Battle City)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roba",
+      "text": "(in a monotone, loud voice) You're finished, Rex Raptor! Now! Hand over your rarest monster and your locator card!"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Espa Roba vs. Rex Raptor   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "(handing over his Serpent Night Dragon and locator card) Damn it, huh huh, now I'm never gonna score. Being a minor character sucks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh, tch tch, what's up Rex?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Weren't you paying attention, buttmunch? I just got my ass kicked by Charlie Brown."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "And what's so special about him?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roba",
+      "text": "The name's Espa Roba. And I have the power to look into the future and predict your every strategy."
+    },
+    {
+      "type": "memory",
+      "memoryId": "match2",
+      "text": "Joey vs. Espa Roba   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wait a minute here. Didn't this show already have, like, two other characters with psychic powers?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roba",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(holding up one finger) Yeah! Remember? Mai Valentine did that perfume trick in season one. (holding up two fingers) And now in season two, we got Ishizu Ishtar."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "So do we really need another character who fakes like he has ESP? I swear, the guy who created this show must have had a hard-on for Miss Cleo."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Hehehehe, yeah. Miss Cleo had big thingies."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, jailbait. I mean, Serenity. I got you a present! Can you guess what it is?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Is it a cure for my imminent blindness?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Nope! It's something even better! It's a comput-or! With this, we can log on to DuelTube.com and check out footage from the Battle City tournament, or watch illegaly uploaded"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "movies, but nobody really does that - honest."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "You mean we can watch my big brother fighting in the tournament?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "We could do that, or we could watch this music video I made with Windows Movie Maker."
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(the computer plays a shoddily made video with the title 'Tristan x Serenity AMV - PLZ RATE 5 PLZ LOL'. The music playing is All-4-One's \"I Swear\".)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I think it looks very professional. I especially like the part where it goes all black and white."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Tristan, I can't see anything."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Oh, that's so sweet. You've been blinded by my love. And by your actual blindness."
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(Battle City)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Espa Roba",
+      "text": "It's no use, Joey Wheeler. I can predict every card that you play."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "In that case, you might wanna keep quiet about it. I mean, you might as well just yell, \"Hey everybody, I'm cheating. Please disqualify me.\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Espa Roba",
+      "text": "Shut up. I'm trying to use my headset; I mean, uhm, tap into the unknown cosmic forces around us."
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(Waldo from \"Where's Waldo\" is standing among the crowd)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah. You do that."
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(on a building overlooking the duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(thinking) It seems the writers had no idea what to do with my character in this episode, so they stuck me on top of a building, hoping that the rest would just write itself."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "At least while I'm up here, I don't have to put up with any of my so-called \"friends\". Bunch of ungrateful little bas--"
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "ESPA'S BROTHER: (in same mototone voice) Listen up, brother. The card he just drew is \"Graceful Charity\". (It is actually \"Graceful Dice\".)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(thinking) Holy Ra! Those guys are cheating. Just like every other character on this show."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I could warn Joey about it, but on second thought, it's much more fun to watch him squirm. (out loud) Hey! Joey! Try summoning your Red-Eyes!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, wait, you can't because it's mine now! I got it, you don't!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "H'yeah, try summoning your Red-Eyes, dillhole."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Shut up, Rex! Besides, I took that card from you, remember?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uh, no."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "I say, Joey, can I be in this episode? (He gets crushed by a Thwomp) Oh, double bugger."
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(on top of the building)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "ESPA'S BROTHER: The next card is..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Hold it right there, cheaters!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(Nightwish's \"Ghost Love Score\" plays as Mokuba chases Espa's brothers, while the caption \"[http://wiki.ytmnd.com/Epic_Maneuver EPIC MOKUBA MANOEUVRE]\" flashes onscreen."
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "Mokuba grabs one brother by the ankle; the brother tries to wriggle free, but falls to the ground.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "The only person who gets away with cheating is my big brother!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "ESPA'S BROTHER: Please, Mister. We're only doing this to help out our brother. He means the world to us."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "You're doing it for your brother? (thinking) It's just like me and Seto when we were kids."
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(flashback to a younger Mokuba crying while a young Kaiba confronts some bullies.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You guys call yourselves bullies? He's not even bleeding! You're all fired! I want you out of this orphanage by tomorrow morning! You make me sick."
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(back to present)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "ESPA'S BROTHER: Excuse me. Would you like this baby?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "But I don't know anything about taking care of a--"
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "ESPA'S BROTHER: Please take it. We don't want it anymore."
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(on a bench)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I wonder if I should get a haircut that doesn't make my head look like a cardboard box with features."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "(covers Téa's eyes from behind) Surprise!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Bad touch! (backs her head into Grandpa's nose)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Woah Nellie!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Back off, old man! I have mace!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Please stop! I thought you were my grandson."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Is that why you were trying to grope me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "If I said \"yes\", would it make this situation any less awkward? (long pause) I'll take that as a \"no\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(Battle City)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Espa Roba",
+      "text": "Now I summon my rarest monster to the field, \"Jinzo\"!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "That freaky cyborg ain't no match for my dated Internet reference!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(Joey plays Dancing Banana while the Buckwheat Boyz' \"Peanut Butter Jelly Time\" plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Espa Roba",
+      "text": "I'm afraid you are wrong, Wheeler! Jinzo automatically destroys any obscure Internet references!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(Jinzo fires a laser that destroys the Dancing Banana)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(thinking) Oh no! More than half the cards in my deck are lame Internet references!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(his hand contains Tay Zonday, Suiseiseki, the O RLY Snowy Owl, and Kroze from the Abridged Series forums)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(thinking) That's just what I get for being in an overrated spoof series. If only I had the love and support of my sister Serenity. Then things would be somehow different."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Come on, Joey! You can win, I just know it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "And now I'm bored! Let's watch something else!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "What? But, Tristan, Joey needs my help--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, look! There's a new episode of Naruto The Abridged Series! I love that show!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(on the computer: screen shows the \"DuelTube\" website; a video titled \"NTAS Episode 42 - Emo Sasuke Fights A Log\" is playing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "NARUTO: Hey Sasuke! You're very emo! You like to listen to some emo music like Linkin Park 'cause you're emo! Have I mentioned you're emo?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's funny because he's emo!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[the word \"emo\" constitutes a joke!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(Battle City)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Now I activate \"Roulette Spider\", causing your Jinzo to spin round. Right round. Like a record, baby. Right round round round."
+    },
+    {
+      "type": "talk",
+      "speaker": "Espa Roba",
+      "text": "No! If Jinzo hits my Reflect Bounder, it's all over for me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(Jinzo hits Reflect Bounder and both explode)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Espa Roba",
+      "text": "No! Jinzo has hit my Reflect Bounder! And it is all over for me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I won! I just hope my sister's watching!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(ignoring Serenity, as the camera closes in on her) Hehehe, look! Now the emo guy is attacking a log! This is the best Internet parody series ever!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(Battle City)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Espa Roba",
+      "text": "You beat me fair and square, Wheeler! Now that you have Jinzo, I guess that means that we won't be using any more obscure Internet references from now on!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Mmm... nope!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(Dancing Banana reappears and \"Peanut Butter Jelly Time\" replays over closing image)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[extra special thanks to masakox and vegeta3986]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(hospital)",
+      "text": "(stinger has Grandpa lip-synching a speech by Sen. Robert Byrd)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "The training of these poor creatures to turn themselves into fighting machines is simply barbaric. Barbaric. Barbaric! Barbaric! Barbaric."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "What's happening, Tristan? Did Joey win? Is he still in the tournament?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hm? Oh. Yeah, he won. By the way, Serenity, there's something I wanted to show you."
+    },
+    {
+      "type": "talk",
+      "speaker": "(ending scene in the hospital)",
+      "text": "(on the computer: DuelTube.com video titled \"Tristan Proposes\" plays, with an image of Tristan in front of some woods)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(in the video) Hello, Serenity. You probably can't see me right now, but I'm standing in the middle of a field. It's a very romantic image. By the way, will you marry me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Geez, Tristan! What kind of lonely deranged freak proposes to someone over the Internet?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "LittleKuriboh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(ending scene in the hospital)",
+      "text": "2x07"
+    }
+  ]
+}

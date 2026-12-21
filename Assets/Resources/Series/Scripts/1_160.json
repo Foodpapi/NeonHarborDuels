@@ -1,1 +1,1169 @@
-{"id": "1_160", "machine": 1, "episode": 160, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "On the Wrong Track – Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 160. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"On the Wrong Track – Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "On the Wrong Track – Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_160",
+  "machine": 1,
+  "episode": 160,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "On the Wrong Track – Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 73,
+  "abridgedTitle": "Throw Haga From The Train",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(standard flying cards opening)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I was barely in . But I still got paid more than Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(angrily) It's bullcrap!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(at a train station)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "How come you can't come with us to Florida, Duke?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(his theme music is distorted) Usually, I would, but I haven't charged my batteries in four seasons, and if I don't stay put my theme music is gonna keep slowing down until it"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "stops altogether."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TRISTAN: We're on our way to save the world! And it's all thanks to California's reliable public transit system! Next stop, Florida!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Conductor",
+      "text": "The train at Platform 5 has been delayed because someone dropped their card on the tracks. Somehow, this will take well over an hour to correct."
+    },
+    {
+      "type": "talk",
+      "speaker": "Conductor",
+      "text": "We would apologize for the inconvenience, but you knew what you were signing up for when you bought the ticket. (Yami and co. leave the train)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Well, this is awkward. Hey, let's play a game to pass the time! I'll go first."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(cut to a depressed Yami, then back to Tristan) I spy with my little eye, something beginning with \"T\". (a T appears on screen) Anybody? Come on, anybody? It's \"train\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(the \"T\" becomes \"Train\") Come on guys, that was an easy one. Okay, round 2. I spy with my little eye, something beginning with...\"T\". (another T appears on screen)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(opening sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the train is finally moving)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It only took five hours, but we're on our way!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I'm glad we spent all our money on this bag of potato chips and generic brand soda."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: (thinking) That's weird; the Pharaoh usually loves generic brand soda. Without Yugi, he just isn't himself. (talking to Yami) Hey, Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Mm-hm."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I just want you to know that I'm here for you if you need to talk."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Mm-hm."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "And if there's anything any of us can do to help... (Yami gets up from his seat)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Mm-hm."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "...then just feel free to—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Mm-hm."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami opens the door leading to the other train car and closes it behind him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "—ask."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, Téa. Did you notice the way I'm sitting?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Pretty cool, huh? I'm calling it the \"cross leg corner sit down technique\". Trademarked Tristan Taylor."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Tristan, the Pharaoh is having an existential crisis."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "You know what's a real crisis? The fact that nobody else is sitting like this."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to the joint between train cars)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Conductor",
+      "text": "This is your driver speaking. It appears that we'll be late getting to Florida as the station is being used for a Duel Monsters tournament."
+    },
+    {
+      "type": "talk",
+      "speaker": "Conductor",
+      "text": "And there's a bunch of holograms on the tracks, looking like a delay of up to about... 8 hours."
+    },
+    {
+      "type": "talk",
+      "speaker": "Conductor",
+      "text": "(Yami punches the wall) Aaaand somebody just punched the train, so that's another 2 hours on top of that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami slumps to the floor)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to inside of train; it is now empty except for Joey, Tristan, and Téa)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "You guys notice anything weird?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Yeah, it's almost like everyone on this train magically disappeared."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "How the hell did we miss that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Well, I was busy coming up with a revolutionary new sitting technique."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "There'd better be a good explanation for this."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Dartz's lair; Rafael approaches a kneeling Dartz)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Master Dartz, how did you manage to make all the passengers on that train disappear?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Magic."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Th-that's it? I was...kind of hoping that there'd be more to it than—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Nope. Magic."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Well, where did they go?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Magic Laynd."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "I was going to ask you why your hair isn't changing color anymore, but I'm guessing it was magic."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Naw, mayn, I just washed the dye out of it. I'm a natural tur-kwoi-see."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to train; the train's links break off)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Holy crap! The cabin just separated!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh, no! Pharaoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't worry, Téa! Just throw me Joey's Deck and I'll take care of this!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Téa ignores Yami's orders and leaps to the other cabin; Yami catches her) Or you can just jump across, I suppose."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(over the runaway trains' noise) Just f*ck already!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What's that? I couldn't hear you over the train!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I said, just fu—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Joey and Tristan's train screeches to a halt, while Yami and Téa's train continues speeding out of control)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I guess we'll never know what he was suggesting."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Joey and Tristan, stuck in the middle of nowhere)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Great. We're stuck in the middle of nowhere. (he and Tristan leave the train) Now it'll take us forever to get to Florida."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(watching Yami's and Téa's train speeding out in the distance) In other words, slightly faster than taking the train the whole way!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, look! (spots Rex in the train car) It's a minor antagonist! I bet he's going to antagonize us!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What the hell, Rex? Weren't you just hanging out with the guys? How'd you get back to California and get on this train so fast?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "I guess I'm full of surprises, Wheeler."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Whoa, that wasn't a sex joke or a reference to a '90s cartoon. What gives here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "The antagonizing has begun!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Téa trying to call the operator with the intercom)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hello? Can anyone hear me? No answer. Something must have happened to the driver."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Great. Now how is he supposed to not get us there on time? (leaves)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Where are you going?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(on the train's balcony) Without a driver, this train is out of control! (dramatically) [https://twitter.com/yugiohtas/status/816402186225651713 I gotta get in there!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "There could be a hatch on top. Let's climb this ladder."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(getting ready to climb, dramatically) I gotta get up there! (normal voice) Just promise you won't look at my butt."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(dramatically) I gotta get in there!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(makes it to the top) I said don't! (he discovers Weevil Underwood on top of the train) Weevil!"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Weevil Underwood",
+      "rivalPreset": "synthetic",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Only you could be evil enough to make a bunch of people disappear and then detach part of a train from the rest of the train!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Let me guess, you're gonna call us \"fartknockers\" or \"buttmunches\" or something."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Sorry to disappoint you, but after I'm done Dueling you, all I'm going to be calling you is... \"loser\"!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Won't that be a bit weird when I win?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Pharaoh, listen to him!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "People usually call me the winner when I win!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "His voice is so different!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Maybe he's possessed by the spirit of a mighty Pharaoh who wins all the games he plays! Oh wait, that's meee!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "That's not all that's different, Téa! Allow me to introduce my newest card, ! (laughs and activates the Seal, knocking Téa off the train and into the one behind her)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Téa! Did you make sure the viewers saw your butt when you fell?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yeah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Thank goodness for that; it was vitally necessary!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Joey's Duel with Rex)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Okay, Dino-Dork, what gives? First your voice sounds different, and now you're working for Dartz and his goons?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "You don't understand, Wheeler. (cut to Dueling field, where Rex has activated his own The Seal of Orichalcos) The Orichalcos doesn't just give us the power to take people's souls,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "it also gives us the power to retcon stupid-ass decisions! Like making me sound like Butt-head!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I don't know, Dino-Brain. You still sound like a Butt-head to me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Joey! If you lose the Duel, you lose your soul!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(thinking) Tristan's right. I gotta weigh my options here. I gotta decide if I can justify taking this kid's soul and leaving him nothing but an empty shell."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "By the way, I memorized several dozen dinosaur puns, just so I could use them in this Duel, (draws his opening hand) so I hope you're ready for the mammoth beating you're about to"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "receive, Wheeler! Because, Jurassic's mine! (Joey and Tristan are unimpressed) Get it? It's like \"your ass is mine\", except it's—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Okay, yeah, let's do this."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Yami's and Weevil's Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I Summon the Sexually Frustrated Celtic Guardian!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Celtic Guardian",
+      "text": "I'm so sexually—oh f*ck, I'm on a train!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Sorry, Yugi. But thanks to 's , all your monsters transform into s!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "(Celtic Guardian destroys Parasite Caterpillar, then suffers from the destroyed monster's effect) And my card prevents any Insect monsters from attacking me! You're powerless!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "(laughs)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Man, this guy is really bugging me! Get it Téa? \"Bugging me?\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yeah, I get it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You didn't laugh, though."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I'm kinda busy trying not to fall to my death."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay, but... next time. Next time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Be careful, Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't worry, Téa. It's Weevil. What's the worst he could do?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Joey's and Rex's Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Joey! If you lose the Duel, you lose your soul!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, I think you said that already, Tristan."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Go, ! Use your special ability to Joey ! (Horned Saurus releases a laser beam from its mouth on Joey)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(braces himself after taking the attack) Why is your dinosaur shooting freaking flying saucer laser beams?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(Rex currently controls and in addition to Horned Saurus) I'm more confused than I am in pain!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "If you lose—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, I know. If I lose the Duel, I lose my soul. Got it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "—the duel—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, I got it, Tristan."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "—you lose—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I know!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "—your soul."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "God!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Yami's and Weevil's Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Now watch as your Obnoxious Celtic Guardian becomes an Obnoxious Celtic !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Poison Butterfly",
+      "text": "I'm so poisonous."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Man, Weevil, you're really bugging me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Têa forces a laugh)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Much better."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "This is for humiliating me in the , Yugi. Before you came along, I had it all. Money, fame, all the Insect-themed s I could ever want. And then you had to ruin everything."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "But now, with the power of the Orichalcos, I can regain my former glory."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Can I let you in on a secret?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Huh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You were never all that good. In fact, you sucked."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "I was the regional champion!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, because everybody else sucked even worse. Remember when you threw away my ?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "You bet I do!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Ever think maybe you should have kept them?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "What? Why would I—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Because that what a not-terrible-Duelist would have done. Not throw away some of the most powerful cards in the game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "It was all part of my plan to—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hell, I sucked back then too. I had freaking in my Deck when I beat you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "If you're attempting to distract me from the—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You were beaten by a person who chose to put Mushroom Man in their Deck. That's how bad you sucked."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Maybe it's not a good idea to taunt him, Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Come on Téa, it's Weevil! What's the worst he could do?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Well you don't have Mushroom Man now. Or your Cards. Or Yugi's soul. And once I'm done, you'll have even less than nothing. (laughs)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "But you know what I do have right now? One o' these."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Oh no! !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's right! And now I Eye of Timaeus with Poison Butterfly in order to — Uh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Timaeus roars. An error message titled \"Error- Critical Failure of MainCharacter.exe\" appears with the message, \"The fusion you have performed is an illegal operation."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Deal with it.\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No! The two monsters that don't fuse with each other didn't fuse! My bullshit main character powers have failed me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "If I'm struggling this much against Weevil, Joey must be in serious trouble."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Joey's and Rex's Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "This is the like the easiest Duel I ever played! Now I fuse with my to give my his very own ! I love having bullshit main character powers."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Yeah, I bet that feels great. Being the main character and all. You'll never understand what it's like to be what I am. To be less than a joke."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "(flashback) (narrating) Before, everyone loved us. We were a hilarious throwback to an old Mike Judge cartoon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Bystander 1",
+      "text": "Look! It's those guys who talk like Beavis and Butt-head!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bystander 2",
+      "text": "I love things that are lifted directly from other sources!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "(narrating) But soon enough, the gag got old. People started to figure out that we really didn't bring anything to the table."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "GUY WHO DOESN'T LIKE REFERENCES: Hey, aren't you those two morons Rex and Weevil?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uhuhuh, you said—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "GUY WHO DOESN'T LIKE REFERENCES: References aren't funny! (beats up Rex and Weevil)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "(narrating) That was the lowest point of my life. (a dog pees on Rex) (end flashback; Joey laughs) Why are you laughing at my tragic backstory, Wheeler?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "A dog peed on you! (keeps laughing; Rex growls) Come on Rex, you should be proud. That was the first genuine laugh your character has produced on this show. Now, Gearfried!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Attack Rex and, (quickly) totally reluctantly, (normal) take his soul! (Gearfried attacks Rex directly, defeating him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rex screams as his soul is taken by the Orichalcos, then hits the ground with a plop)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(runs up to Rex and cradles him in his arms) Rex, if you lose the Duel you lose your—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I think he knows, Tristan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Oh no! Apparently the Seal of Orichalcos also makes a five-year-old photoshop your eyes closed."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Yami's and Weevil's Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I Summon !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "That's a pretty cool card, Yugi! Wanna see one of my favorite cards? (removes a card from his pocket and shows it face-down to Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Is it Mushroom Man? Because you look like a guy who uses Mushroom Man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Master Dartz was kind enough to give me the card containing Yugi's soul. I thought you might appreciate being reunited with him. Before I destroy you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The only reunion that's about to happen is my size 10 with your buttocks!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Pharaoh, don't antagonize him!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Come on, Téa. It's Weevil! What's the worst he could—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Weevil tears the card, which turns out to be , in half)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(darkly) Okay, yeah. That's the worst he could do."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "(laughs) Don't worry, Pharaoh. It was just a prank. I don't know where Yugi's soul really is. But I know where yours is going to be once Poison Butterfly drains the last of your ."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You know it really is a shame. If Yugi were here, he might have been able to prevent me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Prevent you from what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "From doing this! I activate ! Now I must keep , and for every Monster Card I draw, Breaker attacks! Buuut what are the odds that I'll draw a Monster Card?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Eh-heh! This sucks!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Dorō! Monsutā Kādo!! (draws Watapon; Breaker attacks Weevil, who screams and his LP falls from 2200 to 700) Dorō! Monsutā Kādo!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(draws Mushroom Man; Breaker attacks Weevil again) Dorō! Monsutā Kādo!! Dorō! Monsutā— (in a slightly lower voice) Monsutā— (in a much lower, distorted voice) Monsutā Kādo!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(draws a kitten, a puppy, marshmallows, and , all in quick succession; Breaker attacks Weevil for each monster drawn, even as his LP falls to 0)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And oh what a surprise! This next one's a—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "No! Yamete! Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hanase!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "The Duel's over, Pharaoh! You won."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You're right, Téa. I lost control. At the end of the day, this is just a game. It doesn't matter if I win, lose, or Dorō! Monsutā Kādo!! (Breaker attacks Weevil once more)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(train derails while Yami and Téa scream)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "We're falling!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "For the record, I drew another Monster Card!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(ending; Troll Toll plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[Yami's deck is apparently"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "90% monster cards]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[Thanks to our $50+ tier Patreon pledges]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Rob Roosingh"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "fedexfan1993"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Charles Dooley"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "obeymyshinyrod"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Lacrymosai"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Chandra"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Wandergirl108"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Mura Casridis"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Benjamin Harding"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(post-ending; cut to train station at Florida)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Conductor",
+      "text": "We apologize, but the incoming train from California has been slightly delayed due to being hurled violently off the tracks and falling off a cliff."
+    },
+    {
+      "type": "talk",
+      "speaker": "Conductor",
+      "text": "We expect it to arrive in about four and a half years. That's right. It's been delayed by about a month."
+    },
+    {
+      "type": "talk",
+      "speaker": "Conductor",
+      "text": "In the meantime please enjoy the cold isolation that comes with traveling by train. Trains! We get you where you're going... eventually."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[You can help us make more content at"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "www.patreon.com/littlekuriboh"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "or by continuing to be awesome!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Thank you!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "4x10"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Joey vs. Rex Raptor   /   Memory Duel unlocked"
+    }
+  ]
+}

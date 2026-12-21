@@ -8,6 +8,7 @@ namespace NeonHarbor.Series
     [Serializable]
     public sealed class RpgMap
     {
+        [NonSerialized] public EpisodeStage stage;
         public string id;
         public string displayName;
         public string tileset;
@@ -20,6 +21,7 @@ namespace NeonHarbor.Series
 
         public static RpgMap Load(string id)
         {
+            if (id != null && id.StartsWith("yugi_take_",StringComparison.Ordinal)) return EpisodeStage.Load(id);
             var asset = Resources.Load<TextAsset>("Series/Maps/" + id);
             return asset == null ? null : Newtonsoft.Json.JsonConvert.DeserializeObject<RpgMap>(asset.text);
         }
@@ -73,10 +75,12 @@ namespace NeonHarbor.Series
             int row = Array.IndexOf(Cast, name);
             string key = "frame/" + name + "/" + direction;
             if (cache.TryGetValue(key, out var result)) return result;
+            if (name=="Pharaoh") return Character("Yugi",direction);
+            bool supplied = name is "Mai" or "Mokuba" or "Bakura" or "Marik" or "Noah";
             var sheet = Cached(row >= 0 ? "Machine1Cast" : "Char_" + name);
-            if (sheet == null) return null;
+            if (sheet == null) return cache[key]=EpisodeStage.Sprite(name,direction);
             int size = sheet.width / 4;
-            int x = row < 0 ? 0 : direction * size;
+            int x = row < 0 && !supplied ? 0 : direction * size;
             int y = sheet.height - (Math.Max(row, 0) + 1) * size;
             result = new Texture2D(size, size, TextureFormat.RGBA32, false);
             result.SetPixels(sheet.GetPixels(x, y, size, size));
@@ -113,6 +117,13 @@ namespace NeonHarbor.Series
         public static Texture2D Render(RpgMap map)
         {
             if (map == null) return null;
+            // These sheets are already arranged in map order. Draw in one pass.
+            if (map.tileset?.StartsWith("Liner",StringComparison.Ordinal)==true)
+            {
+                var art=Cached(map.tileset);
+                if(art!=null) return UnityEngine.Object.Instantiate(art);
+                throw new InvalidOperationException("Missing map art "+map.tileset);
+            }
             bool domino = map.tileset == "Domino" || map.id != null && map.id.StartsWith("yugi_", StringComparison.Ordinal);
             Texture2D sheet = domino ? Cached("Map tiles") : Tileset();
             var palette = new Dictionary<int, Color[]>();
@@ -129,6 +140,13 @@ namespace NeonHarbor.Series
                 {
                     int id = map.tiles == null ? 0 : map.tiles[y][x];
                     if (id <= 0) continue;
+                    if (map.stage!=null && id>=101 && id<=112)
+                    {
+                        if (!palette.TryGetValue(id,out var special))
+                            palette[id]=special=EpisodeStage.Tile(id,t);
+                        tex.SetPixels(x*t,y*t,t,t,special);
+                        continue;
+                    }
                     if (domino && DominoTiles.ContainsKey(id))
                     {
                         if (!palette.TryGetValue(id, out var tile))

@@ -1,1 +1,683 @@
-{"id": "1_60", "machine": 1, "episode": 60, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "The Master of Magicians, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 60. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"The Master of Magicians, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "The Master of Magicians, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_60",
+  "machine": 1,
+  "episode": 60,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "The Master of Magicians, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 30,
+  "abridgedTitle": "Sore",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yu-Gi-Oh!: The Abridged Series. According to Wikipedia, we don't exist!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Spiny Norman peeks among city skyscrapers"
+    },
+    {
+      "type": "talk",
+      "speaker": "Spiny Norman",
+      "text": "Dinsdale?"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Stranger",
+      "text": "Hey, punk! This card isn't Graceful Charity, it's Graceful Dice!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Guy",
+      "text": "Really? I guess I got them confused. But you can't really blame me, they're very similar."
+    },
+    {
+      "type": "talk",
+      "speaker": "Stranger",
+      "text": "Like hell they are! Graceful Dice has a dice on it, whereas Graceful Charity does not have a dice! You sir, are a fool!"
+    },
+    {
+      "type": "talk",
+      "speaker": "on the city streets",
+      "text": "(Mokuba blows a whistle)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Stop fighting!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Stranger",
+      "text": "Who the hell are you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I'm the commissioner for the Battle City Tournament. What I say goes, and I say you have to buy me a pet rabbit, because my big brother won't let me have one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Stranger",
+      "text": "Nuts to your rabbit!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, Mokuba, are you abusing your position of power again?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Seto!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Stranger",
+      "text": "Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Sorry if my brother is bothering you. He does that. A lot. (He opens a briefcase filled with cards) To show my sympathy, I'd like to offer you all the trading cards you'll ever"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "need, but only if you duel me in return."
+    },
+    {
+      "type": "talk",
+      "speaker": "Stranger",
+      "text": "This couldn't possibly be some form of trap. I accept!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(smiling) Heh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[+1 dead puppies]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I only need to play a single card, even though summoning an Egyptian God requires me to sacrifice monsters, and is therefore impossible to do in the first turn."
+    },
+    {
+      "type": "talk",
+      "speaker": "on the city streets",
+      "text": "Kaiba summons Obelisk the Tormentor, traumatizing the stranger."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Now you get to enjoy years of painful and upsetting therapy. Come on, Mokuba, let's go get you that pet tarantula."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "You mean \"rabbit\", right, Seto?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You are getting a tarantula and you will like it."
+    },
+    {
+      "type": "talk",
+      "speaker": "on the city streets",
+      "text": "(A scene of Atem sitting on the Pharaoh's throne spinning shows while a theme reminiscent of The Fresh Prince of Bel-Air plays. The title reads \"The Phresh Pharaoh of Bel-Air\".)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(rapping):"
+    },
+    {
+      "type": "talk",
+      "speaker": "on the city streets",
+      "text": "Now this is a story all about how"
+    },
+    {
+      "type": "talk",
+      "speaker": "on the city streets",
+      "text": "My life got flipped, turned upside-down,"
+    },
+    {
+      "type": "talk",
+      "speaker": "on the city streets",
+      "text": "And I'd like to take a minute, just sit down, James,"
+    },
+    {
+      "type": "talk",
+      "speaker": "on the city streets",
+      "text": "I'll tell you how I became the undisputed king of card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "on the city streets",
+      "text": "on a stage inside a building"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, a magic show! This looks slightly less depressing than watching Joey duel!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Clown",
+      "text": "Nyeheheheh! Hello, Yugi! We've been expecting you! Come this way, my master is waiting!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(thinking) I spy with my little eye, something beginning with \"gay clown\". I have a bad feeling about this."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Seto!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Yugi just dropped off our sensors. We can't locate him! He's disappeared!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Somehow this is YOUR fault! If I wasn't so busy buying you a scorpion, this never would have happened!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "But I thought we were getting a tarantula."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It's ALWAYS about what YOU want, isn't it. Mokuba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "on the city streets",
+      "text": "underneath the stage"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay, where am I now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "on the city streets",
+      "text": "unnerving laughter, followed by Hello Zepp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Billy",
+      "text": "Hello, Yugi, I want to play a little game..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You have GOT to be kidding me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arkana",
+      "text": "It's no joke, Yugi! My name is Arkana; Steve Arkana. And soon your Dark Magician will belong to me!"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Arkana",
+      "rivalPreset": "menkheru",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's about as likely as Battlestar Galactica having a satisfying conclusion!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arkana",
+      "text": "I have special orders from my MYSTERIOUS employer to make this a real spectacle, Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Dude, this show has maybe two villains. It hardly takes a genius to figure out you're working for Marik."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arkana",
+      "text": "Behold! I had this duel arena specially designed for our match! Now, let's begin by shuffling our cards in a needlessly dramatic fashion!"
+    },
+    {
+      "type": "talk",
+      "speaker": "on the city streets",
+      "text": "(Yami shuffles Arkana's deck.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Waaay ahead of ya."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arkana",
+      "text": "You know, there is an old saying amongst high rollers and card sharks: \"Always trust your opponents, but only after you've cut their deck.\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah? Well, here's another saying: \"Go f*ck yourself, Arkana\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arkana",
+      "text": "You'll regret those words once you realize that this duel is about more than cards; it's also about survival!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arkana",
+      "text": "Because, in case you hadn't already guessed, this episode is a parody of the Saw franchise!"
+    },
+    {
+      "type": "talk",
+      "speaker": "on the city streets",
+      "text": "(Both Yami Yugi's and Arkana's legs are chained down.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Didn't this already happen in Episode 10?"
+    },
+    {
+      "type": "talk",
+      "speaker": "on the city streets",
+      "text": "(Dark energy disks appear.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arkana",
+      "text": "These are dark energy disks! Every time you lose life points, the disk will move closer to your body!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You're trying to slice off my legs and make me bleed to death? That's a little hardcore for a kid's show, isn't it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arkana",
+      "text": "The dark energy disk is totally harmless. All it will do is send your immortal soul to the Shadow Realm! Your physical body will remain unharmed."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Honestly, are there no depths to which 4Kids won't sink?"
+    },
+    {
+      "type": "talk",
+      "speaker": "on the city streets",
+      "text": "KaibaCorp Tower"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Don't worry Mokuba, my harem of female robots will locate Yugi in no time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "You have a harem, Seto?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yes, I created them specifically so that I could shun them with my cold indifference."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Big bro, you're kind of like the anime version of Scrooge McDuck. Only much less fluffy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I know."
+    },
+    {
+      "type": "talk",
+      "speaker": "on the city streets",
+      "text": "underneath the stage"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Since you're such a big fan of plot twists, you're going to love my next card!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Behold, the first appearance of the Dark Magician Girl, inspiring countless failed attempts at cosplaying the world over!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Captions",
+      "text": "[somewhere, a yu-gi-oh fan is touching himself inappropriately*]"
+    },
+    {
+      "type": "talk",
+      "speaker": "on the city streets",
+      "text": "[*this applies to any situation, really]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arkana",
+      "text": "Your plot twists pale in comparison to mine! How could you possibly hope to beat a movie franchise that earns over $100 million every year?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I see. Then the only way to defeat you is to spoil every plot twist in existence, thereby ridding the general public of any desire to see your convoluted mess of a movie series!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arkana",
+      "text": "You wouldn't dare!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wanna bet? (inhales) SNAPE KILLS DU—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[many spoilers later]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "...Nicole Kidman is a ghost, and Rosebud is the sled!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arkana",
+      "text": "No! He's spoiling all the best plot twists!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Hello, small child, I don't suppose you've seen the plot anywhere, have you? Téa and I have been looking everywhere for it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "We're such invaluable characters, the plot can't possibly move forward without us!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Don't worry, my big brother knows exactly wh—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Shut up, Mokuba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "No, YOU shut up!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(on the city streets)",
+      "text": "(There is a stunned silence.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Oh, God, I'm SO sorry."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Did you just tell an old man to shut up?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Where the hell are your manners?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(on the city streets)",
+      "text": "(underneath the stage)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arkana",
+      "text": "Help! Somebody save me from the harmless dark energy disks that won't kill me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Super special awesome rescue!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "I say Yugi, can I be in this epis—"
+    },
+    {
+      "type": "talk",
+      "speaker": "(on the city streets)",
+      "text": "(A dark energy disk cuts Bakura in half.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "OHHHH, BUGGERATION!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Huh, I guess 4Kids forgot to censor them after all."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(speaking through Arkana) We meet again, little Yugi... again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Die, monster! You don't belong in this world!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "It is not by my hand that I am once again given flesh. I was brought back by HUMANS who wish to pay ME tribute!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Tribute? You steal men's souls, and make them your slaves!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Perhaps the same could be said of all religions!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Your words are as empty as your soul! Mankind ill needs a savior such as you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(on the city streets)",
+      "text": "(A glass is thrown to the ground.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "What is a man? A miserable pile of secrets! But enough of this! ...I'm out of here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey, come back and take your henchman with you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yugi! We found you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Are we interrupting something?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[how'd tristan get here...?]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "This totally isn't what it looks like."
+    },
+    {
+      "type": "talk",
+      "speaker": "(on the city streets)",
+      "text": "Marik's hideout"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Yugi is so foolish thinking he can kick my ass! How can he possibly hope to compete with my army of celebrity Steves? \"Stone Cold\" Steve Austin! Steve Guttenberg! Steve Jobs!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Steve Buscemi! With their combined Steve power, I shall be unstoppable! Now watch, fangirls, as I strip!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(Marik reveals his bare back and on his back is a tattoo that reads: DIE YUGI DIE) Yeah, get a load of that back! You [EFF!]-ing love it, don't you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(on the city streets)",
+      "text": "Ending. Yami's Phresh Pharaoh theme continues:"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(rapping):"
+    },
+    {
+      "type": "talk",
+      "speaker": "(on the city streets)",
+      "text": "In northeastern Africa, born and raised"
+    },
+    {
+      "type": "talk",
+      "speaker": "(on the city streets)",
+      "text": "In the palace was where I spent most of my days"
+    },
+    {
+      "type": "talk",
+      "speaker": "(on the city streets)",
+      "text": "Chillin' out, maxin', relaxin' all the while"
+    },
+    {
+      "type": "talk",
+      "speaker": "(on the city streets)",
+      "text": "Playin' some card games right beside the Nile"
+    },
+    {
+      "type": "talk",
+      "speaker": "(on the city streets)",
+      "text": "When a couple of guys, who were up to no good..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(on the city streets)",
+      "text": "A logo appears: Yu-Gi-Oh! the abridged series"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[his tattoo is german for \"the yugi, the\"]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(on the city streets)",
+      "text": "Stinger: clip from The Simpsons episode Treehouse of Horror V"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(with Homer Simpson's voice): No TV and no beer make Homer something something..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "(with Marge Simpson's voice): Go crazy?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't mind if I do!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(on the city streets)",
+      "text": "Post-ending"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "...Can I have my legs back now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(on the city streets)",
+      "text": "2x08"
+    }
+  ]
+}

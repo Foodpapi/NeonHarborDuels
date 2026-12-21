@@ -1,0 +1,125 @@
+{| class="wikitable" style="text-align:center;" width="100%"
+! width="6%"  | Nº
+! width="1%" | Screenshot
+! width="35%" | Title
+! width=""    | Release Date
+! width="15%" | Original Ep.
+|-
+| <span style="font-size:110%">'''064'''</span>
+| [[File:YGOTAS064.jpg|125px]]
+| {{Listed episode title|A New Evil Awises}}
+| March 4, 2015 (TeamFourStar)<br />March 7, 2015 (YouTube)
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 145|145]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 146|146]]
+|-
+| <span style="font-size:110%">'''065'''</span>
+| [[File:YGOTAS065.jpg|125px]]
+| {{Listed episode title|Puzzled Shipping}}
+| October 15, 2015
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 147|147]]
+|-
+| <span style="font-size:110%">'''066'''</span>
+| [[File:YGOTAS066.jpg|125px]]
+| {{Listed episode title|United Sucks}}
+| December 16, 2015
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 148|148]]
+|-
+| <span style="font-size:110%">'''067'''</span>
+| [[File:YGOTAS067.jpg|125px]]
+| {{Listed episode title|Toon Pangs}}
+| February 15, 2016 (TeamFourStar)<br />February 23, 2016 (YouTube)
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 149|149]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 150|150]]
+|-
+| <span style="font-size:110%">'''068'''</span>
+| [[File:YGOTAS068.jpg|125px]]
+| {{Listed episode title|Mad Mai}}
+| April 23, 2016
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 151|151]]
+|-
+| <span style="font-size:110%">'''069'''</span>
+| [[File:YGOTAS069.jpg|125px]]
+| {{Listed episode title|Age-Sex-Life Points}}
+| June 28, 2016
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 152|152]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 153|153]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 154|154]]
+|-
+| <span style="font-size:110%">'''070'''</span>
+| [[File:YGOTAS070.png|125px]]
+| {{Listed episode title|A Convenient Truth}}
+| August 19, 2016
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 154|154]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 155|155]]
+|-
+| <span style="font-size:110%">'''071'''</span>
+| [[File:YGOTAS071.png|125px]]
+| {{Listed episode title|The Break-Up}}
+| October 24, 2016
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 156|156]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 157|157]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 158|158]]
+|-
+| <span style="font-size:110%">'''072'''</span>
+| [[File:YGOTAS72.png|125px]]
+| {{Listed episode title|Rex & Weevil Do Atlantica}}
+| December 21, 2016
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 159|159]]
+|-
+| <span style="font-size:110%">'''073'''</span>
+| [[File:YGOTAS073.png|125px]]
+| {{Listed episode title|Throw Haga From The Train}}
+| February 15, 2017
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 160|160]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 161|161]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 162|162]]
+|-
+| <span style="font-size:110%">'''074'''</span>
+| [[File:YGOTAS074.png|125px]]
+| {{Listed episode title|Right In The Feels}}
+| April 17, 2017
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 163|163]]
+|-
+| <span style="font-size:110%">'''075'''</span>
+| [[File:YGOTAS075.png|125px]]
+| {{Listed episode title|Valley of the Duels}}
+| June 15, 2017 (TeamFourStar)
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 164|164]]
+|-
+| <span style="font-size:110%">'''076'''</span>
+| [[File:YGOTAS076.png|125px]]
+| {{Listed episode title|Becky With The Good Deck}}
+| August 15, 2017
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 165|165]]
+|-
+| <span style="font-size:110%">'''077'''</span>
+| [[File:YGOTAS077.png|125px]]
+| {{Listed episode title|Loopy In The Sky With Duel Disks}}
+| October 15, 2017
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 166|166]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 167|167]]
+|-
+| <span style="font-size:110%">'''078'''</span>
+| [[File:YGOTAS078.png|125px]]
+| {{Listed episode title|Binary Sunseto}}
+| December 15, 2017
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 168|168]]
+|-
+| <span style="font-size:110%">'''079'''</span>
+| [[File:YGOTAS079.png|125px]]
+| {{Listed episode title|YGO Kiwami}}
+| February 15, 2018
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 169|169]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 170|170]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 171|171]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 172|172]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 173|173]]
+|-
+|<span style="font-size:110%">'''080'''</span>
+| [[File:YGOTAS080.png|125px]]
+| {{Listed episode title|Roof Raph}}
+| May 15, 2018
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 174|174]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 175|175]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 176|176]] [[w:c:yugioh:Yu-Gi-Oh! Episode 177|177]] (part)
+|-
+|<span style="font-size:110%">'''081'''</span>
+| [[File:YGOTAS081.png|125px]]
+| {{Listed episode title|Rocks Fall, Everyone Duels}}
+| August 25, 2018
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 177|177]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 178|178]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 179|179]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 180|180]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 181|181]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 182|182]] (first half)
+|-
+|<span style="font-size:110%">'''082'''</span>
+| [[File:YGOTAS082.png|125px]]
+| {{Listed episode title|Bullseye}}
+| December 1, 2018
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 182|182]] (second half) - [[w:c:yugioh:Yu-Gi-Oh! - Episode 183|183]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 184|184]]
+|}
+
+{{Abridged}}
+[[Category:Yu-Gi-Oh: The Abridged Series]]
+[[Category:Episode listings]]

@@ -1,1 +1,1194 @@
-{"id": "1_156", "machine": 1, "episode": 156, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Fate of the Pharaoh – Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 156. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Fate of the Pharaoh – Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Fate of the Pharaoh – Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_156",
+  "machine": 1,
+  "episode": 156,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Fate of the Pharaoh – Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 71,
+  "abridgedTitle": "The Break-Up",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(advertisement; Precious Time, Glory Days plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "If you like Yu-Gi-Oh! Abridged, then you might also enjoy actual Yu-Gi-Oh!, now streaming on [http://www.crunchyroll.com Crunchyroll] alongside Yu-Gi-Oh! GX season 4."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Here's a trivia question: Who won the Duel between Jaden and myself in the final episode of GX? We'll give you the answer right after this episode."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(standard flying cards opening)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The difference between me and Ash Ketchum: I've actually won a tournament or two."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Rafael at the end of a bridge)"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Rafael",
+      "rivalPreset": "menkheru",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "It's only a matter of time before the Pharaoh gets here. And when he does, I'll be ready. Ready to unleash justice. Ready for anything he could possibly throw at me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami arrives at the top of a cliff, riding on Copernicus)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, Blondie! Watch me totally make this jump!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "You know, there's a path leading down the other side of the-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(ignoring Rafael) Yah, horsie, yah! (Copernicus jumps off the cliff, while Yami jumps off of Copernicus himself; Yami lands on the other end of the bridge, while Copernicus falls"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "into the canyon) [http://knowyourmeme.com/memes/nailed-it Nailed it]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Okay. I wasn't ready for that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(opening sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami crosses the bridge)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Learned that trick from playing Super Mario World. I always sacrificed Yoshi for the sake of jumping a few extra inches."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Oh, yeah? Well, I learned this trick from playing Super Mario Bros. (chops down the bridge by throwing axes; Copernicus neighs)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Just took down that whole bridge, man! What are you, YouTube?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "No. I am your reckoning, Pharaoh. I am the one who will take your soul and destroy any hope you have of success."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, yeah? Well, I'm going to defeat you in a children's card game. And then justice will be served!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "I agree. Justice WILL be served! When I beat you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm talking about the kind of justice where the good guy wins and the bad guy loses."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "That's exactly what I'm talking about as well."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay. So, we're on the same page?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Yup. Because I'm going to win."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay, let me explain this whole justice thing to you one more time (sun rises) because you seem very confused."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "I play Guardian Treasure!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wait--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "This card lets me draw two new cards (Sets a monster and a Spell/Trap Card), so long as I get rid of my entire hand."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hang on--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "It also allows me to draw an extra card every turn."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay, but--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Then I place a monster in Defense Mode. It's your move."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Right. Um, time out. What are you doing?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Playing the card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, but why?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Because we're in a Duel?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's not how this works. We usually say we're going to play a card game, but then we spend the entire Duel making wisecracks and referencing Internet videos."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Then at the end, I win and people laugh and have a good time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "This time, none of those things are going to happen."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Why not?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Because we're not doing things your way anymore. And we never will again. Now, I'll say it one more time: IT'S YOUR MOVE."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Uh... yes. Of course it is. Let me just take a look at my cards here (draws a card, which is Gazelle the King of Mythical Beasts) and uh... (thinking) Oh, God, what do I do?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Duke recklessly driving Joey and Tristan through the desert while SexyBack plays in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, Duke, I appreciate you giving us a ride to the Duel and all, but could you maybe turn the radio down a little? This song gets old real fast."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "For the last time, the radio isn't even switched on. Now strap yourselves in, boys! 'Cause like any given night with me, you're in for a rough ride."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(the car jumps up a rock in the air as the boys brace themselves)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "What's the matter, Pharaoh? You act like you've never played this game before."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'll have you know that I am the king of this and every other game! Monopoly! Clue! Chutes and Ladders! I rule over all of them! Doesn't mean I understand them."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "But we're not playing just any game. Right now, we're playing Duel Monsters. Yet the only real monster I see on the field, is you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You keep acting like I'm the bad guy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Think about it: you don't have any memories of your time as Pharaoh. So it stands to reason that you could have been an EVIL Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Interesting. So what you're saying is that morality isn't cut and dry. Even the best people have a darker half to their personalities and nobody is really perfect."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "No, I'm saying that having the ability to be evil makes you evil."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well that doesn't seem right."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Evil isn't right. It's wrong."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Look, all I'm saying is--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Bad."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Just let me explain why I disagree with--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Evil."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's just that nobody can be completely--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Stop being so evil!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay. So I guess this season was written by someone straight out of kindergarten, then."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Even if you knew how to beat me in this game, you couldn't. Because unlike you, I have a bond with my cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "(shows Yami his Backup Gardna and Guardian Grarl cards, which are old and worn out) They are my family."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Maybe you should consider putting your family into a protective sleeve."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "My family is dead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Let me guess: killed by something evil?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "We were on a cruise line in the middle of the ocean. (cut to the cruise liner's interior, where Rafael and his family are having dinner; Rafael's brother gives Rafael a present)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "My family was rich beyond our wildest dreams, so obviously for my birthday, they got me the most expensive gift you could possibly give another person: a single trading card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(interrupts flashback) Why is everybody in this show either a super-rich asshole or from a broken home? Or in Kaiba's case, both."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(continue flashback; the cruise liner sails into a tidal wave)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Our ship was hit by a tidal wave and I was washed up on the shore of an undiscovered island. The ocean had taken everything from me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, I get it. You're like the [http://www.urbandictionary.com/define.php?term=edgelord edgelord] version of Mako Tsunami."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "The edgelord version of who?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Trust me, he's more memorable than your character will ever be. But please, Mr. Edgelord, continue lording those edges."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(continue flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "I lived on the island for several years. Most people would be ruined by the experience. But somehow, it turned me into a young Fabio. There were drawbacks, of course."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "(cut to Rafael with his cards in a cave) Human language became lost to me. For a while, all I could say was [http://www.urbandictionary.com/define.php?term=zug-zug \"Zug zug\"]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Haha, Zug zug! That's hilarious! You should go back to doing that; you'd be WAY more fun to talk to."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "One day, a mysterious island appeared just off shore. I swam out to it, but a tidal wave took me under the surface."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The same tidal wave that killed your family! It's back for revenge! (Rafael starts to cry) Okay, so maybe I'm a little evil."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "When I was underwater, I heard a mysterious, enigmatic voice calling to me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "MYSTERIOUS VOICE: Wafael! Wemember my weards! We will meet again in the futuwe (a few untranslatable words) I will wecrewt you, and together, we will wavage the world, mayn!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "I couldn't understand a word of it. When I woke up, I was floating on a raft in the middle of nowhere, then a bunch of human beings saved me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "And it was at that moment that I decided that all of humanity was evil and deserved to be punished!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Starting to notice one or two holes in your little story."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Rafael walking down a city block)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "As I grew up, I started to realize that everything around me was evil."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "(cut to Rafael and the spirits of Guardian Grarl, Guardian Eatos, and Guardian Kay'est watching the sunset from a pier) And then the island showed itself to me yet again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mysterious Voice",
+      "text": "Wafael! I have weturned, and it is time for you to weach your full potential and wewease the powah of the Oricalchamalos!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mysterious Voice",
+      "text": "(a ramp extends from the island's palace to the pier and Rafael and his monsters walk on it)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Let me guess: you still couldn't understand him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "No. This time, I understood perfectly. I understood that humanity is a blight on this world!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "The only way to fix things is to wipe all the evil off the face of the planet, starting with you, Pharaoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Speaking of wiping, you must have gone through a lot of leaves on that island!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Were you listening to a single word I said?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "In my defense, I listened to at least five of them. It's a new record for me. I Summon the magnificent Kuriboh brothers in Attack Mode!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kuriboh Brothers",
+      "text": "Do-da-la-la-la-la-la-la-la-la-la-la-la-la..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "(over the Kuribohs) Those puff balls are no match for my Guardian monsters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What was that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "I said, your little cotton balls are useless against the might of my--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I can't hear you over here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Your Kuribohs aren't gonna last long against my--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay, everybody, just quiet down already! Geez!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kuriboo",
+      "text": "La..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Rex and Weevil watching the Duel from a cliff)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uhuhuhuhuhuh. Yugi just put his balls on the field. Uhuhuhuhuhuhuh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah, heheheheheheh. (laughing with Rex) Hey, Rex."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Yeah, Weevil?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Remember when we were two of the best Duelists in the region?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uhuhuhuhuhuh. You said \"region\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Oh, yeah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rex and Weevil continue laughing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "I activate Exchange! This card allows me to switch one of the cards in my hand with one of yours!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(looks at his hand) I can't believe I'm trading away one of my trading cards. (gives the only card in his hand to Rafael) It feels so wrong."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "I think you'll be pretty pleased with what you got out of it. (gives the only card in his hand to Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Why, did you give me a \"get out of Season 4 card?\" (looks at the card he received) Uh! The Seal of Orichalcos! Why would you give this to me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "The only way to prove how evil you are is to force you to use a card that makes you be evil."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Um..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "And now to see what you gave me. (looks at the card, which turns out to be Watapon) Uh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What, you don't like it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Why do you even have a Watapon?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, I didn't judge you, Mr. My Cards are my Family."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Actually, you did."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I kind of did, didn't I?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yugi appears next to Yami as a spirit)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh, no matter what, you mustn't use that card! It takes people's souls!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't worry, Yugi. There's absolutely no reason to even use it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "That's right. There are no stakes involved in this Duel. Even if you lost this card game, nothing would change at all."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wait, what's that now? I could LOSE?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well, yeah, I mean your dragon Timaeus is frozen in place and you really don't have that many Life Points left."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "But again, there's literally nothing at stake here and a single loss wouldn't really hurt--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Curse you, Rafael! You've given me no choice!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Wait, what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I have to activate The Seal of Orichalcos!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "No! No, you don't!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Too late, it's activated! (the Seal appears on Yami's forehead) I hope you're happy, Rafael! The guy who totally made me do this against my will!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Duke's car crashes into the canyon behind Yami; Duke, Tristan, and Joey slide down the cliff to watch the Duel with Rex and Weevil; Copernicus neighs)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Whoa. Uhuhuhuhuhuh. That was cool."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "We got here just in time to watch Yug beat the sideburns of that creep."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Um, heheheh. How did you guys get here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "We rode in Duke's car. How'd you guys get here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "We took a bicycle."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Really seems like we should have got here first."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Heheheheh. Rex says it's best not to think about stuff."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Huh. I'm gonna try that. Wow, suddenly, everything makes perfect sense in this season."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Welcome to my world, child."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Duel with the Seal in play)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Now do you see how right I was about you being evil?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, Rafael. I see exactly what you mean. And now that I know how evil I can be, I'm going to destroy you and everything you hold dear and bathe in the afterglow of your demise."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(laughs evilly)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "(horrified) Well... well, good. I'm... I'm glad this worked out. (unenthusiastically) Yay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Yugi in a void separate from the Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh! No! You're being evil! Like Season Zero evil! You have to snap out of it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What's that, Yugi? Okay. Yugi says I should snap you in half."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "NO!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Good luck when I've got my Guardian monsters on the field. (Sets a card) They'll protect me from anything."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Look at you being all defiant! It's cute. But once I've assembled all my monsters (Yami currently has Dark Magician Girl on the field; he Summons Big Shield Gardna, Kuribabylon,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Berfomet, and Gazelle the King of Mythical Beasts), I'll hurl them at you with my Catapult Turtle, in a wave of deadly precision!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Yami Tributes Dark Magician to drop Rafael's Life Points from 2300 to 800) And as you've just finished telling me, a wave is all it takes to break you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's time to d-d-d-d-d-d-d-die! Any final words?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Just this: I activate Celestial Sword!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, it's hardly \"either those curtains go or I do\", but it's something, I suppose."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "With Guardian Eatos's special ability, I can remove all the monsters you've selfishly sacrificed and add their ATK points to my monster."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "(Dark Magician's card flies out of Yami's Graveyard and Dark Magician glares at Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No! (all of Yami's monsters stand in front of him) If only I hadn't discarded so many of my children's trading cards! The most evil thing a person could do!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm basically Hitler right now! Please forgive me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Don't worry, guys. Yugi always figures out a way to turn things around at the last second!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(the spirits of Yami's monsters are absorbed into Eatos' Celestial Sword) He'll win this Duel any minute now!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Go, Guardian Eatos! Wipe out the Pharaoh's remaining Life Points, (the ATK of Eatos increases from 2500 to 10000) and take his soul!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Eatos attacks Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Any minute now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the attack goes through, defeating Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "NOOOOOOOOOOO!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "No way! Yugi actually lost and stuff."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(everyone else watches dumbfounded, alongside [http://www.wwe.com/inside/shocked-undertaker-fan-speaks Ellis Mbeh], who is wearing a Yu-Gi-Oh! Abridged shirt)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Any minute now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rafael approaches Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Game over, Pharaoh. Thanks to The Seal of Orichalcos, I've now proven that everyone in the world has the potential to be evil."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "A fact that is common knowledge to anyone over the age of 10."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Speaking of 10, that's about how many seconds you've got before the Seal rips the soul from your still-screaming flesh. (the Seal shrinks around Yami) I love being a good guy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yugi shoves Yami out of the Seal's range)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I've got this, Pharaoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi! What are you doing?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It's funny. I always wanted to be like the Dark Magician. But compared to you, I'm just a Kuriboh. So I'm using my special ability."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "But that means--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yes. I'm discarding myself from the field, so that no harm comes to you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi! Don't be a Kuriboh! (Yugi vanishes, his soul being taken by the Orichalcos)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami falls to his knees in front of Rafael; behind Rafael, a helicopter piloted by Alister arrives to pick him up; Rafael clutches Yami's unmoving body for several moments while"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "hanging from the helicopter's ladder before throwing Yami into the canyon)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yug, no!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's okay. He landed on the horse. (Copernicus neighs)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Whoa. These Orichalcos guys rule."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah, heheheheh. Maybe they're gonna help us score."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rex and Weevil leave, laughing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami is rescued from the canyon; he starts to wake up)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "He's waking up."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami gathers enough strength to stand)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yug, you had us worried there for a sec. But I knew you could do it. So tell us: how'd you manage to outwit Rafael and fool him into thinking you lost your soul?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(sobs) Joey... Yugi... Yugi's gone... the light went away..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, right, you're probably still shaken by the fall."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami continues to sob incoherently)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi fell down and I fell down... I lost the game..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Don't worry, Yug, we'll give you a minute to regain your composure."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi... Yugi is gone and I'm alone and... (calms down) Okay. Okay. Okay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(beat)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Okay, I think he got it out of his system--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami falls to his knees and starts crying again)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "YUGI!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(ending; \"Billy Don't Be a Hero\" from Bo Donaldson and The Heywoods plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[need a tissue?]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "SPECIAL THANKS TO :"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "fedexfan1993"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "obeymyshinyrod"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "hasan"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Charles Dooley"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Vicky Emm"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Ben Barker"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Benjamin Harding"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Chandra"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Wandergirl108"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Victory Dettlaff"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "obeymyshinyrod"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Crunchyroll advertisement)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's right, the extremely handsome fellow who won the Jaden vs."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi Duel was: (caption: Trivia Answer: The victor was never established; Yami covers the answer, with Jaden trying to compete) me! Myself! This guy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's completely, unambiguously, canon! You can watch me Duel the pants off Jaden and many other memorable moments from Yu-Gi-Oh! GX Season 4 on crunchyroll.com!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Remember, a true Duelist supports the official release!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Any minute now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "4x08"
+    }
+  ]
+}

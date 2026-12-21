@@ -1,1 +1,1196 @@
-{"id": "1_148", "machine": 1, "episode": 148, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "The Creator Returns", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 148. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"The Creator Returns\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "The Creator Returns"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_148",
+  "machine": 1,
+  "episode": 148,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "The Creator Returns",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 66,
+  "abridgedTitle": "United Sucks",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(standard flying cards opening)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yu-Gi-Oh! is filmed before an impatient studio audience!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Audience Member",
+      "text": "Show the episode!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to game shop; Solomon is sweeping the ground)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Juuust hope nobody ever finds the bodies I buried under here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut inside; a news report plays onscreen)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Reporter",
+      "text": "All around the world, reports are coming in of people seeing strange lights in the sky! This apparently constitutes an interesting news story!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Reporter",
+      "text": "(cut to Téa, Joey, Tristan, and Yugi watching) In other headlines, Seto Kaiba announces plans for a school that teaches kids to play card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Reporter",
+      "text": "We ask him what kind of drugs he's taking."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Why are we watching this on a laptop?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Last time we tried watching TV together, Tristan punched a hole through it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I thought it was a ghost."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Joey picks up Yugi's Eye of Timaeus card)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, Yug. Good thing you had this card at the end of the last episode. It saved our butts."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(takes the card from Joey) That card definitely helped. But what really saved us was the bond that I share with my partner. (Yami appears behind Yugi as a spirit) Right, Pharaoh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(telepathically) Clean your room!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I'll do it in a minute! God, lay off!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I wonder what else this thing can do! (snatches Timaeus from Yugi's hand and rubs it with his sleeve) Magical trading card, give me a new TV!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(punches Joey on the head) A ghost!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(title sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Yugi, I finished sweeping the floor! Can I come back inside?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(offscreen) I'll allow it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "I see Joey and Tristan finally hooked up!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(whispering) I'm glad you were my first."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Shut up, Tristan."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "(holds a package) Also, your father told me to give you this package."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "MY FATHER was here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Oh, no, my mistake. It was the mailman. You know, someone you actually see on a regular basis. I get those two mixed up sometimes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Yugi's dad is a mailman? You guys must be loaded."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Who's it from, Yug?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "It says, \"Warning: contains filler plot details\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Téa, Joey, and Tristan scream in horror)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, God, not another filler arc! The last one took like three years to get through!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to the opened package; it contains a video tape and an Illusion's Key card)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It's from Pegasus."
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Mai Valentine vs. Pegasus   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What the hell is it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Yeah, and how can it be from a pegasus?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Is it some form of ancient Blu-Ray?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Pegasuses don't even exist!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Seriously, anybody ever seen one of these before?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "They're fictional beings."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I have. In Season 1, when Pegasus stole my grandpa's soul."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It was probably just a horse."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "I took your grandpa's soul,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "I look incredible."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "I made this tournament."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "'Cause my wife, she did a'splode."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cecelia explodes; end flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Maybe he'll take someone's soul that we don't care about this time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yugi inserts the video tape into the VCR)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Yeah! Like Yamcha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "How do you know who that is?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Pegasus comes onscreen)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "How do, Yugi-boy? Don't worry, I'm not here to steal anyone's soul this time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(offscreen, loud) Take Yamcha's soul!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "(close-up) No. (camera retreats, music starts) I'm sure you're all wondering why the planet is being invaded by monsters. Well, I know who's behind it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "And rather than inform the authorities or the National Guard, or warn the general public about it, I made the far more rational decision of filming a vague message on a videotape"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "and sending it to a group of schoolchildren."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Kill Yamcha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "(close-up) No. (camera retreats, music starts) I've also enclosed a one-of-a-kind Duel Monsters card, which will give you access to my personal compound."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "By the way, I have a personal compound."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "eBay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Whatever you do, don't sell it on eBay!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "F*ck you! eBay!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "No eBay!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I'll do what I want with your damn card! Right, Yami!?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami appears as a spirit; background darkens)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Clean your room!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "God damn it, you never help me, EVER!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to a robotic bug on the windowsill)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(offscreen, loud) Why isn't anybody killing Yamcha?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Rex and Weevil spying on Yugi and his friends from a bush)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uhuhuhuhuh. I don't know what this \"Yamcha\" is, but it sounds like a reference."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah, heheheheh. References suck."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "(puts his headset away) I can't believe Pegasus is gonna give those buttmunches a bunch of rare cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Woah! Heheheheh. I just got, like, an idea, or something."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "You're sure it's not a fart?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "I think I know the difference between a fart and an idea. Heheheheh. We should, like, follow those guys. So we can get rare cards too, and then we'll score."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Yeah. Chicks love dudes who think about card games all the time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah. (his glasses glint as he laughs) Hey, Rex. I got another idea."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uhuhuhuhuh. What is it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Weevil farts)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Um, never mind."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to temple)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(singing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "When you're all down to the hill,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "where he come fwom we will know..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(speaking) Aw wight, douchebags. I'm sick and tired of us not being on top. Where we gon' be?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Sir! On top, sir!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "That's wight, the tippy-top, mayn! So in order to wefocus our effowts and weally take charge, I'm gonna wank all of you wight now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "You're going to WHAT us?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "I wonna wank you! Aich of you! One at a time! Though I weserve the wight to make you guys pair off and wank each other later."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "I already had a wank in a bush!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Why you being pwivate with your wanking, mayn? We SHARE here!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "I was lonely!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Okay, you! The big gaaah! What's your name?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Rafael."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Okay, Wafael. Fwom now on, you will be my number 1 wanked mayn. If I eva' need to handle something hawd, I will come wight to you. 'Cause of how highwy I wank you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "You outwank everyone else here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Thank you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "The west of you, go forth, and put my pwans into action, man! And then I MIGHT consider we-wanking you. By odah of dyk sawze."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "These meetings get f*cking weird."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Pegasus' personal compound)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Oooh! I'm going to see Yugi-boy again! I haven't been this excited for a reunion since the Spice Girls in 2007!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "MAI (voiced by BoobsMcBalrog): Speaking of reunions, how would you like to test out MY girl power?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Oh no, it's Baby Spice! My least favorite Spice Girl! The horror! The un-fabulousness!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Joey's apartment; Joey is calling Serenity)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "That's right, Serenity! We're going to America!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "(on the phone) I thought we lived in America."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh. Right. Yeah, I mean, we're flying FROM America, TO America. 'Cause that's where we live."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Where are you going?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[actual 4kids dialogue]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Somewhere in California."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "That's not very helpful."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Serenity, how much more specific can I get? (speaking slowly) Somewhere, in California."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "But WHERE?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "SOME-where."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Why won't you tell me where you're going?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I just did! Hey, I wonder how Tristan's getting on? You know, what with his severe phobia of packing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Tristan at his house; he screams as he struggles to pack his things)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to game shop; Yugi is packing his things)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well, my luggage is full of magical Egyptian artifacts and leather outfits. I'm sure that won't raise any red flags during airport security."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi. Something is weighing heavily upon my soul."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "What is it, Pharaoh? The fate of the world rests in our hands? You're worried about the safety of our friends? You think we can't overcome this challenge?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No, I was just gonna ask if I could have the window seat."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You don't even have a body—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, but if I sit anywhere else, I'm either stuck between two fat guys, or the flight attendants keep waking me up by hitting me in the head with their butts."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Do you know how awful it is to wake up with someone's butt slapping you in the face? Overrated!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Get some rest, Pharaoh. We'll talk about it in the morning."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I wonder if there are card games on the moon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the next day; cut to the airport)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Attendant",
+      "text": "Welcome to the airport! We hope you like having your personal space invaded and being treated like a known criminal! Because that's what we do here!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Attendant",
+      "text": "Also, if you're flying United Airlines, f*ck you! Your flight is CANCELLED! AND I'M GLAD!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Solomon with Yugi and his friends)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Be careful in America, Yugi. I hear their society is so backwards that it revolves around money instead of card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I will show them a better way."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Look at all those fancy boats!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard",
+      "text": "Uh, excuse me, is one of you the main character?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yeah, I'm the main character."
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard",
+      "text": "Your hair checks out. This is the group. Master Pegasus has reserved you all his private jet, which will fly you all the way to somewhere in California."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Joey sitting in one of the seats)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "': How long will it take to get to somewhere?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard",
+      "text": "Somewhere between \"soonish\" and \"later on\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to another guard struggling to lift a bag into the plane's cargo hold)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard 2",
+      "text": "This bag sure is as heavy as two teenage boys! Don't ask me how I know that!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the guard succeeds in throwing the bag into the cargo hold)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "(from inside the bag) Ow!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "(same) Watch it, fartknocker!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard 2",
+      "text": "Hey Glen, this bag just called me a fartknocker!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Glen",
+      "text": "(offscreen) Well, if the shoe fits..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard 2",
+      "text": "Oh, you're so BAD!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "This plan rules! We're gonna score! Heheheheh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uhuhuhuh, yeah. Wait, what if I gotta pee?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "In another few hours, the sun will rise."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "You said \"rise\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the plane has taken off)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Flight Attendant",
+      "text": "Here's your tasteless lukewarm inflight meal."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, it's that stuff that stand-up comedians are really confused about! I laugh when they talk about the food!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the plane lands in California)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[Somewhere in California,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Somewhere in the USA]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Guys, the boat is sinking!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to guards with a car)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard",
+      "text": "Everybody, please get inside."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wooow, a freakin' automobile! Talk about travelin' in style!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Joey, we've traveled by cruise ship and blimp before. Are you REALLY that impressed by a car?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Holy crap, it has wheels and sh*t!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hey, guys, I think we grabbed somebody else's bag. This one keeps giggling to itself and making annoying fart jokes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well, we can't just leave it lying around. We'd better give it to airport security so THEY can leave it lying around."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "AND get really mad at whoever owned the bag for losing it even though it probably wasn't their fault."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(waves his hand) Somebody farted..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to KaibaCorp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Tell everybody that even though my company specializes in giant monsters attacking things, (cut to Kaiba and the PR guy) we had absolutely nothing to do with these giant monster"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "attacks!! Also, fire our PR guy!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Pr Guy",
+      "text": "Eeeh... I'm the PR guy, sir."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well, good, because you're gonna have lots of public relations when you're out there on the street, with the public!! Because FIRED!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(the PR guy leaves) God, firing people makes me feel so powerful. I wonder if I can fire people in other companies."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(starts the answering machine) Mokuba, get the CEO of Stark Industries on the phone! (no response) Mokuba, respond!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Seto, I've been standing here for the last five hours."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Shut up, Mokuba, I'm trying to talk to Mokuba! (tries starting the answering machine) Mokuba! Mokuba, respond! Okay, while that Mokuba slacks off, what do you want, Mokuba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Seto! Some anonymous person is buying all the company's shares, and now owns more than 50% of KaibaCorp!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That makes no sense! What happened to all the other shareholders? (gets on his computer to check the statistics)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Well, you fired most of them."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That doesn't sound like me. Hang on, let me talk to Mokuba about it. (tries the answering machine again) Mokuba! Mokuba, respond! He's usually so efficient, I don't get it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(phone rings) Ah, this is probably Yugi calling to tell me that I actually won Battle City and that he owes me, like, all of his trading cards!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "You say that every time the phone rings."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(picks up the phone) Yugi! I knew this day would come!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "(on TV) Kaiba-boy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Pegasus-man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "I suppose you're wondering who just bought the majority of your company's shares."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Was it... Yugi?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "No, silly-billy, it was me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That was gonna be my third guess."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Who was your second?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "...Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "That's right, Kaiba. I'm basically in charge of your company now. Remember in Season 1 where I was trying to do that, and had to resort to kidnapping?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "It turns out I could have just done this."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Are you out of your mind, Pegasus?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "If you want to get your shares back, you'll come to my castle and Duel me for them!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I knew it! This is just some lame attempt to get me to come see you so you can hit on me with a bunch of cheap innuendos, isn't it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Perish the thought, Kaiba-boy! This is a perfectly innocent card game challenge."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Seriously?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Seriously."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You promise there won't be any flirting?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Boy Scout's honor, Kaiba-boy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well, then. Okay, I accept your challenge!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Then, I'll see you later, Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "See you then, for our totally innocent and not at all creepy, perverted Duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(beat)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "We gonna f*ck."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "GOD DAMN IT, NO!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(ending; \"Say You'll Be There\", by the Spice Girls plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Spice Girls",
+      "text": "I'm giving you everything All that joy can bring This I swear (I'll give you everything)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[If you're looking for the new episode,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "it's Somewhere in California]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[You can help us make more content at"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "www.patreon.com/littlekuriboh"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "or by continuing to be awesome!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Thanks!]"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_shop"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(singing to \"Thrift Shop\" by Macklemore & Ryan Lewis)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(stinger; cut to game shop at season 1)",
+      "text": "I'm gonna trade some cards,"
+    },
+    {
+      "type": "talk",
+      "speaker": "(stinger; cut to game shop at season 1)",
+      "text": "Only got twenty million dollars in my pocket."
+    },
+    {
+      "type": "talk",
+      "speaker": "(stinger; cut to game shop at season 1)",
+      "text": "I'm gonna Summon,"
+    },
+    {
+      "type": "talk",
+      "speaker": "(stinger; cut to game shop at season 1)",
+      "text": "Lookin' for a Blue-Eyes,"
+    },
+    {
+      "type": "talk",
+      "speaker": "(stinger; cut to game shop at season 1)",
+      "text": "This is Seto Kaiba.﻿"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Hey big bro, can we go thrift shopping?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Shut up, Mokuba."
+    },
+    {
+      "type": "talk",
+      "speaker": "(stinger; cut to game shop at season 1)",
+      "text": "(bloopers)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[Blooper 1]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Some anonymous person is buying all the company's shares, and now owns more than 50% of 50%!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[Blooper 2]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Oh, no! It's Baby— (coughs) Sorry. Ugh...oh, dear."
+    },
+    {
+      "type": "talk",
+      "speaker": "(stinger; cut to game shop at season 1)",
+      "text": "4x03"
+    }
+  ]
+}

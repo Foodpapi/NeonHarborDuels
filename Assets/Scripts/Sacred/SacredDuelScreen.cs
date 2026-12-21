@@ -182,7 +182,28 @@ namespace NeonHarbor.Sacred
             openingShield=UIFactory.CreatePanel(root,"TurnOrder",new Color(0,0,0,.58f));
             contextPanel.transform.SetAsLastSibling();
             ShowOpening();
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+            if(DebugTools.DeckDebugAccess.Enabled) DebugTools.DeckDebugMode.ActiveDuel=this;
+#endif
         }
+
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        internal void WinForPlaytest()
+        {
+            if(!DebugTools.DeckDebugAccess.Enabled || shutdown || endFired) return;
+            engine.Winner=Human;
+            engine.GameOver=true;
+            if(isRpg) Finish();
+            else
+            {
+                DebugTools.DeckDebugMode.ActiveDuel=null;
+                openingShield.SetActive(false);
+                contextPanel.SetActive(false);
+                promptPanel.SetActive(false);
+                Refresh();
+            }
+        }
+#endif
 
         readonly GameObject openingShield;
         readonly NeonHarbor.Duel.OpeningThrow opening=new NeonHarbor.Duel.OpeningThrow();
@@ -1142,6 +1163,9 @@ namespace NeonHarbor.Sacred
         {
             if (endFired) return;
             endFired = true;
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+            if(DebugTools.DeckDebugMode.ActiveDuel==this) DebugTools.DeckDebugMode.ActiveDuel=null;
+#endif
             var cb = onEnd;
             onEnd = null;
             if (!engine.GameOver && cancel != null) cancel();

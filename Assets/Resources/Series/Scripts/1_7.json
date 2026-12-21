@@ -1,1 +1,587 @@
-{"id": "1_7", "machine": 1, "episode": 7, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Attack from the Deep", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 7. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Attack from the Deep\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Attack from the Deep"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_7",
+  "machine": 1,
+  "episode": 7,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Attack from the Deep",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 6,
+  "abridgedTitle": "Everybody Hates Mako",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Actually, I do smoke marijuana. It's good stuff!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "On the beach"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It sure was nice of you to share your fish with us, Mako."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "Haha! Don't worry, my friends, there's plenty more where that came from!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "We should probably get going."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "Leaving so soon, are you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What a swell guy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I like that he doesn't wear a shirt."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "(throws a harpoon at Yugi) Heyaa!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Ahh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Holy [bleep] on a [bleep] sandwich!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Did-- did you just throw a harpoon at me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "I-- I didn't want you to leave... and I wasn't sure how else to get your attention."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Just ask! Just say \"Hey Yugi, could you stay a little longer?\" Don't lob a freaking harpoon at me! Seriously, that's like the rudest thing ever!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "Hey Yugi! Could you stay a little longer? Maybe-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well it isn't going to work now, not after you almost skewered me.."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "I'm not entirely sure what to say."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Maybe it'd be best if we just left."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "No hard feelings about the harpoon incident, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Get bent, ya freaky fish guy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "I am not a freaky fish guy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Mako's a freaky fish guy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "At least the ocean will never leave me, right ocean?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Pause"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "Why don't you ever answer me, ocean?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Title sequence plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Pegasus' castle. The Mission: Impossible theme plays, and Mokuba is escaping form a window."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(Falls) I probably should have thought this through! Ooh!- oh!- my back!- ow! Man, I sure am glad I'm a cartoon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Woods"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "That Mako guy was a f***ing psycho!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It's enough to make you appreciate that Pegasus fella!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "(holding a kid) Attention Duelists! My hair is assaulting you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I'm actually going to do something for once! (grabs Kemo and throws him) My voice gives me super strength!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "(lands and attacks with a flying kick) Yes, but my hair gives me the power to defy gravity!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(knocked down) Oh the humanity!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "I somehow found out that this kid doesn't have any star chips, so I'm going to throw him off the island."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Cool, let's go watch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "(throws the kid into a boat) Get in there, you little runt."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Hey, heh-heh, don't rock the boat, buttmunch."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kid",
+      "text": "But I didn't lose my star chips, they were stolen from me! I swear it on the life of my pink shirt!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Don't worry, we'll get your star chips!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kid",
+      "text": "You'll bring them back to me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I never said that!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(bursts out from the bushes) Thanks to this awesome disguise, you'll never be able to figure out my identity!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, it's Kaiba's shrill voiced little brother."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "You'll pay for what you did to my big brother, Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Seto! What's wrong?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "They wrote my character out of the show, Mokuba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "No way! But you're Yugi's arch rival!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And I haven't been in a single episode since he defeated me. Since he's the star, he thinks he can hog all the screentime to himself. I mean, just look at Bakura."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Who the hell is Bakura?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Precisely. Now, I'm going to hide in some undisclosed location. You stay here and guard my multi-million dollar company while I'm gone. 'Kay thanks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "But Seto, what if an evil group tries to take over while you're missing?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh come on, Mokuba, what are the odds of that happening?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "So let me get this straight, gentlemen. Now that Kaiba-boy has gone missing, your evil group wishes to seize control of his company?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Big 5",
+      "text": "That is correct!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I f***ing knew it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "End flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "For the love of Isis, are we going to duel, or are we going to stand around having flashbacks?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Thanks to you, Pegasus abducted me! And my brother's company is about to be taken over by corporate suits!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "...all because I beat him in a card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "That's right!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You're some kind of moron, you know that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "A moron who's got all your star chips! (He steals Yugi's star chips)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Damn that kid moves fast!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Stealing makes everything better!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wait, Mokuba! You mustn't do this thing! Think - what would your brother say if he saw you now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(in Mokuba's mind) Well done, Mokuba! Now steal something from Joey too."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Ok, but what would he say if he wasn't a complete douche bag?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "You're right, Yugi! I'll return all the star chips. Just as long as you let my brother back on the show."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's fine by me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "And maybe you could give Bakura a bigger role too."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't push your luck, kid!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I've designed these new hologram doohickeys so they'll help me defeat Yugi. I'm sure the cold hand of science will be able to overcome his magical powers."
+    },
+    {
+      "type": "talk",
+      "speaker": "In Kaiba's hiding place",
+      "text": "Pegasus' goons appear"
+    },
+    {
+      "type": "talk",
+      "speaker": "Goon 1",
+      "text": "Don't move a muscle or we'll shoot you with our invisible guns!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'm too rich to die! (jumps out the window)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Goon 2",
+      "text": "There's no way he could have survived that fall."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Actually, I seem to be okay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Goon 2",
+      "text": "Nope, he's definitely dead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You guys are idiots."
+    },
+    {
+      "type": "talk",
+      "speaker": "Goon 2",
+      "text": "At least we're not dead! Like you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You'd better not be stealing my deck up there!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Goon 2",
+      "text": "(steals his deck) He won't be needing this, now that he's deceased."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "We brought the star chips!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "(knocks the out of his hand) Rejected! (Grabs Mokuba) I'm glad I took all those child-grabbing classes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Unhand him, you nameless henchman!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "Meet me at the dueling field in a few hours and we'll discuss it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duelist Kingdom, near the boat",
+      "text": "The text \"time passes...\" appears on screen and Jeopardy! 'Think!' music plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duelist Kingdom, near the boat",
+      "text": "At the dueling field"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "Attention, Duelists! I'm still not going to unhand him!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What a pointless interlude!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Wait, guys! That looks like Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "This time, Yugi, you don't stand a ghost of a chance!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duelist Kingdom, near the boat",
+      "text": "\"TO BE CONTINUED...\" appears at the bottom of the screen"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Oh no! He has even less personality than before!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duelist Kingdom, near the boat",
+      "text": "Fade to black"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kid",
+      "text": "I sure hope Yugi brings my star chips back soon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Shut up and row, dumbass. Heh-heh-heh."
+    },
+    {
+      "type": "talk",
+      "speaker": "On the boat, out at sea",
+      "text": "End. The Hues Corporation song \"Rock the Boat\" plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[tune in next week for the long awaited Yugi vs Kaiba rematch. kinda. well, not really.]"
+    },
+    {
+      "type": "talk",
+      "speaker": "On the boat, out at sea",
+      "text": "Stinger"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "My name is Marik!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "I don't care."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "What if I told you I had exclusive knowledge of certain secrets?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "I don't care."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Once I possess what I desire, the Millennium Rod will mean absolutely nothing to me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "(dramatic pause) I don't care."
+    },
+    {
+      "type": "talk",
+      "speaker": "On the boat, out at sea",
+      "text": "1x06"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Mako Tsunami",
+      "rivalPreset": "synthetic",
+      "deck": "king"
+    }
+  ]
+}

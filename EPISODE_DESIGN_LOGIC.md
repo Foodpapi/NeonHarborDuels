@@ -110,3 +110,15 @@ This shortened example shows the supported scene types. Read the full episode fo
 - Play from the previous ending. Pause before and after each result. Lose, withdraw, win, reverse, save and reload. Check that another matchup stays locked until its own win.
 - Test the story duel with both deck choices. Check win, loss and withdrawal independently. Verify the last line, the next episode's starting location and a single award.
 - Run SimulationTests and YugiWorldTests. Report compilation, standalone tests and actual Unity playtesting separately.
+
+## Staging imported Machine 1 episodes
+
+Keep user scripts intact. The separate staging track lives in Assets/Resources/Series/Blocking.json. Regenerate it from the repository root with `python -B StageMachineOne.py` after updating routes or dialogue. A route starts with the first set and lists later source indexes and places. Count from zero, including original travel, memory and duel entries. Each past interval includes its start and excludes its end. Give interrupted memories separate intervals. Provide a viewpoint after the place when a character experienced the event.
+
+For example, Episode 3 uses `90-93:park:Joey` to let the player walk through Joey's memory with Serenity. On return to the same location the runtime restores the prior position when free. An ordinary location change has an exit on the right. Use E beside the highlighted character or prop. In the sea sequence, grab the life ring and reach Joey. Verify the saved map, viewpoint and story index after leaving mid-flashback.
+
+EpisodeStage.cs constructs sets at runtime. SeriesWorldScreen.StageEpisode preserves the imported duel order and replaces old travel instructions. Custom props and sprites use the Domino sheet, fan-art rows and code-drawn pixel art. Check location assignments, speaker aliases, flashback boundaries and inferred conversational stops by hand after script edits. A changed scene count disables that episode's track until regenerated. Equal-length edits still require review. Test new and migrated saves in Unity.
+
+## Synopsis adaptation
+
+Use [LK_STANDARD.md](LK_STANDARD.md) for the writing matrix, voice rules, worked example and 86 close readings. Use [LK_Explorer.html](Docs/LK_Explorer.html) to inspect the evidence and prepare a beat sheet.

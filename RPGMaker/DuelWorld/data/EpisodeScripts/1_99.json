@@ -1,1 +1,913 @@
-{"id": "1_99", "machine": 1, "episode": 99, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Isolated in Cyber Space — Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 99. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Isolated in Cyber Space — Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Isolated in Cyber Space — Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_99",
+  "machine": 1,
+  "episode": 99,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Isolated in Cyber Space — Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 48,
+  "abridgedTitle": "Penguin Ex Machina",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Flying cards opening)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yu-Gi-Oh! season 3! It's like a fanfic, only written by actual writers!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(In a virtual swamp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Where are we, Pharaoh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I don't know, Yugi. It seems that Team 4Kids have left us stranded here without our friends. And by friends, I mean Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Man, I haven't been this confused since I randomly started speaking with a British accent in episode 6."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Flashback to Episode 6: A harpoon is thrown in front of Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(speaking in a British accent) Bloody 'ell!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TRISTAN: Holy [bleep] on a [bleep] sandwich!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oi, mate, did you just throw a bloody 'arpoon at me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "Umm, I didn't want you to leave—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Shut it, you knobhead! Cor, what a [bleep]in' muppet! Bloody harpoonin' everythin'! I could've got done in there, Right in front a me bird! What a fit bird she is! Bloody 'arpoon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "What the bloody 'ell you playin' at, ya bender?! God save the Queen and all that palaver! Wanker! Tart! Loo! Fish 'n chips! Apples and pears! Fanny! Harpoon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "You are one bizarre little man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(End of flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "For once in my life, I knew what it was like to be Bakura."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Bloody hell!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Title sequence: Yu-Gi-Oh! The Cancelled Series)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "(In Deepsea Warrior's body) Mr. Muto! We meet at last!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Gansley! I'd recognize you anywhere. Even though I've only met you that once and had no idea who you were back then. I suppose you're here to claim my body."
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Gansley",
+      "rivalPreset": "host",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "Yes, but only once I've defeated you in a children's card game!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "But this is a virtual world of your own design! Can't you just throw me into a pit of digital lava? Drop a holographic concrete elephant on top of me? I mean, be creative!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Why does it always have to be EFFING CARD GAMES?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "In this card game, we each pick one monster to act as our Deck Master. But once your Deck Master is destroyed, you lose this game and your body will be mine!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "I think the first thing I'll do is trim that ridiculous hair of yours."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Listen, man! You can threaten me all you like, but lets get one thing straight: Nobody, but ♪nobody♪ [bleep]s with the hair!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(At Virtual orphanage)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Isn't that the orphanage we grew up in, Seto?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Correction, Mokuba: This is where I grew up. You remained relatively the same size."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(They see their younger selves)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Look, Seto! It's Chibi-me and Chibi-you! And you look slightly happier than usual."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto",
+      "text": "Oh, my God! I'm... I'm... CUTE!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(At Noah's lair)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Ah! Home sweet home, eh, Seto? You and your friends will never escape my twisted maze of illusions."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Soon, you'll be face to face with the truth: the truth that I am truly the true successor to the Kaiba Corporation. The trueness of it will be truly truthful."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(At a virtual valley)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Okay, so how did I wind up on Tatooine?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Several Hitotsu-Me Giants appear and attack her, while yelling random complaints)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Troll #1",
+      "text": "PWNED!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Troll #2",
+      "text": "DON'T GO INTO THE CONVENTION!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh, no! I'm being attacked by internet trolls!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Troll #1",
+      "text": "THEY'LL KILL MY ABRIDGED SERIES!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Téa gets cut in the cheek by a piece of flying wood that chipped off the Hitotsu-Me Giant's axe, then runs away)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Troll #2",
+      "text": "PWNED!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Go back to 4chan, you freaks!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Troll #1",
+      "text": "STOP MAKING WEBCOMICS!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Troll #2",
+      "text": "PWNED!!!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I can't believe I've been separated from my soulmate!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Who? The 12-year-old redhead with the awesome rack?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "That 12-year-old redhead with the awesome rack happens to be my future wife!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "We gotta get outta here, dude! I kinda have this disease where if I don't have half-naked girls applied to my body at regular intervals, I die."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Want me to take my top off?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I said half-naked girls."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "How do you know it won't work if you don't try it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Dude! Trust me, I know."
+    },
+    {
+      "type": "talk",
+      "speaker": "(In a hallway inside a virtual manor)",
+      "text": "(Back at Virtual swamp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "Select your Deck Master, Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(looking over his deck, thinking) Hmm! These monsters are indeed strong. Any one of them could prove a formidable ally. (out loud) Oh! Except for Kuriboh! Ha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Imagine if I said I wanted to choose Kuriboh as my Deck Master, eh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That would be absolutely— (Kuriboh jumps out of its card) Oh, crap in the Nile, I just chose Kuriboh as my Deck Master, didn't I?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kuriboh",
+      "text": "Do-da-la-la-la-la-la-la-la-la-la-la-la-la-la-la-la-la-la-la-la!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's an annoying Kuriboh."
+    },
+    {
+      "type": "talk",
+      "speaker": "(In a hallway inside a virtual manor)",
+      "text": "(Back at the virtual orphanage)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "What's happening, Seto?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Somehow, we're being shown memories from our past. This was back when I called you \"Mokie\" all the time. Because apparently, I thought you were named after a fraggle."
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "Mokie! I believe I am experiencing character development!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Mokuba",
+      "text": "Wow, what does that feel like?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "It kinda tingles... From this day forth, I'm going to become a total jerk with a stick up my ass the size of East Texas."
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Mokuba",
+      "text": "I'm little!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "Yes, Mokie. Yes you are."
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "And now, I sacrifice my pawn to summon Ultimate Elemental Hero Ultimately Shining Queen's Pawn! Now I am the Chess Prince!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Wow, Seto! Back then, you took gaming really seriously."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Is that how you address the Chess Prince?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I just thought—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Kneel before the chess master!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(theme music is becoming distorted) Time's running out, dude! I'm losing my grip. I can feel my mojo starting to fade!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Back at the virtual manor's hallway)",
+      "text": "(Tristan is seen holding an axe)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hold on, Duke! With the help of this axe, we'll be sure to find half-naked girls in no time!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Why would an axe help?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Haven't you seen those commercials? Girls love the smell of axe!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "That's a body spray, you dork!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "No, it was definitely a weapon. And the girls were all really hot too!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(theme music becomes more distorted) I can barely hear my theme music!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Here goes nothing. Come and get us, hot teenage girls! Yaaaaaaaaaah! (swings axe into wall) And now I'm stuck."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Back at the virtual manor's hallway)",
+      "text": "(Back at the virtual valley, The Internet Trolls are getting ready to cook Téa in a cauldron)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Trolls",
+      "text": "ONE STAR! DOWN THUMB! ONE STAR! DOWN THUMB! ONE STAR! DOWN THUMB! ONE STAR! DOWN THUMB!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Those trolls abducted me! And now they're going to flame me to death!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Back at the virtual manor's hallway)",
+      "text": "(gets immediately rescued by a penguin via rope)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "And now I'm being rescued by a penguin. That's right. You heard me. A penguin. Geez, this show is turning into a bad Don Bluth movie."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Actually, let me rephrase that: This show is just turning into a Don Bluth movie."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Back at the virtual manor's hallway)",
+      "text": "(Back at the virtual swamp, Yugi vs Gansley)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I summon the Agnostic Celtic Guardian!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Agnostic Celtic Guardian",
+      "text": "I'm not sure what I believe in."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "It's no good, Yugi. With my Deck Master, the Deepsea Warrior, I can reflect your attacks right back at you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, well, with my Kuriboh, I can... (music stops) Umm... What exactly IS your effect, Kuriboh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kuriboh",
+      "text": "La-la-la-la!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(sarcastically) Oh, that's right. Being cute. How very invaluable. Honestly, I might as well have picked Yugi to be my Deck Master."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I said you were cute! It's a compliment. Geez."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(annoyed) YOUR FACE is cute!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(cockily) Yup!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Back at the virtual manor's hallway)",
+      "text": "(Back at the virtual orphanage)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Not long after I became a stick in the mud, The orphanage was visited by the CEO of Kaiba-Corp: Gozaburo Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Orphanage Director",
+      "text": "Ehh, the children are so excited to meet you, Mr. Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "They'll be even MORE excited when they hear I'm tearing this place down to build my very own theme park: Kaiba-land!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Orphanage Director",
+      "text": "Uh, but what about the orphans?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "They don't get a theme park. Think, man. Who would want to go to a place called \"Orphan-land\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "Mokie, I think we just found our meal ticket."
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Mokuba",
+      "text": "Yes! Food! I haven't eaten in days! Those bullies keep stealing my lunch money."
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "It's a figure of speech, Mokie."
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Mokuba",
+      "text": "Oh... Can I eat it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Back at the virtual manor's hallway)",
+      "text": "(Chibi-Kaiba confronts Gozaburo)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "Mr. Kaiba! I challenge you to a game of chess. And if I win, you have to adopt us."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "Why in blazes would I agree to that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "Because if you don't, then I will tell the newspapers that you were scared of playing against a kid."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "Listen, small person. There's no such thing as bad publicity. Isn't that right, other small person?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Orphanage Director",
+      "text": "(scared) Ehh, Yes, Mr. Gozaburo, Sir!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "Sorry for tearing your ears off, by the way. Sometimes I get mad."
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "What if I taunted you by saying \"Bawk! Bawk!\" and making gestures that compared you to a chicken?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "Nooo! Anything but that! You're on, kid. But I should warn you: when it comes to chess, I never—"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Back at the virtual manor's hallway)",
+      "text": "(Game is over, Chibi-Kaiba wins)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "Checkmate!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "Best two out of three?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "You lost!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "But I still have my horsie."
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "It's called a knight."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "Why's the knight a horse?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Chibi-Kaiba",
+      "text": "I'm your son now!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "Horses can't be knights. I mean, that's just silly. Chess is stupid!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Back at the virtual manor's hallway)",
+      "text": "(Outside Virtual manor, Tristan and Duke escaped by breaking through the wall)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Here's Johnny!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "So, where did all the girls go?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Gee, I don't know, maybe you scared them off with all your CONSTANT BITCHING, DUKE!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Back at the virtual manor's hallway)",
+      "text": "(Back at the virtual swamp, Yugi vs Gansley)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "You've lost, Yugi! Your little Kuriboh was fun for a while, but now he's worn out his welcome."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "This little Kuriboh holds more power than the whole of Team 4kids combined! And I'll prove it! Kuriboh! Activate super-chibi-kawaii-desu-moe-mode!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Back at the virtual manor's hallway)",
+      "text": "(\"Always\" by Erasure begins playing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kuriboh",
+      "text": "Do-da-la-la-la-la-la-la-la-la-la-la-la-la-la-la-la-la-la-la-la!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And now I activate [http://games.adultswim.com/robot-unicorn-attack-twitchy-online-game.html Robot Unicorn attack]! Go mighty Unicorn!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Cross the rainbow bridge and attack his Life Points directly!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "[http://www.youtube.com/watch?v=OQSNhk5ICTI Noooo! It's a full rainbow! Oh, my God! It's a- It's a double rainbow! All the way! So intense! Ahhhh!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Back at the virtual manor's hallway)",
+      "text": "(Robot Unicorn stabs Gansley and obliterates him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What a digital dummy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kuriboh",
+      "text": "La-la-la-la!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What's that, Kuriboh? Téa's been kidnapped?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kuriboh",
+      "text": "La-la-la-la-la-la-la-la-la-la!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "By internet trolls?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kuriboh",
+      "text": "La!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And little Timmy got stuck down a well?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kuriboh",
+      "text": "Do-da-la-la!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "We had best go and rescue them!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kuriboh",
+      "text": "La-la-la-la-la-la-la-la-la-la!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(unenthusiastically) No. No, I don't love you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kuriboh",
+      "text": "(sadly) La..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Back at the virtual manor's hallway)",
+      "text": "(Back at Noah's lair)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Quip while you can, Yugi. You're just delaying the inevitable. Victory is still well within my grasp. Ahhh, I feel like celebrating. Initiating disco mode! Ha-ha-ha-ha-ha-ha-ha-ha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Back at the virtual manor's hallway)",
+      "text": "(Ending: C+C Music Factory's \"Gonna Make You Sweat (Everybody Dance Now)\" plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[special guest star [http://www.youtube.com/user/AntfishTAS Antfish] as Gozaburo Kaiba!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Back at the virtual manor's hallway)",
+      "text": "(Stinger)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "And we're going to California and Texas and New York! And we're going to South Dakota and Oregon and Washington and Michigan! And then we're going to Washington, D.C."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "to take back the White House! Yeeeeeaaaaaargh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Back at the virtual manor's hallway)",
+      "text": "(Post-Ending: Kirbopher & ShadyVox as the bitching internet trolls)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Troll #1",
+      "text": "WORST EPISODE EVER!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Troll #2",
+      "text": "YEAH, HE JUST DOESN'T CARE ANYMORE!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Troll #1",
+      "text": "HIS THINGS WERE BETTER WHEN THEY WERE LIKE FIVE MINUTES LONG!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Troll #2",
+      "text": "THEY SHOULD ONLY BE THREE MINUTES LONG!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Troll #1",
+      "text": "NARUTO ABRIDGED IS SO MUCH BETTER, GOD!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Troll #2",
+      "text": "WHY DOES HE KEEP PUTTING OTHER VOICE ACTORS IN THE SHOW?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Troll #1",
+      "text": "THAT [http://www.youtube.com/user/Kirbopher15 KIRBOPHER] GUY IS SUCH A BITCH! AUGH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Troll #2",
+      "text": "WHY IS IT DIFFERENT?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Troll #1",
+      "text": "NO MORE DIFFERENT!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Troll #2",
+      "text": "I DO NOT LIKE DIFFERENT!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Troll #1",
+      "text": "DIFFERENT BAD!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Troll #2",
+      "text": "ME HATE DIFFERENT!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Troll #1",
+      "text": "WHY DID YOU CHANGE?! WHY?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Internet Troll #2",
+      "text": "I'M GOING TO UNSUBSCRIBE IF THIS HAPPENS AGAIN! ...PWNED!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Back at the virtual manor's hallway)",
+      "text": "3x02"
+    }
+  ]
+}

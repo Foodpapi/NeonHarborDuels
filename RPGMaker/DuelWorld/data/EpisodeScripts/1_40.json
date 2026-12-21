@@ -1,1 +1,585 @@
-{"id": "1_40", "machine": 1, "episode": 40, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Aftermath", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 40. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Aftermath\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Aftermath"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_40",
+  "machine": 1,
+  "episode": 40,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Aftermath",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 19,
+  "abridgedTitle": "Jagshamesh!",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yu-Gi-Oh! is filmed on location with the men and women of the Domino City Police Department."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Pegasus' Room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "I can't believe I failed. All I wanted to do was steal an ancient Egyptian artifact, seize control of a billion-dollar company, and resurrect my dead wife."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "And I would've gotten away with it, too, if it weren't for those meddling--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't you even THINK about making a Scooby-Doo reference!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "What do you want, Bakura? Can't you see I'm feeling distinctly unfabulous?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I want your Millennium Eye, so I'm challenging you to a Shadow Game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "But I don't have any cards!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Cards? Where we're dueling, we don't need cards! We're going to do battle with ancient Egyptian laser beams!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(His Millennium Ring starts shooting lasers at Pegasus, who follows suit with his Millennium Eye; [http://www.youtube.com/watch?v=JIXUnCR8vIA#t=1m06s \"The Deliverer\"] from Xena,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Warrior Princess plays in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Subtitle",
+      "text": "(appears on bottom of screen): THIS ISN'T A JOKE - IT REALLY HAPPENS"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Yami Bakura wins"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, Pegasus, remember how I said I was going to kill you last?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "That's right, Bakura, you did!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I LIED!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "No! Don't take my Millennium Eye! It goes so well with my outfit! (popping noise, screen goes black) Ahh! That's the wrong eyeball, you fool!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh...sorry. (popping noise)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "That's much better."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Title Sequence"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Dungeon"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey, Croquet. What happened to Pegasus?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Croquet",
+      "text": "Mr. Pegasus is feeling under the weather."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "He looks kinda dead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Croquet",
+      "text": "Well he's not! Now excuse me, I have to go sandpaper my throat."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I can't believe Pegasus is dead!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "He died as he lived: draped in the arms of another man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Let's go snoop through his things."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Pegasus' Room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Man...that is one girl I'd like to play card games with -- and by play card games I mean have sex."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Pretty!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Look, it's Pegasus' blog! Reading this should allow the writers to fill in a bunch of plot holes! (reads) January 12th. Mood - fabulous. Darling Cecelia, I still remember the..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(Pegasus's voice takes over)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "(voiceover) ...first day we met. You were the second most beautiful person I'd ever laid eyes on. The first was me of course. We fell in love instantly and decided to get married."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Then when we were standing at the altar, something very unexpected happened. You exploded. Yeah...that was kinda weird."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "In my grief, I took a trip to Egypt, because that's what people do when they're grieving -- they go to Egypt."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Little did I know my destiny was waiting for me right around the corner."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "(speaking with Borat's voice) Jagshamesh! My name is Shadi. And in my country of Egypt, we no longer use slave to build pyramid. Now we make women do it instead. Is nice."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "If you come with me, I will show you why I hang doughnuts from my ears."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "(voiceover) I followed him into an underground chamber filled with ancient artifacts."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "Jewish peoples are always trying to come in here and steal my Millennium Items. Since you are not Jew, I will let you have this one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "It will grant you the power to see into people's minds. Is nice."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "(voiceover) The Millennium Eye gave me the power to see into the world beyond. At long last I was reunited with you, my love. I thought my dreams had finally come true."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "But then you exploded again. You really need to stop doing that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "End Flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "It says here that Pegasus found a way to bring Cecelia back from the dead using the Millennium Items and KaibaCorp's virtual technology."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Man, I've read fanfics that make more sense than this crap!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Look, Pegasus must've released Grandpa's soul. This is super special awes--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(goes downstairs) Would you stop sayin' \"super special awesome\"? It stopped being funny fifteen episodes ago."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Stairs to Pegasus' Room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(chases after Joey) Oh you did not just say that. Get back here! Nobody disses my catchphrase. (Shadi appears) Huh? What the hell's going on?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "(thinking) There has been a great disturbance. Someone has stolen a Millennium Item. It was probably this little Jew boy. He must be hiding his horns underneath all that hair."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "I will use my Millennium Key to probe his mind. (puts key on Yugi's forehead, turns repeatedly, but it makes sounds of a car engine unable to start) Just give me a minute."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Inside Yugi's Mind"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "(thinking) Wah-wah-wee-wah. The Jew's mind has been divided into two separate chambers. One looks like it belongs to a little boy -- a very untidy little boy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "If he lived in my homeland of Egypt, he would be stoned to death for his insolence. This other room is very mysterious. It gives me funny feeling in my khram."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Who the devil are you supposed to be?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "Jagshamesh! My name is Shadi. I'm here to persecute those who would steal my Millennium Items."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Um... ok."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "I like you, do you like me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No. Look, I didn't steal anything. But if it will set your mind at ease then have a look around. By the way, have you ever seen Labyrinth?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "No, why?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No reason. (Shadi explores the maze. \"Magic Dance\" by David Bowie plays.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Don't worry, I'll save you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "(thinking) This little boy has saved me. Perhaps he is not as Jewish as I had first suspected."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "What is this place?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "Five thousand years ago, Egyptian kings played a game of great and terrible power. These shadow games were played with real monsters and real magic."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "But these games erupted into a war that threatened to destroy the world. And so all the monsters were locked away, inside these stone tablets."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Are you trying to tell me this show actually has a plot? (Dark Magician appears)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "Oh, no! You have angered the Dark Magician! Our only hope is to summon the Blue-Eyes White Dragon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "No, don't!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "Why not?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "That's Kaiba's monster, I'm not gonna let myself get saved by that. Dark Magician! You are not a gun! You are who you choose to be! Now choose! (Dark Magician puts staff down)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "(thinking) Wah-wah-wee-wah. This little boy and his obscure movie reference has saved us both! He must be the one the prophecy spoke of."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Stairs to Pegasus' Room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "I apologize for screwing with your head. It turns out that you are the chosen one. Now I must return to Egypt, even though I have not found the one who stole my item."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "Remember, the fate of the world rests on your tiny little shoulders. Dziękuję!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Mokuba! Can you hear me? Wake up!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Uh...Who the hell are you? Are you the angel of death?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Aw, isn't that cute, Mokuba thinks he's dead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Croquet",
+      "text": "Yugi Muto. You are now officially King of Card Games. As winner of the Duelist Kingdom tournament, I bestow upon you this extremely girly card. Also here's three million dollars."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yoink! (takes money)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Now you can pay for your sister's operation!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Screw my sister, I have money!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Croquet",
+      "text": "You each have five minutes to get off the island before we release the hounds."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Big brother! Where are you? I'm starting to develop abandonment issues!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, face it kid, Kaiba never loved you. (Kaiba appears at doorway)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Uh... Seto! It's you! And you're smiling! (crying) Stop smiling, big brother, it's really creepy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Kaiba's smiling! That's the most disturbing thing I've ever seen."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Whenever Kaiba smiles, a puppy dies."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yugi, because of the circumstances, our last duel was not conclusive. Perhaps the next time we duel we will finally learn which of us is truly superior."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "In case you haven't noticed, I'm the King of Card Games. And besides, I already beat you in the first episode."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What's your point?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "My point is, you're never going to beat me. So just get over it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I hate you so much. Come on, Mokuba, we're going to have our own tournament. With blackjack. And hookers. In fact, forget the tournament."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well done, Yugi. We saved the world. And more importantly, we rubbed it in Kaiba's face."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yeah, by the way, who the hell are you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I have had many names. Once, I was known as Pharaoh. Then I was known as the artist formerly known as Pharaoh. But you can call me Yami."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I thought your name was Ate--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Shhh. Don't spoil it now!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I just realized! Now that the tournament's over, we have to go back to school!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "NOOOOOOOOOOOOOOOO--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "Ending: David Bowie's \"Magic Dance\" plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Subtitle",
+      "text": "[say g'bye to duelist kingdom]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "Stinger"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's time to du-du-du-du-dudududududududududududududu--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "STOP!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "(crickets chirping)"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_hospital"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Quick! Someone fetch a bed pan! Oh, too late."
+    },
+    {
+      "type": "talk",
+      "speaker": "Post-ending: Hospital Room",
+      "text": "1x19"
+    }
+  ]
+}
