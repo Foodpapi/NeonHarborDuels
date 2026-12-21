@@ -171,16 +171,17 @@ namespace NeonHarbor.Series
             box.offsetMin = Vector2.zero;
             box.offsetMax = Vector2.zero;
 
-            Label("PauseTitle", "YUGI MUTO  /  MACHINE 1", 42, new Color(1f, 0.84f, 0.4f), TextAnchor.MiddleCenter,
+            Label("PauseTitle", "YUGI MUTO", 42, new Color(1f, 0.84f, 0.4f), TextAnchor.MiddleCenter,
                 0f, 280f, 76f, 800f, pausePanel.transform);
             MakeButton(pausePanel.transform, "Resume", "Resume", 460f, 58f, 0f, 180f, () => TogglePause(false));
             MakeButton(pausePanel.transform, "Deck", "Edit my deck   F8", 460f, 58f, 0f, 100f, () => { });
-            MakeButton(pausePanel.transform, "Leave", "Leave machine  -  back to Nico", 460f, 58f, 0f, 20f, LeaveMachine);
+            MakeButton(pausePanel.transform, "Leave", "Leave machine", 460f, 58f, 0f, 20f, LeaveMachine);
             MakeButton(pausePanel.transform, "Quit", "Quit game", 460f, 58f, 0f, -60f, game.Quit);
             pausePanel.SetActive(false);
         }
 
         // ---------------------------------------------------------------- map
+
 
         void LoadMap(string id, int spawnX, int spawnY)
         {
@@ -244,6 +245,7 @@ namespace NeonHarbor.Series
         {
             while (true)
             {
+                if (!root.gameObject.activeInHierarchy) { yield return null; continue; }
                 HandleInput();
                 if (!Busy) Move(Time.deltaTime);
                 Draw();
@@ -364,8 +366,8 @@ namespace NeonHarbor.Series
             if (!s.HasFlag(Flag("joey"))) goal = "Episode 1  /  Talk to Joey in class";
             else if (!s.HasFlag(Flag("kaiba"))) goal = "Episode 1  /  Speak to Kaiba";
             else if (map.id != "yugi_shop") goal = "After school  /  Walk east to Grandpa's card shop";
-            else if (!s.HasFlag(Flag("grandpa"))) goal = "Episode 1  /  Duel Grandpa at the shop";
-            else goal = "Episode 1 complete  /  Esc - Leave machine to return to Nico";
+            else if (!s.HasFlag(Flag("grandpa"))) goal = "Episode 1  /  Meet Kaiba at the shop";
+            else goal = "Episode 1 complete  /  Talk to Grandpa to continue";
             objectiveText.text = goal;
         }
 
@@ -374,8 +376,8 @@ namespace NeonHarbor.Series
             bool won = SaveData.Current.HasFlag(Flag("joey"));
             var line = new Line {
                 speaker = "Joey Wheeler",
-                text = won ? "Lucky break, Yugi. I'll get you next time - after school, maybe at the shop."
-                           : "Hey, Yugi! Class is over. How about a duel? I've been waiting all day.",
+                text = won ? "My calculator says I won. Hang on. That's the time."
+                           : "I brought forty cards, two pencils and a calculator. If I lose again, I'm challenging you to long division.",
                 options = won ? new[] { "Rematch", "Walk away" }
                               : new[] { "Duel with Yugi's deck", "Duel with my own deck", "Not now" }
             };
@@ -388,12 +390,12 @@ namespace NeonHarbor.Series
 
         void TalkKaiba()
         {
-            bool heard = SaveData.Current.HasFlag(Flag("kaiba"));
+            bool heard = SaveData.Current.HasFlag(Flag("joey"));
             var line = new Line {
                 speaker = "Seto Kaiba",
                 text = heard
-                    ? "So the old man runs a card shop, does he? I'll be there after school. Don't be late, Yugi."
-                    : "Hmph. You and your little card game. Some of us have better things to do.",
+                    ? "Your grandfather has a shop? Finally. A small business I can acquire between algebra and dinner."
+                    : "I'm trying to read. Could you two settle this quietly? Perhaps with a game that requires no shouting.",
                 options = heard ? new[] { "Head to the shop after school", "Stay in class" } : new[] { "Leave" }
             };
             line.show = () => {
@@ -410,7 +412,7 @@ namespace NeonHarbor.Series
         {
             BeginDialogue(new[] { new Line {
                 speaker = "Tea Gardner",
-                text = "Joey's been talking about nothing but that duel all morning. Are you really going to play him?",
+                text = "The school banned gambling. Joey explained that gambling implies some chance of winning. They let him keep the cards.",
                 options = new[] { "I will", "Maybe later" },
                 choose = i => CloseDialogue()
             } });
@@ -422,22 +424,31 @@ namespace NeonHarbor.Series
             if (!kaiba)
             {
                 BeginDialogue(new[] { new Line {
-                    speaker = "Sugoroku Mutou",
+                    speaker = "Solomon Moto",
                     text = "Home already, Yugi? Tell me about your day. There's always a duel waiting in this shop.",
                     options = new[] { "Leave" }, choose = i => CloseDialogue()
                 } });
                 return;
             }
-            var line = new Line {
-                speaker = "Sugoroku Mutou",
-                text = "Joey told me you won. And that Kaiba boy was asking about my shop. Let me see what you've learned.",
-                options = new[] { "Duel with Yugi's deck", "Duel with my own deck", "Later" }
-            };
-            line.choose = i => {
-                if (i == 2) { CloseDialogue(); return; }
-                StartDuel("grandpa", i == 0);
-            };
-            BeginDialogue(new[] { line });
+            bool played = SaveData.Current.HasFlag(Flag("shopChallenge"));
+            if (SaveData.Current.HasFlag(Flag("grandpa")))
+            {
+                game.ShowSeriesWorld(1);
+                return;
+            }
+            BeginDialogue(new[] {
+                new Line { speaker = "Solomon Moto", text = played
+                    ? "He tore the card, Yugi. I kept the envelope it came in. My friend wrote my name on it. That's the part I can't replace."
+                    : "He offered me a briefcase full of cards. I offered him a receipt for the briefcase. We're still negotiating." },
+                new Line { speaker = "Seto Kaiba", text = played
+                    ? "If you want to file a complaint, my legal department is on the thirty-second floor. I'm right here."
+                    : "There's only room for three copies in a deck. That fourth one was keeping me awake." },
+                new Line { speaker = played ? "Yugi Muto" : "Solomon Moto",
+                    text = played ? "Keep the pieces, Grandpa. I'll make him pick them up." : "Watch closely. I haven't had a rude customer this interesting in years.",
+                    options = new[] { played ? "Yugi's deck" : "Grandpa's deck", "My deck", "Later" },
+                    choose = i => { if (i == 2) CloseDialogue(); else StartDuel(played ? "grandpa" : "shopChallenge", i == 0); }
+                }
+            });
         }
 
         void StartDuel(string who, bool story)
@@ -451,26 +462,27 @@ namespace NeonHarbor.Series
             var template = rivals[who == "joey" ? "academy" : "king"];
             var opponent = new SacredOpponent {
                 id = "yugi_" + who,
-                displayName = who == "joey" ? "Joey Wheeler" : "Sugoroku Mutou",
+                displayName = who == "joey" ? "Joey Wheeler" : "Seto Kaiba",
                 mainDeck = template.mainDeck,
                 extraDeck = template.extraDeck
             };
-            SacredOpponent loan = story ? rivals["king"] : null;
+            SacredOpponent loan = story ? rivals[who == "joey" ? "king" : "menkheru"] : null;
 
             game.StartCampaignDuel(opponent, won => {
-                if (won)
+                if (won || who == "shopChallenge")
                 {
                     var save = SaveData.Current;
-                    int earned = save.HasFlag(Flag(who)) ? 25 : 100;
+                    int earned = !won ? 0 : save.HasFlag(Flag(who)) ? 25 : 100;
                     save.simPoints += earned;
                     save.SetFlag(Flag(who));
                     if (who == "grandpa") save.SetFlag(NeonHarbor.Crown.Simulation.Key(0, 0));
                     SaveData.Current.Save();
-                    ReturnLine = "+" + earned + " DP   " + (who == "grandpa"
-                        ? "Grandpa closes the shop early. The first episode is behind you - and Kaiba is already planning the next one. Esc, then Leave machine, returns you to Nico."
+                    ReturnLine = who == "shopChallenge" ? "Kaiba tears the fourth card in half. Grandpa doesn't look at the card. He's looking at the envelope. Talk to him." :
+                        "+" + earned + " DP   " + (who == "grandpa"
+                        ? "Kaiba picks up both pieces. He leaves without asking for a receipt. Talk to Grandpa to continue."
                         : "You won. Kaiba is still in the classroom - go back and speak to him.");
                 }
-                else ReturnLine = "The memory rewinds. Your cards are safe. Try the duel again.";
+                else ReturnLine = "Your cards are safe. Try the duel again.";
                 game.ShowYugiWorld();
             }, "puzzle", false, loan, "puzzle");
         }
@@ -512,7 +524,7 @@ namespace NeonHarbor.Series
             if (speaker.IndexOf("Joey", StringComparison.OrdinalIgnoreCase) >= 0) return "Joey";
             if (speaker.IndexOf("Kaiba", StringComparison.OrdinalIgnoreCase) >= 0) return "Kaiba";
             if (speaker.IndexOf("Tea", StringComparison.OrdinalIgnoreCase) >= 0) return "Tea";
-            if (speaker.IndexOf("Mutou", StringComparison.OrdinalIgnoreCase) >= 0) return "Grandpa";
+            if (speaker.IndexOf("Solomon Moto", StringComparison.OrdinalIgnoreCase) >= 0) return "Grandpa";
             return "Yugi";
         }
 

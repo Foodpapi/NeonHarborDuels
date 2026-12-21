@@ -105,7 +105,9 @@ namespace NeonHarbor.Sacred
             Plaque("TurnPlate",0,0,172,102);
             oppPortrait = CreateRaw(root, "OppPortrait", actor == null ? SpriteLibrary.Portrait(PortraitKey(this.opponentName)) : Resources.Load<Texture2D>("Crown/Actors/"+actor),
                 new Vector2(110f, 110f), new Vector2(582f, 444f));
-            playerPortrait = CreateRaw(root, "PlayerPortrait", actor == null ? SpriteLibrary.Portrait("player") : Resources.Load<Texture2D>("Crown/Actors/"+(avatar ?? "nico")),
+            playerPortrait = CreateRaw(root, "PlayerPortrait", actor == null ? SpriteLibrary.Portrait("player") : (avatar == "Yugi" || avatar == "Jaden" || (avatar != null && avatar.StartsWith("@"))
+                    ? NeonHarbor.Series.RpgArt.Character(avatar)
+                    : Resources.Load<Texture2D>("Crown/Actors/"+(avatar ?? "nico"))),
                 new Vector2(110f, 110f), new Vector2(-876f, -444f));
 
             codex = CardCodex.Load();

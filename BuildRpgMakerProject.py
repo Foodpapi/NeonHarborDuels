@@ -408,7 +408,7 @@ def shop():
         g[11][x] = 22
     for x in range(7, 13): g[1][x] = 19
     g[7][0] = 23
-    npcs = [dict(id='grandpa', name='Sugoroku Mutou', x=10, y=5, sprite='Grandpa')]
+    npcs = [dict(id='grandpa', name='Solomon Moto', x=10, y=5, sprite='Grandpa')]
     exits = [dict(x=0, y=7, target='yugi_street', spawnX=17, spawnY=7)]
     return g, npcs, exits, (3, 7)
 

@@ -428,7 +428,7 @@ namespace NeonHarbor.Overworld
             return map;
         }
 
-        /// <summary>Sugoroku Mutou's card shop. Grandpa is waiting inside.</summary>
+        /// <summary>Solomon Moto's card shop. Grandpa is waiting inside.</summary>
         public static HarborMap YugiShop()
         {
             var map = FromAscii("yugi_shop", "Domino City  /  Grandpa's Card Shop", new[]
@@ -458,7 +458,7 @@ namespace NeonHarbor.Overworld
             "W::::::::::::::::::::::::::::::::::::::W",
             "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
             });
-            map.npcs.Add(new NpcSpawn { id = "grandpa", name = "Sugoroku Mutou", role = "Grandpa",
+            map.npcs.Add(new NpcSpawn { id = "grandpa", name = "Solomon Moto", role = "Grandpa",
                 x = 20, y = 10, dialogue = "yugi_grandpa", color = new Color(0.66f, 0.5f, 0.78f) });
             map.exits.Add(new ExitZone { x = 1, y = 12, targetMap = "yugi_street", spawnX = 36, spawnY = 12 });
             map.startX = 3; map.startY = 12;

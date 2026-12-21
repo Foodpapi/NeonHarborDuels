@@ -1,0 +1,118 @@
+# Machine 1. Broadcast episode | player side | opposition | opponent deck | player preset
+# One row per match start. Repeated episode numbers play in file order.
+# Episode 1 is staged directly in the school and shop.
+1|Yugi|Joey Wheeler|academy|king
+1|Solomon Moto|Seto Kaiba|king|menkheru
+1|Yugi|Seto Kaiba|king|menkheru
+2|Tea|Joey Wheeler|academy|gia
+2|Rex Raptor|Weevil Underwood|mechanic|academy
+2|Yugi|Maximillion Pegasus|host|king
+3|Rex Raptor|Mai Valentine|performer|academy
+4|Yugi|Weevil Underwood|mechanic|king
+6|Joey|Mai Valentine|performer|academy
+7|Yugi|Mako Tsunami|synthetic|king
+8|Yugi|Mokuba Kaiba|gia|king
+9|Yugi|Kaiba impostor|king|menkheru
+11|Mai|Island challenger|gia|performer
+11|Joey|Rex Raptor|mechanic|academy
+13|Yugi|Yami Bakura|menkheru|king
+14|Mai|Panik|host|performer
+14|Yugi|Panik|host|king
+16|Pegasus|Bandit Keith (flashback)|mechanic|host
+16|Joey|Seto Kaiba|king|academy
+17|Joey|Bonz|menkheru|academy
+19|Yugi and Joey|Paradox Brothers|synthetic|king
+22|Yugi|Seto Kaiba|king|menkheru
+25|Tea|Mai Valentine|performer|gia
+26|Kaiba|Maximillion Pegasus|host|king
+29|Yugi|Mai Valentine|performer|king
+31|Joey|Bandit Keith|mechanic|academy
+33|Yugi|Joey Wheeler|academy|king
+35|Yugi|Maximillion Pegasus|host|king
+41|Yugi|Rebecca Hawkins|gia|king
+43|Kaiba|Virtual guards|mechanic|king
+43|Yugi, Joey and Mokuba|Virtual monsters|host|king
+44|Joey|Mai Valentine|performer|academy
+44|Joey|Sand Stone|host|academy
+44|Yugi and Joey|Virtual patrol|synthetic|king
+44|Yugi, Joey and Mai|Virtual guardians|mechanic|performer
+45|Kaiba|Virtual sentries|synthetic|king
+45|Yugi and friends|The Big Five|boss|king
+46|Joey|Duke Devlin|performer|academy
+47|Yugi|Duke Devlin (dice match adaptation)|performer|king
+50|Yugi|Bandit Keith|mechanic|king
+53|Yugi|Johnny Steps|performer|king
+54|Kaiba|Duel computer|synthetic|king
+55|Joey|Rare Hunter|menkheru|academy
+56|Yugi|Rare Hunter|menkheru|king
+58|Rex Raptor|Espa Roba|synthetic|mechanic
+58|Joey|Espa Roba|synthetic|academy
+60|Yugi|Arkana|menkheru|king
+63|Joey|Weevil Underwood|mechanic|academy
+65|Yugi|Strings|host|king
+68|Yugi and Kaiba|Rare Hunters|mechanic|king
+68|Joey|Mako Tsunami|synthetic|academy
+70|Yugi and Kaiba|Lumis and Umbra|menkheru|king
+75|Yugi|Joey Wheeler|academy|king
+79|Bakura|Bonz|host|menkheru
+80|Mai|Jean-Claude Magnum|gia|performer
+82|Yugi|Yami Bakura|menkheru|king
+86|Joey|Odion|host|academy
+90|Mai|Yami Marik|boss|performer
+93|Kaiba|Ishizu Ishtar|menkheru|king
+96|Bakura|Yami Marik|boss|menkheru
+98|Kaiba simulation|Total Defense Shogun|mechanic|king
+99|Yugi|Gansley|host|king
+102|Tea|Crump|synthetic|gia
+104|Joey|Johnson|performer|academy
+106|Tristan, Duke and Serenity|Nesbitt|mechanic|gia
+108|Kaiba|Lector|synthetic|king
+111|Yugi and Joey|Big Five|boss|king
+114|Kaiba|Noah Kaiba|host|king
+117|Yugi|Noah Kaiba|host|menkheru
+120|Kaiba|Gozaburo Kaiba|menkheru|king
+122|Yugi|Joey, Kaiba and Marik|boss|king
+125|Joey|Yami Marik|boss|academy
+128|Joey|Dream challenger|host|academy
+129|Yugi|Seto Kaiba|king|menkheru
+130|Joey|Dream rival|synthetic|academy
+133|Joey|Young duelist (dream)|gia|academy
+135|Joey|Seto Kaiba|king|academy
+138|Yugi|Yami Marik|boss|king
+144|Joey|Yugi|king|academy
+145|Yugi|Gurimo|host|king
+148|Pegasus|Mai Valentine|performer|host
+149|Kaiba|Alister|mechanic|king
+151|Joey|Mai Valentine|performer|academy
+152|Mai|First challenger (flashback)|mechanic|performer
+152|Mai|Second challenger (flashback)|academy|performer
+156|Yugi|Rafael|menkheru|king
+160|Joey|Rex Raptor|mechanic|academy
+160|Yugi|Weevil Underwood|synthetic|king
+163|Pharaoh|Yugi|king|menkheru
+164|Pharaoh|Orichalcos soldier|host|king
+165|Rebecca and Duke|Valon|mechanic|gia
+166|Kaiba|Alister|mechanic|king
+169|Joey|Valon|mechanic|academy
+172|Joey|Mai Valentine|performer|academy
+174|Yugi|Rafael|menkheru|king
+177|Yugi and Kaiba|Dartz|boss|king
+182|Yugi, Kaiba and Joey|Dartz and the Orichalcos God|boss|king
+183|Yugi and the Pharaoh|Great Leviathan|boss|menkheru
+185|Luke|Duel computer|synthetic|gia
+185|Yugi|Duel computer|synthetic|king
+187|Joey|Solomon Moto|menkheru|academy
+189|Rebecca|Vivian Wong|performer|gia
+189|Rex and Weevil|Zigfried|host|mechanic
+190|Joey|Zigfried|host|academy
+192|Zigfried|Balfry Ginger|mechanic|host
+192|Rebecca|Leon|performer|gia
+193|Yugi|Vivian Wong|performer|king
+194|Kaiba|Zigfried|host|king
+196|Yugi|Leon|performer|king
+196|Leon|Tournament opponent (flashback)|academy|performer
+200|Kaiba|Yami Bakura|menkheru|king
+204|Mahad|Thief King Bakura|menkheru|king
+206|Pharaoh|Thief King Bakura|menkheru|king
+215|Yugi|Yami Bakura|menkheru|king
+221|Yugi|Atem|boss|king

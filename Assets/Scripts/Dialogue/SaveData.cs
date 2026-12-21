@@ -18,6 +18,26 @@ namespace NeonHarbor
         public int parkX, parkY;
         public string machineMap = "yugi_classroom";
         public int machineX = 20, machineY = 19;
+        public class Visit
+        {
+            public string map;
+            public int x, y, episode, scene;
+            public int sceneOrder;
+
+            // Earlier visits counted a removed line immediately after the walk objective.
+            public void UpgradeSceneOrder(int machine, int length)
+            {
+                if (sceneOrder != 0) return;
+                sceneOrder = 1;
+                if (scene <= 1 || episode >= length) return;
+                for (int i=0; i<7; i++)
+                {
+                    int at = i == 0 ? (machine == 1 ? 2 : 1) : length*i/7;
+                    if (episode == at) { scene--; break; }
+                }
+            }
+        }
+        public Dictionary<int,Visit> visits = new();
         public int seriesMachine;
         public string seriesMap = "";
         public int seriesX, seriesY;
@@ -51,6 +71,7 @@ namespace NeonHarbor
             machineMap = "yugi_classroom";
             machineX = 20;
             machineY = 19;
+            visits = new();
             seriesMachine = 0;
             seriesMap = "";
             seriesX = seriesY = 0;
@@ -100,6 +121,7 @@ namespace NeonHarbor
             var data=obj.ToObject<SaveData>();
             data.collection ??= new Dictionary<uint,int>();
             data.deck ??= new List<uint>();
+            data.visits ??= new();
             data.flags ??= new HashSet<string>();
             data.version=CurrentVersion;
             return data;

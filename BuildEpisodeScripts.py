@@ -43,7 +43,7 @@ for m, (key, label, hero, rival, deck) in enumerate(series):
                 {'type': 'duel', 'opponent': rival, 'deck': 'story', 'label': 'Joey Wheeler'},
                 {'type': 'talk', 'speaker': 'Seto Kaiba', 'text': 'Did I hear that right? Your grandfather owns a card shop? I will be there after school.'},
                 {'type': 'walk', 'to': 'yugi_shop', 'label': "Walk to Grandpa's card shop after school"},
-                {'type': 'duel', 'opponent': 'Sugoroku Mutou', 'deck': 'story', 'label': 'Grandpa'},
+                {'type': 'duel', 'opponent': 'Solomon Moto', 'deck': 'story', 'label': 'Grandpa'},
             ]
         else:
             scenes = [

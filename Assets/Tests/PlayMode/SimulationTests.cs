@@ -6,6 +6,56 @@ namespace NeonHarbor.Tests
 {
     public class SimulationTests
     {
+        [Test] public void PreviousCheckpointsRetainTheirDuelAndUpgradeOnce()
+        {
+            var visit = new SaveData.Visit { episode=2, scene=5 };
+            visit.UpgradeSceneOrder(1,224);
+            visit.UpgradeSceneOrder(1,224);
+            Assert.AreEqual(4,visit.scene);
+            var other = new SaveData.Visit { episode=1, scene=3 };
+            other.UpgradeSceneOrder(2,180);
+            Assert.AreEqual(2,other.scene);
+            var last = new SaveData.Visit { episode=180, scene=3 };
+            last.UpgradeSceneOrder(2,180);
+            Assert.AreEqual(3,last.scene);
+        }
+
+        [Test] public void OutsideDuelsAreOrderedAndCannotBeSkippedOrFarmed()
+        {
+            var save = new SaveData();
+            int stage = 0;
+            foreach (int m in new[] { 3, 7, 1, 0, 6, 4, 5, 2 })
+            {
+                Assert.IsFalse(Simulation.OutsideDue(save));
+                for (int n=0; n<Simulation.Length(m); n++) save.SetFlag(Simulation.Key(m,n));
+                Assert.IsTrue(Simulation.OutsideDue(save));
+                Assert.IsFalse(Simulation.ResolveOutside(save,stage,false));
+                Assert.IsFalse(Simulation.ResolveOutside(save,stage+1,true));
+                Assert.IsTrue(Simulation.ResolveOutside(save,stage,true));
+                Assert.IsFalse(Simulation.ResolveOutside(save,stage,true));
+                save = SaveData.FromJson(JsonConvert.SerializeObject(save));
+                Assert.AreEqual(++stage,Simulation.OutsideStage(save));
+            }
+            Assert.IsFalse(save.HasFlag("park.sorn"));
+            Assert.IsFalse(Simulation.ResolveOutside(save,10,true));
+            for (int n=8;n<=10;n++) Assert.IsTrue(Simulation.ResolveOutside(save,n,true));
+            Assert.IsTrue(save.HasFlag("park.sorn"));
+            Assert.IsTrue(Simulation.ResolveOutside(save,11,true));
+            Assert.IsFalse(Simulation.OutsideDue(save));
+        }
+
+        [Test] public void ScriptProgressAndVisitsSurviveMigration()
+        {
+            var save = new SaveData();
+            save.SetFlag("series.2.1");
+            save.visits[3] = new SaveData.Visit { map="world3_1", episode=3, scene=2, x=7, y=8 };
+            save = SaveData.FromJson(JsonConvert.SerializeObject(save));
+            Assert.AreEqual(2,save.visits[3].scene);
+            Assert.IsTrue(Simulation.Migrate(save));
+            Assert.AreEqual(1,Simulation.Progress(save,1));
+            Assert.IsFalse(Simulation.Migrate(save));
+        }
+
         [Test] public void InvitationAndParkSurviveReload()
         {
             var save = new SaveData { invitationLine = 4, parkX = 320, parkY = 233,

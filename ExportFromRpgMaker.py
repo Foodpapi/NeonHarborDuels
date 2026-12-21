@@ -39,10 +39,16 @@ for map_file in sorted((SRC / 'data').glob('Map*.json')):
     world['displayName'] = data['displayName']
     world['width'] = data['width']
     world['height'] = data['height']
+    for gate in world.get('exits', []):
+        x, y = gate['x'], gate['y']
+        world['solid'][y][x] = 0
+        if world['id'].startswith('gx_'):
+            world['tiles'][y][x] = 23
     out = DST_MAPS / (world['id'] + '.json')
     out.write_text(json.dumps(world, ensure_ascii=False, separators=(',', ':')), encoding='utf8')
     index.append(world['id'])
     print('exported', world['id'], len(world['tiles'][0]), 'x', len(world['tiles']))
 
+index.extend(p.stem for p in sorted(DST_MAPS.glob('world*.json')) if p.stem not in index)
 (DST_MAPS / 'index.json').write_text(json.dumps(index), encoding='utf8')
 print('exporter done:', len(index), 'maps')

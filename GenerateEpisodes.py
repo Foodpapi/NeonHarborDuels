@@ -68,11 +68,9 @@ for m, (label, hero, roster) in enumerate(series):
         opponent = roster[n % len(roster)]
         deck = presets[(n // 3) % len(presets)]
         title = "Episode %d — %s" % (n + 1, opponent)
-        opening = ("%s / Episode %d. %s sits down across from %s. The machine hands %s a deck "
-                   "and a name that is not Nico's. %s" %
-                   (label, n + 1, hero, opponent, hero, opening_beats[n % len(opening_beats)]))
-        closing = ("%s wins the duel. %s The next episode is already loading." %
-                   (hero, closing_beats[n % len(closing_beats)]))
+        opening = ("%s / Episode %d. %s sits down across from %s. %s" %
+                   (label, n + 1, hero, opponent, opening_beats[n % len(opening_beats)]))
+        closing = ("%s wins the duel. %s" % (hero, closing_beats[n % len(closing_beats)]))
         lines.append('|'.join((heroes[m], deck, title, opening, closing)))
 
 assert len({row.split('|')[2] for row in lines}) == len(lines), 'titles must be unique'

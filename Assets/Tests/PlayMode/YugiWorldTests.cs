@@ -97,6 +97,52 @@ namespace NeonHarbor.Tests
             StringAssert.Contains("Walk to Chazz Princeton", body);
         }
 
+        [Test] public void EveryMachineHasOpenExits()
+        {
+            var ids = Newtonsoft.Json.JsonConvert.DeserializeObject<string[]>(
+                Resources.Load<TextAsset>("Series/Maps/index").text);
+            Assert.AreEqual(24,ids.Length);
+            foreach (var id in ids)
+            {
+                var map = RpgMap.Load(id);
+                foreach (var gate in map.exits)
+                {
+                    Assert.IsTrue(map.Walkable(gate.x,gate.y),id);
+                    Assert.IsTrue(RpgMap.Load(gate.target).Walkable(gate.spawnX,gate.spawnY),gate.target);
+                }
+            }
+        }
+
+        [Test] public void MachineStoryHasNoOutsideOverlays()
+        {
+            Assert.IsNull(Resources.Load<TextAsset>("Series/Echoes"));
+            Assert.IsNull(Resources.Load<TextAsset>("Series/Traces"));
+            var shop = RpgMap.Load("yugi_shop");
+            Assert.IsTrue(System.Array.Exists(shop.npcs,n => n.id == "grandpa" && n.name == "Solomon Moto"));
+            Assert.IsNotNull(RpgArt.Character("Grandpa"));
+            foreach (var asset in Resources.LoadAll<TextAsset>("Series"))
+                StringAssert.DoesNotMatch(@"\b(Nico|Bellandi|Sorn|Ferryman|Sugoroku|Mutou|Gia)\b",asset.text);
+        }
+
+        [Test] public void EveryBroadcastEpisodeHasContent()
+        {
+            var covered = new System.Collections.Generic.HashSet<int>();
+            int last = 0;
+            foreach (var row in Resources.Load<TextAsset>("Series/Matches").text.Split('\n'))
+            {
+                if (row.Trim().Length == 0 || row.StartsWith("#")) continue;
+                var parts = row.Split('|');
+                Assert.AreEqual(5,parts.Length);
+                int n = int.Parse(parts[0]);
+                Assert.GreaterOrEqual(n,last);
+                last = n;
+                covered.Add(n);
+            }
+            foreach (var row in Resources.Load<TextAsset>("Series/Interludes").text.Split('\n'))
+                if (row.Trim().Length > 0) covered.Add(int.Parse(row.Split('|')[0]));
+            for (int n=1; n<=224; n++) Assert.IsTrue(covered.Contains(n),n.ToString());
+        }
+
         static bool HasNpc(RpgMap map, string id)
         {
             if (map.npcs == null) return false;

@@ -68,6 +68,8 @@ namespace NeonHarbor.Series
 
         public static Texture2D Character(string name, int direction = 0)
         {
+            if (name.StartsWith("@",StringComparison.Ordinal))
+                return Resources.Load<Texture2D>("Crown/Actors/" + name.Substring(1));
             int row = Array.IndexOf(Cast, name);
             string key = "frame/" + name + "/" + direction;
             if (cache.TryGetValue(key, out var result)) return result;
@@ -111,7 +113,7 @@ namespace NeonHarbor.Series
         public static Texture2D Render(RpgMap map)
         {
             if (map == null) return null;
-            bool domino = map.id != null && map.id.StartsWith("yugi_", StringComparison.Ordinal);
+            bool domino = map.tileset == "Domino" || map.id != null && map.id.StartsWith("yugi_", StringComparison.Ordinal);
             Texture2D sheet = domino ? Cached("Map tiles") : Tileset();
             var palette = new Dictionary<int, Color[]>();
             if (sheet == null) return null;
@@ -136,7 +138,7 @@ namespace NeonHarbor.Series
                     }
                     if (domino) continue;
                     int sx = (id % SheetColumns) * t;
-                    int sy = (id / SheetColumns) * t;
+                    int sy = sheet.height - (1 + id / SheetColumns) * t;
                     if (sx + t > sheet.width || sy + t > sheet.height) continue;
                     tex.SetPixels(x * t, y * t, t, t, sheet.GetPixels(sx, sy, t, t));
                 }

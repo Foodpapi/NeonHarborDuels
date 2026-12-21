@@ -37,6 +37,31 @@ namespace NeonHarbor.Crown
 
         public static bool Ready(SaveData save) => Clears(save) == Machines;
 
+        // Each machine can contribute once, regardless of the order in which it is cleared.
+        public const int Championship = Machines + 2;
+        public const int Homecoming = Championship + 1;
+        public static int OutsideStage(SaveData save)
+        {
+            int n = 0;
+            while (n <= Homecoming && save.HasFlag("outside.done." + n)) n++;
+            return n;
+        }
+
+        public static bool OutsideDue(SaveData save)
+        {
+            int n = OutsideStage(save);
+            return n <= Homecoming && Clears(save) >= Math.Min(n + 1, Machines);
+        }
+
+        public static bool ResolveOutside(SaveData save, int stage, bool won)
+        {
+            if (!won || stage != OutsideStage(save) || !OutsideDue(save)) return false;
+            save.SetFlag("outside.done." + stage);
+            if (stage == Championship) save.SetFlag("park.sorn");
+            if (stage != Homecoming) save.simPoints += 150;
+            return true;
+        }
+
         public static int Award(SaveData save, int machine, int episode)
         {
             if (machine < 0 || machine >= Machines || episode < 0 || episode >= Length(machine)
@@ -54,6 +79,9 @@ namespace NeonHarbor.Crown
         public static bool Migrate(SaveData save)
         {
             bool changed = false;
+            for (int m = 0; m < Machines; m++)
+                for (int n = 1; n <= Length(m) && save.HasFlag("series." + (m+1) + "." + n); n++)
+                    if (!save.HasFlag(Key(m,n-1))) { save.SetFlag(Key(m,n-1)); changed = true; }
             if (save.HasFlag("yugi.grandpa") && !save.HasFlag(Key(0, 0)))
             {
                 save.SetFlag(Key(0, 0));
@@ -85,86 +113,8 @@ namespace NeonHarbor.Crown
             "Yugi Muto", "Jaden Yuki", "Yusei Fudo", "Yuma Tsukumo",
             "Yuya Sakaki", "Yusaku Fujiki", "Yuga Ohdo", "Yudias Velgear"
         };
-        // Story-deck loan for the player in each machine. These are approximations from our codex.
-        readonly string[] presets = { "king", "academy", "mechanic", "menkheru", "performer", "synthetic", "host", "gia" };
-        readonly List<string[]>[] episodes = new List<string[]>[Simulation.Machines];
         List<CardDef> stock => SacredRpg.Codex.All;
-        int machine, slot, shopPage;
-        static string report;
-
-        void LoadMachines()
-        {
-            var all = Resources.Load<TextAsset>("Crown/Episodes").text.Split(new[]{'\n','\r'}, StringSplitOptions.RemoveEmptyEntries);
-            int at = 0;
-            for (int m = 0; m < Simulation.Machines; m++)
-            {
-                var list = new List<string[]>();
-                for (int n = 0; n < Simulation.Length(m) && at < all.Length; n++) list.Add(all[at++].Split('|'));
-                episodes[m] = list;
-            }
-            if (Simulation.Migrate(Save)) Save.Save();
-            machine = Mathf.Clamp(Save.simMachine, 0, Simulation.Machines - 1);
-            if (report != null)
-            {
-                message = report;
-                report = null;
-                mode = Mode.Message;
-            }
-        }
-
-        void SelectMachine(int m)
-        {
-            Save.simMachine = m;
-            machine = m;
-            slot = Mathf.Min(Simulation.Progress(Save, m), Simulation.Length(m) - 1);
-            Save.Save(); mode = Mode.Episode;
-        }
-
-        void StartEpisode(bool personal)
-        {
-            if (slot > Simulation.Progress(Save, machine)) return;
-            if (personal)
-            {
-                var reason = LocalLibrary.Validate(Save.deck, SacredRpg.Codex, SacredRpg.Owned);
-                if (reason != "") { message = reason; mode = Mode.Message; return; }
-            }
-            var row = episodes[machine][slot];
-            var template = rivals[row[1]];
-            var enemy = new SacredOpponent {
-                id = "simulation_" + machine + "_" + slot, displayName = row[2],
-                mainDeck = template.mainDeck, extraDeck = template.extraDeck, nativeDeck = template.nativeDeck
-            };
-            var preset = personal ? null : rivals[presets[machine]];
-            game.StartCampaignDuel(enemy, won => {
-                if (won)
-                {
-                    int earned = Simulation.Award(Save, machine, slot);
-                    Save.Save();
-                    report = "+" + earned + " DP   /   " + names[machine]
-                        + (slot == Simulation.Length(machine) - 1 ? " complete" : "") + "\n" + row[4];
-                }
-                else report = "Connection interrupted. No points lost. Retry or switch decks.";
-                game.ShowDuelWorld();
-            }, row[1], false, preset, row[0]);
-        }
-
-        // Temporary duel entry for machines awaiting their walkable maps.
-        void EpisodeUI()
-        {
-            if (machine == 0 && Btn("Revisit the first afternoon",460,585,360))
-            {
-                game.ShowYugiWorld();
-                return;
-            }
-            var row = episodes[machine][slot];
-            Panel(140, 150, 1000, 420);
-            Text(names[machine], 180, 174, 920, 44, 26, gold, true);
-            Text(row[2], 180, 220, 920, 54, 23, ice, true);
-            Text(row[3], 195, 280, 890, 160, 21, Color.white, true);
-            if (Btn("Story deck", 190, 477, 280)) StartEpisode(false);
-            if (Btn("My deck", 500, 477, 280)) StartEpisode(true);
-            if (Btn("Back to park", 810, 477, 280)) mode = Mode.Field;
-        }
+        int shopPage;
 
         void ExchangeUI()
         {

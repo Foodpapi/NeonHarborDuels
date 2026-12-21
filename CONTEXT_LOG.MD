@@ -94,7 +94,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 **Session 32 state (2026-12-21).** The episode-select approach was rejected by the user and superseded. Machine 1 now opens a **walkable RPG**: you are Yugi Muto in Domino City, with a classroom (Joey, Kaiba, Tea), an after-school street, and Grandpa's card shop. Episode one unfolds through talking and walking; duels offer Yugi's story deck or the player's deck; Esc → Leave machine returns to Nico. New maps are in `HarborMap.cs`, the screen is `Assets/Scripts/Series/YugiWorldScreen.cs`, five generated character sprites are in `Assets/Resources/Sprites/Actors/`, and a main-menu button reaches it directly. Verified: batchmode compile (0 errors) and 124 PlayMode tests (118 passed, 0 failed, 6 skipped) in an isolated worktree; three new `YugiWorldTests` pass. Machines 2–8 still use the old episode list. Nobody has played the Yugi world by hand.
 
-**Next action:** Playtest the bakery, park, shop, machine transitions and save reload in Unity. Expand the first walkable RPG beyond the opening and replace remaining temporary duel prompts with playable scenes.
+**Next action:** Playtest new and migrated saves in Unity, including outside losses and the tower. Audit Machine 1 match timing and replace the other seven machines' repeated encounters with authored scenes.
 
 ---
 
@@ -413,7 +413,7 @@ Engine/host/state, verified by real duels.
 
 ## 9. Known issues and risks (keep current)
 
-- Duel World uses temporary next-duel prompts beyond the first walkable episode. Unity licensing timeout prevented PlayMode verification of layout and interaction.
+- Outside story and all eight machine routes need Unity PlayMode verification. Machines 2-8 still reuse encounters. Machine 1 has provisional match and deck data. See STORY_DESIGN.md section 8.
 
 | ID | Severity | Issue | Where | Plan |
 |---|---|---|---|---|
@@ -518,6 +518,10 @@ Add every new dependency here with its license and where it is used.
 
 2026-12-21: New Game and Load Game enter Duel World. Keep the CrownCampaign component name for Unity compatibility. Save invitationLine, parkX/Y and machineMap/X/Y. Use the existing family and backdrops for the first draft. Episode lists retired.
 
+2026-12-21: Every unique machine clear requires one outside victory. The tournament and a bakery epilogue replace the direct Sorn shortcut. SaveData.visits keeps map and scene per machine. Simulation.Migrate reconciles legacy series flags. Use the broadcast episode numbers and original dialogue.
+
+2026-12-21: Keep the outside story entirely out of all eight machine worlds. Only completion flags advance the outside narrative. Retire machine clues and inserted story lines. Use Solomon Moto in Machine 1 and the RPG Maker source.
+
 ## 12. Session log (append only — newest at the bottom)
 
 | # | Date | Agent / model | Goal | What changed | Verified (and how) | NOT verified / handoff |
@@ -587,6 +591,8 @@ Add every new dependency here with its license and where it is used.
 | 34 | 2026-12-21 | Hy4 flash Free (OpenCode) | Make RPG Maker tiles/sprites and one event script per episode | Added `RPGMaker/DuelWorld` MZ project (48px tilesets, 4x2 spritesheets for Yugi/Joey/Kaiba/Tea/Grandpa, three map JSON), `BuildRpgMakerProject.py`, `ExportFromRpgMaker.py`, `FetchEpisodeSources.py` (1,213 Wikipedia titles + attribution), `BuildEpisodeScripts.py` (1,215 original talk/walk/duel scripts), Unity `RpgMakerMap.cs` renderer, exported art/maps/scripts, and a script-validation PlayMode test. README/STORY_DESIGN updated. | Unity 2022.3.55f1 batchmode PlayMode: **127 tests, 121 passed, 0 failed, 6 skipped** in an isolated worktree; the new RPG Maker map/sprite/script test passes. | Human play of the MZ tiles and sprites; scripts are data only - machines 2-8 do not execute them yet. |
 | 35 | 2026-12-21 | Hy4 flash Free (OpenCode) | Build machine 2 (GX/Jaden) as a script-driven walkable world | Added generic `SeriesWorldScreen.cs`: loads exported RPG Maker maps and per-episode scripts, runs talk/walk/duel scenes, story-vs-my deck duels, leave-machine, save progress. Added GX sprites (Jaden/Alexis/Chazz/Zane/Bastion/Syrus) and three GX maps to the MZ project/export, changed walk scenes to target a named character, added SaveData series fields, `GameBootstrapper.ShowSeriesWorld`, machine-2 hook in the park, and a PlayMode test. | Unity 2022.3.55f1 PlayMode in isolated worktree: **128 tests, 122 passed, 0 failed, 6 skipped**; GX world/script test passes. | Human play of the GX world; machines 3-8 still use the temporary duel entry. |
 | 36 | 2026-12-21 | Codex | Machine 1 fan art and tiles | Machine1Cast.png cropped from supplied WebP for four actors, directional Yugi and speaker art. Map tiles.png mapped to classroom, shop and street. Grandpa kept existing art. Checked 16 frames and 900 tile placements offline. Assemblies compiled. Unity PlayMode unverified. |
+| 37 | 2026-12-21 | Codex | Nico outside story and machine progression | Eight outside chapters, tower and epilogue, 24 maps, 8 echoes, 64 machine story beats, Machine 1 draft with 115 encounters and 144 interludes. Unity Roslyn compiled both assemblies. Seven isolated Mono tests passed. Offline validation covered all map routes, echo positions and 224 Machine 1 slots. PlayMode unverified. |
+| 38 | 2026-12-21 | Codex | Isolate machine narratives and rename Solomon Moto | Removed clue and dialogue overlays, old tower callbacks, pause text and outside portrait leak. Updated generators and saved scene indexing. Both assemblies compiled. Eight isolated tests passed. Scanned 1,215 scripts in each export, 24 maps, matches and interludes. Unity PlayMode unverified. |
 | 34 | 2026-12-21 | Codex | Simplify the RPG title screen | Three choices, overwrite confirmation and PlayerPrefs options. Added menu round-trip test. Game and tests compiled using Unity Roslyn. PlayMode blocked at licensing. |
 | 35 | 2026-12-21 | Codex | Replace Crown campaign with invitation and park | Nico opening, park, DP shop, machine checkpoints, temporary next-duel prompts and gated Sorn. Both assemblies compiled. Five SimulationTests passed under Mono with isolated Unity path/log stubs. PlayMode blocked by licensing. |
 
