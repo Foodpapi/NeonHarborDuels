@@ -69,7 +69,7 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 ## 3. Status dashboard (UPDATE EVERY SESSION)
 
-**Last updated:** 2026-12-21 by Hy4 flash Free, Session 32 (machine 1 is now a walkable Yugi RPG, verified in a worktree).
+**Last updated:** 2026-12-21 by Arena agent, Session 37 (original pixel-art tiles generated and placed in Yugi's three maps; Unity visual run still pending).
 
 | Milestone | Title | Items | `[x]` | `[~]` | `[ ]` | Gate |
 |---|---|---|---|---|---|---|
@@ -94,7 +94,9 @@ Only a human-observed or tool-observed run may turn `[~]` into `[x]`. "I read th
 
 **Session 32 state (2026-12-21).** The episode-select approach was rejected by the user and superseded. Machine 1 now opens a **walkable RPG**: you are Yugi Muto in Domino City, with a classroom (Joey, Kaiba, Tea), an after-school street, and Grandpa's card shop. Episode one unfolds through talking and walking; duels offer Yugi's story deck or the player's deck; Esc → Leave machine returns to Nico. New maps are in `HarborMap.cs`, the screen is `Assets/Scripts/Series/YugiWorldScreen.cs`, five generated character sprites are in `Assets/Resources/Sprites/Actors/`, and a main-menu button reaches it directly. Verified: batchmode compile (0 errors) and 124 PlayMode tests (118 passed, 0 failed, 6 skipped) in an isolated worktree; three new `YugiWorldTests` pass. Machines 2–8 still use the old episode list. Nobody has played the Yugi world by hand.
 
-**Next action:** Playtest the bakery, park, shop, machine transitions and save reload in Unity. Expand the first walkable RPG beyond the opening and replace remaining temporary duel prompts with playable scenes.
+**Session 37 state (2026-12-21).** Replaced the sparse color-block tilesheet with 31 original 48px pixel-art tiles (school wood floors, walls, desk/chair, chalkboard/windows, city facades/asphalt/sidewalk/crosswalk, shelves, shop counter and accents). Placed the tiles across the classroom, street and card shop; made the classroom and shop exits walkable. Exported the tilesheet and map data to Unity Resources. Added test assertions for tile placement, walkable exits and visible floor/chalkboard samples. Python generation/export, JSON/map dimensions and exit checks passed; `check.py`, `CheckCrown.py` and `TestImport.py` passed. `validate.py` still fails its stale `len(rows)==96` assertion (it predates the added maps). No Unity executable is available in this sandbox, so Unity compilation, PlayMode and visual presentation remain unverified.
+
+**Next action:** Playtest the bakery, park, shop, machine transitions, save reload and newly tiled Yugi maps in Unity. Expand the first walkable RPG beyond the opening and replace remaining temporary duel prompts with playable scenes.
 
 ---
 
@@ -448,7 +450,7 @@ Engine/host/state, verified by real duels.
 | R-25 | Med | Episode opponents and "story decks" are approximations (rotating rosters mapped to existing codex presets); real anime deck lists are not bundled. Protagonist portraits reuse existing original art. | `GenerateEpisodes.py`, `Simulation.cs`, `Resources/Crown/Actors` | agreed approximation for this pass; replace with real art/lists if supplied |
 | R-26 | Med | The 4×2 machine grid, 9-episode paging and 1,215-episode progression have only been checked by compile/tests and static checks, never seen in Unity play. | `CrownCampaign.cs`, `Episodes.txt` | manual Play Mode review; check button overlap and page navigation |
 | R-27 | High | Machines 2–8 still open the old episode-select list, not full walkable RPGs. The user explicitly wants eight complete RPGs. | `CrownCampaign.cs`, `Simulation.cs` | convert one series world at a time using the machine-1 pattern; keep Sorn gated on eight |
-| R-28 | Med | The Yugi world has been compiled and unit-tested but never played by a human; sprite scale, camera, collision, exits and dialogue flow need review. | `YugiWorldScreen.cs`, `HarborMap.cs` | manual Play Mode walkthrough |
+| R-28 | Med | The Yugi world (including the newly tiled classroom, street and shop) has automated map/render assertions but has never been played by a human; tile legibility, sprite scale, camera, collision, exits and dialogue flow need review. | `YugiWorldScreen.cs`, `RpgMakerMap.cs`, `BuildRpgMakerProject.py` | manual Play Mode walkthrough |
 
 ### Resolved
 - 2026-12-17 (Session 1): draw-masking read the card count as one byte instead of u32 at offset 2 → fixed.
@@ -589,6 +591,7 @@ Add every new dependency here with its license and where it is used.
 | 36 | 2026-12-21 | Hy4 flash Free (OpenCode) | Fix missing tiles on the Yugi/GX maps | `RpgArt.Render` sampled the tileset with top-left coordinates while `GetPixels`/`SetPixels` use bottom-left origins, so every tile came out transparent. Flip both source Y and destination Y. Added a PlayMode test that samples a rendered classroom floor pixel. | Unity 2022.3.55f1 PlayMode in isolated worktree: **129 tests, 123 passed, 0 failed, 6 skipped**; new tile-render test passes. | Human confirmation in the editor that tiles and characters are visible; the map may still need layout/scale review. |
 | 34 | 2026-12-21 | Codex | Simplify the RPG title screen | Three choices, overwrite confirmation and PlayerPrefs options. Added menu round-trip test. Game and tests compiled using Unity Roslyn. PlayMode blocked at licensing. |
 | 35 | 2026-12-21 | Codex | Replace Crown campaign with invitation and park | Nico opening, park, DP shop, machine checkpoints, temporary next-duel prompts and gated Sorn. Both assemblies compiled. Five SimulationTests passed under Mono with isolated Unity path/log stubs. PlayMode blocked by licensing. |
+| 37 | 2026-12-21 | Arena agent | Generate original Yugi-world map tiles and place them in the classroom, street and card shop | Expanded `BuildRpgMakerProject.py` to create 31 original 48px pixel-art tiles, painted classroom/street/shop layouts, corrected the classroom exit door, and exported the sheet/maps into `Assets/Resources/Series`. `ExportFromRpgMaker.py` now preserves existing Unity GUIDs on re-export. Updated README and `YugiWorldTests` for placed tiles, rendered floor/chalkboard and walkable exits. | Generator/exporter and Python syntax checks passed; map dimensions, required tile IDs and exit walkability passed; `check.py`, `CheckCrown.py`, `TestImport.py` passed. | `validate.py` fails its pre-existing/stale assertion expecting 96 ASCII rows (the file now has more maps); no Unity executable is available, so C# compile, PlayMode and in-editor appearance are not verified. |
 
 ## 13. Quick reference
 

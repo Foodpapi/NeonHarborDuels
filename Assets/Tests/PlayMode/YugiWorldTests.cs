@@ -25,6 +25,11 @@ namespace NeonHarbor.Tests
             Assert.AreEqual("yugi_street", classroom.ExitAt(19, 7).target);
             Assert.AreEqual("yugi_shop", street.ExitAt(19, 7).target);
             Assert.AreEqual("yugi_street", shop.ExitAt(0, 7).target);
+            Assert.IsTrue(classroom.Walkable(19, 7), "classroom exit door must be walkable");
+            Assert.IsTrue(shop.Walkable(0, 7), "shop exit door must be walkable");
+            Assert.IsTrue(HasTile(classroom, 11), "classroom needs its chalkboard tile");
+            Assert.IsTrue(HasTile(street, 27), "street should include a crosswalk");
+            Assert.IsTrue(HasTile(shop, 21), "shop should include displayed card shelves");
         }
 
         [Test] public void RpgMakerTilesAndSpritesRender()
@@ -51,10 +56,12 @@ namespace NeonHarbor.Tests
             var map = RpgMap.Load("yugi_classroom");
             var tex = RpgArt.Render(map);
             Assert.IsNotNull(tex);
-            // Tile (10,1) is the classroom floor. The old bottom-left sampling left it blank.
-            Color c = tex.GetPixel(10 * 48 + 30, (map.height - 1 - 1) * 48 + 30);
-            Assert.Greater(c.r, 0.2f, "floor tile should be painted, not the dark clear colour");
-            Assert.Greater(c.b, 0.3f);
+            // The map now places varied pixel-art tiles. The old bottom-left sampling left these blank.
+            Color floor = tex.GetPixel(10 * 48 + 30, (map.height - 1 - 2) * 48 + 30);
+            Assert.Greater(floor.r, 0.2f, "wood floor should be painted, not the dark clear colour");
+            Assert.Greater(floor.g, 0.1f);
+            Color chalkboard = tex.GetPixel(9 * 48 + 24, (map.height - 1 - 1) * 48 + 24);
+            Assert.Greater(chalkboard.g, chalkboard.r, "chalkboard should render its own green tile art");
         }
 
         [Test] public void YugiStartsOnWalkableTileAndWallsBlock()
@@ -98,6 +105,14 @@ namespace NeonHarbor.Tests
             StringAssert.Contains("Jaden Yuki", body);
             StringAssert.Contains("The Next King of Games", body);
             StringAssert.Contains("Walk to Chazz Princeton", body);
+        }
+
+        static bool HasTile(RpgMap map, int tileId)
+        {
+            foreach (var row in map.tiles)
+                foreach (var id in row)
+                    if (id == tileId) return true;
+            return false;
         }
 
         static bool HasNpc(RpgMap map, string id)
