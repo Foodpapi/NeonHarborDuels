@@ -1,1 +1,779 @@
-{"id": "1_85", "machine": 1, "episode": 85, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Rage of the Egyptian Gods", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 85. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Rage of the Egyptian Gods\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Rage of the Egyptian Gods"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_85",
+  "machine": 1,
+  "episode": 85,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Rage of the Egyptian Gods",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 41,
+  "abridgedTitle": "Chenquieh!",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yu-Gi-Oh Abridged! We're about as half as popular as [http://www.teamfourstar.com Team Four Star]... Hmph!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(inside blimp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(comes out of the elevator) Oh, sorry I took so long, guys. Stupid Mass Effect elevator technology."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Mokuba! Thank God! We have to get Bakura to safety!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(singsong) You gotta land the blimp, man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Seto says landing is out of the question, and he also said to direct all complaints towards somebody who gives a crap."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, open this damn door right now, Kaiba! (punches on door) Nyeh! Nyeh! Nyeh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(Nyeh sound in background) Whoah! Stop it, Joey! You're making a huge mistake. Whoahoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh! Oh, yeah! What's the worst that can happen? (Kaiba opens the door and Joey continually punches him in the chest with Nyeh! sound in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Punch me again and find out. PLEASE."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(pause)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(punches him again) Nye—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro sequence"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(\"Arthur's Theme (Best That You Can Do)\" plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gruber",
+      "text": "Due to ze near-fatal wounding of one of our contestants, zere will be a twenty-minute delay before ze start of ze next round."
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "This song always makes me think of Mom..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(stirring iced drink with his finger) These are going straight onto my nipples! HA-HA! Ice cube fetish..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You people are wasting your time. This blimp stays in the air and that's final!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "But Bakura could die if we don't get him to a hospital!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That's a sacrifice I'm willing to make."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Mister Kaiba, please! Show some compassion!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Show some what now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey! Don't talk lik—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(\"SexyBack\" plays in the background) Hey! Don't talk like that to Joey's severely spankable sister!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Poor kid. Tell me, Serenity, what's it like to be related to a furry?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(now with a black eye for punching Kaiba) Nyeh, Ix-nay on the urry-fay, Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Joey, what's a furry?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Eh, um, nyeh, he didn't say \"furry\", he said, uh, \"fury\". As in the kind I have. You know? Brooklyn Fury!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Sorry, didn't quite catch that, did you just say \"Brooklyn Furry\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, go yiff yourself, Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Whatever that means..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh, Google Image it, ya jerk!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, um, Serenity, um, you know, I was just wondering, uh, after this tournament's over, would you ever consider maybe, uh--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(\"SexyBack\") Hey, Serenity, how'd you like to fly Air Devlin?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Zack and Cody appear around Tristan's head with \"SexyBack\" in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zack/Cody",
+      "text": "Look, Tristan, that son of a bitch is stealing your woman!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zack/Cody",
+      "text": "You know what you must do!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zack & Cody",
+      "text": "Make him disappear! Hahahahaha! Hahahahaha! Hahahahaha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yugi is in his room, seemingly alone)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, faithful trading cards. You're the only real friends I have. Except for you, Berfomet. You're kind of an asshole. What's that, Dark Magician Girl? You wanna make out?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well, I'd be happy to— (Shadi appears) HOLY JEEZ! How long have you been standing there?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "Long enough."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(on Duel Deck)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Duke, I know you put a spell on Serenity, so she would fall in love with you and I want the antidote."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(\"SexyBack\") Sorry, Tristan, I can't help it if the ladies love to play with my dice."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "You just brought sexy back for the last time, witch."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zack/Cody",
+      "text": "Kick his ass, Tristan."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zack/Cody",
+      "text": "Yeah! Really [bleep] him up good."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(attacks Duke) Where is your broomstick now? Hey, stop dodging. Ow! My voice gives me super str— Aaaarghh, I'm tripping! Tripping... tripping... tripping..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(One of the Zack & Cody floating heads falls off the blimp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cody",
+      "text": "Ahhhhh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zack",
+      "text": "No, Cody!... or maybe it was Zack."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey, you're that guy from Duelist Kingdom."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "Jagshamesh! My name is Shadi. I am here to help with very much saving of the world, and maybe when I am finish, we go and find woman and have sexytime!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I suppose it could be worse, you could be acting like Bruno."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "High five!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(\"SexyBack\") Oh, my God! We're gonna die!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Duke, stop screaming!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(\"SexyBack\") I can't believe I'm actually gonna die in a show about [bleep]ing card games!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Duke, please, it's pointless. After all, in space no one can hear you scream!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "So what do you do exactly? Just show up at the end of every season and explain the plot?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "I have many roles in your story, little Jew-boy. One is to provide you with backstory, but my first and foremost task is to protect the fourth wall. Great success!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "The fourth wall? What's that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "Without the fourth wall, the balance of the universe would be turned upside down."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "Man would become like the animal, animal would become like the dirt, and dirt would become like the Jew."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Y'know, Shadi, you're kind of a buzz-kill."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Duke, no matter what happens to us, I want you to remember one thing: in another few hours, the sun will rise!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(\"SexyBack\") What the [bleep] does THAT mean?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(crying) I don't know, but it's true!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "Your old friend Maximillion Pegasus once came dangerously close to breaking the fourth wall when he visited my homeland of Egypt."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "Like many people from America, he was seeking to exploit our Third World country. Happytime!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Yugi's room)",
+      "text": "(flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Yugi's room)",
+      "text": "(AC/DC's \"Back in Black\" kicks in, mirroring the opening scene from the 2008 movie Iron Man)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "This music is so unfabulous! Don't you have anything by ABBA?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "(voiceover) For years, Pegasus had been searching for the Pharaoh's tomb."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "It was like movie-film Indiana Jones and the Kingdom of the Crystal Skull, made by deceitful Jewish filmmaker Steven Spielberg, only not quite so disappoint."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "(slams hand onto map) At this rate, we're never going to find the Pharaoh's tomb!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "If you promise to rid my land of the Jew, I will show you where it is hidden."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Well, when we first met, you took out my eyeball and replaced it with a cursed artifact, but I'm sure this time you have only the best intentions for me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "Yes, I screw you up good."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Ohhh! I can't hold on, Duke! I can feel my hand slipping!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(back outside the blimp)",
+      "text": "(Tristan and Duke speak simultaneously)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Oh! I can feel it! I'm gonna let go! Oh, no! This is terrible! We're going to die! I can't...I can't..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "No! No! Don't let go, dude! Oh, God! Oh, Jesus Christ! Oh, I'll never sleep with another woman again! Oh, God, oh, Jesus!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(deadpan) Hey, Duke?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Just kidding."
+    },
+    {
+      "type": "talk",
+      "speaker": "(back outside the blimp)",
+      "text": "(silence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, look! I can see my house from here! Hi, Mom, hi, Dad!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(back outside the blimp)",
+      "text": "TRISTAN'S MOM AND DAD: Hey, Tristan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(back outside the blimp)",
+      "text": "(back to flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "(voiceover) When Pegasus saw the Pharaoh's tomb, he was so excited. He was like woman after being given shiny new cage to sleep in."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Jeeeeesus! This is one of the most important historical finds in centuries! I'm turning this [bleep] into trading cards!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "But then, something go horribly wrong."
+    },
+    {
+      "type": "talk",
+      "speaker": "(back outside the blimp)",
+      "text": "(Pegasus' office)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Croquet",
+      "text": "Yeah...everyone involved with the production of the Egyptian God Cards was killed."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "What?! Even Chad from accounting?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(back outside the blimp)",
+      "text": "(cut to a man being blown out of a skyscraper window by a red light)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Chad",
+      "text": "AAAAAAAARGH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(back outside the blimp)",
+      "text": "(Pegasus' office)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Croquet",
+      "text": "Especially Chad from accounting."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "And so, Pegasus decided to design the cards himself."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "It's like I'm stealing from the Egyptian Gods' deviantART account! (camp giggle) I'm so naughty, naughty, naughty!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "But that very night, he was plagued with nightmares that make his khram shrink like tiny mouse."
+    },
+    {
+      "type": "talk",
+      "speaker": "(back outside the blimp)",
+      "text": "(Pegasus and Shadi are floating in the air above a burning landscape)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "In the name of all that is camp, what is happening?! Where am I?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "What you are seeing is the future. If you allow the Egyptian God Cards to fall into the wrong hands, then the fourth wall will be destroyed and the world as we know it will cease"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "to be."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "If you knew this would happen, then why did you take me to the Pharaoh's tomb in the first place?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "I am, how you say, kind of a dick."
+    },
+    {
+      "type": "talk",
+      "speaker": "(back outside the blimp)",
+      "text": "(Pegasus' art room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "What dark forces have I unleashed? Dirty hands! Dirty, DIRTY hands!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "And so, with the help of gypsy woman Ishizu, Pegasus hid the Egyptian God Cards where even the craftiest of Jews would not be able to find them."
+    },
+    {
+      "type": "talk",
+      "speaker": "(back outside the blimp)",
+      "text": "(end flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yeah, because obviously he couldn't have just DESTROYED them or anything."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "The power of the cards was too great for them to be simply destroyed."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Riiiight, so the power of the Egyptian Gods prevented a guy from tearing up a few pieces of paper that he painted himself. Sure. Okay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "As I was saying—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(coughs) Bullcrap! (coughs)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(singing) 96 Duel Monsters cards on the wall, 96 Duel Monsters cards. Take one down, trade it around, 95 Duel Monsters cards on the wall."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "95 Duel Monsters cards on the wall, 95 Duel Monsters cards—Duke, you're not singing!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "You must beware, Yugi. The Egyptian Gods were never meant to be controlled by mortal men."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "That is why you alone, as the Chosen One, must possess the God Cards, so that the fourth wall will forever stand."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "So let me get this straight. According to this show, the Egyptian Gods are real?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "Yes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "But, doesn't that mean that all other religions are wrong? And the hokey Ancient Egypt religion is the only real one?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "Yes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Huh. Didn't see THAT one coming."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "I did."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I can't believe it! We're being rescued by a stranger wearing a turban! And then they disappeared. This can only mean one thing: I have a fairy godmother!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(\"SexyBack\") Is she a MILF?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "She kinda looks like Piccolo."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(\"SexyBack\") Yah. That's a MILF."
+    },
+    {
+      "type": "talk",
+      "speaker": "(outside blimp)",
+      "text": "Ending (AC/DC's \"Back in Black\" plays again)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[rest in peace chad from accounting 1979 - 2009]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(outside blimp)",
+      "text": "(Stinger, from \"Alone in the Dark\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Now give me my stone!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I don't have your stone! And [bleep] you anyway!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(outside blimp)",
+      "text": "Post-ending"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Tell me, Shadi, is it true that our show's going to be cancelled after Season 2?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "Never fear, tiny Jew. I am sure the good people at 4Kids will renew you for another season."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Whew! Well, that's a load off MY mind—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "NOT!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(outside blimp)",
+      "text": "2x19"
+    }
+  ]
+}

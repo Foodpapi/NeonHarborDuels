@@ -1,1 +1,403 @@
-{"id": "1_1", "machine": 1, "episode": 1, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "The Heart of the Cards", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Another day at school. I still cannot believe this is my life."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Hey, Yugi! Class is over. How about a duel? I have been waiting all day."}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Joey Wheeler"}, {"type": "talk", "speaker": "Seto Kaiba", "text": "Did I hear that right? Your grandfather owns a card shop? I will be there after school."}, {"type": "walk", "to": "yugi_shop", "label": "Walk to Grandpa's card shop after school"}, {"type": "duel", "opponent": "Sugoroku Mutou", "deck": "story", "label": "Grandpa"}]}
+{
+  "id": "1_1",
+  "machine": 1,
+  "episode": 1,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "The Heart of the Cards",
+  "deckPreset": "grandpa",
+  "scenes": [
+    {
+      "type": "talk",
+      "beat": "class",
+      "speaker": "Joey Wheeler",
+      "text": "You got five minutes before the bell? I finally figured out how to beat you."
+    },
+    {
+      "type": "talk",
+      "beat": "class",
+      "speaker": "Yugi Muto",
+      "text": "Joey, you're holding your hand backwards. I can see all five cards."
+    },
+    {
+      "type": "duel",
+      "beat": "class",
+      "opponent": "Joey Wheeler",
+      "deck": "king",
+      "rivalPreset": "academy"
+    },
+    {
+      "type": "talk",
+      "beat": "overheard",
+      "speaker": "Joey Wheeler",
+      "text": "Okay. New rule. Nobody's allowed to use a card I haven't read."
+    },
+    {
+      "type": "talk",
+      "beat": "overheard",
+      "speaker": "Yugi Muto",
+      "text": "Then you'd hate the one Grandpa keeps at the shop. It's so rare he won't even put it in the display case."
+    },
+    {
+      "type": "talk",
+      "beat": "overheard",
+      "speaker": "Joey Wheeler",
+      "text": "You mean you had access to a secret weapon and you beat me with the discount bin?"
+    },
+    {
+      "type": "talk",
+      "beat": "overheard",
+      "speaker": "Yugi Muto",
+      "text": "Come see it after school. Tea, Tristan, you coming?"
+    },
+    {
+      "type": "talk",
+      "beat": "overheard",
+      "speaker": "Tea Gardner",
+      "text": "Of course. Tristan, you're carrying Joey's books."
+    },
+    {
+      "type": "talk",
+      "beat": "overheard",
+      "speaker": "Tristan Taylor",
+      "text": "Why?"
+    },
+    {
+      "type": "talk",
+      "beat": "overheard",
+      "speaker": "Tea Gardner",
+      "text": "Because he needs both hands to explain why he lost."
+    },
+    {
+      "type": "talk",
+      "beat": "overheard",
+      "speaker": "At the next desk",
+      "text": "Kaiba stops packing his bag. He waits until the four of you are out of earshot."
+    },
+    {
+      "type": "talk",
+      "beat": "overheard",
+      "speaker": "Seto Kaiba",
+      "text": "The old man's card shop. So that's where it is."
+    },
+    {
+      "type": "walk",
+      "to": "yugi_shop",
+      "label": "Walk to Grandpa's shop with Joey, Tristan and Tea"
+    },
+    {
+      "type": "talk",
+      "beat": "shop",
+      "speaker": "Solomon Moto",
+      "text": "Four customers! And judging by the way you're all looking at Yugi, not a cent between you."
+    },
+    {
+      "type": "talk",
+      "beat": "shop",
+      "speaker": "Yugi Muto",
+      "text": "Grandpa, could you show them? I'll put it right back."
+    },
+    {
+      "type": "talk",
+      "beat": "shop",
+      "speaker": "Solomon Moto",
+      "text": "Clean hands. Table clear. Joey, that includes the sandwich."
+    },
+    {
+      "type": "talk",
+      "beat": "shop",
+      "speaker": "Solomon Moto",
+      "text": "Here she is. The Blue-Eyes White Dragon.",
+      "cue": "card"
+    },
+    {
+      "type": "talk",
+      "beat": "shop",
+      "speaker": "Joey Wheeler",
+      "text": "You keep THAT in a little paper envelope?",
+      "cue": "card"
+    },
+    {
+      "type": "talk",
+      "beat": "shop",
+      "speaker": "Solomon Moto",
+      "text": "I've had the envelope as long as I've had the card."
+    },
+    {
+      "type": "talk",
+      "beat": "shop",
+      "speaker": "Shop door",
+      "text": "The bell hits the glass hard enough to crack it.",
+      "cue": "enter"
+    },
+    {
+      "type": "talk",
+      "beat": "shop",
+      "speaker": "Seto Kaiba",
+      "text": "Give me the Blue-Eyes. Every card in this case is yours."
+    },
+    {
+      "type": "talk",
+      "beat": "shop",
+      "speaker": "Solomon Moto",
+      "text": "No, thank you."
+    },
+    {
+      "type": "talk",
+      "beat": "shop",
+      "speaker": "Seto Kaiba",
+      "text": "Then name a price."
+    },
+    {
+      "type": "talk",
+      "beat": "shop",
+      "speaker": "Solomon Moto",
+      "text": "A dear friend gave me that card. When I hold it, I remember the day we both got to come home. What would you charge me for that?"
+    },
+    {
+      "type": "talk",
+      "beat": "shop",
+      "speaker": "Seto Kaiba",
+      "text": "You think I came here to listen to an old man tell stories?"
+    },
+    {
+      "type": "talk",
+      "beat": "shop",
+      "speaker": "Solomon Moto",
+      "text": "You came here to buy something that isn't for sale."
+    },
+    {
+      "type": "talk",
+      "beat": "shop",
+      "speaker": "Shop door",
+      "text": "Kaiba snaps his case shut and storms out. The bell drops off the door.",
+      "cue": "exit"
+    },
+    {
+      "type": "talk",
+      "beat": "shop",
+      "speaker": "Joey Wheeler",
+      "text": "That Kaibah kid really needs to get laid"
+    },
+    {
+      "type": "talk",
+      "beat": "shop",
+      "speaker": "Tristan Taylor",
+      "text": "Big time!"
+    },
+    {
+      "type": "talk",
+      "beat": "night",
+      "speaker": "Later that night",
+      "text": "The shop is dark. Grandpa's coat is still on its hook. The phone rings."
+    },
+    {
+      "type": "talk",
+      "beat": "night",
+      "speaker": "Yugi Muto",
+      "text": "Hello? Grandpa?"
+    },
+    {
+      "type": "talk",
+      "beat": "night",
+      "speaker": "Seto Kaiba",
+      "text": "I had your grandfather brought to KaibaCorp. He wouldn't sell me the Blue-Eyes, so I made him duel me for it."
+    },
+    {
+      "type": "talk",
+      "beat": "night",
+      "speaker": "Yugi Muto",
+      "text": "You kidnapped him?! Let me talk to him!"
+    },
+    {
+      "type": "talk",
+      "beat": "night",
+      "speaker": "Seto Kaiba",
+      "text": "He can barely breathe, Yugi. He lost. The card is mine."
+    },
+    {
+      "type": "talk",
+      "beat": "night",
+      "speaker": "Seto Kaiba",
+      "text": "Now come pick him up!"
+    },
+    {
+      "type": "talk",
+      "beat": "night",
+      "speaker": "Yugi Muto",
+      "text": "Joey? Get Tristan and Tea. Meet me at KaibaCorp. Hurry!"
+    },
+    {
+      "type": "talk",
+      "beat": "arrival",
+      "speaker": "KaibaCorp  /  Duel chamber",
+      "text": "The four of you run through the open doors. Solomon is lying on the floor beneath the lights."
+    },
+    {
+      "type": "talk",
+      "beat": "arrival",
+      "speaker": "Tea Gardner",
+      "text": "He's barely breathing! Tristan, call an ambulance!"
+    },
+    {
+      "type": "talk",
+      "beat": "arrival",
+      "speaker": "Tristan Taylor",
+      "text": "Already on it. Joey, get the doors!"
+    },
+    {
+      "type": "talk",
+      "beat": "rescue",
+      "speaker": "Yugi Muto",
+      "text": "Grandpa! It's me. Can you hear me?"
+    },
+    {
+      "type": "talk",
+      "beat": "rescue",
+      "speaker": "Solomon Moto",
+      "text": "Yugi... give me your hand."
+    },
+    {
+      "type": "talk",
+      "beat": "rescue",
+      "speaker": "Yugi Muto",
+      "text": "I'm here. Don't try to get up."
+    },
+    {
+      "type": "talk",
+      "beat": "rescue",
+      "speaker": "Solomon Moto",
+      "text": "Take my deck. The corners are worn, so be gentle when you shuffle."
+    },
+    {
+      "type": "talk",
+      "beat": "rescue",
+      "speaker": "Seto Kaiba",
+      "text": "Three Blue-Eyes are all I can put in my deck. I just needed to make sure nobody else could play the fourth."
+    },
+    {
+      "type": "talk",
+      "beat": "rescue",
+      "speaker": "Duel chamber",
+      "text": "Kaiba tears the card in two. Solomon's fingers close around the empty envelope.",
+      "cue": "tear"
+    },
+    {
+      "type": "talk",
+      "beat": "rescue",
+      "speaker": "Yugi Muto",
+      "text": "You got what you wanted. You didn't have to hurt him."
+    },
+    {
+      "type": "talk",
+      "beat": "rescue",
+      "speaker": "Seto Kaiba",
+      "text": "Do you want to argue about it or do you want to duel?"
+    },
+    {
+      "type": "talk",
+      "beat": "rescue",
+      "speaker": "Yugi Muto",
+      "text": "Joey, go with Grandpa. I'll be right behind you."
+    },
+    {
+      "type": "duel",
+      "beat": "rescue",
+      "opponent": "Seto Kaiba",
+      "deck": "menkheru",
+      "rivalPreset": "king"
+    },
+    {
+      "type": "talk",
+      "beat": "judgment",
+      "speaker": "Seto Kaiba",
+      "text": "I lost... to a deck that old man kept together with a rubber band?"
+    },
+    {
+      "type": "talk",
+      "beat": "judgment",
+      "speaker": "Yugi Muto",
+      "text": "You lost to the man you left on the floor."
+    },
+    {
+      "type": "talk",
+      "beat": "judgment",
+      "speaker": "Millennium Puzzle",
+      "text": "The eye opens. A second shadow stretches out behind Kaiba, grinning even as he backs away.",
+      "cue": "puzzle"
+    },
+    {
+      "type": "talk",
+      "beat": "judgment",
+      "speaker": "Yugi Muto",
+      "text": "That part of you that enjoyed hurting him? It can stay in the Shadow Realm. Mind Crush!"
+    },
+    {
+      "type": "talk",
+      "beat": "judgment",
+      "speaker": "Duel chamber",
+      "text": "The shadow breaks apart. Kaiba drops to his knees. Yugi picks up the two halves of the card.",
+      "cue": "release"
+    },
+    {
+      "type": "talk",
+      "beat": "hospital",
+      "speaker": "Domino General Hospital  /  11:48 PM",
+      "text": "The doctor says Solomon is stable. Everyone files in quietly."
+    },
+    {
+      "type": "talk",
+      "beat": "hospital",
+      "speaker": "Yugi Muto",
+      "text": "Grandpa? I brought your deck back."
+    },
+    {
+      "type": "talk",
+      "beat": "hospital",
+      "speaker": "Solomon Moto",
+      "text": "Did you bend any of the corners?"
+    },
+    {
+      "type": "talk",
+      "beat": "hospital",
+      "speaker": "Yugi Muto",
+      "text": "No."
+    },
+    {
+      "type": "talk",
+      "beat": "hospital",
+      "speaker": "Solomon Moto",
+      "text": "Good. Now, Yugi, there's something I need you to promise you'll never tell another living soul."
+    },
+    {
+      "type": "talk",
+      "beat": "hospital",
+      "speaker": "Yugi Muto",
+      "text": "Anything, Grandpa."
+    },
+    {
+      "type": "talk",
+      "beat": "hospital",
+      "speaker": "Hospital room",
+      "text": "Solomon looks down. A wet patch spreads across the sheet."
+    },
+    {
+      "type": "talk",
+      "beat": "hospital",
+      "speaker": "Solomon Moto",
+      "text": "I've just peed myself."
+    },
+    {
+      "type": "talk",
+      "beat": "hospital",
+      "speaker": "Joey Wheeler",
+      "text": "Should we come back in?"
+    },
+    {
+      "type": "talk",
+      "beat": "hospital",
+      "speaker": "Solomon Moto",
+      "text": "YOU WERE SUPPOSED TO BE OUTSIDE!"
+    }
+  ]
+}

@@ -1,1 +1,776 @@
-{"id": "1_159", "machine": 1, "episode": 159, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Trial by Stone", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 159. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Trial by Stone\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Trial by Stone"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_159",
+  "machine": 1,
+  "episode": 159,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Trial by Stone",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 72,
+  "abridgedTitle": "Rex & Weevil Do Atlantica",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(standard flying cards opening)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(sobbing) Yu-Gi-Oh! is filmed before a dead, crying Pharaoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(somewhere in the desert)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "REBECCA: (typing on her laptop) And that's why my [https://www.youtube.com/watch?v=_Ja_9nxFNxQ TIBA Top 5] is vastly superior to the real one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(a car horn sounds as Duke drives his friends to Rebecca's trailer and Yami rides on Copernicus)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: Yugi's back!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(monotone) Giddy-up. Giddy-up. Giddy-up. Giddy-up. Wooh. (Copernicus neighs and Duke stops his car)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Yugi, my love! I've always believed in you. (hugs Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "We knew you could do it, Yugi! Because the bond of friendship between you and the Pharaoh is stronger than anything in the known uni-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Cancel the celebration, Téa. Yugi lost."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "But we had a whole party planned and everything! (holds a greeting card) Everyone signed this greeting card saying, \"Congrats on the friendship.\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's true. I lost. No longer am I the King of Games. Now I'm just an average, super-talented, devastatingly handsome loser with magical powers. I might as well be Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(grabs Yami) I'll show you who's handsome! (punches Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(as Yami is punched, episode pauses and record scratch)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(voiceover) Yup. That's me. You're probably wondering how I ended up in this situation. Well, here's how."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(flashback to the previous episode as Yugi pushes Yami out of the Seal of Orichalcos) And that's how I ended up in this situation. Anyway, moving on."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(episode continues as Yami rolls on the ground) Rolling, rolling, rolling..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Joey! Children might imitate that sort of behavior!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, come on Téa, who's going to get violent just 'cause they saw me punch a guy?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Tristan holding Duke in a chokehold)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Tristan! Why..are you..choking me?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Joey made this look really cool!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(opening sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Rebecca's trailer)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Fascinating."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What is it, Rebecca?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to inside of trailer, where Téa has set up balloons and a banner saying, \"Congrats, Yugi!\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "For the record, I'm still really sad. Don't anybody take pity on me or anything."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "(typing on her laptop) My father was studying some ancient Atlantean ruins right before all this went down."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Because it would be embarrassing if someone took pity on me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "We don't have time for your Kingdom Hearts fanfiction, little girl!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "First, that's Atlantica. Second, look at this photo."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rebecca shows her friends a photo of a shipwreck)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'll just be over here wibbling to myself. Please, pay me no mind."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "These Atlantean ruins were destroyed shortly after all those monster attacks started."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Whoa. Do you think it was Donald or Goofy?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Don't be dumb, Duke. Clearly, this was the Heartless's doing. (Joey obscures Yami in the scene)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Why isn't anybody telling me I'm special?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to helicopter; Rex and Weevil are laughing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "I told you not to say anything, Alister."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "All I did was tell them to stay out of the cockpit!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(helicopter lands)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "This has been the longest helicopter ride of my life."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Dartz's office)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(on his chair, facing away from the group) Gentohmen, welcome to my humble abowde! I twust you will find our accommodatiowns weasonable?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uh, what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah, heheheh, um, huh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Mah apowogies, wet me wephwase myself. (rotates his chair to face his henchmen and his new recruits) Sup mayn?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uh, what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah, heheheh, um, huh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Master Dartz, I was successful in acquiring the Pharaoh's soul."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "That's where you are wong, Wafael! Teww 'em, Vawon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "(with his arm in a sling) Get a couple of this, mates! Turns out you benched the wrong mucker's soul!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "You were supposed to grab the Pharaoh, but you wound up with this knobhead instead! (cut to Dartz's screen, which shows Yugi among the souls taken by the Orichalcos)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "You have doehd the wrong mayn, mayn. Yu-gay Moh-toe will not be enough to satisfy the Gweat Weviathan! We must wedouble our efforts if we are to weak havoc upon the-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "You guys are dorks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah, heheheh. What do you guys even do here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "We just like deooing people, mayn. Vawon wants to deoo Mai Valentine, actually."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Yup."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Awister twied and failed to deoo Seto Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Happens to 1 in 5 men."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "And I just watched Wafael deoo Yu-gay Moh-toe. The wong guy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "I've just given up arguing at this point."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Whoa. This cult is all about doing people."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah, heheh, we gotta join."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "In order to inhewit the powah of the Orichalcamalos, you gotta pass a wittle twial. (gives Rex and Weevil cards) Take these cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Whoa. Free cards. Uhuhuhuh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Hang on, fartknocker. There's nothing on these."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "That's 'cause you gotta do some of this first, mayn. (shows the boys a pair of Orichalcos stones.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Whoa! Heheheh. We're gonna do meth."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "These Oral Costco dudes are hardcore."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to trailer; Arthur arrives wearing a party hat)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Surprise!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "No, Grandpa! The party was canceled!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "But I distinctly heard people talking enthusiastically about scientific discoveries! And if that doesn't indicate that it is time to party-harty, I don't know what does."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wait, how are you even here? Weren't you the whole reason I left to go fight Rafael in the first place?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "As it happens, if you had just waited around for 10 minutes, I would have shown up of my own accord."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "So this whole traumatic experience could have been completely avoided if I hadn't arbitrarily left in the middle of the night."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Turns out, yes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay, everyone. I'm going to go scream into a pillow for the next 5 minutes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "While you're doing that, I'll explain a bunch of things that I learned about Atlantis, the place where the Orichalcos stone comes from."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "(flashback; Yami screams into a pillow between sentences) Thousands of years ago, Atlantis stood as one of the most advanced civilizations known to mankind."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "It was an unparalleled paradise. But then one day, an evil king called forth a dreadful creature from the depths of the Earth, using the power of the Orichalcos stone to command"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "it. (end flashback) Fortunately, I made copies of the inscriptions I found in the Atlantean ruins and had them sent to Florida."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It seems to me that in order to stop these guys, we first have to go to Florida."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Did Tristan just contribute to the plot?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "So we could visit Mickey Mouse at Disney World!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And there it is."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Dartz's office)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "To pwove your worth, you must weach in and gwab these wocks from the purest Orichalcamalos. If you are worthy, you will be able to contwol their emanating, poosating, dooing powah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uh, and if we're not?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Oh, the Owichalcamalos would just take your soul, mayn, but that's not gonna happen unless you're incompetent."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "I don't know about this, Rex."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "We'll be fine, dude. Uhuhuhuh. We already lost our souls when we played that Black Sabbath song backwards, remember?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Oh yeah, heheheheh. Let's do it! (he and Rex try to grab the Orichaclos stones)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "There's no way they're worthy! They're the laughingstock of the Yu-Gi-Oh! villain gallery! (Rex and Weevil succeed in grabbing the stones)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(laughs) The Orichalcamalos never lies! (the seal of Orichalcos appears on Rex's and Weevil's foreheads) Welcome our newest members, Wex Waptor and Weevil Woonderwood!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Together, we will be taken seriously!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Looks like you were wrong, Alister. Now we're the laughingstock of the Yu-Gi-Oh! villain gallery."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to KaibaCorp; Kaiba is having a conference call with one of his employees)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Are you telling me that we can't build an elevator into space?! Because that sounds like something a guy who doesn't want to keep his job would say!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Employee",
+      "text": "Sir, this space elevator project...what you're proposing is-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Really, really cool?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Employee",
+      "text": "I was going to say massively unnecessary and likely to bankrupt the whole company."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Really? Well, when you need to go into space and don't have a convenient way to get there, I'll be laughing at you! From outer space, where I will be!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Employee",
+      "text": "Um..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(hangs up, then finger tents) Naive fool."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Why do you want to build an elevator into space, bro?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I had a really bad experience with stairs one time, Mokuba. Never again. Never again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Secretary",
+      "text": "Mr. Kaiba, you have a call from a Joseph Wheeler on Line 1."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, good, something else to be angry at. (picks up the phone) What is it, Wheeler?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's phone rings)",
+      "text": "(Joey takes up the entirety of Kaiba's screen)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Kaiba, can you fly us to Florida, pretty please?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Aw, man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Hang on. Ask me again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Eh, can you fly us to Florida?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Still no."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Why did you tell me to--?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It just feels really good to disappoint you. Speaking of which, what's going on with Yugi?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, he's just sad 'cause he lost a children's card game. (Kaiba appears shocked) Well, actually, it's more complicated than that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "See, Yugi was trying to stop these guys from wiping out all of humanity and in the process, he ended up losing the person that means more to him than anyone else."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "So he's kinda going through a lot of emotional trauma. (Kaiba slams his hand on his desk)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "YUGI LOST A CARD GAME?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "A-nyeh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(angrily) I thought we had something special, Yugi! What, is our rivalry just one big joke to you?! (slams his hand on his desk) I committed to beating you in a card game!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And I thought I could rely on you to be true to me as your most hated enemy! But I guess I was wrong!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba, it's not what it looks like--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I bet you say that to all the Duelists! If I had had parents, I bet they would have told me that you were no good for me! And let me tell you one last thing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "All those times I got angry and declared that I would have my vengeance on you: I WAS FAKING! (hangs up)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's phone rings)",
+      "text": "(beat)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(loudly) I can't wait to ride on Pirates of the Caribbean."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's phone rings)",
+      "text": "(ending)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[To learn if Kaiba's space elevator got off the ground, check out The Dark Side Of Dimensions in theaters next January!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's phone rings)",
+      "text": "created by littlekuriboh"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's phone rings)",
+      "text": "edited by [https://www.youtube.com/user/1KidsEntertainment elite3]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's phone rings)",
+      "text": "[Thanks to our $50+ tier Patreon pledgers]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's phone rings)",
+      "text": "fedexfan1993"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's phone rings)",
+      "text": "BerserkArmor"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's phone rings)",
+      "text": "Charles Dooley"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's phone rings)",
+      "text": "obeymyshinyrod"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's phone rings)",
+      "text": "Lacrymosai"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's phone rings)",
+      "text": "Chandra"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's phone rings)",
+      "text": "Wandergirl108"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's phone rings)",
+      "text": "Mura Casardis"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's phone rings)",
+      "text": "Benjamin Harding"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's phone rings)",
+      "text": "[You can help us make more content at"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's phone rings)",
+      "text": "www.patreon.com/littlekuriboh"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's phone rings)",
+      "text": "or by continuing to be awesome!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's phone rings)",
+      "text": "Thanks!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's phone rings)",
+      "text": "4x09"
+    }
+  ]
+}

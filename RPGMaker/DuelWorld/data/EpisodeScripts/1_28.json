@@ -1,1 +1,693 @@
-{"id": "1_28", "machine": 1, "episode": 28, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "The Night Before", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 28. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"The Night Before\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "The Night Before"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_28",
+  "machine": 1,
+  "episode": 28,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "The Night Before",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 16,
+  "abridgedTitle": "Fanservice",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Outside Pegasus's Castle. Some dramatic music is playing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "Castle of Maximillion Pegasus"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "South Jersey Shore"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "In the castle's dining hall"
+    },
+    {
+      "type": "talk",
+      "speaker": "Croquet",
+      "text": "Gentlemen, behold! In order to take part in the semi-finals, you will each need to hold one of these two cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Croquet",
+      "text": "(holds up two cards, one whose illustration is blank and one with a picture of gold and jewels)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(thinking) Man! I don't have either of those cards! How am I supposed to win the prize money now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(holding up the card with the gold and jewels picture) Hey Joey! Betcha wish you had one of these!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yug! Are you giving me that card?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well I would, but then I remembered the time you stole a piece of my Millennium Puzzle. So I figured, no, you don't get my card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Instead, I'm just going to rub it in your face that you're such a loser."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I never knew you could be such an asshole!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You know what they say, Joey, payback's a bitch. (singsong) I'm tormenting you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Give me that freakin' card!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Title sequence"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Good night, everyone! I hope my evil alter-ego doesn't wake up in the middle of the night and molest any of you, because that tends to happen a lot!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Go to sleep, you limey pansy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Guys, is it just me, or is Bandit Keith trying to stalk us?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, just ignore him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "This outfit is the perfect camouflage! I'm like a chameleon. An American chameleon."
+    },
+    {
+      "type": "talk",
+      "speaker": "In the castle hallway",
+      "text": "In Mai's room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I think it's time for some fanservice."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(asleep) Nyeh, nyeh, oh Kaiba, ya dragon is so big! I'm a dog! Woof woof."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(thinking) Man, what a night. I wonder if Téa is thinking about me right now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's room",
+      "text": "Téa's room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(thinking) Man, what a night. I wonder if Yugi's sexy alter-ego is thinking about me right now. (someone knocks on the door) It's him! He's come for me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I knew he couldn't resist me for long. (opens door) Take me, oh card game master! (notices Tristan and Bakura standing in front of her) (aloud) Oh, it's just you two."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "We had a bad dream, can we sleep with you tonight?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "I don't want to sleep with a GIRL!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Nobody cares about what you want!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "...my mummy does."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I've been thinking. I don't know about you two, but I'm not happy being just a minor character. We never get any screen time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "All we do is stand around in the background and watch people play card games. It's time we took matters into our own hands and made a name for ourselves as main characters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's room",
+      "text": "An arrow points to Bakura labeling him as (Bored out of his skull)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "That's dangerous talk, Tristan. We can't risk upsetting the natural order. Who knows what could happen?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I don't care. All I know is that we deserve to have our very own episode. So while the main characters are asleep, we're going to have an adventure. It'll be just like The Goonies!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Can I be Corey Feldman?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "No. I'm Corey Feldman."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "But you're ALWAYS Corey Feldman! When do I get to be Corey Feldman?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Shut up. From now on, your name is Chunk."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Can I be River Phoenix?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "River Phoenix wasn't in The Goonies."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "He wasn't? Then which was the movie where they all went to find a dead body?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "That's Stand By Me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh. Hey, guys, can we go find a dead body?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "That sounds like an adventure to me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "(thinking) I'm surrounded by wankers."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's room. Yugi is asleep.",
+      "text": "GRANDPA'S DISEMBODIED VOICE: Yugi... Yugi... oh, just wake up, for God's sake!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(wakes up) Grandpa, is that you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Of course it's me.. who else do you know who talks like this..?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well could you please keep it down? I'm trying to sleep!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Yuuugiii... follow my increasingly annoying voice.."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "This had better be good, old man, I was dreaming about card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Yuuugiii..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "And stop saying my name!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's room. Yugi is asleep.",
+      "text": "In the castle somewhere"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Okay, it's been ten minutes and I haven't seen a single dead body. I'm starting to think this whole idea was stupid."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, we can use this rope to hang Bakura! (takes a rope off the wall) Then he'll be a dead body."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "That never happened in The Goonies!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Well it should have."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's room. Yugi is asleep.",
+      "text": "In Mai's room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "More fanservice."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's room. Yugi is asleep.",
+      "text": "In Bandit Keith's room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "(thinking) Now it's time for some Bandit Keith fanservice... in America!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's room. Yugi is asleep.",
+      "text": "Bandit Keith proudly shows off his assets while Yello's \"Oh Yeah\" plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Subtitle",
+      "text": "(he's single, ladies!)"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Grandpa, where are you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "I'm down here, you ungrateful little punk! Hey, how's it going."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(picks up the card) Gramps, are you okay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Of course I'm not OK, you put me in a home!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "What? No I didn't!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Yes you did! You couldn't stand the sight of me anymore, so you had me sent away! I swear, kids these days, they have no respect for their elders."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Grandpa, you're NOT in a home. You've been kidnapped."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pegasus put your soul into a card, and now he's forcing me to duel him in a tournament to rescue you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Grandpa, is your hearing aid switched on?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Granpa",
+      "text": "What? Just a second, I think my hearing aid isn't switched on."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Ungh! (punches the ground) And now, my hand is broken."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "The card flies out of Yugi's hand"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Whoooa, Nelly!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "Some eerie noises play in the background. The card flies up and attaches itself to a pillar."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "Behind it are two more pillars, one with Mokuba's soul card on it, and the other with Kaiba's"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "My God, it's full of cards.."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Yugi, Yugi, give me your answer, do."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'm half crazy, all for the love of you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "By the way, this is a 2001 parody."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "It won't be a stylish marriage, I can't afford a carriage. But you'll look sweet upon the seat of a bicycle built for two."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "Yugi suddenly wakes up, it was all a dream"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Gah! This is a [bleep]ing bizarre episode."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "In Pegasus's room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Oh, my! Look!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "He looks at a picture of Cecelia"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "She's beautiful! Who do you suppose it is?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Maybe she's Pegasus's wife!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "No, seriously, who do you suppose it is?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "What are you three doing here? This room is for main characters only."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Oh no, it's One-Eyed Willy! He's come to protect his treasure!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "I'm afraid you've all seen too much! I can't have people thinking I'm straight. So I'm just going to have to discipline you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "(he uses his Millennium Eye to somehow make the floor melt and they all fall through it)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "I knew trying to be a main character was a bad idea!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "This is all your fault, Chunk!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Ugh, what happened?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Can you guys hear chanting?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "(Chanters start the chorus of \"Hooked on a Feeling\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Chanters",
+      "text": "Ooga chaka, ooga chaka, ooga ooga ooga chaka... (continuously)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "(singing over the chanting) I can't stop this feeling, deep inside of me, oooh! Girl you just don't realize, what you do to me..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Holy *bleep* on a *bleep* sandwich with *bleep* on top!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "This is the funkiest satanic ritual I've ever seen."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "The chanting stops"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "How dare you interrupt my big musical number. I'm so cross I think I'll send you to the Shadow Realm!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "He wants a virgin sacrifice! Quick, Téa, have sex with me! It's the only way to stop him!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hell no, I'm saving myself for Yugi! I mean marriage."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "It's useless to resist. After all, you're just minor characters, making you totally expendable! (activates his Millennium Eye) What's this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "(Bakura's Millennium Ring activates) I sense a main character inside Bakura's Millennium Ring!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "That's right, Pegasus! And now, I'm going to use my powers to pretend this episode never even happened! That's just how evil I am!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "He uses his powers to make it seem like the episode never happened"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(in his room, waking up as if it was all a dream) What a nightmare! I dreamed I spent the whole night putting up with Bakura!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "You snooze, you lose, dweeb. (he takes the card Yugi gave to Joey earlier) I claim this card in the name of America."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey's room. Joey is snoring.",
+      "text": "Mai's room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Fanservice!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey's room. Joey is snoring.",
+      "text": "Bakura's room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Now it's time for some Bakura fanservice!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey's room. Joey is snoring.",
+      "text": "End"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "E- Oh, bugger. It's the credits already."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[an episode without any card games? it's a sign of the apocalypse...]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Oh well, maybe next time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey's room. Joey is snoring.",
+      "text": "Stinger, audio from Space Ghost: Coast to Coast:"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(as Zorak) I'm Egyptian!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(as Space Ghost) Oh, no you're not."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Baaah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey's room. Joey is snoring.",
+      "text": "1x16"
+    }
+  ]
+}

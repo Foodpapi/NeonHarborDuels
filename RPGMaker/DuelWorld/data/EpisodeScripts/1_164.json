@@ -1,1 +1,759 @@
-{"id": "1_164", "machine": 1, "episode": 164, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Reliving the Past", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 164. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Reliving the Past\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Reliving the Past"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_164",
+  "machine": 1,
+  "episode": 164,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Reliving the Past",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 75,
+  "abridgedTitle": "Valley of the Duels",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(a graphic similar to that seen in Arrested Development appears, with the words \"Card Games\" rendered to resemble said series' logo)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "previously on... card GAMES"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Previously, on the Yu-Gi-Oh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to final scene of previous episode)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi, stay with me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh... there's... something you should know. I have a card. I kept it secret, but since we might never see each other again, I can tell you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It's hidden underneath the-- (vanishes)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(stares in disbelief and grief) Son of a bitch! Drrrr!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(title sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Téa, Kriss, and watching from a cliff)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Poor Pharaoh. He hasn't moved since Yugi disappeared."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "Yes, it's a good thing we brought him here so that he could move beyond his pain."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Yami crying over Yugi's disappearance)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm still in so much pain!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Ironheart)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "Now he no longer needs to dwell on the memory of his partner."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I can't stop thinking about Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Ironheart)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "His mind will be bereft of distraction and instead be completely focused on the task of saving the world."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Won't somebody please fetch me some ice cream?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Are you sure you're a wisened spiritual therapist?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "I'm old and I hold a stick. That automatically makes me the wisest person in the valley."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "There's only, like, four people here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "And only one of them is old and holding a stick. Guess who it is; it's me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Dartz's lair)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Oh, ! I beseech thee mayn! Awow me to wender judgment upon the waynd!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Awow me, cast your will upon that-- (phone rings) Cast your will upon that-- (phone rings again) (speaking rapidly) Cast your will upon-- (phone rings) Goddangit, mayn, hang on,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "it's probably Wafael with news of the Phawaoh-oh. The Phawawawa... the Egyptian king. (cut to , then to Dartz's conference room) Oh, it never fails."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Start worshiping an Elder God from the Dark Dimension then the phone starts winging. I better put my business suit on using unnecessary magical powers."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(Dartz enters the building, with his robes changing to his business suit) Hoo-wee, how about that; the pants were on this time! (answers his phone) 'Wight we' you at, Waf."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Dartz's screen reveals Yami grovelling in defeat)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "I have eyes on the target."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Good. The Phawaoh is twapped wike a wat."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Trapped like a what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Exactly, Wafaewelwel. Befooold, the vawwey is inhabited by eeevil appawitions. Not that I'd expect your mini-scool bwain to compwehend that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Uh, dude? I've been using dark magic to take people's souls this whole time. Why do you suddenly think I wouldn't understand what a ghost is?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Oh, enough with the jabber-jabber! It's time for you to thwoh your doos ex machinema into the vawwey, so we may summon an evil appawition to fight with spooky powers on our"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "behalf! Not that you would understand anything of what I said though, 'cause you dumb!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Could you please stop blatantly insulting my intelligence?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(mocking Rafael) Could you please stop blatenly insulting my intelligence? Ugh, bugh! Thwoh the wock, dummy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rafael throws the Orichalcos stone into the valley)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(laughs) Ancient powers of the Orichalcamalos, awaken and bring forth the soul of one who has fawwen, wewease your destructive powah and doom! Doooooooom!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(high-pitched) DOOOOOOOOOOM!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(lightning strikes from overhead)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No, not the lightning! That's how my hair got stuck this way!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Téa, Ironheart, and Kris caught in an earthquake)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "It's an earthquake!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "I'm afraid it's worse than that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Worse than one of the most devastating natural disasters known to man?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "Way worse. You see? ( materializes) The Orichalcos is bringing an ancient soldier back from the dead!"
+    },
+    {
+      "type": "duel",
+      "speaker": "Pharaoh",
+      "opponent": "Orichalcos soldier",
+      "rivalPreset": "host",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Earthquakes have leveled entire cities!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "Yeah, but this guy is like, really scary!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "New Zealand is in a constant state of repair because of earthquakes!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "Yes, but check out his freaky-deaky looking armor! He's so much worse than earthquakes!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "By the holy tank top of Tutankhamun! This beast is beyond anything I've ever faced! (the Orichalcos soldier looks down at Yami and roars) It could tear me to pieces!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(the soldier raises his arm and activates his ) It could slice me in two! It could... challenge me to a children's card game. Of course it would."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Behold, Phawoh! My cweature can s from the vewy gwound you stand on! Meet !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The joke's on you because everyone knows you can't me on the first ! (Gigas attacks Yami with its fist) Whoa okay, hold up, big boy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's a blatant violation of the Duel Monsters rules. I'm calling for a time-out. (Gigas roars, readying another attack) Judges? Judges? Okay, where are the judges?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Gigas attacks Yami again) Okay, so you wanna do this style, eh? (activates his ) Fine. I ! And with it, I will destroy your Gigas!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Chimera rams into Gigas and destroys it) Yeah, how do you like them pomegranates?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Gigas roars, readying another attack and his ATK increases by 500) All right, this player's getting very aggressive with me. Judges?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I move that this duelist be ejected and I be declared the winner. Judges?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Gigas attacks Yami with its fist) You know, I've technically won this Duel by disqualification about five times already. You just don't know it yet."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Orichalcos soldier slurps) Ahh, good, yes. It's time for that part of the Duel where we share witty banter. I'm good at that bit. Hey, Orichalcos solider!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You're probably adopted! (Orichalcos soldier screams) Okay, I can't really work with that. Maybe say something about Internet memes?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "[http://knowyourmeme.com/memes/grumpy-cat Grumpy cat]. There, I just gave you a freebie."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "It's no use. Every time the Pharaoh that monster, it comes back even stronger than before."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "You know, you'd think that watching someone fight the exact same monster over and over again would be really, really boring... And you'd be right."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I Summon the !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Celtic Guardian",
+      "text": "I'm so-- (Gigas attacks him, he groans and falls on the ground)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "See now, you just attacked a monster in the middle of my . What part of boring turn-based card game mechanics don't you understand?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "Another attack and the Pharaoh is done for! There's only one thing that can save him now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kriss",
+      "text": "You mean exactly one episode ago? And if he just kept it for about an hour, he wouldn't be in any danger?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "Yes. The Eye of Timaeus. I must get this card to the Pharaoh! It's a good thing I played all that Assassin's Creed! (starts jumping across the cliffs into the valley)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Wait, I don't understand how playing Assassin's Creed makes him good at parkour. It's just a video game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kriss",
+      "text": "He can't do this alone, I have to help him! (climbs up onto ) It's a good thing I played all that Banjo-Kazooie. (jumps into the valley)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "That makes even less sense!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "Pharaoh, I'm coming! And I've only had about five heart attacks on the way over!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh good, here come the judges."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "You have diswupted my pwans for the wast tyme, old mayn! Aynd now, you will suffer deviah wetwobou... (smacks lips) Wetwo... (smacks lips twice, starts mumbling) We-we.."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Wow, yow, yow, wetwob... (smacks lips) Ugh, ugh, ugh, come on, come on... (loudly) Watapoah! Okay, f*ck it, I'm just doing this."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(lightning bolt hits Ironheart and he groans)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "By the butt cleavage of Osiris!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Yeah! I can do thayt! Gaym changer!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "(holds Timaeus up) I may be dying, but I'm still going to make one last trade!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm coming, Ironheart! (runs, hits the Orichalcos barrier and groans) Damn it! I can't move! I knew ing would ruin this game!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kriss",
+      "text": "Grandfather!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "It's too late for me, Kriss. Take this and bring it to the Pharaoh. (hands Timaeus to Kriss) Otherwise all hope is lost. Goodbye."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "(disintegrates into bubbles whilst saying \"Bubbles\" several times)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kriss",
+      "text": "No! Grandpa! I have to keep moving. It's a good thing I played all that The Walking Dead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(in the background) WHY?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't worry, Kriss. There's no way 4Kids would let a small child get struck by lightning on screen."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Kriss and Skye get struck by lightning, the impact of the strike sending Kriss flying and landing just in front of Yami) Well, now, that just seems wildly inconsistent!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kriss",
+      "text": "Pharaoh, take this. It's the only thing that can stop him. I trust you, Pharaoh. Thank you. (disintegrates into bubbles whilst saying \"Bubbles\" several times)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No, Kriss! Come back! I can't believe they're dead. And after I'd gotten to know them so well in the two and a half conversations I'd had with them."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(turns back to face Gigas, thinking) Alright. There's only one thing left to do. Forgive me, Timaeus."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I may have abused my trading cards in the past, but now I fight for all my friends."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(images of Yami's friends scroll by him) Friends like Skye the dog and Grandpa, who I have never interacted with. And also hilariously, a Kuriboh for some reason."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(activates The Eye of Timaeus) Now I Timaeus with in order to Summon ! Behold, her totally impractical armor design, because you just gotta see them thighs, man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Magicians aren't knights! None of this makes any sense!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Now, Timaeus, destroy his creature of darkness! (Timaeus fires a beam from his mouth, while Dark Magician Girl blasts pink magic from her sword, destroying Gigas and defeating the"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Orichalcos soldier) This is for Ironheart and Kriss, two of the finest people I have ever known that I will forget all about when this season is over!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "May their memory live on for at least another 12 episodes or so."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to explosion from a distance, then to Joey and Tristan carrying Rex)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey look, Tristan, you were right! In another few hours, the sun did rise."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What does the sun rising have to do with our situation?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Well, nothing, I was just referencing when you said it in Season 1."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "That doesn't sound like something I'd say."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Well-yeah, but you did, so..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Are you sure it wasn't Kaiba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Okay, let's just go over there. (leaves)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I don't even think that's the sun. (follows after Joey)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Rafael watching a triumphant Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "The Pharaoh is weakened. Now would be the perfect time to capture him. Or I could just disappear for 10 episodes and leave the guy I went out of my way to find."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Yeah, I'm just gonna do that. (leaves)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Téa leaving flowers in front of a carving depicting Ironheart, Kriss, and Skye)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Wow, I guess Ironheart, Kriss, and Skye were spirits who had lingered for more than 10,000 years and once fought a massive battle in this very spot against the evil forces of the"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Orichalcos. It sure is lucky this carving is here to explain everything for us."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Does it say anything about why they all turned into bubbles when they died?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I guess it's because they were ghosts or something?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(they leave the carving)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, Téa, it's a good thing we played all that Luigi's Mansion."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I never played that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Neither did I."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(ending; Luigi's Mansion theme plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "CAPTIONS:"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[link summoning is why this show takes so long to make]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "SPECIAL THANKS TO"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "FullmetalFlam3"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Stafan Nelson-Lindal"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Laura Wuestner"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Matthew Kauffman"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Charles Dooley"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "obeymyshinyrod"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Lacrymosai"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Danilo Suarez"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Chandra"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Wandergirl108"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "grimmydark"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Mura Casardis"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Joe"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Patreon"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "patreon.com/littlekuriboh"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "4x12"
+    }
+  ]
+}

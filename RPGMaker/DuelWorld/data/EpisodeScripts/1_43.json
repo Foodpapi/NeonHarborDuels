@@ -1,1 +1,837 @@
-{"id": "1_43", "machine": 1, "episode": 43, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Legendary Heroes, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 43. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Legendary Heroes, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Legendary Heroes, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_43",
+  "machine": 1,
+  "episode": 43,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Legendary Heroes, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 21,
+  "abridgedTitle": "Massively Multiplayer Online Children's Card Game",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Opening"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Battlestar Galactica opening plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Subtitles",
+      "text": "LittleKuriboh created the Abridged Series"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The Millennium Puzzle's box appears)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "It evolved"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The Millennium Items appear, Kaiba in his podium during a duel with Yugi, Grandpa trapped in a television screen, an arrow lands in front of Yugi and frightens him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "There are many copies"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Kuribohs appear one by one onscreen)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "KaibaCorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I can't believe the five of you tried to take over my company."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "And don't forget how they kidnapped me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, that too."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "Mr. Kaiba, please let us explain. We were just pretending to work for Pegasus."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I instantly forgive you. But I'm still pretty sore about that whole trying to kill me thing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnson",
+      "text": "By the way, we've finished work on your new virtual card games system. Feel free to test it out... if you dare!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "'Kay, thanks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Wait, Seto! It's clearly a trap! Why're you being so gullible and out of character?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(climbs into VR pod) Initiate log-on sequence."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Inside video game"
+    },
+    {
+      "type": "talk",
+      "speaker": "Computer",
+      "text": "(modem dial-up noises) We're sorry. The server you're attempting to join is currently experiencing loading issues. Please stand by until we correct this problem."
+    },
+    {
+      "type": "talk",
+      "speaker": "Subtitle",
+      "text": "several hours later..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(lands in forest) Once I've finished playing this childish video game, I'll arrest those guys for trying to murder me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "KaibaCorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Wake up, Seto, it's time for my story. Hello?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnson",
+      "text": "Your brother can't hear you anymore. We've made him addicted to online gaming."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "You bastards!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "Attention, duelists. My hair will huff, and my hair will puff, and my hair will blow your house in. Huh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Security Guard 1",
+      "text": "He's escaped!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Security Guard 2",
+      "text": "He must have crawled through the ventilation shaft."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "(speaking in a phone) Hey, Mom! You'll never guess what just happened. Oh, hi Dad. Can you put Mom on the line? What do you mean, \"she's asleep\"? Wake her up, then!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Title Sequence"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_shop"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Okay, gramps. Hand over all your money, and Tristan won't have to break your kneecaps."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Whoever you are, please don't hurt me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(stumbles in groaning) I'm wet in more ways than one."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Your brother's been kidnapped?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Yes. That is exactly what I've just finished telling you. I didn't know who else to turn to. So I came here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Forget about it! There's no way we're helping your brother. He smells like wee-wee."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "But he's been trapped inside a video game world where monsters are--"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi, Joey and Mokuba",
+      "opponent": "Virtual monsters",
+      "rivalPreset": "host",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Did you just say video game?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Yes. But it's very dangerous--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Come on, let's go play the video game! Anything to take a break from these crappy card games. Bye, gramps. You'd better have that money when we get back."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "I'm going to die of pneumonia. Hooray!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "KaibaCorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Erm... Yugi, before you go, there's something I need to tell you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Don't worry, Téa. I know all about it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Really?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yeah. You're in love with me, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Actually, I'm in love with your sexy alter ego."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh! (pauses) Well, this is kind of awkward."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Bye, darling."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Ix-nay on the arling-day."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "Inside Video Game, Forest"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "This virtual world Kaiba created is super special awesome! It's like walking into an episode of ReBoot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "KEY MACE: Hello!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Key Mace",
+      "text": "Hey! Listen! Hey! Listen! Hey! Listen! Hey! Listen! (repeats)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Man, this fairy is really annoying. Let's kill it. (gives chase) Get back here, you. I'm gonna rip your wings off with a pair of tweezers! Damn, it got away."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Look! It's Agrabah. Let's go find the genie voiced by Robin Williams and occasionally by Dan Castellaneta. He'll save my brother!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "Inside Video Game, City"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "What the hell are YOU doing here, Mai?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I've been beta-testing this game for Kaiba Corp."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "That's just about the least likely story I've ever heard."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "KaibaCorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I've been thinking. What if we're all part of some enormous virtual world? What if we exist in a fictional universe created by some Japanese guy who likes card games?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Tristan, that is without a doubt the dumbest thing you've ever said."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "(offscreen) And so then I said \"attention, duelists!\" Man, you should've been there."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(singing) Uh-oh. We're in trouble. Something's come along and it's burst our bubble."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(singing) Yeah, yeah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "Inside Video Game, Castle"
+    },
+    {
+      "type": "talk",
+      "speaker": "Adena",
+      "text": "(she looks like a crossdressed Mokuba) Hello. I'm Princess Adena."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "This is just wrong."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I've never been more traumatized in all my entire life. Why would my brother create something so twisted?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Now do you see why we hate him so much?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "Inside Video Game, Dining Hall"
+    },
+    {
+      "type": "talk",
+      "speaker": "Adena",
+      "text": "Welcome to the land of Simlou. Every year my people are beset by a terrible evil. A mythic dragon descends from high to devour the--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(interrupts) Question!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Adena",
+      "text": "Um, yes?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Just what the hell are you anyway? Are you a boy or a girl?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Maybe it's a shemale. You know, like Bakura."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Whatever it is, it's going to haunt my dreams for the rest of my life."
+    },
+    {
+      "type": "talk",
+      "speaker": "Adena",
+      "text": "Excuse me, brave heroes. I'm trying to tell you about the suffering of my people."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I think it's pretty obvious why your people are suffering. Their ruler is a transvestite."
+    },
+    {
+      "type": "talk",
+      "speaker": "Adena",
+      "text": "The only way to defeat the mythic dragon is by resurrecting the ancient flying machine, which--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(interrupts) Why weren't you censored anyway? I mean what? Guns are bad but crossdressing princesses are A-okay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "Inside Video Game, Cave"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What the hell is going on? And why haven't I had any screen time?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "WITTY PHANTOM: You've been kidnapped, Seto Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That's already been established. Just what the hell is the point of this scene?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Witty Phantom",
+      "text": "It gives the fangirls a chance to see you in chains."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Grr..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "Inside Video Game, Castle"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "(wearing revealing armor) Speaking of fanservice, check me out."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(also wearing armor) I can't believe Téa likes Yami more than me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Forget about her, kiddo. You deserve a real woman. Like me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Mrs. Valentine, are you trying to seduce me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(wearing a wildman's outfit) You know what the difference is between you and me? I make this look good."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "It's a whole army of duel monsters! (\"Adena\" is dragged off in a net)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "They got Princess Adena!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Thank God for that. She was really freaking me out."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(is actually Adena) Oh no! They've kidnapped Mokuba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Why the heck was Mokuba dressed like you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Adena",
+      "text": "Um... well..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(in flashback) Let's trade outfits. I've always wanted to look pretty!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Looks like we'll have to resurrect the ancient flying machine."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I activate the Ocarina of Time. (\"Saria's Song\" from Ocarina of Time plays as ship reveals itself) That made no sense whatsoever."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Hooray! (hugs Joey)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nipples!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "Inside Video Game, Cave"
+    },
+    {
+      "type": "talk",
+      "speaker": "Witty Phantom",
+      "text": "I brought you a little present, Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(throws off dress, is wearing armor underneath) Seto!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba? Why the hell were you dressed like a girl?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Oh, like you've never tried it. Ha! Swordstalker, free my brother! (Swordstalker cuts Kaiba's bindings)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Time for a trip to the recycle bin, Phantom. And then once you're in the recycle bin, I'm going to right click on it and select \"empty recycle bin\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Because otherwise, you'll just be taking up unnecessary space. In other words, I'm going to kill you. Come forth, Blue-Eyes!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Witty Phantom",
+      "text": "No! This was so avoidable. (Blue-Eyes attacks and destroys the Phantom)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "If anybody asks, I rescued you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(tears up) Yes, big brother."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "KaibaCorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "(Super Mario theme plays in background) We can't let those brats escape the virtual world in one piece."
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnson",
+      "text": "That's right. So let's all stand up dramatically at the same time. (all stand up) Excellent."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "Inside Video Game, Cave"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey Kaiba. We're here to rescue you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That won't be necessary. I'm kind of free already."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Then what the heck was the point of the princess and flying machine and all that other crap we did?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Big Five",
+      "text": "Hahahahaha. Well done, all of you. You've reached the last stage. Now get ready to face the final boss."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "They're hacking into the computer system."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "The Five Headed Dragon appears"
+    },
+    {
+      "type": "talk",
+      "speaker": "Big Five",
+      "text": "Once we destroy you, people will soon jump to the conclusion that video games are dangerous, and then all video games will be banned!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Listen, pal. You can try to take over my company. You can kidnap my little brother. You can even try to kill me. But when you f*ck around with video games, you've gone too far."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's time to slay the dragon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "(Dragon Ball Z English opening theme plays as Kaiba summons his Blue-Eyes Ultimate Dragon, Joey summons his Red-Eyes Black Dragon and Yugi summons his Curse of Dragon)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "(A blast from Dragon Master Knight hits Five-Headed Dragon and it explodes)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Big Five",
+      "text": "Nooooo!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "SUBTITLE:"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "You gain 500 exp You collect a rusty dagger"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "This loot system sucks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "Inside Video Game, Castle"
+    },
+    {
+      "type": "talk",
+      "speaker": "Key Mace",
+      "text": "Hey! Listen! (repeats in background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Adena",
+      "text": "Welcome back, brave heroes. You have saved my people."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Let's get out of here. That fairy's starting to piss me off."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "That game is more disappointing than Fable."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "KaibaCorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Tristan, do I look fat?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(fighting off goons) Little busy here..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yugi, you're okay!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "That's right, Jezebel. I mean Téa."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Now we're out of the video game, you guys can't do a thing to me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "Actually, we can still beat the crap out of you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Oh, yeah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "Hold still, you little punk!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(offscreen) Ow, my ribs! Ow, my other ribs!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(offscreen) Tristan, why are you punching him?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(offscreen) I don't know."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "Ending: Super Mario Game Over theme plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Subtitle",
+      "text": "[princess edena (sic) will return ... in your nightmares]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "Stinger: Kaiba drives in his Blue-Eyes jet while \"Feel Good Inc.\" by Gorillaz plays; Kaiba's laugh is synchronized with the singer's laugh"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "Post-ending"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "Attention, mother! I've just been told I'm not going to be in any more episodes after this one. My hair is crying! [sniff] I don't have anywhere else to go."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "[sniff] Could I move in with you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's House",
+      "text": "1x21"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Kaiba vs. Virtual guards   /   Memory Duel unlocked"
+    }
+  ]
+}

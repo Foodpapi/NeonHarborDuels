@@ -1,0 +1,838 @@
+{
+ "1": [
+  {
+   "number": 1,
+   "title": "Pilot",
+   "page": "Pilot/Transcript",
+   "original": [
+    1
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Rocky VII",
+   "page": "Rocky VII/Transcript",
+   "original": [
+    2
+   ]
+  },
+  {
+   "number": 3,
+   "title": "My Cards Will Go On",
+   "page": "My Cards Will Go On/Transcript",
+   "original": [
+    3
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Lord of the Cards",
+   "page": "Lord of the Cards/Transcript",
+   "original": [
+    4,
+    5
+   ]
+  },
+  {
+   "number": 5,
+   "title": "My Funny Skankentine",
+   "page": "My Funny Skankentine/Transcript",
+   "original": [
+    6
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Everybody Hates Mako",
+   "page": "Everybody Hates Mako/Transcript",
+   "original": [
+    7,
+    8
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Cliffhanger",
+   "page": "Cliffhanger/Transcript",
+   "original": [
+    9,
+    10
+   ]
+  },
+  {
+   "number": 8,
+   "title": "The Plot Thinnens",
+   "page": "The Plot Thinnens/Transcript",
+   "original": [
+    11,
+    12
+   ]
+  },
+  {
+   "number": 9,
+   "title": "El Juegos De Tarjeta",
+   "page": "El Juegos De Tarjeta/Transcript",
+   "original": [
+    13
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Both Of You, Duel Like You Want To Win",
+   "page": "Both Of You, Duel Like You Want To Win/Transcript",
+   "original": [
+    14,
+    15
+   ]
+  },
+  {
+   "number": 11,
+   "title": "... In America",
+   "page": "... In America/Transcript",
+   "original": [
+    16
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Duel of the Dead",
+   "page": "Duel of the Dead/Transcript",
+   "original": [
+    17,
+    18
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Busted Rhymes",
+   "page": "Busted Rhymes/Transcript",
+   "original": [
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "number": 14,
+   "title": "When Yami Met Sally",
+   "page": "When Yami Met Sally/Transcript",
+   "original": [
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Duel of Fates",
+   "page": "Duel of Fates/Transcript",
+   "original": [
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Fanservice",
+   "page": "Fanservice/Transcript",
+   "original": [
+    28
+   ]
+  },
+  {
+   "number": 17,
+   "title": "We Interrupt This Broadcast",
+   "page": "We Interrupt This Broadcast/Transcript",
+   "original": [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Turn Around, Bright Eyes",
+   "page": "Turn Around, Bright Eyes/Transcript",
+   "original": [
+    35,
+    36,
+    37,
+    38,
+    39
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Jagshamesh!",
+   "page": "Jagshamesh!/Transcript",
+   "original": [
+    40,
+    41
+   ]
+  },
+  {
+   "number": 20,
+   "title": "The Rebexorcist",
+   "page": "The Rebexorcist/Transcript",
+   "original": [
+    41,
+    42
+   ]
+  },
+  {
+   "number": 21,
+   "title": "Massively Multiplayer Online Children's Card Game",
+   "page": "Massively Multiplayer Online Children's Card Game/Transcript",
+   "original": [
+    43,
+    44,
+    45
+   ]
+  },
+  {
+   "number": 22,
+   "title": "Shine On, You Crazy Devlin",
+   "page": "Shine On, You Crazy Devlin/Transcript",
+   "original": [
+    46,
+    47,
+    48,
+    49
+   ]
+  }
+ ],
+ "2": [
+  {
+   "number": 23,
+   "title": "Yami of Darkness",
+   "page": "Yami of Darkness/Transcript",
+   "original": [
+    50,
+    51
+   ]
+  },
+  {
+   "number": 24,
+   "title": "Egyptian Exhibition Expo 2007",
+   "page": "Egyptian Exhibition Expo 2007/Transcript",
+   "original": [
+    52
+   ]
+  },
+  {
+   "number": 25,
+   "title": "Dirty Dueling",
+   "page": "Dirty Dueling/Transcript",
+   "original": [
+    53
+   ]
+  },
+  {
+   "number": 26,
+   "title": "Mo' Money, Mo' Card Games",
+   "page": "Mo' Money, Mo' Card Games/Transcript",
+   "original": [
+    54
+   ]
+  },
+  {
+   "number": 27,
+   "title": "She Blinded Me With Card Games",
+   "page": "She Blinded Me With Card Games/Transcript",
+   "original": [
+    55
+   ]
+  },
+  {
+   "number": 28,
+   "title": "Who's That Mok\u00e9mon?",
+   "page": "Who's That Mok\u00e9mon?/Transcript",
+   "original": [
+    56,
+    57
+   ]
+  },
+  {
+   "number": 29,
+   "title": "The Not-So-Super Roba Bros",
+   "page": "The Not-So-Super Roba Bros/Transcript",
+   "original": [
+    58,
+    59
+   ]
+  },
+  {
+   "number": 30,
+   "title": "Sore",
+   "page": "Sore/Transcript",
+   "original": [
+    60,
+    61,
+    62
+   ]
+  },
+  {
+   "number": 31,
+   "title": "Perfectly Ultimate Bunghole",
+   "page": "Perfectly Ultimate Bunghole/Transcript",
+   "original": [
+    63,
+    64
+   ]
+  },
+  {
+   "number": 32,
+   "title": "The Worst Of Both Worlds",
+   "page": "The Worst Of Both Worlds/Transcript",
+   "original": [
+    65,
+    66,
+    67
+   ]
+  },
+  {
+   "number": 33,
+   "title": "Harpoonshipping",
+   "page": "Harpoonshipping/Transcript",
+   "original": [
+    68,
+    69
+   ]
+  },
+  {
+   "number": 34,
+   "title": "Dork Side Of The Moon",
+   "page": "Dork Side Of The Moon/Transcript",
+   "original": [
+    70,
+    71,
+    72,
+    73
+   ]
+  },
+  {
+   "number": 35,
+   "title": "A Tale Of Two Tournies",
+   "page": "A Tale Of Two Tournies/Transcript",
+   "original": [
+    74
+   ]
+  },
+  {
+   "number": 36,
+   "title": "The Man Who Would Be Steve",
+   "page": "The Man Who Would Be Steve/Transcript",
+   "original": [
+    75,
+    76,
+    77,
+    78
+   ]
+  },
+  {
+   "number": 37,
+   "title": "Bakuhazard",
+   "page": "Bakuhazard/Transcript",
+   "original": [
+    79
+   ]
+  },
+  {
+   "number": 38,
+   "title": "Magnum Farce",
+   "page": "Magnum Farce/Transcript",
+   "original": [
+    80
+   ]
+  },
+  {
+   "number": 39,
+   "title": "Card Games At 20,000 Feet",
+   "page": "Card Games At 20,000 Feet/Transcript",
+   "original": [
+    81
+   ]
+  },
+  {
+   "number": 40,
+   "title": "Final Deathstination",
+   "page": "Final Deathstination/Transcript",
+   "original": [
+    82,
+    83,
+    84
+   ]
+  },
+  {
+   "number": 41,
+   "title": "Chenquieh!",
+   "page": "Chenquieh!/Transcript",
+   "original": [
+    85
+   ]
+  },
+  {
+   "number": 42,
+   "title": "So Long & Thanks For All The Trading Cards",
+   "page": "So Long & Thanks For All The Trading Cards/Transcript",
+   "original": [
+    86,
+    87,
+    88,
+    89
+   ]
+  },
+  {
+   "number": 43,
+   "title": "Eternal Sunshine Of The Spotless Mai",
+   "page": "Eternal Sunshine Of The Spotless Mai/Transcript",
+   "original": [
+    90,
+    91,
+    92
+   ]
+  },
+  {
+   "number": 44,
+   "title": "Ishizu Explains It All",
+   "page": "Ishizu Explains It All/Transcript",
+   "original": [
+    93,
+    94
+   ]
+  },
+  {
+   "number": 45,
+   "title": "Requiem For A Nyeh",
+   "page": "Requiem For A Nyeh/Transcript",
+   "original": [
+    95
+   ]
+  },
+  {
+   "number": 46,
+   "title": "Melvin'd",
+   "page": "Melvin'd/Transcript",
+   "original": [
+    96,
+    97
+   ]
+  }
+ ],
+ "3": [
+  {
+   "number": 47,
+   "title": "Beyond The Fourth Wall",
+   "page": "Beyond The Fourth Wall/Transcript",
+   "original": [
+    98
+   ]
+  },
+  {
+   "number": 48,
+   "title": "Penguin Ex Machina",
+   "page": "Penguin Ex Machina/Transcript",
+   "original": [
+    99,
+    100,
+    101
+   ]
+  },
+  {
+   "number": 49,
+   "title": "The Incredible Hobson",
+   "page": "The Incredible Hobson/Transcript",
+   "original": [
+    102,
+    103
+   ]
+  },
+  {
+   "number": 50,
+   "title": "Joey Wheeler Ace Attorney",
+   "page": "Joey Wheeler Ace Attorney/Transcript",
+   "original": [
+    104,
+    105
+   ]
+  },
+  {
+   "number": 51,
+   "title": "The Death Of Tristan Taylor",
+   "page": "The Death Of Tristan Taylor/Transcript",
+   "original": [
+    106,
+    107
+   ]
+  },
+  {
+   "number": 52,
+   "title": "Seto Kaiba vs. The World",
+   "page": "Seto Kaiba vs. The World/Transcript",
+   "original": [
+    108,
+    109
+   ]
+  },
+  {
+   "number": 53,
+   "title": "O Mokuba, Where Art Thou?",
+   "page": "O Mokuba, Where Art Thou?/Transcript",
+   "original": [
+    110
+   ]
+  },
+  {
+   "number": 54,
+   "title": "They Saved Tristan's Brain",
+   "page": "They Saved Tristan's Brain/Transcript",
+   "original": [
+    111,
+    112,
+    113
+   ]
+  },
+  {
+   "number": 55,
+   "title": "Stepbrother's Sin",
+   "page": "Stepbrother's Sin/Transcript",
+   "original": [
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ]
+  },
+  {
+   "number": 56,
+   "title": "It's a Mad, Mad, Mad, Mad Virtual World",
+   "page": "It's a Mad, Mad, Mad, Mad Virtual World/Transcript",
+   "original": [
+    119,
+    120,
+    121
+   ]
+  },
+  {
+   "number": 57,
+   "title": "Reservoir Steves",
+   "page": "Reservoir Steves/Transcript",
+   "original": [
+    122,
+    123,
+    124
+   ]
+  },
+  {
+   "number": 58,
+   "title": "Desperately Dueling Susan",
+   "page": "Desperately Dueling Susan/Transcript",
+   "original": [
+    125,
+    126,
+    127,
+    128
+   ]
+  },
+  {
+   "number": 59,
+   "title": "Crowd Atlas",
+   "page": "Crowd Atlas/Transcript",
+   "original": [
+    129,
+    130,
+    131,
+    132,
+    133,
+    134
+   ]
+  },
+  {
+   "number": 60,
+   "title": "How Kaiba Got His Groove Back",
+   "page": "How Kaiba Got His Groove Back/Transcript",
+   "original": [
+    135,
+    136,
+    137
+   ]
+  },
+  {
+   "number": 61,
+   "title": "Muerte Pinata",
+   "page": "Muerte Pinata/Transcript",
+   "original": [
+    137,
+    138,
+    139,
+    140,
+    141,
+    142
+   ]
+  },
+  {
+   "number": 62,
+   "title": "Winged Dragon of Rawr!",
+   "page": "Winged Dragon of Rawr!/Transcript",
+   "original": [
+    143
+   ]
+  },
+  {
+   "number": 63,
+   "title": "Yu-Gi-Oh Kai!",
+   "page": "Yu-Gi-Oh Kai!/Transcript",
+   "original": [
+    144
+   ]
+  }
+ ],
+ "4": [
+  {
+   "number": 64,
+   "title": "A New Evil Awises",
+   "page": "A New Evil Awises/Transcript",
+   "original": [
+    145,
+    146
+   ]
+  },
+  {
+   "number": 65,
+   "title": "Puzzled Shipping",
+   "page": "Puzzled Shipping/Transcript",
+   "original": [
+    147
+   ]
+  },
+  {
+   "number": 66,
+   "title": "United Sucks",
+   "page": "United Sucks/Transcript",
+   "original": [
+    148
+   ]
+  },
+  {
+   "number": 67,
+   "title": "Toon Pangs",
+   "page": "Toon Pangs/Transcript",
+   "original": [
+    149,
+    150
+   ]
+  },
+  {
+   "number": 68,
+   "title": "Mad Mai",
+   "page": "Mad Mai/Transcript",
+   "original": [
+    151
+   ]
+  },
+  {
+   "number": 69,
+   "title": "Age-Sex-Life Points",
+   "page": "Age-Sex-Life Points/Transcript",
+   "original": [
+    152,
+    153,
+    154
+   ]
+  },
+  {
+   "number": 70,
+   "title": "A Convenient Truth",
+   "page": "A Convenient Truth/Transcript",
+   "original": [
+    154,
+    155
+   ]
+  },
+  {
+   "number": 71,
+   "title": "The Break-Up",
+   "page": "The Break-Up/Transcript",
+   "original": [
+    156,
+    157,
+    158
+   ]
+  },
+  {
+   "number": 72,
+   "title": "Rex & Weevil Do Atlantica",
+   "page": "Rex & Weevil Do Atlantica/Transcript",
+   "original": [
+    159
+   ]
+  },
+  {
+   "number": 73,
+   "title": "Throw Haga From The Train",
+   "page": "Throw Haga From The Train/Transcript",
+   "original": [
+    160,
+    161,
+    162
+   ]
+  },
+  {
+   "number": 74,
+   "title": "Right In The Feels",
+   "page": "Right In The Feels/Transcript",
+   "original": [
+    163
+   ]
+  },
+  {
+   "number": 75,
+   "title": "Valley of the Duels",
+   "page": "Valley of the Duels/Transcript",
+   "original": [
+    164
+   ]
+  },
+  {
+   "number": 76,
+   "title": "Becky With The Good Deck",
+   "page": "Becky With The Good Deck/Transcript",
+   "original": [
+    165
+   ]
+  },
+  {
+   "number": 77,
+   "title": "Loopy In The Sky With Duel Disks",
+   "page": "Loopy In The Sky With Duel Disks/Transcript",
+   "original": [
+    166,
+    167
+   ]
+  },
+  {
+   "number": 78,
+   "title": "Binary Sunseto",
+   "page": "Binary Sunseto/Transcript",
+   "original": [
+    168
+   ]
+  },
+  {
+   "number": 79,
+   "title": "YGO Kiwami",
+   "page": "YGO Kiwami/Transcript",
+   "original": [
+    169,
+    170,
+    171,
+    172,
+    173
+   ]
+  },
+  {
+   "number": 80,
+   "title": "Roof Raph",
+   "page": "Roof Raph/Transcript",
+   "original": [
+    174,
+    175,
+    176
+   ]
+  },
+  {
+   "number": 81,
+   "title": "Rocks Fall, Everyone Duels",
+   "page": "Rocks Fall, Everyone Duels/Transcript",
+   "original": [
+    177,
+    178,
+    179,
+    180,
+    181,
+    182
+   ]
+  },
+  {
+   "number": 82,
+   "title": "Bullseye",
+   "page": "Bullseye/Transcript",
+   "original": [
+    182,
+    183,
+    184
+   ]
+  }
+ ],
+ "5": [
+  {
+   "number": 83,
+   "title": "A Grand Day In",
+   "page": "A Grand Day In/Transcript",
+   "original": [
+    185,
+    186
+   ]
+  },
+  {
+   "number": 84,
+   "title": "The Curious Case Of Ekaf Eman",
+   "page": "The Curious Case Of Ekaf Eman/Transcript",
+   "original": [
+    187,
+    188
+   ]
+  },
+  {
+   "number": 85,
+   "title": "BechDuel Test",
+   "page": "BechDuel Test/Transcript",
+   "original": [
+    189
+   ]
+  },
+  {
+   "number": 86,
+   "title": "Joey vs The Volcano",
+   "page": "Joey vs The Volcano/Transcript",
+   "original": [
+    190,
+    191
+   ]
+  },
+  {
+   "number": 87,
+   "title": "Kink of Games",
+   "page": "Kink of Games/Transcript",
+   "original": [
+    192,
+    193
+   ]
+  },
+  {
+   "number": 88,
+   "title": "Porno For CEOs",
+   "page": "Porno For CEOs/Transcript",
+   "original": [
+    194,
+    195
+   ]
+  },
+  {
+   "number": 89,
+   "title": "Yami Supreme",
+   "page": "Yami Supreme/Transcript",
+   "original": [
+    196,
+    197,
+    198
+   ]
+  }
+ ]
+}

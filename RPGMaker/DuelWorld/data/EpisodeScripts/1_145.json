@@ -1,1 +1,1172 @@
-{"id": "1_145", "machine": 1, "episode": 145, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "A New Evil – Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 145. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"A New Evil – Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "A New Evil – Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_145",
+  "machine": 1,
+  "episode": 145,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "A New Evil – Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 64,
+  "abridgedTitle": "A New Evil Awises",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(updated standard flying cards opening)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yu-Gi-Oh! It's just like Pokémon, only with more Yu-Gi-Oh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to ruins under the sea)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Narrator",
+      "text": "Thousands of leagues below the ocean's surface, Professor Arthur Hawkins is about to happen upon one of the most significant discoveries in archaeological history."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "I have happened upon one of the most significant discoveries in archaeological history."
+    },
+    {
+      "type": "talk",
+      "speaker": "Narrator",
+      "text": "Little does he know that an ancient evil is about to arise from the depths to conquer the world above. ...But enough about that! Here's Rex and Weevil!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Rex and Weevil in Domino City)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uhuhuhuhuh-uhuhuh. Boobs."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Oh, yeah, heheheheh, um, boobies."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rex and Weevil continue to laugh)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Updated title sequence plays. A modified \"Yu-Gi-Oh! the abridged series\" logo appears, with the Seal of Orichalcos in place of the red Japanese characters.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Rex and Weevil)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Hey, Weevil. Uhuhuhuh. I bet you can't outrun your own farts."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Heheheheh. I totally can."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rex and Weevil have a race down the city block)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Hurry, dumbass! The farts are gaining on us!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the boys bump into a hooded man)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Ow! Watch out, fartknocker!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Whoa, uhuhuhuh. Check it out. This dude's, like, a Jedi, or something."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah. Heheheh. May the farts be with you. Heheheh-heheh. Or something."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "What a dork."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah, what a—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the hooded man activates his Chaos Duel Disk)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uhuhuhuhuh. His Duel Disk has a boner."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rex and Weevil laugh nervously in fear)"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Domino High School)",
+      "text": "TÉA: I'm worried about Yugi, guys. (Tristan and Joey come to Téa) He hasn't been doing well in school lately."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Domino High School)",
+      "text": "I think maybe the stress of being an anime protagonist is getting to him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I feel that. The whole \"saving the world\" thing really eats into your study time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I also have been struggling with my schoolwork."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Tristan, that's cause you're a freakin' idiot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "But my teacher gave me, like, a bunch of gold stars! And an A+ in trying!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I think we should go be aggressively friendly towards Yugi until his problem magically goes away!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I'm glad we came up to the roof to have this conversation."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Domino High School)",
+      "text": "(cut to Yami walking on the street, while Yugi's spirit accompanies him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(telepathically) Pharaoh, why did you just get up and leave in the middle of class?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(telepathically) That teacher was a fool, Yugi. I already know everything I need to know about mathematics from playing card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Okay. What's the square root of 16?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Um, \"Exodia, Obliterate\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Uh-huh. And what's the equation to find the perimeter of an equilateral triangle?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "F*ck you, Yugi. That's what it is."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Domino High School)",
+      "text": "(Joey and the others stop Yami on the way to the museum)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yug! What are you doing heeere at the museeeum?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, in this town, it seems you either stare at ancient artifacts or play card games. Pretty limited options, really."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Don't worry, Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I wasn't worried."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "We'll come with you. Because we're your friends. And we'll support everything you decide to do."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Domino High School)",
+      "text": "(Téa, Joey, Tristan and Yami place their hands together)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I was also thinking about doing some of the drugs later."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "We support that decision!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "[http://knowyourmeme.com/memes/420-blaze-it 420 Blaze it!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Domino High School)",
+      "text": "(cut to museum's interior; Yami and the others are staring at the ancient Egyptian tablet)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Something is compelling me to look at this ancient tablet!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I think that's called sheer boredom."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Domino High School)",
+      "text": "(flashbacks of Yami's past)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No. It's something far more powerful, something... plot-related."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Domino High School)",
+      "text": "(cut to Dartz performing a ritual somewhere far away)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Ancient Wevaiathowwn! [https://www.youtube.com/watch?v=Sbqv3MwwVd8 Heaw my cwy! The cwy of Dawrtz], the leader of the Orichalcamalos, wake up and do some weeaaally cwazy sh*t, man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Domino High School)",
+      "text": "(cut back to museum; the Egyptian tablet freezes over and Yami's Egyptian God cards exude a dark aura, making Yami struggle to hold them)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The f*ck, man?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Yugi's hand is on fire! Stop, drop and roll, Yugi's hand!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Domino High School)",
+      "text": "(the dark aura dies down)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I wonder what that was all about."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That sounds like a commotion! (a crowd is screaming outside) Yes, definitely a commotion."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "(cut outside; Curse of Dragon, Sky Dragon, Serpent Night Dragon and Kaiser Dragon are flying above the Domino citizens' heads. A man runs away as Two-Headed King Rex roars)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Random Man",
+      "text": "(apathetically) I am also afraid."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Eeeeeh! Real Monsters! ...is finally on Netflix, let's go home and watch it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Cartoons were so much better in the '90s. Now it's all that animu crap."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "(cut to Rex and Weevil; a Needle Ball is floating next to them)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Look, it's Rex and Weevil!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "(the group runs up to them, only to find them laughing in a catatonic state)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uh-huh-huh-huh. Dumb-ass. That, was, cool."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Heh. Heh heh. Fire. Fire."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "They appear to be brain-dead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "They seem totally normal to me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, I'm sure the city can fend for itself. Let's go home and stare at the box that slowly devours our souls day by day."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "You mean TV?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Uh, TV, yes."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "(the group leaves Rex and Weevil behind)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Shame about all those people dying."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "(later that night, at the game shop; Yami and his friends are watching the news on TV)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Soooooo, are we not concerned about the monsters attacking the city, or...?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Reporter",
+      "text": "All over the world, children's trading cards are coming to life and causing untold devastation! Well, it was untold, but I just told you about it, so now it's told devastation!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I hope the monsters destroy Switzerland. Those neutral motherf*ckers. I never cared for them."
+    },
+    {
+      "type": "talk",
+      "speaker": "Reporter",
+      "text": "We go now live to Seto Kaiba, who is holding a press conference."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(angrily) How the hell did you people get in my house?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm not sure I like the \"Rich Douchebag\" channel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "(offscreen; the group turns to the noise) Help, I've fallen and I can't get up!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "(Yugi regains control of his body and he and his friends rush to Solomon's aid)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Grandpa! What happened?! Are my God cards okay?! And you, I guess."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Three thugs came in here and stole them!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "And then they beat you up?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "No, there was a slight gust of wind and I fell down."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "(Joey watches as Obelisk the Tormentor appears several blocks away from him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Look, it's the Winged Obelisk of Sky Dragons!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Almost, Joey. Almost."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "(Yugi and the others are blinded by several lights in front of them. Three bikers are in front of them)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's the Biker Mice f-f-from... Martian Planet! I love you, guys."
+    },
+    {
+      "type": "talk",
+      "speaker": "Middle Biker",
+      "text": "Pharaoh, we've got your God cards. If you want to see them again—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Wait, you had the opportunity to take my grandpa hostage. But you decided to take my cards hostage instead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Middle Biker",
+      "text": "We figured you had more of an emotional connection to these."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You figured right."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Don't Duel them, Yugi! They're Martians! You don't know what they're capable of."
+    },
+    {
+      "type": "talk",
+      "speaker": "Right Biker",
+      "text": "Your days are numbered, Pharaoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Middle Biker",
+      "text": "Dammit, Alister, we agreed that I would do the monologuing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Can I just have the one line?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Middle Biker",
+      "text": "Ugh, you and I are gonna have a conversation later."
+    },
+    {
+      "type": "talk",
+      "speaker": "Left Biker",
+      "text": "I'm Australian."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "(the bikers leave)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Did those guys seem kinda... lame to any of you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yup. Totally lame."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh yes, super lame."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Definitely lame."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Okay, good, so it's not just me."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "(cut to a skyscraper)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[some random ass building]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's a good thing we had Téa with us, or we never would have tracked those guys here!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "My spirit guide has once again served its purpose."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "(the hooded man, who attacked Rex and Weevil, Gurimo stands on top of a crane)"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Gurimo",
+      "rivalPreset": "host",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "Welcome, Pharaoh, to the last card game you'll ever play! (jumps off, lands in front of the group and removes his hood; Yami climbs up the platform and circles his opponent)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, but only because I'm going to beat your bitch-ass so hard that every other bitch-ass Duelist will retire in bitch-ass shame!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It'll be called, the \"Bitch-Ass Retirement Plan\", named after you, ya bitch-ass!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "Talk all you want, but soon your soul will belong to me! (activates a Field Spell Card, surrounding both Duelists in a force field) Behold! The Seal of Orichalcos has us trapped!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "Whoever loses must forfeit their soul!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh yeah? Well, my Millennium Puzzle has powers too! Check this out!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(the Eye of Wdjat appears on Yami's forehead, while the eye on his puzzle also glows; both glows fade shortly afterward) Huh? What do you think about that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "It just sort of... lit up a little bit."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "How is that useful?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, what, like you've never needed a reading light?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "I don't read."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It also doubles as a mood ring. Right now, it's showing you that my mood is currently pissed off at a bitch-ass Duelist."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Now, Pharaoh, remember when you said you weren't going to be such a huge jerk this season?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "...When did I say that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "After we fought Anubis."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Who?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "The villain from the movie."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What movie are you even talking about?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Just try to be nicer, okay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Fine. Hey there, guy. Let's have a nice, fun game of Duel Monsters. And, um, get your game on? Am I saying the right things?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Eh, it's a work in progress."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "(the same bikers from before, Rafael, Alister and Valon, appear from a nearby tower)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Hey, Pharaoh. try not to lose this game, or else your soul will be sacrificed just like these two punks. (in Rafael's hand, he holds the cards containing Rex's and Weevil's souls)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No! Not Rex and Weevil! They are my two favorite people in the entire world!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Is— is that sarcasm?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Not at all! I really like the joke where they are Beavis and Butt-head!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "Now, I Summon Obelisk the Tormentor! And with the power of the Orichalcos, its ATK power is raised by 500 points!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "(the ATK of Obelisk increases from 4000 to 4500 as the Seal appears on its forehead)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's some OP bullsh*t right there. I mean, um, nice move, guy! Um, what should I call you, by the way?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "Look, man, I'm just an episodic villain. They didn't give me a name."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Mind if I just call you \"bro\", then?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "I actually mind that very much."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Come on, bro, don't be like that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "Dude!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's cool, bro."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "Dude!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Broseph! Brosephine! Bro DiMaggio!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "Dude!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What's up, bro?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "It's your turn!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, right. Thank you. You're being super-helpful. And I like your little beard."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "Little?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Master Dartz is going to be pleased when we bring him the Pharaoh's soul as a prize."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Maybe he'll throw us a party!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "There's not gonna be a party."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Not with THAT attitude!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "(Rafael groans)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "I've got shoulder pads!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, that guy kinda sounds like me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Really?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Really!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Yeh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Yeh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Yeh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Yeh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Yeh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "(beat)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Yeh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I activate Alpha, Beta and Gamma The Magnet Warrior, whose ATK power combined will totally waste your punk-ass Obelisk!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "(the three Magnet Warriors rush at Obelisk, destroying themselves and causing several cracks to appear on its body; Yami's friends cheer as Obelisk's body cracks)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[VERY IMPORTANT CHARACTERS] (their faces turn red and Obelisk explodes)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Now, what are you gonna do, Bromeo and Juliet?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "I activate my Magic Card, The Warrior Returning Alive! This card allows me to—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Instead of telling me what the card does, would you mind explaining anything about yourself, or why you're trying to kill me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "But... that would waste valuable time, that could be spent explaining trading card functions!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I think it's pretty obvious what a card called \"The Warrior Returning Alive\" does!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "Oh, yeah? And what does it do, Mr. Smarty-Pharaoh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Gee, I don't know, brings one of your monsters back from the Graveyard?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "Lucky guess."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Nice job on \"Mr. Smarty-Pharaoh\", by the way. It's not often I hear the worst insult ever coined by a human being."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "Screw you, bro!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Now, Dark Magician who got it going on! Attack all his monsters and wipe out his remaining— yadda, yadda, yadda, you know the drill."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "(Dark Magician Girl attacks and destroys all of Gurimo's monsters)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gurimo",
+      "text": "(defeated) Master Dartz, I have failed you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, don't worry. I'm sure your boss is a merciful—"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "(Gurimo screams as the Seal takes his soul; he falls on his back afterward)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "—guy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "Yeah no, Master Dartz is a notorious douche."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Yeah, he once sucked out Channing Tatum's soul as a joke."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That would explain a lot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Here, Pharaoh. Take these. (throws Rex's and Weevil's soul cards to Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(upon taking the cards) Apparently, wind resistance is just a silly myth."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "When you're ready, come and face us to reclaim your God cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm ready now!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "When you're REALLY ready."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm totally prepared, man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "You'll know when you're ready."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Dude, I got this! (his Millennium Puzzle's eye is glowing red) Come down here and fight me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "(sighs) Let's just walk away awkwardly, guys."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "You guys remember where we parked?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Australian words!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Way to go, Yugi! You apparently killed a man, and all those monsters are still on the loose!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(kneeling next to Gurimo) Yes, I tied up all the loose ends. (picks up Gurimo's Orichalcos Stone) Now, let's get real high!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(under his breath) Those weren't the real Biker Mice from Mars."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "(ending; [https://www.youtube.com/watch?v=ZldyeUikBPo Biker Mice from Mars theme song] plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "[pwepawe for the"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "awwival of dartz]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "(stinger; cut to Rex and Weevil still laughing in a catatonic state)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "created by littlekuriboh"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uh. Huh. Huh. Huh. That was cool. And stuff. Huh. Huh. Huh."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "(cut to game shop; Solomon is still lying face down)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "edited by [https://www.youtube.com/user/1KidsEntertainment 1kidsentertainment]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Isn't anybody going to help me up? Oh, there goes my bladder."
+    },
+    {
+      "type": "talk",
+      "speaker": "(a girl is heard screaming outside)",
+      "text": "4x01"
+    }
+  ]
+}

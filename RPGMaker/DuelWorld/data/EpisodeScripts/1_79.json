@@ -1,1 +1,610 @@
-{"id": "1_79", "machine": 1, "episode": 79, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Shadow of a Duel", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 79. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Shadow of a Duel\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Shadow of a Duel"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_79",
+  "machine": 1,
+  "episode": 79,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Shadow of a Duel",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 37,
+  "abridgedTitle": "Bakuhazard",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Opening sequence, with Florence replacing Yami"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Previously, on Zorc and Pals..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zorc",
+      "text": "And now it's time to destroy the world. AGAIN! (laughter from audience)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Zorc, you destroyed the world over a dozen times now! I'm not sure how you even managed it, but it's starting to get rather dull..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zorc",
+      "text": "But you used to love it when I destroyed the world."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Yes, it used to excite me, but now it feels as though that's all we have. It's like we don't really have anything in common anymore."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zorc",
+      "text": "That's not true. We both love genocide (laughter from audience), and crushing those who stand against us! (more laughter from audience)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Zorc, there's someone else. (gasp from audience) I've started seeing another villain, and believe it or not he doesn't want to destroy the world."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zorc",
+      "text": "Well good, because I already did that. (laughter from audience)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "I'm breaking up with you, Zorc."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zorc",
+      "text": "This is the saddest day of my life... (\"Ohh\" from audience) I must find a way to express my misery!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Let me guess... you're going to destroy the world? (laughter)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zorc",
+      "text": "Ye- No, I'm going to destroy the studio audience! FEEL MY WRATH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "God, we are so cancelled."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "title sequence: \"Ave Satani\" plays with clips of Florence with subtitled lyrics"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "It's the"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Bakura show"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "He is"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Evil"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "He's so evil"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "He once killed"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "A puppy"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "It was cute"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "\"Yu-Gi-Oh! the abridged series\" title appears and is covered by \"The Bakura Show\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Bakura! I command you to rise and shine, sleepyhead!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Oh, great, now the fangirls have started invading my dreams, too..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "WHAT!? It's ME, you fool! Do I look like a [EFF!]ing fangirl?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "You really don't want me to answer that. So did you finish defeating Yugi Muto yet?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Yeah... about that... Err... I..it's on my \"To Do\" list."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "You failed miserably, didn't you? I knew it. And after I gave myself wanker's cramp."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Never mind that. We have bigger problems then wanker's cramp, and I never thought I'd say that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "It seems that 4Kids is trying to appease the fanbase by uploading the original Japanese episodes of Yu-Gi-Oh! to their YouTube account."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "What?! Why would they do such a thing?! They're pure evil! I mean, they make us look like a couple of pansies! They must be up to something; something truly sinister..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Could it be... the prophecy?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "The Christopher Walken movie?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "No, not THAT, the OTHER prophecy! The one that talks about 4Kids and how they'll bring about the end of the world."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "My God, you're right; we must act quickly! I shall have to defeat Yugi myself. In the meantime why don't you go buy yourself some more spray on tan?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "HEY [EFF!] YOU! This tan is one hundred percent genuine!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Yeah, genuinely awful, you look like that woman from the Transformers movies."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "You mean Shia LaBeouf?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "That's the one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "At a graveyard"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duelist",
+      "text": "Oh, I just love my late night strolls through the local cemetery. Sure hope I don't get torn to pieces by zombies or something. Cos let me tell you that would be so annoying."
+    },
+    {
+      "type": "talk",
+      "speaker": "Sid",
+      "text": "Brains!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zygor",
+      "text": "Brains!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "Brains! (Subtitle: Braaaaains!)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duelist",
+      "text": "My late night cemetery strolls are ruined!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "Brains! (That was easy)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sid",
+      "text": "Yeah; all we had to do was buy a bunch of zombie masks, hide in a cemetery for about four days, and then walk towards a guy very, very slowly! It was the perfect plan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sid",
+      "text": "(holds up a bunch of locator cards)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zygor",
+      "text": "If only Bandit Keith could see us now; he'd probably feel really stupid for kicking us outta his gang."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bandit Keith",
+      "text": "What do you mean you guys don't like Armageddon?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sid",
+      "text": "Actually, boss, we don't like Michael Bay movies in general."
+    },
+    {
+      "type": "talk",
+      "speaker": "Bandit Keith",
+      "text": "Oh, that DOES it! Mess with Michael Bay and you mess with America! I want you guys out of my country by tomorrow morning!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "Brains! (But this is Japan...!)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bandit Keith",
+      "text": "Every country in the world belongs to America!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sid",
+      "text": "Then how the bloody hell are we supposed to leave?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bandit Keith",
+      "text": "...I don't know..."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "(thinking) I must discover the location of the Battle City finals..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Strange Person",
+      "text": "And so she was like, \"Oh, my God!\" And I was like \"Ohh, my God!\" And she was like \"Oh, my Go-od!\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "You, strange person, tell me where I can find a Battle City duelist or I shall ravage you with my face."
+    },
+    {
+      "type": "talk",
+      "speaker": "Strange Person",
+      "text": "Oh. My. God. What are you WEARING?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "You sound nervous; is it the accent? You want to know how I got it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "My father was a drinker, one night he went a little crazier than usual, so my mummy got the teapot to defend herself."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "He didn't like that, so he pours boiling hot tea all over her. Then he comes at me with the teapot and he asks \"Why so British?\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Strange Person",
+      "text": "Oh, my God, they're at the cemetery, like I'm so sure."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence walks along a street",
+      "text": "Cemetery"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Honestly, why do we even have a graveyard in this show if nobody ever dies?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sid, Zygor, Zombie Boy",
+      "text": "BRAAINS!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Well at least you're not RUNNING zombies, because then you'd just look silly."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "Brains! (The irony!)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Since you have almost all your locator cards and I only have one I suggest we play a winner-take-all card game. The victor goes to the Battle City finals."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zygor",
+      "text": "Don't worry, Zombie Boy, this guy's a pushover. He's not even a main character."
+    },
+    {
+      "type": "talk",
+      "speaker": "Sid",
+      "text": "Yeah, he probably doesn't even have any decent monster cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "I summon Pyramid Head, in attack mode."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "Brains! (Frak!)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "I've taken this duel somewhere much worse than the Shadow Realm. I've taken it to Silent Hill."
+    },
+    {
+      "type": "talk",
+      "speaker": "Sid",
+      "text": "Come on, Zombie Boy, show this guy who really rules the survival horror genre."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "Brains brains, brains brains brains! (I summon Nemesis!)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nemesis",
+      "text": "Stars."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence walks along a street",
+      "text": "\"Rule The World\" by Take That plays. Hearts appear around Pyramid Head and Nemesis, they move closer in front of a background of a sunset over a grassy field, and... black screen"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[censored for zombie smooching]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nemesis",
+      "text": "Stars..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Sid",
+      "text": "Bloody hell, are they kissing?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "Okay, I've had just about enough of this. I quit!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zygor",
+      "text": "Zombie Boy! You can talk!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "Of course I can talk; I studied at Cambridge."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zygor",
+      "text": "Duhh... I thought you studied at Zombie School?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "Yeah, the \"Cambridge School for Zombies\". Look it up."
+    },
+    {
+      "type": "talk",
+      "speaker": "Sid",
+      "text": "Well then how come all you've ever said to us is \"Brains\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "Oh, gee, let me think. Maybe it's because it's in the f*cking script!? It's highly degrading and I'm not gonna take it anymore."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "Oh, there was a time when zombies were respected, those were the days when George Romero didn't suck and the undead never broke into more than a stumble."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "And then along came 28 Days Later and suddenly we're being replaced by \"the infected\". It's a joke."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "(\"The Star-Spangled Banner\" starts playing, an American flag appears in the background) Well, I'm taking a stand; not for me, but for my zombie brethren."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "We shall not shamble quietly into the night for we are--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence walks along a street",
+      "text": "shot sounds, a bullet hole appears in the middle of Zombie Boy's head"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zombie Boy",
+      "text": "Brains... (Ouch.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sid",
+      "text": "Did you just shoot him in the 'ead?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence walks along a street",
+      "text": "\"INVISIBLE GUN\" with an arrow pointing to Florence's hand"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "It's the only way kill an over-acting zombie. I suppose that makes me the winner."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zygor",
+      "text": "Yeah! But we'll get you next time, right Zombie Boy? (silence) Oh yeah, he's dead, I forgot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "(Thinking) Excellent, now I have enough locator cards to enter the finals. (Spoken) You know I've rather enjoyed having my own episode."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "It almost makes up for being thoroughly neglected for the past two and a half years."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence walks along a street",
+      "text": "Pyramid Head is humping Nemesis in the background, Nemesis says \"Stars\" over and over again"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Pyramid Head! Stop humping Nemesis! I knew I should have had him neutered..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence walks along a street",
+      "text": "\"Ave Satani\" by Gregorian plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[zorc & pals finale > battlestar galactica finale]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence walks along a street",
+      "text": "Stinger"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(Looking at poster for Dragonball: Evolution) This can't be real, there's no way. This piece of [bleep] has got to be a fake."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Board Member #1",
+      "text": "It seems Bakura has moved against us."
+    },
+    {
+      "type": "talk",
+      "speaker": "Board Member #2",
+      "text": "Just as the prophecy predicted."
+    },
+    {
+      "type": "talk",
+      "speaker": "Board Member #1",
+      "text": "Should we take him out?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Board Member #3",
+      "text": "No, now nothing can stop us. Soon YouTube.com shall fall and then this world will come to an end. It. Is. Inevitable."
+    },
+    {
+      "type": "talk",
+      "speaker": "All Board Members",
+      "text": "(Standing up) ALL HAIL 4KIDS!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Post-ending: 4Kids headquarters",
+      "text": "2x15"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Bakura vs. Bonz   /   Memory Duel unlocked"
+    }
+  ]
+}

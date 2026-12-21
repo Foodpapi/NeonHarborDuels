@@ -1,1 +1,709 @@
-{"id": "1_82", "machine": 1, "episode": 82, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "The Dark Spirit Revealed, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 82. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"The Dark Spirit Revealed, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "The Dark Spirit Revealed, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_82",
+  "machine": 1,
+  "episode": 82,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "The Dark Spirit Revealed, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 40,
+  "abridgedTitle": "Final Deathstination",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(singing) This ain't a scene, it's a god damn card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Inside blimp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, Bakura, something's been bugging me. How in the heck did you manage to win six locator cards in a single Duel?"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Yami Bakura",
+      "rivalPreset": "menkheru",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "I don't know, how come you're always making that stupid \"nyeh\" sound?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh, what stupid \"nyeh\" sound?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "The one you just made."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh, what are you talking about, nyeh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "You're doing it RIGHT NOW!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I don't get it, what noise, nyeeee-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "(as Joey makes \"nyeh\" sound) The one that's coming out of your mouth at this very moment!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "-eeeh, but I can't hear anything, nyeee-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Intro sequence plays while Joey sings along with \"nyeh\" sound)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "-eeeh, I still don't hear anything..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Lottery machine room on blimp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "GRUBER: Using this cheap lottery machine ve shall now choose ze participants in ze first round of ze semi-finals."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TRISTAN: (to Duke) Get your hand off my butt."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(Sexyback plays in the background) Sorry, it does that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gruber",
+      "text": "Und now with Herr Kaiba's permission I shall activate ze machine!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Just do it already, you offensive stereotype!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gruber",
+      "text": "Heil Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yes, yes, heil me. And it looks like the winners are Bakura and Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(On top of blimp, as Duel Deck unfolds)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "The semi-finals will take place on top of my KaibaCorp Duel ship at an altitude of four thousand feet."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "The wind currents will make it extremely dangerous and the slightest bit of turbulence could send us all spiraling to our untimely deaths. Any questions?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Are we in outer space?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Sure, why not?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hooray, I'm an astronaut!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(On Duel Deck)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Tell me something, Yugi: Have you ever Dueled with the devil in the pale moonlight?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Look, why don't you just cut the crap and tell us who you really are, Bakura, or should I call you \"the spirit of the Millennium Ring who has no official name as of yet\"!?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Actually we're both called Bakura."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What!? But that's just confusing! Not to mention highly unlikely."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Oh, just wait until season five when there's three of me running around. Even the fans have trouble keeping up with that one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: Oh, no, it's the other Bakura! The one we don't like!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You're gonna have to be way more specific, Téa."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, no fair! I threw the Millennium Ring into the woods in season one! How in the name of continuity did you get it back!?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Oh, there'll be plenty of time for explanations later. In the meantime, I shall vanquish the pharaoh once and for all and take his Egyptian God card for myself!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Tell it to Anubis, you walking deus ex machina!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(thinking) Those FOOLS still believe me to be the innocent Malik Blishtar. I must go out of my way to maintain my disguise. (out loud) Hey everybody, I am extremely indifferent."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Did you just say something?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Ignore me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Shouldn't we be wearing our spacesuits?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking) It's only a matter of time before Yugi plays his God card. Until that time I'll just stand here and pretend I don't have a boner."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "I Summon Dark Necrofear to the field!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Aah! It's an alien! Just like the one that abducted me when I was a child!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "That explains so much, and yet so little."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "I activate Dark Sanctuary! Now the Duel will take place in a twisted and horror-filled environment where only the bravest souls dare to venture!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "An anime convention!?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Close but no cigar. Here the spirits of the damned roam freely and every second is like living in a wide-awake nightmare!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "...Still sounds like an anime convention."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Look, we're in Hell, okay?! Did the giant bloody eyeballs not tip you off!?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I thought they were cosplayers."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Beat)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Really good cosplayers."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "No such thing I'm afraid."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(\"Sexyback\" plays) Even in Hell, everybody stares at the hotness that is Duke Devlin."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Quiet, you fool! Do you want the aliens to probe your anus!?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "...Maybe."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "With Dark Sanctuary in play, I can Summon all manner of supernatural beings to the field."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Ghosts appear, including Casper the friendly ghost, Slimer, Space Ghost, Funky Phantom, and Ghost Nappa)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ghost Nappa",
+      "text": "Ohh, yeah, [bleep] just got real up in this bitch..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(to Florence with telepathy) Nyehehehe! It looks like Yugi doesn't stand a ghost of a chance! Get it? ...Eh? ...GHOST? ...Ignore me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "And now I activate my Ouija Board Magic Card. With this in play I can communicate with the dead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What're ya gonna do, ask the Naruto Abridged fanbase to come kick my butt? (Rimshot)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "They had a fanbase?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Touché."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "The Ouija board is about to spell out a word so evil, so foul, that they had to censor it twice to get it past standards and practices! Now it just says \"final\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What did it say before?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "DISNEY!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(at the 4kids Headquarters, The Imperial March plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Board Member #1",
+      "text": "Bakura just said the forbidden word! Should we cancel the show?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Board Member #2",
+      "text": "No. Our master gave us specific instructions not to cancel it until the end of season 2. Don't worry about Bakura. He'll get what's coming to him."
+    },
+    {
+      "type": "talk",
+      "speaker": "All Board Members",
+      "text": "Down with Disney! All hail 4Kids!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(On Duel Deck)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Hahahaha! Just one more letter will seal your doom and then your Egyptian God card will be all--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Egyptian WHAT now? Oh, right, I completely forgot I had that!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami summons Slifer the Sky Dragon, \"Obelisk the Tormentor\" by Joel Douek plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Come forth, Slifer the Executive Producer!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Holy *bleep* on a *bleep* sandwich."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What's wrong, Bakura? Is my God Card really that intimidating?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "No, I'm just shocked that we're actually using music from the Yu-Gi-Oh soundtrack for once!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(to Florence with telepathy) Don't worry, Bakura, I have a plan to save you from certain defeat."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Marik, your last plan involved me severely injuring myself and lying on a cold hospital bed for a dozen episodes while you hogged all the card games for yourself!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Yes, but this plan shall be different!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "How so?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Ehh, this time you'll be hospitalized for an entire season."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "You know it's a good thing you're pretty. Otherwise I'd have to suffocate you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Ignore me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Sometimes I wish I could."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Odion enters)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, it's that jerk, Marik Ishtar! What an asshole!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Hey, you don't know him! Perhaps he's just misunderstood."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, if by \"misunderstood\" you mean \"an asshole\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Stop being so judgmental. He could be a nice guy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "No. I'm definitely an asshole."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Not helping, Odion!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Seto, that guy's going to interrupt the Duel!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That's fine just so long as nobody looks at my crotch."
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "You might want to reconsider calling your attack. Bakura is under my control. Now watch as I release his host. (Florence reverts to Bakura)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Somebody... help... my Britishness is fading... I can barely feel my stiff upper lip."
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Go ahead and attack your friend, if you dare!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What, him? He's not my friend. I barely know the guy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Oh, shoot, seriously?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Seriously, I don't even think we've exchanged a single line of dialogue. Hell, I don't even know his first name!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "It's Ryo..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, could you keep it down, Bakura. I'm trying to talk to Marik over here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Okay, but still. You know if you attack he might get seriously hurt."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, but the needs of the many outweigh the needs of the British. Or something along those lines. Hey, Bakura. Any last words before Slifer toasts your ass?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "I want my mummy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That'll work."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Marik, if I survive this, I'm going to kill you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(to Florence with telepathy) Yeaaah, hey, this is kinda awkward but, uh, you mind if I borrow your Millennium Ring?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I mean it's not like you'll be around to use it in the foreseeable future."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Over my dead b--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Slifer attacks Florence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "--aaaugho."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(quickly) I choose to take that as a no."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I can't believe Marik made me do this!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Heeey, he didn't make you do anything, you jerk! You almost killed Bakura and now I'm gonna tell everybody--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, everyone! Joey has tickets to see Miley Cyrus in his pocket!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What the heck are you talkin' abo--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Tristan and Duke run up and grab Joey)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I love Hannah Montana!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh, Tristan! Give me back my pants!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(off-screen) Works every time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Ending; main theme from English Dub plays with Joey singing along with \"nyeh\" noise)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[thanks to everyone that attended animenext 2009!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Stinger (from the animated movie Titanic: The Legend Goes On)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "(as Maxie) If it hadn't been for you I would be now in someone else's digestion."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "NOAH'S DOG: (as Rapping Dog) You know there's something you should know, so I'm going to tell you so. Don't sweat it, forget it, enjoy the show!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(rapping) Workin' all day, now it's time to unwind, Kick back, relax, take a load of your--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Noah picks up rock and throws it at his dog; the dog's head explodes)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Post Ending"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ghost Nappa",
+      "text": "The [bleep] is with (to Yami) your hair, (to Yami Bakura) your hair, (to Marik) your hair, (to Tristan) your hair, (to Odion) I like you, (to Gruber) your hair, (to Mai) your"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ghost Nappa",
+      "text": "boobs, (to Téa) your hair, (to Seto) your personality... (He gasps at Mokuba) Oh, my God! A rare Pokémon, the shiny Mokuba. I got a Master Ball with your name on it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "ALSO STARRING TAKAHATA101"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "2x18"
+    }
+  ]
+}

@@ -1,1 +1,620 @@
-{"id": "1_46", "machine": 1, "episode": 46, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Dungeon Dice Monsters, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 46. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Dungeon Dice Monsters, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Dungeon Dice Monsters, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_46",
+  "machine": 1,
+  "episode": 46,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Dungeon Dice Monsters, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 22,
+  "abridgedTitle": "Shine On, You Crazy Devlin",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro: Duke Devlin is shown in a red warning circle"
+    },
+    {
+      "type": "talk",
+      "speaker": "Narrator",
+      "text": "Warning - This episode contains copious amounts of Duke Devlin. Women with heart conditions are advised not to look directly at Duke Devlin."
+    },
+    {
+      "type": "talk",
+      "speaker": "Narrator",
+      "text": "This also applies to women without heart conditions. He's very pretty - see? See how pretty he is? He's very pretty!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Narrator",
+      "text": "I'd like to run my fingers through his hair, and I'm just a voice! Anyway, without further ado, enjoy your crappy animé cartoon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Opening title sequence plays"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_shop"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I'm going to school now, Gramps. If this porch isn't clean by the time I get back, I'll tell my parents you've been abusing me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(cuts in) Hey, Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Slut! I mean, Téa!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "What's wrong with your grandpa? Is he dying? Tell me he's dying..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(leans over to her) You know, Téa, we could kill him right now and nobody would have to know about it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Really?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "(pops up) Hello! I'm down here now! And I'm very angry for reasons I am about to explain! (points) Ta-da! That new game shop is stealing all my customers."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "You have customers?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Wow! A super-special-awesome new gameshop! I believe that there is a slight possibility that I may be interested in checking it ou--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "(interrupts) DO IT AND YOU DIE!!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Teacher",
+      "text": "(offscreen, sternly) If you don't eat your meat you can't have any pudding!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "How come we never do any school work anyway?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It makes you wonder why we even bother coming here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hey did you guys hear about that new student? They said he's the sexiest thing since sex."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeeh, sex isn't that sexy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Joey, what's sex?"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Duke Devlin vs. Joey   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Well, Tristan, when a man and a woman love each other very much--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(cuts in) Joey, no! We musn't let Tristan breed!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeeeeh! Thanks, Téa! That was a close one!"
+    },
+    {
+      "type": "talk",
+      "speaker": "cuts to school",
+      "text": "Justin Timberlake's 'SexyBack' plays in background and every time Duke Devlin is on screen"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey - where's that music coming from?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(his voice resembles Snake from The Simpsons) Keep your eyes on me, ladies!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(He performs a trick with several dice and a cup; as he lifts the cup, the dice are stacked, one on top of another) Cheap parlour tricks are extremely erotic. Ho-yahh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Fangirl 1",
+      "text": "Oh he's so smexy! His cup is so big!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's magic! He must be a witch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(approaches gang) I couldn't help but notice you guys aren't drooling over me as if I'm some kind of sex object."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Huminahuminahumina--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I'm Duke Devlin. I own the new game shop."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "You can own my body too if you want."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(off screen) Burn the witch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "You must be Yugi. My fangirls have told me all about you! They say you're almost as pretty as me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(slides on screen) Hey dice-boy, what'd they say about me? Point, point."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "They say you're a loser with a fetish for dressing up like animals."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I am not a loser! And I'll prove it by challenging you to a children's card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I accept! But if I win then you have to be my slave."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Lucky bastard."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "And if I win then you have to close your game shop."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Joey... don't you think that's a little extreme? You can't put somebody out of business just because you're jealous."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I'm not jealous! What does he have that I don't have? Aside from the fangirls, and the pretty hair, and those gorgeous green eyes?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(twizzles hair) Don't forget my sweet ass."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, and a sweet ass. But other than that he's got nothin'!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Bow-chicka-wow-wow..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(off screen) Burn the witch!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_shop"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Here we are at the game shop. Once I win this card game Duke Devlin will be outta a job and he'll be forced to live on the streets! (laughs as he runs into the shop) Nyehehehe!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "What a heroic thing to do!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Clearly he is a role model for children everywhere!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Welcome to the Duke Devlin love-nasium! I hope you don't mind, but I took the liberty of inviting my fangirls to watch our duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Inside Game Shop",
+      "text": "Oh Dukey you're so fine, You're so fine you blow my mind, Hey Dukey! (clap clap)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Inside Game Shop",
+      "text": "Hey Dukey! (continues in background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "It's true what they say: Fangirls ruin everything."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Burn the witch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Fangirls",
+      "text": "(offscreen) ...Hey Dukey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(thinking) Isn't anyone gonna notice that I'm not wearing my school uniform?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I summon the extremely phallic space ship. But since it belongs to me, it grows to twice its usual size. Duke Devlin always rises to the occasion, baby!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Gradius--totally attack his Life Points!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Inside Game Shop",
+      "text": "(Gradius explodes in front of Joey)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeeeeh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Fangirls",
+      "text": "(chanting): Joey Wheeler lost the bet! Duke Devlin makes our panties wet!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Since you lost you have to do whatever I want."
+    },
+    {
+      "type": "talk",
+      "speaker": "Fangirl",
+      "text": "(hands Joey a dog costume) Put it on..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "This is slightly more humiliating than playing a children's card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Duke Devlin, you've gone too far! How dare you force Joey to uphold his end of the bargain. I challenge you to a game! And if I win then Joey is no longer your slave!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Fine by me. But if you lose then you must swear on the life of your grandfather than you'll never play card games ever again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Big deal! He'll be dead by the end of the month."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "We'll play Dungeon Dice Monsters--a game of my own creation. (demonstrates) We each take it in turns to draw dice."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "So it's just like Duel Monsters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Then we use our dice to summon holographic monsters to the field."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "So it's just like Duel Monsters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Both opponents are given three heart points and when they run out the game is--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(interrupts) So it's just like Duel Monsters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Hey, stop it! My game is nothing like Duel Monsters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Prove it then!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(long pause without theme music) ...My game uses dice."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(off screen) Burn the witch!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "As per usual I have no idea where I am! I wonder what's going on over there. (slides out of crowd) Hmm? (His eyes turn into hearts) Whoa Nelly!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "(Watching Devlin's fangirls on a big screen cheerleading) Yes, yes! Work it, baby! Grandpa likes it like that! Shake it like a Polaroid picture!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_shop"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Come on, Yug! You can do it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Fangirl 1",
+      "text": "Shut up or we'll have you spayed!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Fangirl 3",
+      "text": "(manly voice) That's right."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I've waited a long time for this moment, Yugi. I'm going to prove to the world that you're a cheater by beating you in a game of my own creation."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You wanna run that by me one more time?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "There is, like, no way you could have beaten Pegasus without cheating. He was my idol! I've tried my whole life to be just as masculine as he is!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That would explain a lot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Inside Game Shop",
+      "text": "(Flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(voiceover) I visited him before the Duelist Kingdom tournament to demonstrate my game. He was totally awesome! It was like he'd played Dungeon Dice Monsters his whole life!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(voiceover) That's probably because he had. Your game is exactly like Duel Monsters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Congratulations, Dukey-boy. This is just what I've been looking for! Dungeon Dice Monsters will make my card game look exciting by comparison. I'll begin funding you immediately."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(voiceover as Duke shakes hands with Pegasus and flashback ends): Dungeon Dice Monsters was set to take the world by storm."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(cut back to him onscreen as theme music resumes) But then you defeated Pegasus in a children's card game and he dropped off the face of the Earth. You must have cheated!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "It's the only explanation!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Or maybe Pegasus just realized your game sucks ass. Go, Dark Magician! Destroy his life--I mean...heart points."
+    },
+    {
+      "type": "talk",
+      "speaker": "Inside Game Shop",
+      "text": "(\"Magical Trevor 2\" music plays, as Dark Magician wags his finger tauntingly before attacking.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yugi won! His grandpa would be so proud!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Hey! Go back to the dancing girls!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_shop"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Man, Duke! I can't believe you actually thought that crappy little dice game would sell!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, it was just a carbon copy of Duel Monsters! You'd have to be as blind as my sister to not notice the similarities!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(holds up dice) This is going straight up my nose!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "I'm not even sure how I got here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Duke, did I ever mention that my nipples can supply power to a third world country?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I owe you guys an apology. I treated you all like crap. Do you think we can still be friends in season two?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Only if you stop using that annoying theme music."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "What theme music?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Inside Game Shop",
+      "text": "Ending: Toni Basil's \"Mickey\" plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[how can you have any pudding when you don't eat your meat...?]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Inside Game Shop",
+      "text": "Stinger:"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(laughs Mandark style) Ha haha! Ha haha-haha! Ha haha! Ha haha-haha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Inside Game Shop",
+      "text": "Post-ending"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "He must be a witch! He turned me into a newt! (Duke stares) ...I got better."
+    },
+    {
+      "type": "talk",
+      "speaker": "Inside Game Shop",
+      "text": "1x22"
+    }
+  ]
+}

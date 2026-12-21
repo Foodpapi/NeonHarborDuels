@@ -1,1 +1,704 @@
-{"id": "1_56", "machine": 1, "episode": 56, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Yugi VS the Rare Hunter, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 56. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Yugi VS the Rare Hunter, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Yugi VS the Rare Hunter, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_56",
+  "machine": 1,
+  "episode": 56,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Yugi VS the Rare Hunter, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 28,
+  "abridgedTitle": "Who's That Mokémon?",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Previously on Yu-Gi-Oh!: The Abridged Series..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(scene from episode 26)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(on a helicopter, heraises a finger toward the sky) Don't forget to register and pick up your Duel Disk because exactly one week from tod--(his finger hits the helicopter's"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "rotorblades and is cut off) AARGH! MY FINGER! It came clean off! Somebody call an ambulance!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(later)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Thanks for fixing my hand, Doc. I'm not sure how you did it, but my finger feels good as new."
+    },
+    {
+      "type": "talk",
+      "speaker": "Doctor",
+      "text": "It's not really that complicated, we just replaced your finger with a synthetic replica. Did you ever see The Empire Strikes Back?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No. I don't watch crap. By the way, did you find out what's wrong with Mokuba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Doctor",
+      "text": "Well we ran some tests on your brother and it seems he's going through Japanese puberty."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, my God! Does that mean...?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Doctor",
+      "text": "Yes, I'm afraid he believes that he's a Pokémon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba! Speak to me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Bulbasaur!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Title Sequence"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "While I'm out here, sweeping the floor, Yugi's inside talking to his imaginary boyfriend. I swear there's something not quite right about that boy. I wonder where he gets it from."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Ooh! That reminds me! I have a hot date tonight! Don't wait up, Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "He runs to his shop and hangs up a \"Do Not Disturb\" sign, leaving us staring at his door. Marvin Gaye's \"Sexual Healing\" plays."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "(romantically) Oh, Black Luster Soldier, how I've missed you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(thinking) I can't believe my sister is still mad at me for spending the prize money on trading cards, I better call her and apologize."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(over the phone) I'm sorry, but Serenity can't come to the phone right now because she's about to be deflowered."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Brooklyn Rage! Tristan, you take your greasy paws off of my sister!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Oh, Joey, it's you. Don't worry about Serenity; I'm taking good care of her, if you know what I mean."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Brooklyn Rage!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Hey, big brother, your friend Tristan is so funny. I had no idea that he was the main character on the show."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(Confused) Wah?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "He was just telling me how he has more fangirls than anyone else."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeah?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "And you never mentioned that the fangirls love to pair him up with you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeah... (keeps on going while Serenity talks)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Anyway don't worry about me, I'm just extremely gullible and naïve, it's lucky there aren't any older men here trying to seduce me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Best of luck in the tournament, Joey; I'll stay here and and take good care of Serenity, with my reproductive organs. (hangs up)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Brooklyn Rage, Brooklyn Rage!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(while a clock is in the background) I wonder what time it is?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Hey, Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, look, a pair of giant levitating chesticles."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "It sure was nice of Kaiba to let me enter this tournament, even though I never actually won a single card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yeah, compared to you Joey is an expert."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uhhhhhuhuhuh. Hey, Weevil, it's your mom."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Oh, yeah, hehehehe."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uh, so like, listen up, dumbasses, uhhhuhuhuh, we're like totally gonna win this tournament, and then we're gonna score."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah, heheh, me too. Then I'm gonna, like, set fire to your trading cards. Fire, fire, yeah! HehehhehehehehehGAH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "(grabbing Weevil from behind) Does Mako Tsunami have to choke a bitch?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, God, it's him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "The element of fire holds no sway over the ocean; for it is made of water."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "What the hell is wrong with you, butthole? Hehe. You almost killed me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "Do not play in the ocean unless you wish to drown!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Heee, yeah. Everybody knows that, dumbass."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "The ocean and I have an understanding. She allows me to date other large bodies of water, but the ocean is my one true love."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Dude, you scored with the ocean? Hehe. What a freaky fish guy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "I AM NOT A FREAKY FISH GUY! I shall murder your entire family for saying that!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "GAHH! Get off me, fartknocker!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(above, appearing onscreen on a blimp) Greetings duelists. I am Seto Kaiba and this blimp is roughly a third the size of my ego."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "My company has taken control of the entire city in order to host a card game tournament, putting several hundred people out of business in the process."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "For those of you who don't know the rules of Duel Monsters, I shall now explain them to you in detail. You start off by shuffling your deck--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Voice",
+      "text": "Bo-ring!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Who said that!? Who the f*ck said that!? I'm warning you, I'm not going to start this tournament until somebody owns up! Now who said it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Voice",
+      "text": "Sorry. That was me. My bad."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Get the hell out of my city."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(footsteps)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Good. Moving right along, in this contest, every time you win a duel, you will receive a locator card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Once you collect all six, it will reveal to you the location of the Battle City semi-finals. And before you ask, no, they're nothing like Star Chips. These are locator cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It is completely different. OK, I'm sick of looking at you all now, so start the damn tournament already."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Steve is watching \"[https://youtu.be/s_XWebpe5ho?t=590 Eden: The Zhang Chronicles]\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zhang",
+      "text": "You my Wang, G?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Wang",
+      "text": "Yes, I am Colonel Wang."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zhang",
+      "text": "Can I touch you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve",
+      "text": "Oh, hohohoho! It is funny because \"wang\" means penis!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Brooklyn Rage!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve",
+      "text": "What do you want, Joey Wheeler?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I'm here to get back my Red-Eyes Black Dragon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Joey, what the hell are you doing?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "This cape wearing freak stole my Red-Eyes, and now I'm gonna make him pay!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(thinking) Sweet. I've always wanted my own Red-Eyes Black Dragon. (out loud) Joey, you must let me duel him in your place! It's my destiny. Probably."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "But, Yug, you're gonna make my character look like a total bitch if you do this for me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's just it, Joey. You are a total bitch."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "God, you are such an asshole--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Talk to the hand, bitch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve",
+      "text": "So the great Yugi Moto thinks he can defeat a Rare Hunter?"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Rare Hunter",
+      "rivalPreset": "menkheru",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I don't think it, I know it. I'm going to beat you like I beat Jaden Yuki on the final episode of Yu-Gi-Oh! GX!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve",
+      "text": "But that duel had no conclusion!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's because when I won, Jaden started crying like a little baby. It was so embarassing that the network refused to show it. That's why I never work with amateurs."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Kaiba observes their duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "How very fitting that Yugi is competing in the first duel of my tournament. Its only a matter of time before he and I face off against each other again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "After all, he's my arch rival. The Sherlock Holmes to my Moriarty. The Kaneda to my Tetsuo. The Speed Racer to my Racer X. I could go on but I won't."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Charmander, Char!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Shut up, Charmander! ...I mean, Mokuba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(a parody scene of \"Who's That Pokémon?\" with a Pokémon-esque silhouette)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Voices",
+      "text": "Who's that Mokémon?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(fades out and back in. The silhouette is revealed to be Mokuba with Pokémon ears drawn on him.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Voices",
+      "text": "It's Buneary!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Buneary!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(back in Battle City)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Activating holo imagers! (imagers shoot out from duel disk, hit a cat)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve",
+      "text": "Heheheh! (imagers shoot out from duel disk)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "I say Yugi, can I be in this episode? (impaled by an imager) Oh, bugger!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Be careful, Yug. This guy means business. He wasn't even remotely intimidated by my Brooklyn Rage!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Joey, stop trying to turn \"Brooklyn Rage\" into a catchphrase. It's never going to work!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "But I'm not trying--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Just stick to saying \"Nyeah\". It's all you're good for."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve",
+      "text": "Your friend is right, Yugi. You have no chance against my ultimate strategy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Let me guess, you're trying to summon Exodia the Forbidden One."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[obligatory over-the-top animé pose]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve",
+      "text": "No-o-o-o! How does he know!?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well if I were a generic villain with no genuine backstory, that's what I would be doing too. Face it Steve, your genericness knows no bounds. Now, cower before my Egyptian Rage!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "And how is THAT different from \"Brooklyn Rage\"?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Because I said Egyptian. Go, Alpha The Magnet Warrior! Destroy Steve's Life Points and put an end to his generic reign of mild terror!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(observing the duel) Looks like Yugi won again. It sure is nice to know that my tournament has started so predictably! Come, Mokuba! I feel like stepping on some little people!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Mr. Mime!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Millennium symbol appears on Steve's forehead, and Marik talks through him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "We meet again, Pharaoh! Finally, after all this time, I will destroy you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Aw, crap, he's gone all Psycho Mantis on us!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Allow me to introduce myself. My name is Marik. And I am in charge of the most feared animé organization known to man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The Samurai Pizza Cats?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Yes－wait, no, not the {EFF!}ing Samurai Pizza Cats! I'm talking about the Rare Hunters! With their help, I shall steal that which is most precious to you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You'll never claim my Millennium Puzzle!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Who said anything about your PUZZLE? I want your screentime. That's far more valuable than your [EFF!]ing puzzle!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I thought you wanted to kill me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Yes, I... wait, no, I don't want to KILL you! I just want to destroy you a little. Jeez, talk about overreacting."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, could you please make up your mind? I'm having a little difficulty understanding your evil motives."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Silence! All you need to know is that I am evil! And I'm going to defeat you! And if that doesn't make you fear me, then take a look at this!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(RUN DMC vs Jason Nevins' \"It's Like That\" starts playing and Steve contorts grotesquely)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Yes, you see, Pharaoh? With my Millennium Rod, I can force people to break dance! See how he pops and locks against his will? Truly I am a formidable opponent!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I could dance like that if I wanted to. I just don't want to."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Ending: Samurai Pizza Cats theme plays.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[steve shall return in step up 3: step harder ]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(stinger)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Go, Team Venture! (they high five each other)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Post-ending: Game Shop, where the Do Not Disturb sign still hangs on the door and \"Sexual Healing\" still plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Ooooh, Black Luster Soldier! I don't care if our love is forbidden! It's fun! Whee-hee!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Grandpa! (record scratch) What the hell are you doing to that poster?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Uh... I was just... CLEANING it. ...With my naked body... you want to help?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "...Not really."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Please don't judge me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "2x06"
+    }
+  ]
+}

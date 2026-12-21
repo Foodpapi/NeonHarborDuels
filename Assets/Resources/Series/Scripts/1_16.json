@@ -1,1 +1,489 @@
-{"id": "1_16", "machine": 1, "episode": 16, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "The Scars of Defeat", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 16. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"The Scars of Defeat\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "The Scars of Defeat"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_16",
+  "machine": 1,
+  "episode": 16,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "The Scars of Defeat",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 11,
+  "abridgedTitle": "... In America",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Previously on Buffy the Vampire Slayer... just kidding, it's only Yu-Gi-Oh!..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Kaiba is flying a helicopter towards Duelist Kingdom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking) I have to reach Pegasus's island. Fortunately I can pilot a helicopter. Thank God for Microsoft Flight Simulator. Once I get there, I'll probably bump into Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'll never forget the way he beat me in a card game. I can remember it like it was just yesterday."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "flashback to a scene from the original Yu-Gi-Oh! anime"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wait a moment, did you just summon a bunch of monsters in one turn?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, so?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's against the rules, isn't it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Screw the rules, I have green hair!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "End flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking) Huh. Well, that was just weird. I should probably cut down on the drugs."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Title sequence"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Look, Bakura, your Millennium Ring is acting really peculiar!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Oh, that's just my Gaydar. My father had it installed in my Millenium Ring in order to protect me, because I look so bloody effeminate!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I wonder why it's pointing towards Pegasus's castle?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Bugger if I know."
+    },
+    {
+      "type": "talk",
+      "speaker": "On the island",
+      "text": "In the castle"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "This tournament is simply fabulous! Ooh, let's celebrate by watching the Spice Girls movie! (holds up said movie)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Croquet",
+      "text": "Oh, not again..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "I say, that reminds me of the time when I was transferred into your school."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Teacher",
+      "text": "Kids, this is our new student, Bakura. Not only is he new here, he's also British, so feel free to bully him like crazy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Hello, everyone! It's bloody nice to meet you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kid 1",
+      "text": "What's wrong with his voice?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kid 2",
+      "text": "Is he a girl?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kid 3",
+      "text": "Go back to Russia!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kid 4",
+      "text": "I wanna go home."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "You blokes are a bunch of wankers."
+    },
+    {
+      "type": "talk",
+      "speaker": "Flashback, in the school",
+      "text": "Yugi and Joey are dueling"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match2",
+      "text": "Seto Kaiba vs. Joey   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(plays a card) Checkmate! I sunk ya battleship!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Joey, you redefine what it means to be a moron."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "(voice-over) I was watching you play card games with your mates, when my Millennium Ring started pointing towards your Millennium Puzzle! I can't imagine why."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "This Millennium Puzzle is simply fabulous!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Flashback, in the school",
+      "text": "End flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "By the way, where are the others?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Joey and Tristan are busy guarding Téa. For some reason, ever since we got back from the Shadow Realm she's been under the impression that she's a caterpillar."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(thinking) Soon I'll be a beautiful butterfly, and then Yugi will love me."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Oh, my! A helicopter! I wonder who it is?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I hope it's Santa Claus!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Look, it's that guy I defeated in the first episode without even breaking a sweat! Hey loser, how's it going?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'm here to kick ass and play card games, and I'm all out of cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Here's your deck, Kaiba. By the way, I've forgiven you for hospitalizing my Grandpa. Can we be Super Special Awesome Friends now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Like hell. I don't have time to waste with you Scoobies. No offense Yugi, you're a great duelist and all, but your buddy over there couldn't duel his way out of a paper bag."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "That does it! Nobody talks about my pal Tristan like that. (grabs Kaiba by the collar)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I don't like to be touched by people who don't have money. (throws him on to the ground)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh-eh-eh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Joey are you okay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "(subtitle: [actual 4Kids dialogue]) Check his pulse, Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It's time to duel, ya big palooka!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "This looks like the perfect opportunity to stroke my ego. (holds out a briefcase) Behold, the Briefcase of Death!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "This contains the prototypes for my revolutionary new Duel Disk system. So tell me, Wheeler, are you ready to be completely emasculated in front of your friends?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I was born ready, Kaiba! (launches the Duel Disk) Go, Armored Lizard!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I think Beyblades gonna sue somebody."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Battle Ox! Axe Smash attack!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You duel like a dairy farmer!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "How appropriate: you duel like a cow!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Joey's sucking even worse than usual!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Keep a stiff upper lip, Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(summons the Red-Eyes Black Dragon) So, here's this Giant Enemy Dragon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(summons the Blue-Eyes White Dragon) Blue-Eyes! Attack its weak point for massive damage!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's helicopter lands",
+      "text": "KAZ HIRAI: (voiceover) Riiiiidge Racer!! (the Red-Eyes is destroyed)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That cost you 599 U.S. Life Points."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "No! I lost!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, cry me a river, mutt. You dweebs don't know what you're up against. Pegasus is ruthless. Camp, yet ruthless. I've seen it with my own eyes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It was at a surprisingly popular card game tournament in America."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's helicopter lands",
+      "text": "Flashback to the tournament"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(voiceover) Mokuba was supposed to be there with me, but since he'd been kidnapped for about the fiftieth time that month, his seat was empty."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Pegasus was facing the inter-continental champion, Bandit Keith, who apparently likes to remind everybody that he's from America."
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "You can't beat me because I'm an American!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(voiceover) See what I mean? It looked like Keith was about to win, but then suddenly Pegasus invited some kid from the audience to their table."
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "Hey, what are you doing? Asking for help's illegal... in America!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "I don't need help, a child could beat you, Bandit Keith, and I'm going to prove it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sam",
+      "text": "Are you my mommy?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(voiceover) Pegasus gave the kid some instructions, and in just one turn Bandit Keith had lost. Who would have thought that a child could win a children's card game?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "This can't be happening... in America!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "I've turned this tournament into a total farce!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crowd",
+      "text": "Hooray!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's helicopter lands",
+      "text": "End flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "And just what was that story supposed to prove?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It proves that I'm obscenely rich. Smell you geeks later. I have a hyperactive brother to rescue. (leaves)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I didn't even get to tell him what I want for Christmas!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's helicopter lands",
+      "text": "In the window of the castle"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Oooh, I can sense you, Kaiba-boy. And once you get here, I'm going to spice up your life!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's helicopter lands",
+      "text": "End. The Spice Girls' \"Wannabe\" plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Captions",
+      "text": "[tristan wants a pony, by the way]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's helicopter lands",
+      "text": "[i think adult swim's gonna sue somebody]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's helicopter lands",
+      "text": "Stinger:"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, my gosh, we're in trouble! What are we gonna do?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm going to do my laundry! Could I have some change?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's helicopter lands",
+      "text": "1x11"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Pegasus vs. Bandit Keith (flashback)   /   Memory Duel unlocked"
+    }
+  ]
+}

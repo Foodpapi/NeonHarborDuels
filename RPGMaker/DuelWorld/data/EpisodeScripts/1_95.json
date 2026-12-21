@@ -1,1 +1,822 @@
-{"id": "1_95", "machine": 1, "episode": 95, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "The Tomb-Keeper's Secret", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 95. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"The Tomb-Keeper's Secret\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "The Tomb-Keeper's Secret"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_95",
+  "machine": 1,
+  "episode": 95,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "The Tomb-Keeper's Secret",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 45,
+  "abridgedTitle": "Requiem For A Nyeh",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(standard flying cards opening)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I just realized what the \"G\" stands for in Yu-Gi-Oh! GX. Don't watch it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Seto and Mokuba enter a computer room aboard the airship. Mokuba logs onto a computer.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto",
+      "text": "Mokuba, have you finished translating the Egyptian text on that God Card yet?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "No, but I did download the trailer for the Yu-Gi-Oh! Tenth Anniversary Movie."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto",
+      "text": "Does it look any good?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Well, we're not in it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto",
+      "text": "[Bleep]ers. I mean... carry on."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Clips from the movie are shown)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "It appears to be about this guy Paradox going back to the past on his time-travelling motorcycle in order to play a children's card game with the three main Yu-Gi-Oh! protagonists."
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "(echoing) In 3D!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Giant Onscreen Text",
+      "text": "3D!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut back to computer room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto",
+      "text": "Just like James Cameron's Avatar, only instead of intergalactic Smurfs fighting giant robots, it's a children's card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "(echoing) In 3D!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Giant Onscreen Text",
+      "text": "3D!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto",
+      "text": "Sounds awful."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Did you wanna go see it, bro?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto",
+      "text": "Mokuba, we're in the middle of a tournament. We'll just download it illegally like everybody else."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Title sequence. At the end of the sequence, in front of the logo...)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "(echoing) In 3D!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Giant Onscreen Text",
+      "text": "3D!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(In one of the airship's rooms)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Ishizu, why didn't you warn us that your brother was FREAKING Charles Manson?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "I didn't think it was important."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "But he's INSANE! We're literally sleeping on the same blimp as a deranged psychopath!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "He could kill any one of us at any time, and let me tell you something, if it isn't Tristan, I'm gonna be pissed."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(offscreen) Yeah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "I suppose an explanation is in order. It all began many years ago in the dunes of far-off Egypt, where my family guarded the secrets of the Pharaoh's tomb."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "HANK ISHTAR: (singing to the tune of Harry Chapin's \"Cat's in the Cradle\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "A kid showed up just the other day"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "I don't know how but it was kinda cool."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "And there was stuff to do and so I got real busy,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "And then he grew up and he was all pissed off."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "He was bitter for some reason, and as he grew,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "He said \"I don't want to be like you, Dad,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "And I sure don't want to live underground.\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "And the cat's in the cradle and the Millennium Rod"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "My favorite Superman quote is \"Kneel before Zod\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "When you coming home, son? I don't know when,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "You probably should have told me when you're coming home,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "I mean it's not like I have my own wristwatch."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Ishizu, I wanna go outside! Waah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Marik, you know it's forbidden for us to wander the surface. It's too dangerous. Haven't you seen The Little Mermaid?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Only like a bajillion times. I wanna go to the surface and befriend a seagull and fight a giant octopus and maybe fall in love with a handsome prince."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "All right, but I can only guarantee one of those things will happen."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(In a bazaar)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "O.M.G., Ishizu, this place is off the hook! Just look at all the poverty and disease! It's so cool! Oh, let's buy a rag! I've always wanted a rag!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "I just hope Odion was able to fool our father into believing we haven't left the tomb."
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "I fluffed a pillow. ... It's [bleep]ing foolproof."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Whee! Hahahahahaha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[this is why marik should never frolic]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(finds a comic book on the ground and picks it up) Look, Ishizu! Somebody left a perfectly good comic book lying around. Hey! This isn't like my scriptures at all!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I mean, what's that one guy doing to that other guy? I'm not sure what it is, but it gives me CRAVINGS. And— (sees a TV set) Oh, look, a shiny box! I must worship it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Actor",
+      "text": "Sorry, baby, but I'm a rebel. A loner, if you will, and I can't—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Image turns to static)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(on TV) KILL YOUR FAMILY! KILL YOUR FAMILY! KILL YOUR FAMILY! (continues)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Marik? Are you all right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(monotone) Must... kill... family..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Merchant",
+      "text": "What's the matter, kid? You never seen the Kill Your Family show before?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "(grabbing Marik) Marik, we have to go!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "But I like that show!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Merchant",
+      "text": "What a sweet kid."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Oh, Ishizu, I'm having such a great time out here on the surface. It has pretty much everything — TV, motorcycles, rags... Friggin' rags, Ishizu!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "(talking over Marik as he says \"TV\") Be quiet, Marik!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "But so long as I'm a tombkeeper, I'll never be able to enjoy any of those things."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "(voice-over) I then realized that defying thousands of years of family tradition and spitting in the face of our insane father was probably not the best idea I've ever had."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(quickly) Ishizu, I have to go pee-tinkle."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Marik, our time is up. We must return home."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Aww, come on! Just five more minutes... We didn't even ride Splash Mountain yet!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "No, Marik."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Jeez, you're such a buzzkill, Sis. But... could I... maybe keep the comic book? It is relevant to my interests."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Marik, please don't flaunt your yaoi in public."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "Jagshemash! My name is Shadi. I am here to warn you gypsies that if you disobey your crazy papa and reject your duty as tombkeepers, something really BAD will happen."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "But we already did that! What good is warning us going to do now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "I am a ghost!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Yes, but that still doesn't explain—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "High five!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I don't need to pee-tinkle anymore."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "(voice-over) We soon returned home, but something told me that Marik wasn't going to forget his experiences on the surface in a long time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I am not going to forget my experiences on the surface in a long time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Oh, quit your crying and get back inside this dungeon of misery and despair already."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Okay, but there's something I must do before I leave. (thinking) One day, I WILL ride a motorcycle! And it will be so FRIGGIN' SEXY!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "All around the world, fangirls will be left convulsing in throes of ecstasy as I ride suggestively towards the horizon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "And then maybe I'll play a card game while riding my motorcycle— no wait that's just ridiculous."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Marik, what are you doing?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I'm riding an imaginary motorcycle! What the [EFF!] does it look like?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Remember, we must be very quiet so that we don't disturb our father."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(shouting) Hey, Ishizu, look at that thing over there, I wonder what it is? LOUDLY do I wonder about it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "(thinking) It's some kind of alarm! I must not have seen it in the dark! Even though I've spent my entire life in the dark and would therefore have no trouble seeing in it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "(out loud) Come on, Marik! And be very quiet!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(still shouting) Sounds like a plan, Ishizu!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "(thinking) I only hope Odion was able to convince our father that— (looks into bedroom) (out loud) Wait a minute, a fluffed pillow? How is that supposed to trick anybody?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "A fluffed pillow? That's INGENIOUS!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hank Ishtar",
+      "text": "Oh, hey, son! How's it going? I was just busy whipping the only true friend you ever had! So, how was your day?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(babbling, screaming as Melvin pushes on his forehead and eerie music begins to play)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hank Ishtar",
+      "text": "I cannot believe you would both disobey me! Me, Hank Ishtar, the finest human being in the world."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hank Ishtar",
+      "text": "I'm going to fix this like I fix every other problem in my life: by whipping everybody within a five-hundred-yard radius! Starting with-a you, binky-boy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(activates and grabs the whip) Hahahahahaha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hank Ishtar",
+      "text": "Okay... Wasn't expecting that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Marik?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Not Marik. MELVIN! Before Odion became his friend, Marik was forced to create an imaginary one out of sheer loneliness. A friend that would give him all the hugs he ever needed!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "A friend known as... Melvin! And now that Odion is gone, I am free! Free to claim my prize: the Millennium Rod! Behold its true power!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hank Ishtar",
+      "text": "No! The yellow squiggly lines! They burn!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "And now, Dr. Scuzzbucket, you're going to experience first-hand what one of my famous hugs feels like. Open wide, binky-boy! A-ha-ha-ha-ha-ha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hank Ishtar",
+      "text": "(as Melvin stabs him with the rod, he sings, again to Chapin's \"Cat's in the Cradle\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "And then he stabbed me in the torso and the cat's in the cat place and oh, God, that's sharp!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Please stop stabbing me, I'm going to die!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "When you gonna stop, son? Oh, God, that hurts!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "I think you pierced my lungs there."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Yes, that was definitely my lungs."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(evil laughter) The man did not know what he was [bleep]ing with. And now, Odion, it's time for you to join the great card game tournament in the sky."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Say hi to the Gummi Bears from me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Did somebody say... \"Gummi Bears\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "No, he woke up! For some reason, this ruins everything!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(screaming in pain)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Are you all right, Master Marik?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I just killed my own father in cold blood. I might need a moment to get over it. (pause, then quickly) Okay, I'm over it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "I am here to warn you that your father is going to try to—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "IT ALREADY HAPPENED!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(End flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "And so it was that Marik dedicated his life to destroying the Pharaoh and all of his friends."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Waitwaitwaitwaitwait! How the HELL is any of this the PHARAOH'S fault? If anything, he should be blaming YOU, Ishizu! AKA the worst sibling ever."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah. I mean, you did kinda mess him up pretty bad."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Yes, but it was his role as tombkeeper that led Marik to such a life of misery—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Okay, so let me get this straight: because he was abused and tortured by his own family, Marik swore vengeance against a guy who had been dead for thousands of years."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "A guy he'd probably never meet, due to the fact that he was, you know, kinda dead and stuff."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Well, it made perfect sense in the [http://www.yu-jyo.net/002/095.shtml Japanese version]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "HOW? How the hell does that even BEGIN to make one IOTA of sense?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "... Because shut up."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(chorus of Nyehs to Chris Mansell's \"Requiem for a Dream\", blimp shot; Téa delivers Bakura's Millennium Ring to him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(inside ring) Hey Bakura, guess who!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "YAMI BAKURA: (thinking) Oh, bugger!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Merry Christmas, Odion, it's time to die. What?! A fluffed pillow? Impossible! Who is responsible for this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That would be me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Nyehs and music stops)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Well, look what the cat dragged in and pissed all over. I thought they wrote you out of the show, Florence. You think you could just barge in here and defeat me all by yourself?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Heh heh heh... Not quite."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(shows up as a spirit) Hey! That's my bread and butter you're [EFF!]ing with!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I always knew you wanted me to be inside you, Bakura."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "What do you suppose he means by that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I couldn't hazard a guess."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Trust me, Florence. You really don't want to get involved."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, but I think I do. You see, I know who you really work for. Does the name 4Kids ring a bell?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "How could you possibly know—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Let's just say I put two and two together. After all, you are the single most evil entity on the show, which means you're the one trying to get us cancelled."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Hehehehahaha! And you think you can stop me? (draws a red lightsaber) Just you [bleep]ing try!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Three words, Melvin: (draws another red lightsaber) Bring. It. ON."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(chorus of Nyehs to \"Requiem for a Dream\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Very well. If it's a duel you want, it's a duel you'll GET!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Right you are. And the winner decides if the show gets cancelled or not."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Then face me, Florence, and watch the fourth wall collapse around you! (evil cackling)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(end, \"Donasdogama Micma\" plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[tune in next time for our final episode...?]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(stinger)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I'm in a glass case of emotion!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Post-ending)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "(over Melvin repeating \"Kill your family\") Next time on the Kill Your Family show: a very special episode! (echoing) In 3D!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Giant Onscreen Text",
+      "text": "3D!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "2x23"
+    }
+  ]
+}

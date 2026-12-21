@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LK Standard • Evidence desk</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2efe6;color:#172f35;font:16px/1.52 system-ui}header{background:#102e34;color:white;padding:28px 5vw 0}h1{font:42px Georgia;margin:2px 0 12px}small{letter-spacing:2px;color:#c3dfb0}nav{display:flex;flex-wrap:wrap;gap:5px}button,input,select,textarea{font:inherit;border:1px solid #a6b5ac;border-radius:5px;background:white;color:inherit;padding:9px 13px}button{cursor:pointer;color:#173437;font-weight:600}nav button{border:0;border-radius:6px 6px 0 0;color:#d9ebdf;background:#22474a}button.active,button:hover{background:#d6f19e;color:#112b25}main{width:90%;max-width:1280px;margin:20px auto}#tools,.pager{display:flex;align-items:center;gap:8px;flex-wrap:wrap}input{flex:1;min-width:160px}select{max-width:100%}.pager{margin:16px 0}.pager span{flex:1}article{background:#fffdf8;margin:10px 0;padding:16px 22px;border-left:4px solid #468678;overflow-wrap:anywhere}article.focus{border-color:#bf6135}h2{font:26px Georgia;margin:4px 0 9px}h3{font-size:16px;margin:5px 0}p{margin:7px 0}b{color:#994426}.minor{color:#466366;font-size:14px}textarea{width:100%;height:155px}#plan{display:none}#result{white-space:pre-wrap;background:#fffdf8;padding:20px}footer{font-size:13px;padding:30px 5vw;color:#47605c}summary{cursor:pointer}button:disabled{opacity:.45}
+</style><header><small>MACHINE 01　 /　 WRITERS’ ROOM</small><h1>LK Standard</h1><nav id="tabs"></nav></header>
+<main><p id="intro"></p><section id="browse"><div id="tools"><select aria-label="Episode" id="ep"></select><select aria-label="Filter" id="kind"></select><input type="search" placeholder="Search names, cues, dialogue or targets" id="query"></div>
+<div class="pager"><span id="status"></span><button id="prev">Previous</button><button id="next">Next</button></div><div id="list"></div></section>
+<section id="plan"><textarea id="syn" aria-label="Synopsis" placeholder="One event per line, in order. Include the outcome of every duel."></textarea><button id="make">Build beat sheet</button> <button id="save">Save text</button><div id="result" contenteditable="true"></div></section></main>
+<footer>Local project evidence • Machine episode and zero-based scene index • Cached Yu-Gi-Oh Abridged Wiki transcripts, CC BY-SA per Docs/EpisodeSources/ATTRIBUTION.txt. Cue matches and possible allusions require interpretation. Nothing is sent online.</footer>
+<script id="data" type="application/json">__EVIDENCE__</script>
+<script>
+const $=id=>document.getElementById(id),data=JSON.parse($('data').textContent),[episodes,lines,refs,echoes]=data;
+const info=['One close reading per import. Expand a card for the surrounding lines.','Every imported scene entry, including old travel cues. Cues are search aids. Unmarked lines can still be funny.','All parsed source links, including credits and cast. Line numbers point into the numbered .wiki files. A link alone does not establish a joke.','Repeated four- to eight-word spans in three or more episodes. Common expressions are included.','Paste a synopsis, one event per line. This local worksheet suggests craft questions by keyword. Edit the result before saving. It cannot determine canon.'];
+let tab=0,page=0;const size=24;
+function el(tag,value,cls=''){const e=document.createElement(tag);e.textContent=value;e.className=cls;return e}
+function context(n,i){let d=el('details','');d.append(el('summary','Read surrounding entries'));for(let r of lines.filter(x=>x[0]==n&&Math.abs(x[1]-i)<=2))d.append(el('p',r[1]+' · '+(r[3]||r[2])+'　'+r[11],r[1]==i?'':'minor'));return d}
+function card(r){
+ let c=el('article','');
+ if(tab==0){c.append(el('div','M1 / '+r[0]+'　 ·　 Abridged '+r[1]+'　 ·　 Cue '+r[17],'minor'),el('h2',r[2]),el('p',r[18]),el('b',r[19]),el('p',r[7]+' speech boxes　•　'+r[11]+' sets　•　'+r[12]+' flashback sets　•　'+r[16]+' links','minor'),context(r[0],r[17]))}
+ if(tab==1){c.append(el('div',r[0]+' / '+r[1]+'　 ·　 '+r[2]+'　 ·　 '+r[4]+(r[5]?' / Past':'')+(r[6]?'　 →　 '+r[6]:''),'minor'),el('h3',r[3]),el('p',r[11]),el('div',r[8],'minor'));if(r[9])c.append(el('b','Possible reference · '+r[9]));if(r[10]){c.className='focus';c.append(el('p',r[10]))}c.append(context(r[0],r[1]))}
+ if(tab==2)c.append(el('div','M1 / '+r[0]+'　 ·　 Wiki '+r[1]+' line '+r[2]+'　 ·　 '+r[3],'minor'),el('h3',r[4]),el('p',r[6]+' '+r[5]));
+ if(tab==3){let b=el('button','Find in script');b.onclick=()=>{switchTo(1);$('query').value=r[0];render()};c.append(el('h2',r[0]),el('p',r[1].length+' episodes　 ·　 '+r[1].join(', ')),b)}
+ return c
+}
+function render(){
+ if(tab===4)return;
+ const norm=v=>v.toLowerCase().replaceAll('_',' ').replaceAll('’',"'");let n=$('ep').value,k=$('kind').value,q=norm($('query').value).trim();
+ let hits=data[tab].filter(r=>(!n||(tab==3?r[1].includes(+n):r[0]==n))&&(!k||(tab==1?(k==='Possible reference'?!!r[9]:k==='Flashback'?!!r[5]:r[2]==k||r[8].split(', ').includes(k)):r[3]==k))&&(!q||norm(r.join(' ')).includes(q)));
+ let start=page*size;$('list').replaceChildren(...hits.slice(start,start+size).map(card));$('status').textContent=hits.length?(start+1)+'–'+Math.min(start+size,hits.length)+' of '+hits.length:'No matches';$('prev').disabled=!page;$('next').disabled=start+size>=hits.length;
+}
+function switchTo(i){
+ tab=i;page=0;$('query').value='';$('ep').value='';$('intro').textContent=info[i];$('browse').style.display=i===4?'none':'block';$('plan').style.display=i===4?'block':'none';
+ [...$('tabs').children].forEach((b,j)=>b.classList.toggle('active',i===j));
+ let opts=i===1?['Possible reference','Flashback',...new Set(lines.flatMap(r=>[r[2],...r[8].split(', ')]).filter(Boolean))]:i===2?[...new Set(refs.map(r=>r[3]))]:[];
+ $('kind').replaceChildren(new Option('All categories',''),...opts.sort().map(x=>new Option(x,x)));$('kind').value='';$('kind').hidden=!opts.length;render()
+}
+$('ep').add(new Option('All episodes',''));episodes.forEach(r=>$('ep').add(new Option(r[0]+' · '+r[2],r[0])));
+['Readings','Script cues','Source links','Repeated phrases','Synopsis worksheet'].forEach((s,i)=>{let b=el('button',s);b.onclick=()=>switchTo(i);$('tabs').append(b)});
+for(let k of ['ep','kind','query'])$(k).oninput=()=>{page=0;render()};
+$('prev').onclick=()=>{page--;render()};$('next').onclick=()=>{page++;render()};
+function beat(t,i){
+ let rules=[[/flashback|remembers?|childhood|years ago/i,'PAST · Choose a viewpoint, trigger object, past action and present consequence. Restore the return tile.'],[/duel|defeats?|wins?|loses?|match/i,'CONTEST · Identify the sides and result. Lead present? Play as lead. Otherwise show the outcome and unlock its memory.'],[/reveals?|discovers?|learns?|finds?|explains?/i,'REVEAL · Let the player inspect the proof. Who insists on the least important detail?'],[/rescues?|dies|death|sacrifice|soul|promise|betray/i,'COST · Let the consequence land before a reaction. What changes permanently?'],[/leaves?|travels?|arrives?|enters?|walks?|boards?|returns?/i,'MOVE · Choose an exit, obstacle and visible destination. Let the joke open a route.']];
+ let flags=rules.filter(r=>r[0].test(t)).map(r=>r[1]);
+ return (i+1)+'  '+t+'\n'+(flags.join('\n')||'CONVERSATION · Give two speakers incompatible goals. Let one action settle the argument.')+'\nLocation / verb / evidence →\nSetup → turn → reaction → changed state →'
+}
+$('make').onclick=()=>{$('result').innerText=$('syn').value.split(/\n+/).map(x=>x.trim()).filter(Boolean).map(beat).join('\n\n')};
+$('save').onclick=()=>{let a=el('a','');a.href=URL.createObjectURL(new Blob([$ ('result').innerText],{type:'text/plain'}));a.download='LK_Beat_Sheet.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),500)};
+switchTo(0)
+</script></html>

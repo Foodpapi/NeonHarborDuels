@@ -1,0 +1,55 @@
+{| class="wikitable" style="text-align:center;" width="100%"
+! width="6%"  | Nº
+! width="1%"  | Screenshot
+! width="35%" | Title
+! width=""    | Release Date
+! width="15%" | Original Ep.
+|-
+| <span style="font-size:110%">'''083'''</span>
+| [[File:YGOTAS083.jpg|125px]]
+| {{Listed episode title|A Grand Day In}}
+| January 9, 2021
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 185|185]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 186|186]]
+|-
+| <span style="font-size:110%">'''084'''</span>
+| [[File:YGOTAS084.jpg|125px]]
+| {{Listed episode title|The Curious Case Of Ekaf Eman}}
+| June 6, 2022
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 187|187]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 188|188]]
+|-
+| <span style="font-size:110%">'''085'''</span>
+| [[File:YGOTAS085.jpg|125px]]
+| {{Listed episode title|BechDuel Test}}
+| August 7, 2023
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 189|189]]
+|-
+| <span style="font-size:110%">'''086'''</span>
+| [[File:YGOTAS086.jpg|125px]]
+| {{Listed episode title|Joey vs The Volcano}}
+| April 16, 2024
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 190|190]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 191|191]]
+|-
+| <span style="font-size:110%">'''087'''</span>
+| [[File:YGOTAS087.jpg|125px]]
+| {{Listed episode title|Kink of Games}}
+| February 3, 2026
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 192|192]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 193|193]]
+|-
+| <span style="font-size:110%">'''088'''</span>
+| [[File:YGOTAS088.jpg|125px]]
+| {{Listed episode title|Porno For CEOs}}
+| March 12, 2026
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 194|194]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 195|195]]
+|-
+| <span style="font-size:110%">'''089'''</span>
+| [[File:YGOTAS089.jpg|125px]]
+| {{Listed episode title|Yami Supreme}}
+| August 5, 2026
+| [[w:c:yugioh:Yu-Gi-Oh! - Episode 196|196]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 197|197]] - [[w:c:yugioh:Yu-Gi-Oh! - Episode 198|198]]
+|-
+|}
+
+{{Abridged}}
+
+[[Category:Yu-Gi-Oh: The Abridged Series]]
+[[Category:Episode listings]]

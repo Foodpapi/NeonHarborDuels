@@ -1,1 +1,1286 @@
-{"id": "1_137", "machine": 1, "episode": 137, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Battle for the Bronze — Part 3", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 137. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Battle for the Bronze — Part 3\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Battle for the Bronze — Part 3"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_137",
+  "machine": 1,
+  "episode": 137,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Battle for the Bronze — Part 3",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 61,
+  "abridgedTitle": "Muerte Pinata",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(standard flying cards opening)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "By the time you're done watching this episode, our YouTube account will probably be taken down. See ya!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, Yug, what's the big idea just walking out in the middle of my Duel with Kaiba?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm sorry, Joey. I had to deal with a very annoying sub-plot. What did I miss?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, eh, well, I— I totally beat him! Yeah, I was, uh, I beat the guy. I beat Kaiba. That's what happened."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(sarcastically) Really? How did you overcome his various Dragon-themed stratagems?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Eeeeeeeeeehhhhhhhh....\"Time Roulette go?\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Nice. That's what I would've done too."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, you must be so proud of beating Kaiba and winning the coveted bronze medal! (laughing) Oh, that never gets old! (continues laughing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(outside Duel Tower)",
+      "text": "TRISTAN: I'm proud of you for winning, Joey. (places a hand on Joey's shoulder) You're my hero."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Shut the f**k up, Tristan."
+    },
+    {
+      "type": "talk",
+      "speaker": "(outside Duel Tower)",
+      "text": "(opening; Yami's laughter continues throughout)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(as opening finishes) Bronze medal... ohoho... that's funny."
+    },
+    {
+      "type": "talk",
+      "speaker": "(outside Duel Tower)",
+      "text": "(on top of Duel Tower; Yami and Joey climb to the top)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "What's up, fothermuckers? Pharaoh, I'm going to enjoy crushing you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And I'm going to enjoy beating you in a trading card game, thereby preventing you from doing anything evil ever again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "This, from the guy who had slaves build him his very own pyramid."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That was a birthday gift from me to me. And besides, my slaves were treated extremely well. Only half of them died from excess whipping."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(cut to Melvin) The rest died from overexposure. (cut back to Yami) I was a very merciful guy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Trust me, I won't be."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yugi! Use this card to defeat Marik! Ha! (throws a card at Yami; he catches it)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Do you have to throw them like that? Really?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(still yelling) Yeeeees!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, yes, Kaiba. I see what you mean. I will definitely be able to defeat Marik with this card. Nice, I'm going to win. I'm going to win with the card that Kaiba gave me, yes!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(outside Duel Tower)",
+      "text": "(Melvin snickers)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I mean, um, this card is lame. A lame card, why would you give me such a lame card, Kaiba? What were you thinking; it was such a lame idea! You lame-o! Stupid! Stupid lame-o!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(whispering) Kaiba! I think he's buying it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You have such a good poker face, Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, I do. What's poker?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "It's what I'll be ramming into your lower intestines when I'm done with you in this ultimate card game, Pharaoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay. Ew?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(outside Duel Tower)",
+      "text": "(Melvin laughs maniacally as he shuffles his Deck)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I don't even need to look at my cards while I shuffle them, Pharaoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Neither do I, Marik! (cards slip out of Yami's Deck while he shuffles it) I'm so good at this!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Um, you dropped a few cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No, I didn't. (cards continue to slip out of his Deck) I'm extremely competent! Yes, look at my nimble fingers!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "You should probably watch what you're doing. (a card sticks to his face)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(even more cards continue to fly out of his Deck) King of Games, bitch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Once, you were the King of Games, now you'll eat humble pie."
+    },
+    {
+      "type": "talk",
+      "speaker": "(outside Duel Tower)",
+      "text": "GRUBER (hand raised in the air, counting rhythmically): One, two, three, four!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(outside Duel Tower)",
+      "text": "(the Duel starts; King of Spain by Moxy Fruvous plays in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Thank you, Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "For what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Giving the Pharaoh your card was an incredible display of faith. You finally believe he is destined to defeat my brother."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I believe that about as much as I believe that there is a minimum wage for my employees. Look, Ishizu, Yugi is no Pharaoh. I can't allow myself to accept that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Why? Because you don't believe in magic?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No. I just don't believe in people who are richer and more powerful than me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Beat that Marik creep, Yug!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Yeah! Beat him like Joey beat Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(off-screen) Nothing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Swiggity-Swaggo Realm, say hello to the Shadow Realm! (raises his Millennium Rod and covers the area in the Shadow Realm, while laughing evilly)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You know, it's really more of a Purple Realm than a Shadow Realm."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Since I'm about to end you, Pharaoh—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Shadows aren't really known for being purple."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "SILENCE!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm just sayin'."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I think it only appropriate that I remind you what you're fighting for. Say hello to Mai Valentine!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(outside Duel Tower)",
+      "text": "(Mai moans as her hourglass descends)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hello, Mai."
+    },
+    {
+      "type": "talk",
+      "speaker": "(outside Duel Tower)",
+      "text": "(Mai once again moans as she is taken away)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Bye, Mai."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "And now, meet my next victim! Your very own hetero-lifemate, Yugi Muto!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi! You have your own body?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Marik must be using fanfic powers!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "He truly is our most evil adversary! (pronounces \"ad-VER-sa-ry\") \"Adversary\"? (\"AD-ver-sa-ry\") Advers— adver— he— he's a dick!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "My weaker self is also at stake in this Duel! (gestures to Marik Ishtar)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(asleep and snoring) Zzz... No, Bakura, don't eat your spaghetti with your mouth open, it gets everywhere... told you not to do that..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "If one of us loses, we'll be sacrificing our other halves to the Shadow Realm."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Purple Realm."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "SILENCE!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm just sayin'."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Then try this on for size! Vampiric Leech! Attack the Pharaoh directly!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(outside Duel Tower)",
+      "text": "(Yugi screams in pain as part of his leg disappears and Yami's Life Points fall to 3500)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "My leg! My ballet career is ruined!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Stop being so adversarial (ad-ver-SA-rial), Marik! Adversarial— (ad-VER-sa-rial) adver— adversary— stop being a dick, Marik!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "With every Life Point you lose, your partner suffers."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I don't believe you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You're trying to psych me out, Marik! But it won't work!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Juragedo! Attack Queen's Knight! (Melvin's monster attacks Yami's monster and destroys it)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(outside Duel Tower)",
+      "text": "(Yugi cringes in pain as part of his arm disappears)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, God, my arm! My ping-pong career is ruined!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I think I would know if Yugi was in pain."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I am in so much pain!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I feel everything he feels. We are soul mates."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I can feel my soul wasting away!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "We are closer than even the most intimate of lovers."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I want a divorce!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(laughs) I promised you piñatas, Pharaoh. Now let's see how many times I have to strike yours before delicious candy falls out. (sticks his tongue out)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Is the tongue thing really necessary?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I'm your boyfriend now, Nancy. (licks his lips)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Geez! You're like an evil Gene Simmons! Correction: You're like Gene Simmons!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Prepare for your destruction, Pharaoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I have a name, you know!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Really? What is it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I don't know."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking) I know exactly what Marik's doing. He's setting Yugi up so that he can Summon his Winged Dragon of Ra."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It's the same strategy that he used in his Duel with me, only this time I don't think it's going to—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(interrupting Kaiba's thoughts with his own) I don't know what Marik's up to, but he won't be able to stop me once I Summon Slifer the—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking) Wait, who is that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(thinking) Kaiba! Is that you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking) Yeah, I was just in the middle of an inner monologue."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(thinking) Oh, you have those too."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking) All the time. What do you think I'm doing when we're Dueling and I'm just standing there not talking for, like, 10 minutes?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(thinking) I always just assumed you're really slow."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking) Look, just try not to interrupt my inner monologues in the future—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(interrupting Kaiba's thoughts with his own) I don't know what Marik's up to. But what I do know is that I'm really hungry, and I could go for some French fried potatoes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Maybe some hot dogs. Some mustard and—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(simultaneously thinking) Tristan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(thinking) What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(simultaneously thinking) Wait your turn. We're inner monologuing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(thinking) Oh, you guys do that too?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(thinking) Yes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(thinking) I always thought you were just really slow."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Now watch, as I unleash my great beast! The Winged Dragon of Ra! (cleaning his ear) What's that, Pharaoh? You give up because you have no chance against my God Card?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I didn't say that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "What's that? (puts his hand to his ear) \"I'm much better at this game than you ever were?\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I would never say that or think it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "\"And you're going to pull down your pants and let me spank you when I've won?\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "How are you even getting that from what I'm saying?! Are you drunk? Because that's the only way it would sound like I'm saying those things! Either that, or you're crazy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, that's right, I forgot who I was Dueling for a second."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I now sacrifice all but 1 of my Life Points to merge with Ra, raising its Attack Points!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(the ATK of Ra rises to 2999, while Melvin's Life Points are cut to 1) Now all you can do is watch as you and your partner are banished to the Shadow Realm!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Purple Realm."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Silence!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm just sayin'."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Honestly, you're THIS close to being thrown to the shadows."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You mean, thrown to the purples."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "SILENCE!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm just sayin'."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh! You have to draw the card that Kaiba gave you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "But how, Yugi? The odds of me doing that are, like, a billion to one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Believe in the Heart of the Cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The heart of the wha?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "The Heart of the Cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Doesn't ring a bell."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "We've been talking about it for three seasons!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, okay. What does it look like?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I need to picture it in my head. Is it an actual heart?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "No, it's not a literal heart, it's more of an idea."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Sorry, Yugi. I'm from Ancient Egypt. We believe in very specific real-life things. Like giant red dragons with two mouths."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Or the idea that a strange dog person waits for us in the afterlife so that he can weigh our souls with a cheap kitchen scale. You know, believable things."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Look, you'll probably just draw the card anyway. Give it a shot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Behold, the card that Kaiba gave me, Fiend's Sanctuary!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Impossible! You drew the card without even looking at it?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(slurred speech) Kyehs!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(slurred speech) Kyehs!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Is that— you're saying \"yes\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(slurred speech) Kyehs!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I-it sounds like you're just saying \"Kyeeyss!\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(slurred speech) Nooo, Marik, I am saying \"kyehsss!\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Are you trying to make it sound more dramatic or something by slurring your words? Because it doesn't really work."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(slurred speech) Not so fast, Marik!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[actual 4Kids \"dialogue\"]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "You're not even speaking English at this point!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And now, watch as I Summon my Metal Fiend to force your Winged Dragon of Ra to attack you instead of me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "No!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kyeess!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Nooooooo!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kyeess!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "No."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I used my De-Fusion Magic Card to separate myself from Ra, thus cancelling my attack."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Heart of the Cards? More like Heart of my Ass!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I don't think I wanna believe in that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Now I sacrifice my Metal Fiends to Summon Obelisk the Tormentor, the card that I won from Kaiba! Thanks for not being butthurt about that by the way."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(offscreen) F**k you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You're welcome."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Wait, er, hold on a second. Eh, let's play something else. How about \"Rock-Paper-Scissors\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay, I choose Rock. What do you choose, Marik?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Um..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(outside Duel Tower)",
+      "text": "(Obelisk punches Melvin, sending him flying to the other side of the arena)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Sorry! Rock beats \"Um\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Are you having fun yet, Marik?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Oh, believe me, Pharaoh. I haven't even begun to enjoy myself. Bleh! (sticks out his tongue again)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, goody."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Now, my Metal Reflect Slime will make an exact replica of your Obelisk the Tormentor!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No way! Where did you get a Shiny Obelisk? Did you catch that from my Friend Safari?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "No, I— You just saw me use my Metal Reflect Slime to—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "We should trade! Let's trade!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(offscreen, angrily) I just gave you that card, don't f***ing trade it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'mma trade it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(offscreen) No!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Now all you can do is wait for me to re-Summon my Winged Dragon of Ra, and then this game is over!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'll throw in a Fiend's Sancturary for that shiny Obelisk."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(offscreen) Don't you dare trade my Fiend's Sanctuary!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'mma trade it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(offscreen) No!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(arms crossed in front of him) Everybody shut the f**k up and be intimidated by me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(offscreen) I'm scared."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Great, look what you did, you scared Tristan. Are you happy?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(frustrated) Yes, I'm very f**king happy! I'm that hap-hap-happiest kid in the world! I feel like I'm in f**king Legoland right now! Whoop-dee-f**king-do!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I could just explode with happiness! That's just how f**king happy I am!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You don't look very happy."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Melvin is knocked to the wall of the arena)",
+      "text": "(Melvin screams)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Melvin is knocked to the wall of the arena)",
+      "text": "(cut to Odion's bedroom in the blimp; Odion himself is unconscious. Marik appears in ghost form)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(thinking) What's up, O-Bro? It's me, Marik. Since I'm about to die, I thought I'd come tell you, uh, you were the greatest brother I've ever had."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "And you weren't such a bad henchman either. Is there anything you want to say to me? Maybe along those lines?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Maybe something like, \"Marik, you are the finest man I've ever known?\" \"You were the sexiest villain of all time?\" \"And I will always admire you and do your bidding, even in"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "death\". You know, something like that, only more of that. Good talk, Odion. (disappears) And by the way, I've left some Gummi Bears in my room."
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "(suddenly wakes up, thinking) Gummi Bears?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Melvin is knocked to the wall of the arena)",
+      "text": "(cut back to Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Have you guys ever noticed that Yugi starts acting like a different person when he Duels?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "That's because he is a different person."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(interrupting) His voice gets all deep and he seems to grow taller..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "That's because he's a different person."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's really weird."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(off-screen) You're really weird."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I guess we'll never really know why that happens."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Pharaoh! Behold, my victory! At long last, I will have justice! And the tomb keeper lineage will be avenged!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You know, Marik, it's okay to be a giant bitch. But you don't have to be such a giant bitch about it."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Melvin is knocked to the wall of the arena)",
+      "text": "(Odion arrives)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Master Marik..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Odion!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Odion?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Odion?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Master Marik..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Marik!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Pharaoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Master... Marik..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Odion!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Marik!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Pharaoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Seto!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Master Marik!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Tristan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Melvin is knocked to the wall of the arena)",
+      "text": "DR. FRANK N. FURTER: Rocky!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's over, Marik! I activate Ragnarok! Now the spirits of all the monsters in my Deck will combine to defeat your Egyptian God!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "So prepare yourself, Marik, for the biggest bear-hug of your life!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Melvin is knocked to the wall of the arena)",
+      "text": "(Obelisk grabs the throat of Ra, while Slifer coils around Ra's body)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "No! No! I know I said I wanted a hug, but I didn't mean it like this! (Dark Magician and Dark Magician Girl attack and destroy Melvin) Curse you, Pharaoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yugi destroyed Marik's God Card!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "That means that Marik's evil half is gone, too!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(shouting) Have you guys ever noticed that Yugi seems different when he Duels? It's so weird!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Melvin is knocked to the wall of the arena)",
+      "text": "(Melvin is reduced to an eye)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "What?! What is the meaning of this?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I spy with my little eye, something beginning with \"what the f**k?\" (the regular Marik stands there, having regained his original body with only 1 Life Point left)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "No! No! NOOOOOOOOOOOO!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Surprise, bitch. I bet you thought you'd seen the last of me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "NOOOOOOOOOOOOO!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Melvin is knocked to the wall of the arena)",
+      "text": "(ending)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[to be continued...]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "It's funny because it's from the Internet."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Melvin is knocked to the wall of the arena)",
+      "text": "(stinger; cut to Bonz, Sid and Zygor scaring a bystander in a graveyard with monster masks. Spooky Scary Skeletons by Andrew Gold plays in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Melvin is knocked to the wall of the arena)",
+      "text": "(post-ending, cut to Marik talking in his sleep)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Zzz... Geez, Bakura, close your mouth, you're getting spaghetti everywhere... Didn't your mother ever teach you how to eat? Oh, she died?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Probably from embarrassment because you can't eat friggin' spaghetti."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Melvin is knocked to the wall of the arena)",
+      "text": "3x15"
+    }
+  ]
+}

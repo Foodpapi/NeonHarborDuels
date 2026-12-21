@@ -1,1 +1,2379 @@
-{"id": "1_177", "machine": 1, "episode": 177, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "A Duel with Dartz – Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 177. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"A Duel with Dartz – Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "A Duel with Dartz – Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_177",
+  "machine": 1,
+  "episode": 177,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "A Duel with Dartz – Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 81,
+  "abridgedTitle": "Rocks Fall, Everyone Duels",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the episode begins with the ending to Roof Raph)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Previously, on the Super Special Awesome Show..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Hey, wanna see my Gandalf impression?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the ledge collapses and Rafael falls to the ground screaming)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I've seen better."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Dartz's HQ collapsing, which reveals the other building inside of it)"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi and Kaiba",
+      "opponent": "Dartz",
+      "rivalPreset": "boss",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(off-screen) Look! We thought that building was a building, but it turns out it is actually a very different building!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: (also off-screen) Well, that checks out!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to the inside of the helicopter)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba, take this. (he hands Kaiba the card Rafael gave him previously)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What is it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Aren't you the head of a multi-billion-dollar tech company?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, right, it's a... computer... chip? Am I close?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Just put it in your phone."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Kaiba inserts the chip in his phone and looks at the screen, which shows a map of islands)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It looks like a map with coordinates to Dartz."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes. All of our efforts, everything we've done leading up to this moment, has been in an attempt to locate Dartz."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And now, thanks to me winning a long and grueling duel against Rafael, we have finally been rewarded with—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(as Yami is talking, a small, gray military helicopter flies by their KaibaCorp chopper, then another flies by their open hatchback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Military Personnel",
+      "text": "Attention, helicopter passengers! This is the U.S. Military! We need your help defeating Dartz! Follow us, and we'll take you right to him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, come on!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to a kid's drawing of Yami and Kaiba titled \"Super Special Awesome Show\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(voiceover) This time, on the Super Special Awesome Show..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to the KaibaCorp chopper over the ocean, with four military helicopters flying around it)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(offscreen): Kaiba, promise me you're not going to embarrass me in front of the U.S. Military."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the KaibaCorp chopper approaches and then lands on an aircraft carrier)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yugi, I'm hurt. Why would I ever do such a thing?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to inside the military carrier, where the gang talks to two Navy Lieutenants)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lt 1",
+      "text": "At ease, kids. You may be wondering why we brought you to this highly advanced aircraft carrier."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(derisively) Oh, my God, he thinks this is advanced. That's hilarious!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba, hush."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lt 1",
+      "text": "We've been tracking Dartz's activity for several months. We've tried to take him out, but he's managed to elude us at every turn."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Gee, why don't you try using your advanced military technology to get him?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hush, Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lt 2",
+      "text": "Uh... well, anyway, we had some of our elite aircraft escort you here and—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(clearly amused) Oh my god, he thinks they're elite! They don't even look like dragons!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba, honey, please."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lt 2",
+      "text": "Since all of our intel suggests the only way to defeat Dartz is in a... children's... card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That is the first halfway intelligent thing you've said since we got here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What Kaiba means to say is we'd be honored to accept this mission from you, the United States Military."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lt 2",
+      "text": "Then on behalf of the number one military force in the world, I'd like to thank each of you for—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Where is it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lt 2",
+      "text": "(haltingly) Where's... what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "The number one military force in the world. You just mentioned it, so it must be around here somewhere."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba, please, you're going to upset the man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yugi, it's the U.S. Military. I'm sure he's seen and heard worse than— oh my god he's crying."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lt 1",
+      "text": "Why are you being so mean to us?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the title intro and opening sequence plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to the sea and the three Navy ships)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lt 2",
+      "text": "Unfortunately, our best forces have been unable to get past the unnatural weather phenomenon surrounding Dartz's hideout. (a storm and lightning are seen in the distance)."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lt 2",
+      "text": "But I'm certain you teenage boys from Japan will be able to do it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What's the matter? You scared of a little lightning?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lt 2",
+      "text": "No, I'm not. But our radar technician Kevin is terrified of this stuff."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Kevin)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kevin",
+      "text": "It's just so loud!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Alright, U.S. Military, we're gonna bail you out. But just this one time, okay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the KaibaCorp chopper lifts off into the sky)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(off-screen) It's a good thing the military was here to tell us to go do the thing that we were already going to do."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lt 2",
+      "text": "There go the bravest men I've ever met."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to the inside of the thunderstorm)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(off-screen) Oh wow, They weren't kidding about this weather!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TRISTAN: Don't worry, Téa. In another few hours, the sun will—(Mokuba is jolted forward by the turbulence, and falls head first into Tristan's crotch."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Tristan falls to the ground in pain) Ah, right in the rising sun!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Please tell me one of you guys was filming that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(off-screen) We apologize, Mr. Kaiba, but we're too busy trying to navigate this vortex of death! Everyone hold on to something!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "It looks like we might die before we even get to Dartz! (an alarm sounds) Mayday! Mayday, we're going down!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(sharp cut to the front of Dartz's temple, where the skies are cloudy, but the weather is calmer)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well, that was easy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to the gang in front of the parked chopper)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, in retrospect, Kevin is a giant bitch."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(they all start walking into the temple)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'm still mad nobody filmed Mokuba faceplanting into Tristan's crotch."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Guys, I think we took a wrong turn, because I'm pretty sure this is the Chamber of Secrets."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "If Dartz thinks he can buy my company and change the mascot from a dragon to a snake, then he's all kinds of wrong."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The fate of the Earth is at stake and you're worried about your company's image?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Isn't that why we're all here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba, none of us were worried about that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I'm actually very worried about that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, we're all very worried about you, Tristan."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Aw, thanks, guys!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami and Kaiba continue walking)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Speaking of things that upset me, this next room looks like someone's ancient Egyptian Funko Pop collection."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Those aren't Funko Pops! They're much more disturbing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Not possible."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, no. Téa's right! These are the souls that Dartz has been collecting."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(the ceiling and the wall in front of the gang shows several rectangles of souls collected) Look, he's got Mai. And Weevil. And oh my gosh he's got a Yugi! I need a Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I wonder if he'll trade his Yugi for a Tristan."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(a fire descends from the ceiling and a laughing Dartz emerges out of the flames)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's Dartz. The most evil and threatening villain we've ever faced."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Howdy ho, Phawoah, My bwo! You bwought me a bunch a' new souws fo' my cowwection. (laughs) An' here I am totalleh empty-handed."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Next time, call ahead, mayn, 'cause now I look weally wude and, tsk, I hate when I come acwoss that way."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Dartz, we challenge you to a childre—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Give me back my partner right now or I will rip him off that wall and beat you senseless with him!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Phawoah, I'm supwised! (cwip cwop). Weally, when you wuled over Egypt—cwip cwop—you thought nothing o' the countless people that died for you—cwip cwop."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "By the way, the 'cwip cwop'in' is you on your high horse. And yet now, you pretend to care for this... Yugay Moutou."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "How dare you lisp his name in such a disrespectful fashion!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Oh, he's not the only soul I'm gon' decorate my cwib with, mayn. I'm gonna take every single one of you. Teia Gaadnee, Twiston Teilaa, Little Mokyuyuba, and Seto Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(the screen flashes to each character as Dartz speaks their names)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Sorry, what was that last one?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Seto Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I didn't catch that, did you, Kaiba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I think he said 'Joey Wheeler'."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Yes, Joey Weewuh is but one of the many souws I have cowwected over da last ten thousaynd years."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Ten thousand years?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Yeah, makes your measwy five thousand years look like a five thousand years of being a bitch, bitch."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "He's not lying! Some of these souls look like they're from a really long time ago!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I feel like I've been WAITING a really long time to play a children's card game with this guy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Vewy well, Seto Kaiba. (he walks forward and arms his Duel Disk) Consider your wish... gwanted."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, Kaiba. We should totes duel him together and use all those sweet combo moves we've been practicing in secret every weekend at your place."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Okay, but I don't want anyone to know about that, so you'd better make it seem like we didn't plan this and we're just naturally really good at playing off of each other."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay, cool. (in an unnaturally forced tone) I shall Duel alongside you, Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(also in an unnaturally forced tone) No, Yugi! I can take him by myself!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't be foolish, Kaiba! Only together will we be strong enough to fight back the darkness!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Okay, sure, why not? (they simultaneously arm their Duel Disks)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "By aww means, mayn. I awways wanted to twy duewing two guys at once."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(offscreen) Same."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(in a lower voice to Kaiba) Okay, so all of Dartz's henchmen activated within the first few turns, so the odds of him ALSO drawing it early should be extremely—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Aww, son of a gun, guys you won't believe this but I activate The Seal of Orichalcos!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Apparently the heart of the cards is a giant dick this season."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(to Yami) Yugi, you wanna use combo move 14A?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Ooh, 14A. You mean the one we call—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, that one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay, but we've gotta make it look totally natural."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(posing dramatically) Alright, Dartz! Let's see how you fare against my !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hold on, Kaiba! I have an idea! What if I used to fuse your dragon with my ... (Black Luster Soldier is summoned as Yami talks) ... in order to Summon !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(unconvincingly fake) Wow! That sure surprised me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to the rest of the gang watching the Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh, come on, do they seriously think we can't tell they practiced this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Holy crap! They're totally in sync with each other! But I guess that's just how good they are!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Go, Master of Dragon Soldier! Take him down..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(together) ...with Pride Shipping Plunge!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Master of Dragon Soldier spews a bluish/whitish fire at Dartz)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I can't believe they invented a name for that move in the space of five seconds! And they said it at the same time. They're just that good!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Not good enough, I'm afwaid. (he laughs evilly as the Seal emits a blinding, white light that consumes the entire duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Ugh! Effort noises!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Ugh! MANLY effort noises!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(as the light fades, Yami, Kaiba, and Dartz are all transported to space inside the Seal)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Okay, what happened to the card game, why are we in space?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Thousands of years ago, I wuled over the pawadise city of Atlaywntis."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Okay, but why are we in space?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(ignoring him) We were a peaceful people, who pwospewed and knew nothing of war or confwict."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Okay, but why are we in space?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "But one day, twagedy stwuck and the dawkness within ouw heawts cawsed my fair city to teer itself asundaw!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Okay, but why are we in space?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba, I'm sure he's getting to that. (to Dartz) You are getting to that, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Listen closely and behold de events dat led to the downfaww of a civiwization."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Did we really have to go to space for you to have a flashback?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(flashback begins with an aerial shot of Atlantis on the water, connected by a bridge to land)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(narrating) Once we were a twanquiw land filled with magical cweatures like these weird (starting to laugh) frickin' butterfwy fings, what the hell are those things, mayn? Mmm."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(two fairies fly onscreen passing by a man on his wagon and his horse. Two happy kids are also seen in the back of the wagon along with a pile of straw)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(continues) We wived in peace with nature, (cut to Dartz) but then one day... (cut to volcano erupting) ...nature got pissed off."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "The volcano showered the laynd with a mysterious new wesource we called the Orichalcomolocoldapalamees!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(the rocks from the volcano glow green in the water) These stwange wocks allowed my city to gwow in ways we hadn't even conceived befowe. Magic, and technowlogy co-exaasted."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "It was the gweatest civilization the world has ever known."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I assume your city evolved so much, the struggle to achieve greater and greater heights caused you to destroy yourselves."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You know, classic case of \"don't fly too close to the Sun\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What do you mean, \"don't fly too close to the Sun\"?! I'm gonna build a Blue-Eyes spaceship that can fly THROUGH the Sun just to prove whoever said that wrong!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Nah, man. Our civilization was destroyed by people turning into foories."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(blindsided) Ah. (clears throat) What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the flashback resumes and cuts to a younger Dartz with his family overlooking Atlantis)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "I was the king of Atwantis, mayn! Even though I had the support of my bea-u-tiful hot Atlantean wife Queen and my father, the former King —"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wait, Ironheart was your dad? How does that factor into all of this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "W... really doesn't matter, the dude is dead, mayn."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I was just hanging out with him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "That's weird. 'Cause, you know, he's dead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "This whole freaking thing is weird! So how is Chris related to you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Who—who the hell is Chris?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The little girl. The one Ironheart was hanging out with."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "I have no idea who that is. You are talkin' f*cking crazy right now, man. Are you okay? Do you need water? How long were you in the desert for?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Can both of you just shut up so we can get back to playing a card game, for the love of God!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the flashback resumes, in the throne room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(narrating) I twied to pwetend that everything was fine! But then my beautiful, hot, Atlantean wife Queen Eaona was twansfowmed by the Orichacamalos into some kinda weird"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "antopomaphic monster! (Eaona, in pain, pushes away Dartz and transforms into a green monster) I was heartbwoken."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "And faster than you can say \"yiff yiff,\" my entire wowld had gone to wuins."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Embwacing the magic of the Orichacamalos had wevealed humanity's twue nature and wavaged the person I woved."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "So I did what any weasonable person would do: I embwaced the magic of the Owichacamalos. (Dartz retrieves the Orichalcos stone inside a pool)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(off-screen) Well, that checks out."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "The Orichalcos told me it was my destiny to awaken the Gweat Weviathan and wipe the eviw of humanity from the face of the planet."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(end of flashback, cut back to the trio in space)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "So let me get this straight: you lived in a nice place, some rocks fell from the sky, the place wasn't so nice anymore, so now you're using those rocks to kill everybody."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Well, you're skimmin' on the details a wittle bit, the foory stuff was vast and deep and darker than you know, but yeah, that's about the sum of it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "'Member in [https://en.wikipedia.org/wiki/Avengers:_Infinity_War Infinity War] when you realized that maybe what Thanos was doing kinda made sense?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, this is the exact opposite of that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "If you ask me, you're both on some kind of magic rocks. Now can we please get back to playing Goddamned children's... (the trio is whisked back to the temple) ...card games?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, thank God, everything makes sense again. (Dartz's is at 3500) But wait, why does Dartz still have Life Points? That last move should've taken you out!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(while [https://yugioh.wikia.com/wiki/Orichalcos_Kyutora_(anime) Orichalcos Kyutora] sucks in the attack) And it would have, except my Kyutowa monster absowbs any damage that"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "would be infwicted upon me, turning your attack into one big fat dood."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well, there's no need for body-shaming—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba, he's trying to say 'dud'."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "And now I activate [https://yugioh.wikia.com/wiki/Orichalcos_Deuteros Orichacamalos Deuteronomos] to add an extra layer to the Seal..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(a ring is added to the current Seal on the ground and it starts spinning) ... causin' my Life Points to incwease dramaticawwy evewy turn, hohoho!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "And it also lets me do some swick-ass wecord-scwatchin'!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the added ring starts spinning back and forth and music begins playing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "How you like dem sweet beats, boyo? And now, for added pwotection, I summon my four to the field!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(record scratches) Wait a minute, did you just summon a bunch of monsters in one turn?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Yeah, so?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(slightly horrified) Kaiba, don't."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That's against the rules, isn't it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "SCREW THE WULES, I HAVE THE SHIBALADABALABADUWADABDA!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "...The hell did he say?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I don't know, but they're gonna make a shirt of it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh yeah? Well, try making merchandise of this! Ring of Destruction!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "This'll negate your [https://yugioh.wikia.com/wiki/Mirror_Knight_Calling Mirror Knight Calling] card, taking out your first line of defense."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(the ring spins into the armored men and destroys their helmets. One of them is revealed to be Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "By the white-washed cast of the film Gods of Egypt, it's Yugi! And a bunch of other people that I care significantly less about."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(the other three are revealed to be Joey, Mai, and Pegasus)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Those knights look just like our friends!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "For the record, I was dressing up in suits of armor before it was cool."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "That's wight, Phawoah. Each of these knights contains a souw of someone you know and-slash-or love. And if you destwoy one of them... oh, no! Oh, no, then their soul is gone..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(dramatic gasp) Forever!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay, Kaiba, no matter how tempted you may be right now, I'm going to respectfully ask that you don't—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Attack Joey Wheeler, !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba, this is like the third time you've tried to murder one of my friends, stop it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the Yugi Mirror Knight shields the Joey Mirror Knight from the dragon's attack, which breaks its shield)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Yugi?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Intwadestin'. It seems your partner Yugay Moutou stiww has a mind of his own there, Phawoah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "I'm sure after sharing a body with you he's gwateful to be able to exercise his fwee will at aww."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "How dare you, Dartz! I never forced Yugi to do anything he didn't want to. Unlike your relationship with your henchmen, I respected Yugi. I lo- (cuts himself off) I cared for Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Oh, how adowable, Phawoah. But wet's see how faw that wespect goes when I command Yugay to attack your Wife Points!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the Yugi Mirror Knight lifts up his sword, but hesitates)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi, if you hit me with that sword and kill me, there will be no Nintendo after 9pm for you for a month! I mean it, Buster Brown!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(the Mirror Knight continues struggling) A-bup-bup! (to Dartz) You see? Now you're playing with power, Dartz! The power of the bonds of friendship."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "And what of you, Seto Kaiba? Do you also shawe these bonds of fwiendship?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "The only bonds I have are the ones that'll raise enough stock to buy your ass out when I'm through beating you in this card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Do you seriously think I won't take out your Mirror Knights?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Onwy if destwoying an innocent soul concerns you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Naaah. As a teenager with unlimited access to the Internet, I get to do that every day."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Give up, Dartz. End this now or we'll be forced to end it for you. And your pathetic no-name henchmen won't be around to stop us this time!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rafael bursts through the entrance on his motorcycle and comes to a stop in front of the duel; Yami and Kaiba turn to look)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "ZUG ZUUUUUG!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "As I was saying, Rafael is a damn handsome and valuable person. Thank GOODNESS for him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "How the hell did you get here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "I rode my bike across the ocean."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "But there was a storm."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Yeah, I got through that no problem."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "God, the U.S. Military is so lame."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Dartz! Your hold over me is through! My eyes were opened after you made me defeat the Pharaoh in a card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(annoyed, picking a card from his hand) Of course he mentions it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "And now I see clearly; you're evil. And you'll never be able to influence me with your deceptions ever again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Oh, weawwy? Ow perhaps I'm infwuencing you right now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Rafael, you mustn't listen!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Sorry, Pharaoh, I didn't catch that. I'm too busy listening to Dartz."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, I tried."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Wafael, do you weawwy think that you, Alistaw, and Veiloon simply fell into my lap all happenstance wike?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(laughs) You remember how Alistaw's village was attacked by, oh, Gouzaburo Kaiba, mmm, money! (laughs)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(a quick flashback shows Dartz in disguise shaking hands with two Army soldiers, he then heads to the KaibaCorp chopper)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(continues) Well, that was me, pwetending to be Seto Kaiba's father the whole time! (the screen then transitions from disguised Dartz to present Dartz) Hahaha! PWANKED!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "(confused) That... doesn't even make sense."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "And wemember how Veiloon was sent to one of the many youth prisons I own? (laughs) He was fwamed for a cwime he didn't commit—BY ME! PRANKED!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "That makes even less sense."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "And, (laughs) and do you wemember the tidaw wave that hit the ocean of Wagana your family was on and all (in a mocking tone) \"Yaaaay, yay family!\" (normal voice) and then before"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "you got stwanded on a deserted iswand for wike... like, most of your adult wife, I think? Yeah?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "(disbelieving) No. No, you couldn't possibly..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "NNNNNnnnnn (whispers) PWANKED."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "(in shock) So... many... plot contrivances. Can't... make sense... of any of it..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Rafael! Stop trying to analyze the plot, it'll drive you crazy! Just focus on how cool all these action set pieces have been. It's the only way to—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "(screams in agony) I'M GONNA KILL THIS WHOLE F*CKING SEASON!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Téa and Tristan)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, Téa, are you following any of this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh, I gave up trying to figure out any of this sh*t since Duelist Kingdom."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rafael screams as his Seal of Oricalchos shrinks to encompass him. He then falls silent to the ground)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(looks down at Rafael, then turns back to Dartz) For the record, I beat him in a card game as well. Just so's we're clear."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(holds up an Orichalcos card) With my [https://yugioh.wikia.com/wiki/Orichalcos_Tritos Orichacamalos Twitta] in effect, cards are blocktamuted, and my Wife Points just keep moving"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "on up! (a third ring is added and is spinning on the Seal of Orichalcos and Dartz's LP rises from 15500 to 18500) Now attack the Phawoah, Mirror Knight Pegaysus!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(Pegasus charges towards Yami and as he flings his sword down, Yami raises his arm and, with his Duel Disk, blocks the attack)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Yugi-Boy! You must listen!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hang on, I'm still getting over the fact that I can apparently block monster attacks with my Duel Disk."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "There's only one way to defeat Dartz, Yugi-Boy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Like, for real, has this always been an option? Why am I not just busting Duel Monster skulls with this thing all the time?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Listen to me, Yugi-Boy! You must use the blank card you found at . It's the only way to—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Is it seven years bad luck if I break your shield?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "...Okay, you know what. (he slashes Yami with his sword)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I've always pictured Pegasus stabbing the Pharaoh, but not like that!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Hey, Yugi, check out this sick attack I'm gonna do."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba, promise me you won't destroy any of my friends' souls."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(sweetly) Yugi, I promise with all my heart that this attack won't destroy a single one of your friends."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That sounds awfully specific, but I'm sure I can trust you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I merge my Legendary Dragon [https://yugioh.wikia.com/wiki/The_Fang_of_Critias Critias] with Yugi's in order to Summon ! And it's going to attack the Pegasus Mirror Knight!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(Pegasus uses his shield to fend off the flames)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The hell, Kaiba?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Relax. The attack will just reflect off it's shield and then the combined attack energy gets absorbed into my Mirror Force Dragon's wings."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(the reflected energy does so as Kaiba speaks) Your friends are fine."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Bravo, Kaiba! I can't believe I doubted you for a—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And now I use that attack energy to destroy all the monsters on the field!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "To reiterate—the hell, Kaiba?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Hey, like I said, that first attack didn't destroy any of your friends. But this one will take them all out. You're welcome, by the way."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(the ensuing burst of energy hits and showers over all the Mirror Knights)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No! Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It's okay, Pharaoh. Even when we're gone, remember: (singing) Think of us and we'll be there..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "(singing) ...in our hearts forever."
+    },
+    {
+      "type": "talk",
+      "speaker": "All The Knights",
+      "text": "(singing) We'll stick together through thick and thin. That's the meaning of a real friend. (they all vanish)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(dejected) Yugi... I lost him again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, but... you're gonna win a card game. So it evens out."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(laughs evilly) When my Kyutowa is destwoyed, it evowves into [https://yugioh.wikia.com/wiki/Orichalcos_Shunoros Orichacamalos Hentai]! (he displays an ATK of 20000)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, that..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(interrupts) And its special ability separates it into [https://yugioh.wikia.com/wiki/Orichalcos_Dexia Orichacamalos Yuri]... (Hentai's right arm extends out)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "...checks..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "...and [https://yugioh.wikia.com/wiki/Orichalcos_Aristeros Orichacamalos Yaoi]! (Hentai's left arm extends out)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "...out."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Don't worry, Yugi. I have a flawless combo prepared for the next turn, so as long as he doesn't attack—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Orichacamalos Hentai! Attack Seto Kaiba diwectwy! (Orichalcos Shunoros fires a ring of green energy at Kaiba)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Y'see, this is why I refuse to believe in the heart of the cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The ring slams Kaiba in the chest, knocking him backwards into the barrier that the Seal makes, where he hits his head)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(muffled voice, banging his fists on the barrier) Seto! Seto, no! Please be alright! Seto!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami runs to Kaiba as he collapses and holds him up)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yugi, it's going very dark. I can't hold on much longer. (a piano piece begins to play in the background) Please, tell me one time... that I am the real ."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I mean it, Yugi! The only thing that can ease my pain is to hear you say those words."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Fine... Kaiba, you are the real—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Louder, Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(louder, slightly exasperated) Seto Kaiba, you are the real King of Games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(to the room) Okay, did everybody hear that? Suck it, Yugi! I don't feel anything, and you just admitted that I'm the real King of—bleh. (Kaiba falls unconscious to the ground)."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "He died as he lived... pissing me off."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The Seal of Orichalcos shrinks to encompass Kaiba, then a beam of light hits a blank panel on the wall of souls behind Shunoros, plastering Kaiba's image in it)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "One mowe souw for the waww. Funny. He valued himself so mouch. But to , he was wittle more than a pittance."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(in tears) Hey, you big jerk! You bring my big brother back right now!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "I have a better idea! (a giant eye appears behind Dartz, and the ensuing shockwave blows Mokuba, Téa, and Tristan away, knocking them all unconscious)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Dartz, what have you done to them?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Oh, it ain't no thang. Just wanna give us some pwivacy. Y'know, so we can tawk. Mango-a-mango. Wike owd fwiends."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "We're not friends, Dartz. Friends don't summon giant eyeballs to render their friend's other friends unconscious."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "But that's where you're wrong, Phawawoh! I once met you when you wuled over Egypt, five thousand bitch years ago!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay, I was willing to accept all the other convenient nonsense attributed to you and the Orichalcos, but I GOTTA call bullcrap on that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Oh, no, man. I was there. I saw it all go down."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What's my name?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Nanda?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "If you met me, then you must know what my name is. That secret has been lost to me since my soul entered the Millennium Puzzle. So what is it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Well, that one's easy. It's Eytem."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Come again?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "I said, it's Eytem, man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Didn't quite catch that, one more time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(frustrated) Eytem! Y-your name is Eytem, man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Look, if you don't know what it is, you can just say so. You don't have to start making sh*t up."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Whether you choose to bewieve me or not, Eytem, I bore witness to your deeds as the wuwer of Egypt."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(flashback, where a younger Yami rldes on a black horse through a village) I saw fiwsthand the cwuelty infwicted upon your peopple."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to present day Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No matter what you say, Dartz, I choose to believe that I was not this evil Pharaoh you describe. Your memory is as corrupt as your soul."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Naw, man, I don't even have to wemember anything. Everything you've done since comin' back from the dead has pwoved me wight."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I... what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Look at yoursewf! Look at everything you've done! You've got a second chance at wife, oh! And how do you choose to spend it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Beating people in games you're already good at and telling them how much they suck."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's not my fault if they refuse to get good."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "I know you're wight, but, what IS your fauwt is the way you take your fwiends fo' gwanted. Or—oh, oh!— Do you even think of them as your fwiewends?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(stammering) Of course I—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(points a finger at Yami) Oh, mayn, you can't even defend yourself!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(Yami turns to face his unconscious friends) Not once have you taken the time to appweciate everything they've done for you, how patient they've been."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "You're too busy calling Twistan stupaid. Or Téa a sloot. Or insulting the person whose body you now inhabit."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(dismayed) Yugi..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Oh, that's the truth though, Phawawoh. No Orichacamalos magic, no bullsh*t powers. You're no hewo. You don't even deserve those fwiends you suwwound youwsewf with."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(chuckles) And you certainly don't deserve to keep wiving in Yugay Moutou's body. Just give it up. It's easier than fightin' the twuth."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(thinking) Maybe he's right. It would be easier to give up. What's the point in fighting for this world if I'm just going to let everyone in it down?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(voiced over an image of Yami, curled and sinking into darkness) My friends have been here for me all this time, and now that they're gone, I realize..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I've made them all feel as alone as I do now. Why haven't they given up on me? Don't they see what a joke I am? A dead man, pretending to be alive."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "But when I'm with them, it's like I never even died in the first place. How could I let them all down like this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(The Seal of Orichalcos begins to shrink and encompass Yami) And Yugi... Yugi I let down most of all."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "That's right, Phawawoh. Just let the Orichacamalos do its thang."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(a tear rolls down Yami's cheek; a golden glow springs up around him, repelling the Seal)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "What?! What kinda bullsh*t magical power could possibly out-bullsh*t the bullsh*t magical power that I bring to you with the Orichacamalos?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(All of Yami's friends appear in visions around him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'll tell you what can do it, Dartz! The love my friends give me every single day."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Even if they're not here right now, I can always feel it, if I just look back through our memories together."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(all of Yami's friends vanish, leaving a golden glow) And whether I deserve that love or not, it's still very real. Which is more than I can say for your Seal of Ori-crap-cos card!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "It's ORICHACAMALOS! I mean—! You know what it is!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And speaking of OP cards, I now play ! This allows me to bring forth the three legendary dragons—Critias, Hermos, and Timaeus—in their true form: as fanfiction-style self-insert"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "bullsh*t characters!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(All three 'dragons' enter the Duel as Yami speaks)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": ": I am Sir , but there are some who call me Tim!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": ": And I am Sir , and my mom says I look just like a dragon in this armor."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": ": And I am Sir , and I am the knight who says \"Nyeh!\""
+    },
+    {
+      "type": "talk",
+      "speaker": "All",
+      "text": "And together, we are... (all speak at different rates) The Three Legendary Knights of Atlantis!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Destiny has brought these three together for the sole purpose of appearing briefly as holographic monsters in a card game. As always, destiny is f*cking weird."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Go, Hentai! Destwoy the knight that looks like Seto Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Shunoros flings another green ring at Critias, and he blocks the attack with his sword)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(shocked disbelief) What the hell, did you j— are you blocking my attack?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Lemme guess: You think it's against the rules?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "I never said that!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Give it to him, Critias!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Critias",
+      "text": "Screweth yon rules, I hath chivalry! (He flings Hentai's attack back at him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "I NEVER said anything about the wules, COME ON, mayn!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Timaeus",
+      "text": "A fine blow well delivered, Critias!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Critias",
+      "text": "Thanks, Tim."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hermos",
+      "text": "Yeah, way to go, man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Critias",
+      "text": "Shut up, Hermos."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hermos",
+      "text": "Aw, ye olde geez."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "But I'm afwaid that destwoying my monster has mewely awwowed me to weplace it with a monster of insuwmountable stwength! , the snake level 9 mayn!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(Divine Serpent Geh, who displays an ATK of 8)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hah! That measly monster's supposed to scare me? It has eight attack points!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Aight, wait, oh, wait, hang on, lemme fix that. (The eight turns 90 degrees clockwise, turning it into a lemniscate) There, there we go."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay, so that MIGHT be a challenge."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "I may have lost all my Wife Points, but so long as Cornelius is on the field, I'm still in the game, man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, I may have lost all of MY Life Points, but so long as is on the field, I'm still in the game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "WHAT?! How you do? How you do?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I played the [https://yugioh.wikia.com/wiki/Relay_Soul Thiefshipping card]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "With it, I can do all manner of game-breaking nonsense, with the only condition being that I canonize thiefshipping. So, it's canon now. Look at them trying to hold hands!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "But y'know what sinks ships, Phawawoh? CANNON! Cownelius, attack with infinite strength!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Divine Serpent Geh attempts to attack Dark Magician Girl, but Hermos steps in front to block the attack)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hermos",
+      "text": "Not so fast, thou Brooklyn knave!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "What the hell, man, how'd you, how'd you—how you block infinity?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Lesson number one, Dartz: Attack points aren't everything. Now watch as I use my three legendary Knights to reflect their attacks back at one another, and then merge all of them"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "together, to summon a force beyond infinity! ( is Summoned; Bastion Misawa also appears)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bastion",
+      "text": "Mm, well, you know, Pharaoh, that's actually mathematically impossible."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(unamused) Okay, who let the posh sh*thead in here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Your monster's attack is higher than infinity? But you just said attack points aren't everythang!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's because they're not. But you wanna know what IS everything? ME! I am everything! I am the Pharaoh! The King of Games! And as for you, Dartz, well, you're nothing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Timaeus the Knight of Destiny slashes Divine Serpent Geh with a flaming sword; it roars in agony) Now, Dartz, you are forced to face the truth: that you spent ten thousand years"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "planning to wipe out humanity, but all that preparation was nothing next to the power of children's card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Welp, that checks out. (Leviathan emerges from the background and swallows Dartz, then retreats back from whence it came)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to the inside of the thunderstorm surrounding Dartz's temple, where the Navy aircraft carrier is making its way through the storm)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Lt2",
+      "text": "Attention, on deck! The weather anomaly appears to be spreading! Everyone, stay calm, especially you, Kevin."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lt3",
+      "text": "Sir, Kevin jumped overboard about two hours ago."
+    },
+    {
+      "type": "talk",
+      "speaker": "Lt2",
+      "text": "There goes the bravest man I ever met."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut back to the inside of the temple; Kaiba wakes up)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking) Ah! Wait, was I just dead? No, I don't believe in things like resurrection or ancient Egyptians. Just real things, like dragons."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(out loud, reaching over to shake Mokuba) Mokuba! Wake up so I can tell you to shut up."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(wakes up) Seto, you're okay! I'm so happy you escaped the cold embrace of death so that I could experience your deathly cold embrace again!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(wakes up) Téa, wake up. I think the season ended while we were asleep."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(wakes up) Thank God, if I have to hear the words \"Seal of Orichalcos\" one more time, I—wait, is that...? (Yugi Muto appears and turns his head back) My Yugi muffin!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "You came back to us! (Téa, in tears, runs to Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Uh oh, incoming fangirl hug. (Téa hugs Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "We thought you were gone forever!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(strained) Yeah, it's... super... special awesome to be back, Téa."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yug! We both got our souls back, man! Come on, man, big hug! (He hugs Yugi) Ow! Man, your hair stabbed right through my jacket and into my chest."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What do you treat this stuff with, anyway?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "L'oreal, because we're ALL worth it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Pretty sure I'm bleeding."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(He joins the group hug) Our friendship gives up super strength!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "There sure are a lot of callbacks happening today."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami, now back inside Yugi, appears to Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi, I know nothing I say or do can make up for what happened. But I want you to know that from now on, I will never place winning a card game over my feelings for you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(off screen) Oh, no, it looks like Dartz is still alive! If only someone would beat him in a card game!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Um. So anyways, uh. I want to make it clear how much I..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh, do you wanna go beat Dartz in a card game?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, my God, so much."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Then go do it. I'll still be here when you're done."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Is that a promise?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "More than that. It's a super mega ultra chocolatey fudge-coated mega ultra rare shiny super duper—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay, I get the picture."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the sunken city of Atlantis emerges out of the ocean)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Look! The island of Atlantis is rising out of the ocean and is now floating ominously in the sky!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Everyone",
+      "text": "Well, that checks out."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(end of episode)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "CREDITS:"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[Even though he got headbutted in the crotch, Tristan still came out of this with more dignity than the U.S. military]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "PATREON @ patreon.com/littlekuriboh"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the recommended video to watch in the bottom right corner is titled \"Pokemon: Legend of Thunder Abridged - (One Shot Wonders))"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "SPECIAL THANKS TO:"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Christopher Wells"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Alabama 10"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "ImDuckDamnYou"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Obeymyshinyrod"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Garrett"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Iana Kellogg"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "SomeguyzFatCat"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Jaso Prithipal"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "The Kauffman Family"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Jaber Al-Eidan"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Charles Dooley"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Michael J.D. Holmes"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Gavin Markee"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Lacrymosai"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Wandergirl108"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Laura Wuestner"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Ethan Riback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "FullmetalFlam13"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Hayden"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Michael Brodsky"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Jory Leh-shun Hamilton"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "4x18"
+    }
+  ]
+}

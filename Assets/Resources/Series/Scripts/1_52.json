@@ -1,1 +1,594 @@
-{"id": "1_52", "machine": 1, "episode": 52, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "The Past is Present", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 52. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"The Past is Present\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "The Past is Present"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_52",
+  "machine": 1,
+  "episode": 52,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "The Past is Present",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 24,
+  "abridgedTitle": "Egyptian Exhibition Expo 2007",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yu-Gi-Oh!: It stays crunchy, even in milk!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Airport"
+    },
+    {
+      "type": "talk",
+      "speaker": "Museum Official",
+      "text": "Welcome, Miss Ishtar. On behalf of the Domino Museum, I'd like to welcome you to America. Or Japan. I'm not quite sure where we are; it's pretty vague."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "I trust you have made all of the necessary arrangements for my exhibition."
+    },
+    {
+      "type": "talk",
+      "speaker": "Museum Official",
+      "text": "Don't worry. I have developed an ingenious plan to transport your Egyptian artifacts!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "You're placing them inside several vehicles disguised as garbage trucks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Museum Official",
+      "text": "How did you know?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "My Millennium Necklace gives me the power to see the future, and also to break the fourth wall."
+    },
+    {
+      "type": "talk",
+      "speaker": "Museum Official",
+      "text": "That's pretty neat! What else can you see?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "In about five seconds, you will be interrupted by the opening credits."
+    },
+    {
+      "type": "talk",
+      "speaker": "Museum Official",
+      "text": "What the hell are you talking ab--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Title Sequence"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Television",
+      "text": "We interrupt this program to bring you an urgent report! It seems that the Domino Museum is holding an extremely boring exhibition on ancient Egypt."
+    },
+    {
+      "type": "talk",
+      "speaker": "Television",
+      "text": "Apparently, this qualifies as news. In other plot-related stories, Seto Kaiba is about to receive an important phone call."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Hey, big brother, can I watch SpongeBob?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Shut up, Mokuba. I'm busy flagging YouTube videos to compensate for the fact that I have an extremely small penis."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Oh. (pauses) ...I like Patrick."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(answers ringing telephone) What the hell do you want?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "(on phone) Hello, Kaiba, this is Ishizu Ishtar. Stop whatever you're doing and look at the TV right now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Television",
+      "text": "(featuring Ishizu) I personally invite Seto Kaiba to come to my museum."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What the hell was that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "(on phone) You see, Kaiba, I called you on the phone specifically so that you would hear my invitation on the television."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Why didn't you just invite me over the phone?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "(on phone) Because I have magical powers."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You do realize you're paying for this call, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Telephone",
+      "text": "(dial tone)"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I feel so confused. I can't decide whether I'm the main character or not."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Of course you're the main character. The show is called Yu-Gi-Oh!, remember? \"Yu-Gi-Oh\", \"Yugi\"... seems pretty obvious."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yeah, but YOU'RE the one who always wins all the card games. YOU'RE the one who always gets all the fangirls. I get nothing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Let's face it, I'm about as important to the plot as Bakura."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't SAY that! Don't even THINK it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's Room",
+      "text": "Museum"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Welcome, Seto Kaiba, I'm glad you came."
+    },
+    {
+      "type": "talk",
+      "speaker": "Security Guard 1",
+      "text": "I've locked all the exits."
+    },
+    {
+      "type": "talk",
+      "speaker": "Security Guard 2",
+      "text": "And I helped."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Tell me what this is about, or I'll be forced to unleash the fury of my animé mullet."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Come this way, Kaiba, and all will be revealed."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Let me get this straight. It's been twenty-four episodes, and we're only now explaining the plot. Does J. J. Abrams write this show or something?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "We've uncovered rare artifacts that depict the earliest game played in ancient Egypt. Behold, Kaiba, the origin of Duel Monsters! (flips on lights, revealing stone tablet)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, my God, a giant rock!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "That's right, Kaiba, a giant rock."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I can't believe what I'm seeing. A giant rock! It's a rock, and it's giant!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Yes, and that's not all. Come over here, Kaiba, and prepare to witness something incredible."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Okay, but it's gonna be tough to beat that giant rock."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "What you're about to see will change your life forever."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, my God, another giant rock!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "This giant rock depicts the duel between the pharaoh and his high priest."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(looking at pharaoh) What the hell? He looks just like Yugi. But what does this MEAN?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "It means your arch-rival Yugi Moto is a reincarnation of the pharaoh, and that history is about to repeat itself."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Are you trying to tell me that Yugi and I are destined to play card games with each other for eternity?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Yes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Best. Destiny. Ever."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Now I shall use the power of my Millennium Necklace to show you the duel between the pharaoh and your ancestor."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's Room",
+      "text": "Flashback, ancient Egypt 5000 years ago"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(voiceover) Aaaaaaaaahhhh! What's going on? Where am I?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Priests",
+      "text": "(chanting) ...igna chowa neha! Hoona igna chowa neha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Priest Seto",
+      "text": "Pharaoh, your reign of tyranny ends now! We demand that you wear a shirt that covers your manly chest. You're making us all look out of shape!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Priest Mahad",
+      "text": "Our pharaoh can wear whatever he wants. He worked hard to get that physique!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Priest Seto",
+      "text": "Why don't you marry the pharaoh if you love him so much?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Priest Mahad",
+      "text": "Maybe I will!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Priest Seto",
+      "text": "Blue-Eyes White Dragon! Destroy all his monsters!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That guy looks just like me! And he has a Blue-Eyes, just like me! And he's an asshole, just like me! I must be looking into the distant past. It's just like Eternal Darkness."
+    },
+    {
+      "type": "talk",
+      "speaker": "Priest Seto",
+      "text": "Hahaha! Victory is mine!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi's Room",
+      "text": "Museum"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Unfortunately, we will never know who won that fateful duel, because their name is hidden by ancient Egyptian spoiler tags. Now do you believe me, Kaiba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Since I'm the most skeptical person on the planet, I'm going to say no. I'll be leaving now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Wait, Kaiba. Don't you want to know about the powerful cards I promised you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You never said anything about powerful cards!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Well I meant to. (\"Prologue\" from Army of Darkness soundtrack plays in background) Behold, Kaiba, the three Egyptian god cards. Obelisk the Tormentor!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Slifer the Executive Producer! And Mega-Ultra Chicken!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(music stops) Mega-Ultra Chicken? That's just dumb."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "It is YOU who is dumb. (music starts again) Pegasus created them to be the most powerful cards in Duel Monsters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(music stops) If these cards are so great, why didn't Pegasus use them in season one?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Because the writers hadn't thought of them yet. (music starts up again) In order to keep them safe, Pegasus entrusted them to me. But then I immediately lost two of them."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(music stops) Way to go."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "They were stolen from me by the Rare Hunters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Rare Hunters? Who are they?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "An elite group of card game enthusiasts who spend their time stealing rare and powerful cards. Kind of like what you did in the first episode."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Only these guys steal them from people who can actually fight back."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, whatever."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "(camera starts spinning around Kaiba and Ishizu) Kaiba, if you were to hold a tournament, your reputation would attract the greatest duelists in the world."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "It would be the biggest concentration of nerds ever assembled outside a Star Trek convention."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I see. So it's a trap. You want to lure the Rare Hunters to Domino City so you can get back the Egyptian god cards that you lost like an idiot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Look, can we stop talking like this? I'm getting very dizzy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "(camera stops spinning) Fine."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Why should I help you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Because if you do, I'll give you this. (hands Kaiba Obelisk)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Can it be? (dramatic music starts again) Obelisk the Tormentor?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "You may borrow this card during the tournament, but I shall expect it back."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(music stops) You do realize I'm just gonna keep this, right? I mean, there's no way I'd ever return a card this valuable."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "(pauses) ...sh*t. I hadn't thought of that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Your psychic powers are surprisingly lame."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "I see everything. (music starts again) I can even see into your future."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "In ten years you will open a duelist academy that teaches children how to play card games, and you will look exactly the same as you do now!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(Music stops) Well now I KNOW you're full of crap."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It's just not fair. I've been in love with Téa for years, but she never even noticed me until you came along. It's you she loves, not me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What about that Mai Valentine chick? She likes you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Eh, she's not my type."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Not your type? Are you blind? Her boobs are bigger than YOU!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You have everything, and I have nothing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's not true, Yugi. You'll always have card games."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "With this children's trading card, I will totally rule the world. (laughs evilly) Wait, who's driving the car?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Hi, bro!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I'm your new chauffeur! Wee! Vroom! Yeah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's Limo",
+      "text": "(car drives off screen. skids and crashes)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's Limo",
+      "text": "(End. Dramatic music plays again.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[ishizu makes criswell look accurate]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's Limo",
+      "text": "Stinger"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(standing over Odion) Hello. My name is Inigo Montoya. You killed my father. Prepare to die."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "(on TV) I predict that all the jokes you just heard will soon be appearing in somebody else's abridged series. You know the one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's Limo",
+      "text": "2x02"
+    }
+  ]
+}

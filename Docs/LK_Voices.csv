@@ -1,0 +1,386 @@
+﻿Label,Episodes,Speech boxes,Words,Words per box Q1 / median / Q3,Most frequent cues
+Yami Yugi,85,1826,23812,6 / 11 / 19,"Question (445), Short handoff (380), Same speaker (253), Mechanics (145), Interruption (118), Danger (110)"
+Seto Kaiba,69,1341,17974,6 / 11 / 20,"Question (310), Short handoff (301), Same speaker (206), Insult or profanity (131), Emphasis (113), Interruption (84)"
+Joey Wheeler,78,1204,14404,6 / 10 / 17,"Question (315), Short handoff (283), Same speaker (90), Relationship (79), Catchphrase cue (78), Emphasis (73)"
+Yugi Muto,71,936,11644,6 / 10 / 17,"Question (279), Short handoff (175), Relationship (82), Same speaker (79), Interruption (64), Production (61)"
+Tristan Taylor,79,717,7337,5 / 8 / 14,"Short handoff (201), Question (148), Emphasis (49), Relationship (45), Interruption (44), Production (41)"
+Tea Gardner,76,601,5810,5 / 8 / 12,"Short handoff (169), Question (139), Relationship (53), Emphasis (40), Insult or profanity (31), Interruption (31)"
+Mokuba Kaiba,53,375,3720,5 / 8 / 14,"Short handoff (112), Question (76), Relationship (45), Interruption (26), Literal correction (18), Denial (14)"
+Marik Ishtar,27,305,4563,7 / 13 / 21,"Question (56), Short handoff (54), Same speaker (44), Emphasis (33), Relationship (26), Interruption (23)"
+Melvin,17,269,3493,5 / 12 / 19,"Short handoff (63), Question (61), Same speaker (44), Emphasis (33), Danger (33), Interruption (20)"
+Duke Devlin,39,221,2609,5 / 10 / 16,"Short handoff (52), Question (43), Sound or music (24), Interruption (17), Relationship (14), Same speaker (13)"
+Dartz,11,203,3489,10 / 17 / 24,"Same speaker (52), Question (38), Emphasis (26), Short handoff (20), Mechanics (20), Interruption (20)"
+Rafael,14,186,2446,6 / 12 / 20,"Short handoff (43), Question (37), Danger (23), Same speaker (20), Mechanics (15), Relationship (11)"
+Mai Valentine,28,177,2185,6 / 9 / 18,"Question (42), Short handoff (40), Danger (15), Denial (14), Mechanics (13), Same speaker (13)"
+Noah Kaiba,11,168,1987,5 / 10 / 17,"Short handoff (55), Question (31), Relationship (23), Interruption (19), Danger (16), Same speaker (14)"
+Ishizu Ishtar,15,151,1950,6 / 10 / 18,"Short handoff (31), Question (26), Relationship (18), Same speaker (14), Interruption (10), Production (9)"
+Maximillion Pegasus,18,141,2015,7 / 13 / 20,"Short handoff (25), Question (23), Same speaker (20), Mechanics (15), Emphasis (15), Danger (10)"
+Rebecca Hawkins,13,137,1633,5 / 10 / 17,"Short handoff (34), Relationship (24), Question (21), Emphasis (12), Mechanics (12), Same speaker (9)"
+Florence,10,126,1806,6 / 14 / 22,"Question (28), Short handoff (26), Same speaker (22), Emphasis (18), Interruption (15), Danger (13)"
+Serenity Wheeler,23,121,1028,4 / 6 / 11,"Short handoff (54), Question (29), Relationship (21), Emphasis (13), Interruption (8), Denial (7)"
+Weevil Underwood,23,111,1230,5 / 8 / 15,"Short handoff (32), Question (18), Sound or music (10), Insult or profanity (8), Mechanics (7), Danger (7)"
+Yami Bakura,25,111,1224,5 / 9 / 15,"Short handoff (30), Question (24), Insult or profanity (10), Production (10), Danger (7), Emphasis (6)"
+Valon,9,110,1657,7 / 13 / 23,"Question (30), Short handoff (22), Same speaker (15), Danger (12), Relationship (5), Cut or image (5)"
+Solomon Moto,27,101,1220,5 / 9 / 17,"Question (29), Short handoff (25), Emphasis (12), Same speaker (10), Relationship (9), Production (7)"
+Roland,11,97,1612,10 / 16 / 24,"Same speaker (38), Question (11), Short handoff (9), Production (9), Cut or image (8), Emphasis (8)"
+Rex Raptor,19,90,942,5 / 7 / 16,"Short handoff (28), Question (16), Insult or profanity (13), Denial (7), Emphasis (6), Same speaker (6)"
+Zigfried von Schroeder,5,88,1724,13 / 21 / 27,"Same speaker (26), Mechanics (22), Emphasis (14), Question (11), Status (7), Short handoff (6)"
+Arthur,11,72,1115,8 / 13 / 23,"Question (14), Same speaker (10), Short handoff (8), Memory cue (5), Cut or image (4), Danger (3)"
+Alister,8,72,1043,6 / 13 / 23,"Danger (13), Question (11), Relationship (10), Same speaker (10), Short handoff (9), Look or body (8)"
+Odion,15,66,645,4 / 7 / 14,"Short handoff (25), Question (10), Relationship (9), Interruption (6), Mechanics (5), Look or body (3)"
+Gozaburo Kaiba,10,65,897,7 / 12 / 18,"Question (19), Short handoff (13), Emphasis (12), Insult or profanity (7), Interruption (6), Status (6)"
+Mako Tsunami,6,58,847,7 / 14 / 19,"Question (14), Same speaker (13), Relationship (7), Short handoff (5), Denial (5), Literal correction (4)"
+Leon von Schroeder,4,56,735,9 / 12 / 16,"Mechanics (14), Same speaker (9), Short handoff (6), Danger (6), Question (5), Relationship (4)"
+Shadi,4,54,872,6 / 16 / 26,"Same speaker (13), Short handoff (12), Production (6), Danger (4), Question (4), Interruption (3)"
+Crump,6,47,475,3 / 7 / 14,"Short handoff (18), Emphasis (9), Interruption (7), Question (7), Same speaker (6), Relationship (6)"
+Keith,7,41,608,8 / 15 / 20,"Catchphrase cue (17), Question (4), Mechanics (4), Short handoff (4), Denial (3), Emphasis (3)"
+Nesbitt,1,36,354,4 / 8 / 14,"Short handoff (15), Emphasis (7), Same speaker (4), Danger (3), Mechanics (3), Production (2)"
+Ironheart,3,36,564,8 / 16 / 19,"Relationship (5), Short handoff (4), Literal correction (3), Same speaker (3), Danger (3), Question (3)"
+Announcer,7,35,628,10 / 19 / 25,"Same speaker (12), Cut or image (5), Question (5), Emphasis (4), Short handoff (3), Insult or profanity (3)"
+Vivian Wong,3,34,465,7 / 11 / 20,"Question (10), Mechanics (9), Short handoff (6), Same speaker (4), Relationship (3), Sound or music (3)"
+Kemo,9,33,456,9 / 12 / 18,"Catchphrase cue (17), Look or body (15), Denial (4), Question (4), Short handoff (4), Same speaker (3)"
+Ekaf Eman,1,31,548,12 / 18 / 23,"Same speaker (9), Mechanics (6), Question (5), Relationship (3), Short handoff (2), Emphasis (2)"
+Ziegfried,1,30,526,10 / 19 / 25,"Question (7), Emphasis (7), Same speaker (5), Mechanics (3), Short handoff (3), Status (3)"
+Gruber,10,26,320,7 / 11 / 16,"Short handoff (5), Same speaker (2), Production (2), Mechanics (2), Relationship (1), Literal correction (1)"
+Gansley,5,24,332,7 / 12 / 20,"Danger (3), Mechanics (3), Production (2), Question (2), Same speaker (2), Short handoff (2)"
+Johnson,6,24,311,7 / 13 / 17,"Production (6), Question (5), Short handoff (3), Relationship (1), Danger (1), Insult or profanity (1)"
+Chibi-Kaiba,3,24,287,4 / 9 / 19,"Short handoff (8), Question (6), Same speaker (3), Mechanics (2), Literal correction (2), Danger (1)"
+Bandit Keith,9,23,220,6 / 8 / 12,"Catchphrase cue (6), Short handoff (6), Emphasis (4), Interruption (3), Cut or image (2), Insult or profanity (1)"
+Lumis,1,23,334,8 / 14 / 21,"Short handoff (4), Look or body (3), Danger (3), Same speaker (2), Insult or profanity (2), Denial (2)"
+Zombie Boy,3,22,221,4 / 8 / 11,"Short handoff (7), Same speaker (5), Emphasis (4), Question (3), Production (2), Denial (2)"
+Lector,1,21,373,12 / 19 / 22,"Question (6), Same speaker (4), Relationship (3), Interruption (3), Mechanics (3), Production (2)"
+Gurimo,1,21,198,3 / 6 / 14,"Short handoff (9), Mechanics (4), Question (3), Danger (2), Same speaker (2), Cut or image (1)"
+Dark Magician Girl,3,21,284,8 / 12 / 21,"Short handoff (4), Same speaker (3), Danger (3), Interruption (2), Mechanics (2), Insult or profanity (1)"
+Magnum,1,19,357,10 / 19 / 26,"Question (4), Same speaker (4), Memory cue (2), Production (2), Danger (2), Short handoff (1)"
+Rick,1,19,187,4 / 10 / 12,"Question (6), Short handoff (6), Mechanics (5), Insult or profanity (3), Relationship (2), Sound or music (1)"
+Zorc,4,17,145,5 / 8 / 11,"Short handoff (5), Production (5), Danger (4), Sound or music (4), Relationship (4), Emphasis (3)"
+Mr. Ishtar,1,16,235,6 / 14 / 25,"Question (9), Relationship (4), Short handoff (3), Same speaker (2), Emphasis (2), Danger (2)"
+Kuriboh,5,16,119,3 / 5 / 10,"Short handoff (9), Interruption (2), Emphasis (1)"
+Croquet,5,15,211,7 / 13 / 18,"Short handoff (2), Same speaker (2), Question (2), Interruption (1), Denial (1), Relationship (1)"
+Johnny,1,15,195,9 / 12 / 19,"Question (5), Danger (2), Denial (2), Cut or image (1), Emphasis (1), Short handoff (1)"
+Sid,2,14,174,7 / 10 / 14,"Question (6), Literal correction (3), Short handoff (2), Emphasis (2), Insult or profanity (2), Look or body (1)"
+Mrs. Ishtar,1,14,164,2 / 5 / 18,"Short handoff (7), Relationship (5), Interruption (3), Same speaker (2), Question (1), Literal correction (1)"
+Hobson,2,14,80,2 / 5 / 7,"Short handoff (8), Emphasis (2), Production (1)"
+Kid,3,13,148,6 / 13 / 16,"Question (5), Mechanics (2), Sound or music (2), Short handoff (2), Danger (1), Look or body (1)"
+Hair Guy,3,13,164,7 / 9 / 17,"Catchphrase cue (7), Look or body (6), Relationship (3), Short handoff (2), Production (1), Interruption (1)"
+Arkana,2,13,212,14 / 19 / 23,"Production (3), Danger (3), Mechanics (2), Short handoff (2), Emphasis (1), Same speaker (1)"
+Umbra,1,13,61,2 / 4 / 6,"Short handoff (9), Insult or profanity (1)"
+Jerry,1,13,86,2 / 6 / 11,"Question (7), Short handoff (6)"
+Fanboy,1,12,137,5 / 9 / 14,"Short handoff (4), Question (3), Production (1), Relationship (1), Emphasis (1), Look or body (1)"
+Para,2,11,85,6 / 8 / 9,"Relationship (2), Short handoff (1), Interruption (1), Literal correction (1), Danger (1), Question (1)"
+Pilot,3,11,249,16 / 28 / 30,"Same speaker (5), Production (2), Mechanics (1), Relationship (1), Cut or image (1)"
+Hans,5,11,112,6 / 9 / 14,"Short handoff (2), Question (1), Interruption (1)"
+Cody,3,11,83,4 / 6 / 11,"Short handoff (4), Emphasis (2), Danger (2), Relationship (1), Interruption (1)"
+Cybernetic Ghost Of Christmas Past,1,11,124,5 / 8 / 22,"Short handoff (3), Question (2), Scale collision (1), Sound or music (1), Memory cue (1), Emphasis (1)"
+Panik,2,10,163,8 / 14 / 23,"Mechanics (3), Danger (2), Emphasis (1), Production (1), Question (1), Same speaker (1)"
+Zygor,2,10,82,4 / 5 / 14,"Short handoff (5), Question (2), Look or body (1), Insult or profanity (1), Production (1), Danger (1)"
+Internet Troll #1,1,10,48,3 / 3 / 7,"Emphasis (10), Short handoff (7), Production (2), Danger (1), Insult or profanity (1), Question (1)"
+Internet Troll #2,1,10,52,3 / 5 / 7,"Emphasis (10), Short handoff (6), Question (2), Look or body (1)"
+Kriss,2,10,172,10 / 20 / 24,"Relationship (4), Danger (3), Short handoff (2), Production (1), Literal correction (1), Question (1)"
+Josh,1,10,71,2 / 3 / 14,"Short handoff (7), Question (3), Literal correction (2), Emphasis (2), Status (1), Interruption (1)"
+Dox,2,9,79,8 / 9 / 10,"Denial (2), Relationship (1), Literal correction (1), Insult or profanity (1), Short handoff (1), Scale collision (1)"
+Celtic Guardian,7,9,71,4 / 7 / 10,"Short handoff (3), Interruption (2), Insult or profanity (1), Denial (1), Danger (1), Same speaker (1)"
+Nezbitt,4,9,69,5 / 6 / 9,"Short handoff (3), Danger (2), Memory cue (2), Production (1), Cut or image (1), Question (1)"
+Reporter,3,8,152,13 / 23 / 26,"Production (3), Question (2), Same speaker (2), Short handoff (1), Cut or image (1)"
+Priest Seto,3,8,78,4 / 8 / 12,"Short handoff (3), Danger (2), Question (2), Emphasis (1), Look or body (1), Relationship (1)"
+Steve,2,8,66,6 / 8 / 9,"Question (3), Relationship (1), Emphasis (1), Short handoff (1)"
+Espa Roba,2,8,135,13 / 14 / 19,"Denial (1), Insult or profanity (1), Mechanics (1), Danger (1), Same speaker (1), Question (1)"
+Naruto,5,8,114,13 / 15 / 18,"Question (5), Production (3), Short handoff (2), Sound or music (1), Cut or image (1)"
+Conductor,1,8,183,21 / 25 / 25,"Same speaker (5), Cut or image (1)"
+Lt 2,1,8,116,13 / 14 / 18,"Interruption (2), Question (1), Short handoff (1), Same speaker (1), Denial (1)"
+Kc Dueltek 760,1,8,52,6 / 6 / 8,"Mechanics (5), Emphasis (5), Short handoff (2), Insult or profanity (2), Interruption (1), Danger (1)"
+Guard,3,7,85,6 / 10 / 12,"Look or body (2), Production (1), Question (1), Short handoff (1)"
+Adena,1,7,79,9 / 10 / 15,"Interruption (3), Short handoff (2), Question (1)"
+Guy,2,7,109,15 / 16 / 17,"Status (1), Same speaker (1), Interruption (1), Short handoff (1), Question (1)"
+Rare Hunter,1,7,102,10 / 12 / 12,"Scale collision (1), Insult or profanity (1), Short handoff (1), Question (1)"
+Dr. Feelgood,1,7,85,8 / 13 / 14,"Question (2), Same speaker (1), Short handoff (1), Relationship (1)"
+Seto,2,7,66,6 / 6 / 13,"Question (2), Short handoff (2), Scale collision (1), Emphasis (1)"
+Hank Ishtar,1,7,108,11 / 16 / 18,"Sound or music (3), Relationship (1), Question (1), Same speaker (1), Short handoff (1)"
+Leichter,5,7,76,7 / 9 / 9,"Same speaker (2), Mechanics (2), Danger (1), Short handoff (1)"
+Chibi-Mokuba,2,7,55,5 / 6 / 9,"Question (3), Short handoff (3), Status (1)"
+Biker,1,7,69,4 / 7 / 10,"Short handoff (2), Same speaker (2), Mechanics (1)"
+Man,2,7,151,22 / 23 / 27,"Interruption (3), Same speaker (2), Production (1), Mechanics (1), Literal correction (1), Question (1)"
+Subtitle,4,6,34,3 / 3 / 8,"Short handoff (4), Cut or image (1), Emphasis (1), Interruption (1)"
+Commercial 2,1,6,150,19 / 27 / 27,"Same speaker (5), Question (3), Status (2), Emphasis (1)"
+Roba,3,6,71,5 / 7 / 19,"Look or body (2), Question (2), Short handoff (2), Mechanics (1), Sound or music (1)"
+Stranger,1,6,54,4 / 5 / 10,"Short handoff (3), Insult or profanity (2), Question (1)"
+Head Biker,1,6,56,3 / 6 / 12,"Short handoff (2), Interruption (1)"
+Salim,1,6,91,12 / 13 / 16,"Look or body (2), Same speaker (2), Question (2)"
+Guard 2,2,5,55,9 / 12 / 13,"Production (1), Short handoff (1)"
+Witty Phantom,2,5,36,5 / 7 / 11,"Short handoff (2), Danger (1), Interruption (1)"
+Museum Official,1,5,60,7 / 8 / 13,"Question (2), Denial (1), Short handoff (1), Interruption (1), Insult or profanity (1)"
+Duel Robot,1,5,61,6 / 7 / 20,"Mechanics (2), Scale collision (1), Interruption (1), Question (1), Short handoff (1), Rule dispute (1)"
+Doctor,3,5,81,15 / 16 / 18,"Relationship (2), Question (1), Danger (1), Status (1)"
+Espa'S Brother,1,5,56,7 / 8 / 17,"Relationship (2), Literal correction (1), Look or body (1), Interruption (1), Short handoff (1), Question (1)"
+Everyone,4,5,8,1 / 1 / 1,"Short handoff (5), Emphasis (1)"
+Zack,2,5,26,4 / 5 / 7,"Short handoff (3), Question (1), Emphasis (1)"
+Employee,2,5,50,8 / 9 / 14,"Status (1), Interruption (1), Short handoff (1)"
+Aaron,1,5,61,6 / 10 / 12,"Question (1), Short handoff (1), Relationship (1), Danger (1)"
+Luke,2,5,47,4 / 10 / 14,"Mechanics (2), Short handoff (1), Same speaker (1), Status (1), Danger (1), Insult or profanity (1)"
+Goon 2,1,4,32,7 / 9 / 9,"Danger (2), Denial (1), Short handoff (1), Mechanics (1)"
+Guard 3,1,4,51,9 / 10 / 10,"Interruption (1), Emphasis (1), Catchphrase cue (1), Denial (1), Insult or profanity (1)"
+Guard 4,1,4,47,9 / 17 / 17,"Short handoff (1), Question (1), Interruption (1), Emphasis (1)"
+Big Five,2,4,45,1 / 19 / 19,"Short handoff (2), Look or body (1), Danger (1), Emphasis (1)"
+Zhang,2,4,16,4 / 4 / 4,"Question (4), Short handoff (4)"
+Male Bystander,2,4,23,3 / 7 / 7,Short handoff (2)
+Steve 2,2,4,47,9 / 15 / 15,"Question (1), Sound or music (1)"
+Steve 4,1,4,7,1 / 1 / 1,"Short handoff (4), Question (3)"
+Ghost Nappa,2,4,87,10 / 33 / 33,"Look or body (2), Interruption (1), Insult or profanity (1), Same speaker (1), Denial (1)"
+Zack/Cody,1,4,27,6 / 6 / 6,"Same speaker (2), Relationship (1), Insult or profanity (1), Short handoff (1)"
+Penguin,1,4,40,8 / 12 / 12,"Emphasis (1), Question (1), Production (1)"
+Bitchy Door,1,4,10,2 / 2 / 2,"Short handoff (4), Emphasis (1)"
+Middle Biker,1,4,44,10 / 11 / 11,Interruption (1)
+Biker 1,2,4,62,13 / 15 / 15,"Danger (1), Mechanics (1)"
+Hawkins,1,4,67,14 / 22 / 22,"Short handoff (1), Relationship (1), Interruption (1), Status (1), Danger (1), Question (1)"
+Sasuke Samurai,1,4,43,2 / 10 / 10,"Emphasis (2), Short handoff (2), Look or body (1), Insult or profanity (1), Same speaker (1), Interruption (1)"
+Anime Kid,1,4,15,2 / 4 / 4,"Emphasis (3), Short handoff (3)"
+Off-Screen Voice,1,3,15,1 / 6 / 8,"Interruption (1), Short handoff (1)"
+Gay Clown,2,3,26,1 / 7 / 18,"Interruption (2), Literal correction (1), Denial (1), Danger (1), Short handoff (1)"
+Key Mace,1,3,15,1 / 5 / 9,Short handoff (2)
+Television,1,3,57,12 / 20 / 25,"Interruption (1), Production (1), Same speaker (1)"
+Voices,2,3,13,2 / 4 / 7,"Emphasis (1), Question (1), Short handoff (1), Same speaker (1)"
+Joey'S Mom,1,3,39,3 / 14 / 22,"Look or body (2), Short handoff (1), Catchphrase cue (1)"
+Nurse,1,3,74,16 / 27 / 31,"Production (1), Same speaker (1), Literal correction (1)"
+Jean-Luc Picard,1,3,43,13 / 13 / 17,"Look or body (1), Danger (1), Interruption (1), Emphasis (1), Question (1)"
+Steve 1,2,3,26,4 / 10 / 12,"Question (2), Insult or profanity (1), Short handoff (1)"
+Bodyguard 1,1,3,16,3 / 5 / 8,"Short handoff (2), Catchphrase cue (1)"
+Strange Person,1,3,41,7 / 11 / 23,"Emphasis (1), Question (1)"
+Board Member #1,2,3,23,5 / 7 / 11,"Question (2), Short handoff (1)"
+Howl,1,3,82,24 / 28 / 30,"Question (3), Insult or profanity (3), Emphasis (2), Same speaker (2)"
+Hans And Gruber,1,3,21,4 / 7 / 10,"Question (1), Short handoff (1)"
+Jaden,2,3,23,3 / 9 / 11,"Question (1), Short handoff (1)"
+Orphanage Director,1,3,23,6 / 6 / 11,Question (1)
+Flame Swordsman,1,3,15,1 / 4 / 10,"Short handoff (2), Interruption (1), Danger (1), Emphasis (1)"
+Dreamworks Executive,1,3,35,5 / 7 / 23,"Question (2), Status (1), Literal correction (1), Emphasis (1), Short handoff (1)"
+Steve #2,1,3,13,3 / 3 / 7,"Short handoff (2), Insult or profanity (1), Question (1)"
+Soldier,2,3,21,3 / 8 / 10,"Interruption (1), Short handoff (1), Question (1)"
+Roba Baby,1,3,47,9 / 19 / 19,
+Ash,1,3,18,4 / 6 / 8,"Question (3), Emphasis (1), Short handoff (1)"
+Mikey,1,3,23,3 / 5 / 15,Short handoff (2)
+Bikers,3,3,49,8 / 18 / 23,
+Mysterious Voice,1,3,67,18 / 22 / 27,Same speaker (1)
+Heads-Up Display,1,3,29,5 / 8 / 16,Short handoff (1)
+Nun,1,3,53,10 / 12 / 31,"Denial (1), Memory cue (1)"
+Thug,1,3,67,10 / 26 / 31,"Interruption (1), Sound or music (1)"
+Salesman,1,3,50,10 / 11 / 29,"Question (2), Status (2)"
+Lt 1,1,3,48,8 / 17 / 23,"Mechanics (1), Question (1)"
+Critias,1,3,18,2 / 3 / 13,"Short handoff (2), Rule dispute (1), Mechanics (1), Denial (1), Insult or profanity (1)"
+Hermos,1,3,15,4 / 5 / 6,Short handoff (2)
+Fan 1,1,3,19,4 / 7 / 8,"Emphasis (2), Question (2), Short handoff (1), Same speaker (1)"
+Abe,2,3,52,1 / 24 / 27,"Emphasis (1), Short handoff (1), Question (1), Same speaker (1)"
+Zigfired,1,3,79,12 / 31 / 36,"Look or body (1), Mechanics (1), Same speaker (1)"
+Goon,1,2,13,2 / 2 / 11,Short handoff (1)
+Duelist 1,1,2,28,13 / 13 / 15,"Interruption (1), Question (1), Insult or profanity (1)"
+Big 5,2,2,6,3 / 3 / 3,"Short handoff (2), Literal correction (1), Emphasis (1)"
+Tristan'S Voice,1,2,15,7 / 7 / 8,"Memory cue (1), Emphasis (1)"
+Teacher,2,2,37,13 / 13 / 24,Production (1)
+Lil' Seto,1,2,11,2 / 2 / 9,Short handoff (1)
+Song,1,2,34,6 / 6 / 28,"Danger (1), Interruption (1), Same speaker (1)"
+Mugger,1,2,15,7 / 7 / 8,Status (1)
+Commercial,1,2,59,29 / 29 / 30,"Cut or image (2), Insult or profanity (1), Mechanics (1), Same speaker (1)"
+Commercial 3 Announcer,1,2,28,11 / 11 / 17,"Production (2), Interruption (1)"
+Priest,1,2,38,19 / 19 / 19,"Production (2), Danger (2), Question (2)"
+Security Guard 1,2,2,7,2 / 2 / 5,Short handoff (2)
+Security Guard 2,2,2,11,3 / 3 / 8,Short handoff (1)
+Fangirl 1,1,2,16,7 / 7 / 9,"Denial (1), Insult or profanity (1)"
+Fangirls,1,2,15,3 / 3 / 12,"Production (1), Short handoff (1)"
+Fangirl 3,2,2,6,2 / 2 / 4,"Short handoff (2), Look or body (1)"
+Coach,1,2,32,16 / 16 / 16,Question (1)
+Priest Mahad,1,2,17,3 / 3 / 14,"Denial (1), Short handoff (1)"
+Baby Atem,1,2,31,15 / 15 / 16,"Look or body (1), Emphasis (1), Question (1), Insult or profanity (1)"
+Atem,2,2,22,11 / 11 / 11,Emphasis (1)
+Wang,2,2,10,5 / 5 / 5,Short handoff (2)
+William Riker,1,2,11,3 / 3 / 8,"Look or body (1), Question (1), Short handoff (1)"
+Slifer,1,2,6,2 / 2 / 4,Short handoff (2)
+Steve 3,2,2,12,4 / 4 / 8,Short handoff (1)
+Bodyguard 2,1,2,10,1 / 1 / 9,"Emphasis (2), Short handoff (1)"
+Bully,1,2,14,2 / 2 / 12,Short handoff (1)
+Steve 6,1,2,14,5 / 5 / 9,"Danger (1), Emphasis (1), Question (1), Short handoff (1)"
+Duelist,1,2,41,7 / 7 / 34,Relationship (1)
+Nemesis,1,2,2,1 / 1 / 1,"Short handoff (1), Interruption (1), Same speaker (1)"
+Board Member #2,2,2,32,5 / 5 / 27,"Short handoff (1), Production (1)"
+All Board Members,2,2,11,5 / 5 / 6,"Production (2), Emphasis (1), Short handoff (1)"
+Gruber And Hans,1,2,8,4 / 4 / 4,Short handoff (2)
+Mega-Ultra Chicken,1,2,25,1 / 1 / 24,"Short handoff (1), Denial (1)"
+Merchant,1,2,17,4 / 4 / 13,"Denial (1), Relationship (1), Danger (1), Question (1), Short handoff (1)"
+The Big Five,1,2,16,1 / 1 / 15,"Production (1), Emphasis (1), Short handoff (1)"
+Suit Of Armor,1,2,16,4 / 4 / 12,"Relationship (1), Interruption (1), Question (1), Short handoff (1)"
+Mullet Guy,1,2,22,10 / 10 / 12,Catchphrase cue (2)
+Jawa,1,2,18,9 / 9 / 9,Cut or image (2)
+Dark Magician,1,2,9,3 / 3 / 6,Short handoff (1)
+Yoogy,1,2,4,2 / 2 / 2,"Catchphrase cue (2), Short handoff (2)"
+Bacula,1,2,6,2 / 2 / 4,"Mechanics (2), Short handoff (2)"
+Steve #1,1,2,19,1 / 1 / 18,"Question (2), Short handoff (1)"
+Steve #3,1,2,12,3 / 3 / 9,Short handoff (1)
+Woman,2,2,15,6 / 6 / 9,
+Operator,1,2,45,13 / 13 / 32,Same speaker (1)
+Attendant,1,2,42,16 / 16 / 26,"Emphasis (1), Insult or profanity (1), Same speaker (1)"
+Biker 2,2,2,10,4 / 4 / 6,"Question (1), Short handoff (1)"
+Biker 3,2,2,12,3 / 3 / 9,Short handoff (1)
+Truck Driver,1,2,38,16 / 16 / 22,"Denial (1), Question (1)"
+Guy Who Doesn'T Like References,1,2,17,8 / 8 / 9,Question (1)
+Officer,1,2,43,12 / 12 / 31,Question (1)
+Rafael'S Sister,1,2,8,1 / 1 / 7,Short handoff (1)
+Rafael'S Brother,1,2,8,3 / 3 / 5,Short handoff (2)
+All,2,2,23,8 / 8 / 15,
+Lt2,1,2,24,8 / 8 / 16,"Mechanics (1), Cut or image (1)"
+Chris,1,2,21,6 / 6 / 15,Question (1)
+Assistant,1,2,18,5 / 5 / 13,Short handoff (1)
+Ekan Eman,1,2,54,25 / 25 / 29,"Emphasis (2), Question (2), Memory cue (1), Status (1), Same speaker (1)"
+"""Sherlock""",1,2,33,8 / 8 / 25,"Denial (1), Same speaker (1)"
+Gacha Machine,1,2,40,9 / 9 / 31,"Emphasis (2), Mechanics (1), Sound or music (1)"
+Valkyrie'S Horse,1,2,19,8 / 8 / 11,"Danger (1), Question (1), Insult or profanity (1)"
+Tristian,1,2,15,3 / 3 / 12,"Question (2), Emphasis (1), Short handoff (1)"
+Fuguta,1,2,19,6 / 6 / 13,
+Elton John,1,2,41,16 / 16 / 25,"Sound or music (2), Same speaker (1)"
+Woman 1,1,2,27,5 / 5 / 22,Short handoff (1)
+Adimral Ackbar,1,1,8,8 / 8 / 8,"Production (1), Cut or image (1), Emphasis (1)"
+Duelist 2,1,1,7,7 / 7 / 7,Question (1)
+Loser,1,1,15,15 / 15 / 15,
+Goon 1,1,1,12,12 / 12 / 12,Catchphrase cue (1)
+Grampa,1,1,4,4 / 4 / 4,Short handoff (1)
+On Screen Text,1,1,1,1 / 1 / 1,Short handoff (1)
+Cartoon Narrator,1,1,1,1 / 1 / 1,"Sound or music (1), Short handoff (1)"
+Kid 1,1,1,5,5 / 5 / 5,"Look or body (1), Question (1), Short handoff (1)"
+Kid 2,1,1,4,4 / 4 / 4,"Question (1), Short handoff (1)"
+Kid 3,1,1,4,4 / 4 / 4,Short handoff (1)
+Kid 4,1,1,4,4 / 4 / 4,Short handoff (1)
+Kaz Hirai,1,1,8,8 / 8 / 8,"Danger (1), Sound or music (1), Emphasis (1)"
+Sam,1,1,4,4 / 4 / 4,"Question (1), Short handoff (1)"
+Crowd,1,1,1,1 / 1 / 1,Short handoff (1)
+Note,1,1,27,27 / 27 / 27,Status (1)
+Opening Crawl,1,1,2,2 / 2 / 2,Production (1)
+Grandpa'S Disembodied Voice,1,1,9,9 / 9 / 9,
+Granpa,1,1,12,12 / 12 / 12,Question (1)
+Chanters,1,1,9,9 / 9 / 9,
+Alan Partridge,1,1,12,12 / 12 / 12,"Cut or image (1), Catchphrase cue (1)"
+Victor Kiam,1,1,13,13 / 13 / 13,Status (1)
+Guard 1,1,1,25,25 / 25 / 25,Question (1)
+Subtitles,1,1,5,5 / 5 / 5,Production (1)
+Fangirl,1,1,8,8 / 8 / 8,"Look or body (1), Interruption (1)"
+Telephone,1,1,2,2 / 2 / 2,Short handoff (1)
+Priests,1,1,8,8 / 8 / 8,
+Crowd Member 1,1,1,14,14 / 14 / 14,
+Crowd Member 2,1,1,5,5 / 5 / 5,Short handoff (1)
+Crowd Member 3,1,1,7,7 / 7 / 7,
+Crowd Member 4,1,1,6,6 / 6 / 6,
+Egyptian Soldier,1,1,18,18 / 18 / 18,"Danger (1), Question (1)"
+Bonz,1,1,4,4 / 4 / 4,"Denial (1), Short handoff (1)"
+Dr. Octagonapus,1,1,11,11 / 11 / 11,Emphasis (1)
+Spiny Norman,1,1,1,1 / 1 / 1,"Question (1), Short handoff (1)"
+Clown,1,1,14,14 / 14 / 14,Catchphrase cue (1)
+Billy,1,1,9,9 / 9 / 9,Interruption (1)
+Over Loudspeaker,1,1,7,7 / 7 / 7,
+Everyone Else,1,1,2,2 / 2 / 2,"Denial (1), Emphasis (1), Insult or profanity (1), Short handoff (1)"
+Commander Shelby,1,1,31,31 / 31 / 31,Look or body (1)
+Worf,1,1,13,13 / 13 / 13,"Look or body (1), Catchphrase cue (1)"
+Geordi La Forge,1,1,17,17 / 17 / 17,"Look or body (1), Interruption (1)"
+Wesley Crusher,1,1,7,7 / 7 / 7,Look or body (1)
+Female Bystander,1,1,7,7 / 7 / 7,
+Kid In Audience,1,1,23,23 / 23 / 23,Relationship (1)
+Trisian,1,1,8,8 / 8 / 8,Question (1)
+Ocean,1,1,9,9 / 9 / 9,Interruption (1)
+Steves,1,1,9,9 / 9 / 9,
+Lumis And Umbra,1,1,1,1 / 1 / 1,Short handoff (1)
+Teddy,1,1,12,12 / 12 / 12,
+Rare Hunter Steve,1,1,2,2 / 2 / 2,Short handoff (1)
+Steve 5,1,1,10,10 / 10 / 10,"Question (1), Insult or profanity (1)"
+Bobasa,1,1,18,18 / 18 / 18,
+"Sid, Zygor, Zombie Boy",1,1,1,1 / 1 / 1,"Emphasis (1), Short handoff (1)"
+Board Member #3,1,1,23,23 / 23 / 23,
+Everybody,1,1,2,2 / 2 / 2,"Interruption (1), Short handoff (1)"
+Ninja,1,1,7,7 / 7 / 7,
+Zack And Cody,1,1,3,3 / 3 / 3,"Interruption (1), Short handoff (1)"
+Noah'S Dog,1,1,25,25 / 25 / 25,
+Zack & Cody,1,1,6,6 / 6 / 6,
+Tristan'S Mom And Dad,1,1,2,2 / 2 / 2,Short handoff (1)
+Chad,1,1,1,1 / 1 / 1,"Emphasis (1), Short handoff (1)"
+Jack Atlas,1,1,8,8 / 8 / 8,"Look or body (1), Interruption (1)"
+Kaiserneko,1,1,12,12 / 12 / 12,Interruption (1)
+Actor,1,1,14,14 / 14 / 14,Interruption (1)
+Mr. Moseby,1,1,24,24 / 24 / 24,
+Guest,1,1,6,6 / 6 / 6,
+All Three,1,1,1,1 / 1 / 1,"Emphasis (1), Short handoff (1)"
+Meowth,1,1,3,3 / 3 / 3,Short handoff (1)
+Nezsbitt,1,1,5,5 / 5 / 5,"Interruption (1), Short handoff (1)"
+Internet Trolls,1,1,16,16 / 16 / 16,Emphasis (1)
+Agnostic Celtic Guardian,1,1,7,7 / 7 / 7,Denial (1)
+Morgan Freeman,1,1,18,18 / 18 / 18,Question (1)
+Baby Pharaoh,1,1,14,14 / 14 / 14,
+Phoenix Wright,1,1,2,2 / 2 / 2,"Production (1), Short handoff (1)"
+Zuul,1,1,5,5 / 5 / 5,"Relationship (1), Interruption (1), Emphasis (1), Short handoff (1)"
+Robot Monkey,1,1,7,7 / 7 / 7,
+Jack,1,1,17,17 / 17 / 17,"Interruption (1), Emphasis (1), Question (1)"
+Astral,1,1,33,33 / 33 / 33,"Relationship (1), Question (1)"
+Iruka,1,1,15,15 / 15 / 15,"Production (1), Question (1)"
+Hokage,1,1,7,7 / 7 / 7,
+Shimon,1,1,15,15 / 15 / 15,Question (1)
+Male Off-Screen Voice #1,1,1,9,9 / 9 / 9,"Relationship (1), Insult or profanity (1)"
+Male Off-Screen Voice #2,1,1,5,5 / 5 / 5,"Emphasis (1), Question (1), Short handoff (1)"
+Mecha Shiva,1,1,22,22 / 22 / 22,Interruption (1)
+Gimli,1,1,3,3 / 3 / 3,Short handoff (1)
+Game Voice,1,1,3,3 / 3 / 3,"Emphasis (1), Short handoff (1)"
+Motimon,1,1,2,2 / 2 / 2,Short handoff (1)
+Soldiers,1,1,1,1 / 1 / 1,"Question (1), Short handoff (1)"
+Scapegoats,1,1,1,1 / 1 / 1,Short handoff (1)
+Running Time,1,1,2,2 / 2 / 2,
+Pharaoh,1,1,12,12 / 12 / 12,
+Dr. Frank N. Furter,1,1,1,1 / 1 / 1,Short handoff (1)
+Misty,1,1,6,6 / 6 / 6,Status (1)
+Brock,1,1,6,6 / 6 / 6,
+Gansley #1,1,1,7,7 / 7 / 7,
+Gansley #2,1,1,5,5 / 5 / 5,Short handoff (1)
+Javert,1,1,7,7 / 7 / 7,"Look or body (1), Sound or music (1)"
+Random Man,1,1,5,5 / 5 / 5,Short handoff (1)
+Right Biker,1,1,5,5 / 5 / 5,Short handoff (1)
+Left Biker,1,1,2,2 / 2 / 2,Short handoff (1)
+Henchmen,1,1,1,1 / 1 / 1,"Interruption (1), Emphasis (1), Short handoff (1)"
+Girl,1,1,6,6 / 6 / 6,
+Audience Member,1,1,3,3 / 3 / 3,"Production (1), Short handoff (1)"
+Glen,1,1,6,6 / 6 / 6,"Production (1), Look or body (1), Interruption (1)"
+Flight Attendant,1,1,6,6 / 6 / 6,
+Pr Guy,1,1,6,6 / 6 / 6,
+Spice Girls,1,1,16,16 / 16 / 16,
+Bill (Biker),1,1,8,8 / 8 / 8,
+Female Biker,1,1,16,16 / 16 / 16,
+Thief,1,1,2,2 / 2 / 2,"Insult or profanity (1), Short handoff (1)"
+Opponent,1,1,11,11 / 11 / 11,Insult or profanity (1)
+Kuriboh Brothers,1,1,14,14 / 14 / 14,Interruption (1)
+Kuriboo,1,1,1,1 / 1 / 1,"Interruption (1), Short handoff (1)"
+Secretary,1,1,13,13 / 13 / 13,
+Poison Butterfly,1,1,3,3 / 3 / 3,Short handoff (1)
+Bystander 1,1,1,11,11 / 11 / 11,
+Bystander 2,1,1,10,10 / 10 / 10,Relationship (1)
+Steve The Martian,1,1,2,2 / 2 / 2,Short handoff (1)
+Autopilot,1,1,15,15 / 15 / 15,
+Poor Kid #1,1,1,16,16 / 16 / 16,
+War Machine Pilot,1,1,18,18 / 18 / 18,"Danger (1), Question (1)"
+Motorcyclist,1,1,19,19 / 19 / 19,
+Kuribabylon,1,1,8,8 / 8 / 8,Emphasis (1)
+Kuribandit,1,1,6,6 / 6 / 6,
+Military Personnel,1,1,24,24 / 24 / 24,
+Kevin,1,1,4,4 / 4 / 4,Short handoff (1)
+All The Knights,1,1,18,18 / 18 / 18,"Relationship (1), Sound or music (1)"
+Timaeus,1,1,6,6 / 6 / 6,
+Bastion,1,1,9,9 / 9 / 9,"Literal correction (1), Denial (1)"
+Lt3,1,1,8,8 / 8 / 8,
+Boy,1,1,13,13 / 13 / 13,Question (1)
+Dark Magician Mascot,1,1,7,7 / 7 / 7,"Status (1), Denial (1), Insult or profanity (1)"
+Kids,1,1,3,3 / 3 / 3,Short handoff (1)
+Kids 2,1,1,8,8 / 8 / 8,
+Fan 2,1,1,7,7 / 7 / 7,Literal correction (1)
+Sergei,1,1,3,3 / 3 / 3,Short handoff (1)
+Dr Detroit,1,1,9,9 / 9 / 9,Denial (1)
+Ekaf,1,1,6,6 / 6 / 6,"Emphasis (1), Question (1)"
+Jeremy Scott,1,1,2,2 / 2 / 2,"Emphasis (1), Short handoff (1)"
+Professor Hawkins,1,1,4,4 / 4 / 4,"Interruption (1), Question (1), Short handoff (1)"
+Gyaku-Gire Panda,1,1,2,2 / 2 / 2,"Emphasis (1), Insult or profanity (1), Short handoff (1)"
+Zigfried'S Father,1,1,24,24 / 24 / 24,
+Young Sigfried,1,1,32,32 / 32 / 32,"Relationship (1), Question (1)"
+Ethan,1,1,13,13 / 13 / 13,"Look or body (1), Interruption (1)"
+Blue-Eyes White Dragon Train Conductor,1,1,14,14 / 14 / 14,"Production (1), Cut or image (1)"
+Globerman,1,1,3,3 / 3 / 3,"Emphasis (1), Short handoff (1)"
+Random Kid #1,1,1,16,16 / 16 / 16,"Mechanics (1), Interruption (1)"
+Random Kid #2,1,1,10,10 / 10 / 10,"Relationship (1), Insult or profanity (1)"
+Businessman,1,1,11,11 / 11 / 11,Status (1)
+Woman 2,1,1,6,6 / 6 / 6,Relationship (1)

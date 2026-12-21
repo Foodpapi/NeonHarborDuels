@@ -1,1 +1,678 @@
-{"id": "1_68", "machine": 1, "episode": 68, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Legendary Fisherman, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 68. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Legendary Fisherman, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Legendary Fisherman, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_68",
+  "machine": 1,
+  "episode": 68,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Legendary Fisherman, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 33,
+  "abridgedTitle": "Harpoonshipping",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I can't believe they canceled Viva Piñata. It had talking CGI piñatas; what more do you want?!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, look! It's some random stranger we've never met before!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Excuse me, pal, but have you seen any minor characters from Season One around here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Actually, guys, it's me, Bakura. I was a minor character in Season One, remember?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Sorry, pal, doesn't ring a bell. Wait, were you one of the Paradox Brothers?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Maybe he's Yugi's grandpa."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "(offscreen) I'm standing right over here!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's still possible."
+    },
+    {
+      "type": "talk",
+      "speaker": "Battle City street",
+      "text": "Mako appears on a hand drawn poster hugging a whale"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "Poster designed by a four year old girl"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(offscreen) Look, guys! Mako Tsunami is performing at the local aquarium."
+    },
+    {
+      "type": "memory",
+      "memoryId": "match2",
+      "text": "Joey vs. Mako Tsunami   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Mako Tsunami! I'd recognize him anywhere. He's the minorest of minor characters. (singsong) I smell a card game!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Oh, come on! You remember that wanker, but you don't know who I am. We go to the same bloody school!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Tristan, is that guy talking to us?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's difficult to say!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Oh, sod off!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Battle City street",
+      "text": "Title Sequence"
+    },
+    {
+      "type": "talk",
+      "speaker": "Battle City street",
+      "text": "Public aquarium"
+    },
+    {
+      "type": "talk",
+      "speaker": "Battle City street",
+      "text": "(Mako has one killer whale jump through a hoop, and another play with a basketball)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "Ha, ha, ha! I, Mako Tsunami, love the ocean and all the creatures that dwell within it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "That is why I forced this captured whale to perform degrading tricks for the amusement of the Japanese public."
+    },
+    {
+      "type": "talk",
+      "speaker": "Battle City street",
+      "text": "(Joey, Tristan and Téa arrive at the aquarium)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yo, Freaky Fish Guy! Whaddya doin' workin' in an aquarium? I figured you'd be trying to win the Battle City tournament like everybody else."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "A lot has changed since Season One, Joey Wheeler! I am not the duelist I used to be! You see, the ocean and I... we are separated."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wha-?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "You heard me. We are divorced. Now I'm dating this aquarium, which is a pretty sweet gig actually."
+    },
+    {
+      "type": "talk",
+      "speaker": "Battle City street",
+      "text": "(Camera shot of several brainwashed Steves.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "Steves love ocean life shows!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "She's a lot younger than the ocean, which has it's benefits. And she appreciates me, unlike my ex-wife, who would always give me the silent treatment. Isn't that right, aquarium?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Battle City street",
+      "text": "(Aquarium remains silent)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "The aquarium says 'yes'."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Look, I don't care about any of that stuff! I just wanna play a card game with you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "Well, you should care, Joey Wheeler, because it's your fault the ocean left me in the first place!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What the heck are you talkin' about!?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "Ever since you called me a 'freaky fish guy', I haven't been able to escape it! All over the world people see me and shout, \"Hey, it's that freaky fish guy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "Wanna throw a harpoon at us, Freaky Fish Guy?\" (Joey has a stunned look on his face.) And all because I once threw a harpoon at somebody."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "Does that mean that I deserve being labelled a \"Freaky Fish Guy\"!? ...It's not like I make a habit out of it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kid In Audience",
+      "text": "Hey Dad, I wanna see the freaky fish guy make the whale jump over a rock like in Free Willy! ... (gets harpooned) Gahh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Mako!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "What? That could have been anybody's harpoon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(singing to the radio while riding his bike) Get your motor running... Head up on the highway... Looking for adventure..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Meanwhile at the streets)",
+      "text": "(Yami Bakura steps in)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "And what ever comes our wa-- Yaaaargh! What the crap! You almost got us both killed, jackass!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "So, you are the source of the gay signal I've been tracking! Though I probably could have deduced that without the use of my Gaydar. It seems we both ha--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "What? Whoa, whoa, hold on now! You think that I'm... Look, I'll have you know that I like women!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No doubt. That's probably why you've dressed yourself like one. Face it, you're about as manly as a Square Enix character!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Shall I call you [http://finalfantasy.wikia.com/wiki/Basch Captain Basch from Dalmasca]?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Silence, fool! I would run you down with my obligatory anime motorcycle, but I just noticed you have a Millennium Item. What is the deal with that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, my Millennium Ring. Yes, that's mine. I use it to manipulate the fabric of time and space bending it to my will in order to create shambling monstrosities that feed on the"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "souls of the living. And sometimes I just use it to find gay people."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Why would you wanna do that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Secretly, I'm very lonely."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Meanwhile at the streets)",
+      "text": "(Back to the public aquarium)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "You are going to pay for ruining my marriage, Joey Wheeler! And when I defeat you in this children's card game, you'll have no choice, but to admit that I am not a freaky fish guy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "If I do, will you promise to stop throwing harpoons at people?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "I only did it twice, it's not like I--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Then what about Grandpa?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Meanwhile at the streets)",
+      "text": "(Grandpa is shown harpooned into his chest)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "Ok. Maybe I went a little overboard."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "A little!?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "Well, what else am I supposed to do with a harpoon?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "That's your answer to everything, isn't it? Just throw a harpoon at the problem."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "You sound just like my ex-wife, even though she never actually said anything."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "And that's why you guys ended up getting divorced, because you didn't communicate. You can't build a healthy relationship on--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "Listen! I would sooner kill myself than take relationship advice from a furry. So please, shut your damn mouth before I harpoon it shut!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Meanwhile at the streets)",
+      "text": "(Back to the alleys where Marik and Bakura met)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "My name is Marik."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I don't care."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Well that was kinda insensitive. No wonder you're so lonely."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, like you're Mister Popular."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I don't need friends. I have brainwashed an army of Steves to do my bidding in order to defeat the Pharaoh and claim his power for my own. Also I might kill him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You might kill him!? You mean you don't know?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Look, I never said my plan was well thought out; just that it was incredibly evil."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Still seems like a rather important detail to just skim over like that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Well excuuuse me, Princess! Your plan isn't much better, you know."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "What, you're going to wait 200 episodes just so that you can give an eyeball to a guy and hope he flies to Egypt with it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's all in the execution."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Well, if it were me, then I would use mind control, like some sort of malevolent puppet-master or a Jedi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Or maybe we could slice Yugi open with a machete, see if that works."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I have a better idea. We should totally hang out. With my evilness and your Britishness we would be unstoppable! Why are you British anyway?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm not British, I'm just gay."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Meanwhile at the streets)",
+      "text": "(Public aquarium)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "I remember the first time I met the ocean, it was love at first sight."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "(flashback begins) My father and I were fishing together when a huge tidal wave came and nearly destroyed our boat. It took my father and I never saw him again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "(flashback ends) That is why I dedicated my life to loving the sea an all of its inhabitants."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "So lemme get this straight: the ocean killed your dad and then you married it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "That is correct."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "And he wonders why we call him a freaky fish guy?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "Grrr! For the last time, I am not a freaky fish guy! And I shall harpoon everybody in this aquarium to prove my point!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Mako, stop!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "What!?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I never understood it before, Mako, but now I get it. I always thought that you were just some sort of clichè'd minor character who took his ocean obsession too far."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "But you're more than that!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "You're just trying to confuse me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "No, Mako. This is straight from the heart: You are not a freaky fish guy, Mako. You are the Freaky Fish Guy. And that's why people love you, because you gave us something special."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Something most Yu-Gi-Oh! characters don't even have. You gave us a catchphrase!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "(sobbing) Suddenly, I miss the ocean."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "And she misses you, Mako. It's not too late, you know. You can still be with her."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Hey! Hurry up and finish the card game! Some of us are bleeding to death!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "I concede this victory to you, Joey Wheeler! You've made me realize that being a minor character isn't always a bad thing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "Sometimes those are the most cherished characters of all, like Boba Fett from Star Wars."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Dude, don't even compare yourself to Boba Fett! You got a long way to go before you reach his level."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "Reach his level? He was killed by a blind man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Ohhh! Sounds like somebody is unfamiliar with the expanded universe."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "Indeed. Here, take my Legendary Fisherman and my two locator cards. Where I'm going, I won't need them."
+    },
+    {
+      "type": "talk",
+      "speaker": "Trisian",
+      "text": "Wait, did they even play a card game?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Meanwhile at the streets)",
+      "text": "(Back to the alleys)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "So we are agreed. The Pharaoh is our common enemy and the enemy of my friend is also my enemy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's not how it goes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Oh, whatever. The point is we are going to join forces. We shall unite in our evil quest to vanquish Yugi Muto and destroy everything he holds dear."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "And also, we should share beauty tips. I love what you do with your hair."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "L'Oréal, (L'Oréal logo appears above his head) because I'm worth it. ...I think we did that joke already."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(with demonically biased voice) Soon the mind-raping shall commence."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What the devil was that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(regular voice) Foreshadowing. It happens."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I believe this is called \"thiefshipping\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "You believe what is called what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Meanwhile at the streets)",
+      "text": "(Ending; \"Born to be Wild\" playing in background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[don't believe ondore's lies!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Meanwhile at the streets)",
+      "text": "(Stinger with audio from the infamous HeadOn commercial while Shadi approaches Yugi and slowly drives his Millennium Key into Yugi's forehead)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Voice",
+      "text": "HeadOn. Apply directly to the forehead. HeadOn. Apply directly to the forehead."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Meanwhile at the streets)",
+      "text": "Post-ending"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "(to the ocean) I've been such a fool. You were always there for me, even when you were being so distant."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "I've looked in other large bodies of water, but none of them even compare to your beauty. Ocean, I love you, and I want to start all over again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mako Tsunami",
+      "text": "If you're willing to have me, that is. Just say the word, and I'm yours. Forever."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ocean",
+      "text": "(speech bubble pops up, and whispers) I forgive you..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Meanwhile at the streets)",
+      "text": "(Mako is shown swimming in the ocean, as they are reunited once again, with \"Everytime\" by Britney Spears playing in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Meanwhile at the streets)",
+      "text": "2x11"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi and Kaiba",
+      "opponent": "Rare Hunters",
+      "rivalPreset": "mechanic",
+      "deck": "king"
+    }
+  ]
+}

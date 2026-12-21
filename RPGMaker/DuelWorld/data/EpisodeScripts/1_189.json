@@ -1,1 +1,1286 @@
-{"id": "1_189", "machine": 1, "episode": 189, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Child's Play", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 189. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Child's Play\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Child's Play"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_189",
+  "machine": 1,
+  "episode": 189,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Child's Play",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 85,
+  "abridgedTitle": "BechDuel Test",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(we open with a montage of stills from the manga)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "I've seen the end with my own eyes a thousand times. The Pharaoh knelt before me, begging to spare the lives of the ones he loves, naked and afraid like a lost child."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "I force him to watch as, one by one, I snuff the light from the eyes of his friends. His family. His partner."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "And there he remains, trapped inside a puzzle crafted from the lifeblood of men and women he never even gave a second thought to."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "At long last it will be his turn to feel their pain. And I will leave him there...utterly alone...as I have been for so long. (after a quick pause) So with that in mind..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Florence at the table)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "(continued) ...where the bloody hell is he?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Voice",
+      "text": "Uhh... who? Yugi?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "No, Danny Phantom. Of COURSE, Yugi, you disembodied imbecile!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Voice",
+      "text": "Oh. Well, uh...he's...kind of busy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "With WHAT? What could POSSIBLY be more important than facing ME - his NEMESIS, by the way - in the closing moments of our story?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Voice",
+      "text": "Uhhh... he's at a theme park."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Oh, he's at a theme park. (pause) WHY IN BUGGERING BLAZES IS HE AT A THEME PARK-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(opening sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Yugi and the gang at a zoo)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TRISTAN: Those were the weirdest Duel Monsters I've ever seen."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Tristan, that was a safari. We were lookin' at giraffes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Okay, but how do you even those things in Defense mode? They're so tall."
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "(on TV) The duel between Rebecca Hawkins and is about to begin in front of whatever the hell this arch is that goes absolutely nowhere!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Hey, guys! There's gonna be a Duel between a girl and ANOTHER girl!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "A DUEL Dueling ANOTHER girl? How is that even possible?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: They better not try and take my spot as \"useless Shōnen anime girl character.\" I've done so little to deserve the role and I'm not about to start now!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I'm still confused as to how there are two girls. Are we sure that math is accurate?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, look! Isn't that the Asian stereotype who has a crush on Yugi?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "GRANDPA: Whoa-ho-nelly! I've always been a big fan of Chun-Li! The Spinning Bird Kick! The Kikoken! And of course, that one scene from \"Street Fighter 2: The Animated Movie\"!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Haaaa, Yugi's grandpaae. You inappropriate old son of a bitch, you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's funny that he is a pervert."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Arthur, you understand, don't you? Those thick thighs could end lives! (his back cracks) Oh, no, my life!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Grandpa falls to the ground)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Aaah! Old man on the floor!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "ARTHUR: I'll just quickly caress his bottom to make sure he's okay. (he rubs Grandpa's lower back, which produces squeaking sounds) It would appear he's fine."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Mokuba, call an EMT!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(farting noises are heard from Mokuba's pocket)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Sorry. (pulls out a small electronic device) Tamagotchi's pooping. Gotta deal with this."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "For some reason, getting horny for video game characters has caused me to become severely injured!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Don't worry. This isn't the first time Solomon's lust for Chun-Li has gotten him hospitalized. And I'm sure it won't be the last. You go watch my granddaughter play a card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, but I don't want to-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Professor Hawkins",
+      "text": "(interrupts) Did I stutter?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Fortune Salim walking through a hall. Meanwhile, Rex and Weevil peak around a corner)"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match2",
+      "text": "Zigfried vs. Rex and Weevil   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "SALIM: Oh, boy, I knew I shouldn't have gone on that cart ride with a full stomach."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "REX: Uhuhuhuhuhuh. So, like, uhhhh... why are we watching this guy use the bathroom?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "WEEVIL: Listen, fartknocker! Heheheheheh. If we ever wanna be respected like we used to be, we gotta, like, win this tournament."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "You're right, Weevil. We're done being comic relief side characters. Now let's go become respectable by following that random dude into the toilet, and messing with him!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rex and Weevil laugh)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Salim",
+      "text": "Man, I am boiling up in this thing. (he walks into the bathroom) I should've just left the sex wizard costume at home."
+    },
+    {
+      "type": "talk",
+      "speaker": "Salim",
+      "text": "Now to painstakingly narrate every aspect of my experience in the bathroom."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rex and Weevil rush into the bathroom)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Salim",
+      "text": "Oh, hey! It's Rex and Weevil! I'm a huge fan of you guys!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the camera shakes as Rex and Weevil beat up Salim off-screen)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Shut up, buttmunch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah! Heheheheh. Get him! Kick him!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uhuhuhuhuhuh. We're kicking your ass."
+    },
+    {
+      "type": "talk",
+      "speaker": "Salim",
+      "text": "Ow! Why do you have so much rope? No, no please! Put the plunger down!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the punching noises stop, and Rex and Weevil walk out wearing Salim's cloak)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uhuhuhuhuhuhuh. Now he's a UN-fortunate Salim."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah! Heheheheheheh. Wait. Ummm... I don't get it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the storage closet door opens revealing Salim tied up in his underwear with a plunger on his head)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Salim",
+      "text": "Joke's on you! Why do you think I wore that costume? (chuckles)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Vivian and Rebecca facing each other on different sides of a train track)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "(on TV) And now, for your viewing pleasure, a grown woman with martial arts training is gonna beat the crap out of a small child!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "(a train passes in between Rebecca and Vivian) I know what you're thinking: \"Aren't they dangerously close to the train tracks, and shouldn't there be safety measures of some"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "sort?\" Rest assured, Mr. Kaiba has looked into it and says it's fine! (both their LP displays 4000)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Kaiba in a control room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Technically what I said was it'll be great ratings if a train happens to hit someone. But sure, let's go with that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Vivian and Rebecca about to duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "REBECCA: You're gonna have to pull out all the stops, Viv! You're not facing just ANY duelist. I beat Yugi, the King of Games!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "VIVIAN: I heard about that. It sounded kinda messed up. Didn't you challenge him right after his grandpa got out of a coma?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Yeah, I had dibs!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "Dibs? He was taking care of a frail old man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "And I...called...dibs."
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "Alright. Since you like \"first come, first serve\" so much, let me be the first to serve you an ass-whooping! (she pulls out a card) My move!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "I summon \"Cute Girl Wearing An Apron\" in Attack mode."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Haaaaa! Such a cliché card for a lady Duelist."
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "Oh, yeah? And what? Your Deck is full of manly monsters?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Yeah-huh! My move! I activate the Spell Card, \"Angel Girl Looking Pretty\"! And... (she goes through her hand and realizes she has lots of girly cards too) Uhhhhhh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "come on, one of these has to be less girly than the others... ummmmmmmm... (sighs) I a woman holding a stick. (it displays an ATK of 1300)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "(laughs) So much for defying gender norms!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Look, it was either that or my card, and I wasn't about to turn this Duel into a bunch of Disney references."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(repeatedly says \"Nyeh\" to the tune of \"Under the Sea\" from The Little Mermaid)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Yeah. Liiiike that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hi, GOILS! Did you GOILS need help figurin' out how to play the card game?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "No thanks, we're good."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Okay! (pause) So the most important thing to remember is that ya got 8000 , which sounds like a big number, but like Yugi's grandpaaae once told me, \"Joseph, in about three turns,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "you're not gonna have any left\". So don't worry about doin' any counting!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "Can you go away please? We're trying to have a-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(interrupts) Hey guys, check this out! These GOILS is playin' a card game! Without supervision."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yugi, Tristan, Tea, and Duke join Joey in the stands to watch the Duel and talk over each other)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You gotta be serious. I gotta see this. I can't believe it. Oh, my God."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Whoa! Holy s**t."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "No f**king way! No f**king way! No f**king way! No f**king way!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Holy sh*t, this seems completely out of order. What the...?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeaaaah! Front row seats, babyyy! Makes ya wonder why WE'RE the only ones bothering to actually watch the card games up close."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Kaiba in his control room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Roland, why is the park so empty except for Yugi and his friends?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(over comms) Sir, you insisted that we keep everyone locked in the arena so we could force them to buy food and merch."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And is that happening?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(over comms) No, sir. Mostly they're passing out from heat exhaustion."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Weird. That usually only happens to my employees."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(over comms) Speaking of, uhhh, a large group of your staff are threatening to strike."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Get Mokuba down there with a hose this instant!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(over comms) To use on the employees or the park guests?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Rebecca and Vivian's Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "Ohhh, Yugiiii! (hops up and down) Thanks for cheering me on! You really know how to make a girl feel special, you five-foot-tall hunk of hotness!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "(under her breath) Ohhh, the audacity of this bi-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Joey strangle-holding Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Be honest, Yug. Ya gotta tell me how you get all these GOI-OI-OILS swooning over ya."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I too would like to know how not to piss off a woman."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I'm a main character in an anime. I don't actually do anything, it just happens."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "For the record, I'm a woman and I'm pissed off at all of you! (turns to camera) Especially you guys in the YouTube comments! You know who you are!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "Now, I summon Jack Black in Attack mode. (displaying an ATK of 800)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "GYAKU-GIRE PANDA: [https://youtu.be/lyb1mA0hGX0?t=97 FUCK YOU!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "And then, I !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Not so fast, Viv. You triggered my , preventing s from being activated. And then, I use to give my Life Points an adorable layer of protection."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "(a red, yellow, blue, and pink goat all appear in a line)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hang on a sec, I'm confused."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Me too. How could there be a typhoon in space?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Aaaand how come Rebecca's Spell Card wasn't affected by the Imperial Order Trap she set?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Come on, guys. You aren't actually confused by this stuff, are you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Tell us your secrets, oh tiny card game wunderkind."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It's simple, you dumb motherf**kers. She the card. You see, when you activate cards in response to other card activations, you start what's called- (slowed down, from Joey and"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Tristan's perspective) -blah, blah, blah, blah, card gaaaaaames, blah, blah, Life Points, blah, blah, Egyptian God Cards, blaaaaaaaaaaah- (normal) And that's why it activated last."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, I get it! The heart of the cards. That's what happened."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Oooooh, look at Mr. Teacher's Pet over here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "In that I like to dress up in a dog suit, yes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "Jack Black, attack!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Gyaku-Gire Panda attacks while various sound clips of Jack Black play in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(appearing to Yugi) Yugi, can we go ride the Haunted ? I wanna pull a funny face for the camera at the exit."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh, you always hide in the puzzle during that ride 'cause you're scared. And then when you pull a face at the end, you don't see it 'cause you're a ghost."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "...I still wanna do it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(sighs) I can't say no to you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "I summon ! Fresh off her cameo in"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "\"Yu-Gi-Oh! The Movie\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, let's not talk about that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "I hope you're up to date on your vaccinations, Vivs."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Injection Fairy Lily uses her syringe to attack and destroy Gyaku-Gire Panda)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Whoa! Becky just vaxxed Jack Black's ass to the max!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "So vaccines DO make you explode. The internet gets it right once again. (Not quiiiite...)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "If you think it's that easy to defeat Vivian Wong, I'm afraid you're dead WONG. I summon in Attack mode."
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Rebecca vs. Vivian Wong   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Kaiba in the control room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "A dragon lady!? (via comms) Roland, hold all my calls for- (pause) Wait, the emphasis is on the lady and not the dragon. Total ripoff. Ehhhh... (pause) Actually, you know what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(unzips his pants) I can still fap to this."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to the Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "One more turn and your Life Points, and your chances with Yugi, go bye-bye, little girl. (laughs)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Once again, Vivs, allow me to remind you...I...called...DIBS. (with fire raging in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Whoa, are these women fighting over YOU, Yugi?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yeah, it's a whole thing, Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(laughing) Thahahahahahat's funny-hehehehehe! Ahhhhh... (pause) Seriously, over you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yep."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(laughing) Thahahahahahat's funny-hahahahahahaha! Ahhhhh...nyeheh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "(displaying an ATK of 2800) With in Attack mode, all I need to do is activate my Spell Card, bringing back my woman with a stick!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "(with an ATK of 1500) And as Joan reduces your Life Points to 100 (Joan attacks and destroys Dragon Lady), my Life Points go up by 1500."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Editor's Note: In the video, the LP goes up from 700 to 3200, thus it increases by 2500 instead of 1500."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, my God, is she gonna-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "And thanks to the effect of \"woman with a stick\"..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Ahhh, she totally is!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "...your Life Points go down to a big fat zero!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Vivian's Life Points are reduced to zero and she wobbles and collapses to the ground)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Dang, son! That was one of the coolest card games I've ever seen! It's just such a shame that neither of them know how to play."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Maybe Rebecca has what it takes to win this grand prix (pronouncing it \"pricks\")."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You know what I admire about you, Duke? Your optimism."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "What about my sweet ass?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rebecca runs to Yugi and embraces him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Yugi! (squeals)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Aaaah! Human contact!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: (Godzilla roar)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Vivian watches while angrily chewing on a handkerchief)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Hey, Vivs! Told ya I called dibs."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Thahahahahahahahahahahahahahahat's funny-hehehehehehehe-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to a TV screen showing the aftermath of another duel, while the Pokémon victory theme from \"Super Smash Bros. Ultimate\" plays over it)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "(on TV) Sherlock Holmes has defeated a guitar-playing cowboy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Man, I wish we'd been watching THAT Duel. I bet it was way funnier."
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "(on TV) Up next, it's taking on Fortune Salim!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Whoa-ho! A second duel in the same episode? I'm sure this one'll be long and satisfying!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Duke Devlin knows a thing or two about being long and satis-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Stop that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "'Kay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Rex and Weevil inside Salim's robe)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Damn it, Weevil. If you keep shifting, I'm gonna come up there and kick your ass."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Heheheh. Hey, Rex. Remember when we had dignity?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uhhhh...Oh, yeah. That was cool."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rex and Weevil trip on a step, revealing themselves)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uhhhhhhh...ow?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah! Heheheheheheh. Like, um....ow, and stuff."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Who are you and what have you done with everyone's favorite member of the kink community, Fortune Salim?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Allow me to explain. Heheheheh. We've always been Fortune Salim. We're, like, his secret identity."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Yeah. We've had you all fooled for years. Or something."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "That is impossible because he is a happily-married man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Oh, crap. Are we married? Uhuhuhuhuh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "I'm not ready for this kind of a commitment! (laughs)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Ohohoho, they are so small and cute! I wish to destroy them in a children's card game!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "You're saying you're gonna let them duel you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Yayayayayayayayayayayayayayaya! (pause) That is European for \"yes\"!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "We're gonna kick Revolutionary Girl Utena's ass."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "(to the cameras) I hope you're watching, Herr Kaiba. Because I'm about to defeat two small children who haven't won a game in years. Read it and weep, you stinky little man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Kaiba in the control room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "For the record, I'm hate-watching this Duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Rex and Weevil as they activate their Duel Disks)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "It's time to d-d-d-d-d-d-d-d-d-duel and stuff."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Uhuhuhuhuh. You said \"do\". (both their LP's show 4000)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Ooohohohohoooo! I get it! (his LP shows 4000) It's amusing because you're vulgar!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "My move! Heheheheheh I Summon my ! (displaying an ATK of 2200) Her boobs are censored, which means someone somewhere was turned on by this. And I don't blame 'em. Heheheheh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "And I Summon my . Uhuhuhuhuhuh. (displaying an ATK of 2600) Whoa. Weevil. We got two of our strongest cards out on the first turn. We're actually gonna win."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah. (laughs)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rex and Weevil start singing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Ohhhh, I hate to be the rainwater that is splashing upon your little parade. But... (reveals"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "\"\") ...splish splash! I activate the Ride of the Valkyries! With this card, I summon the most splendiferous group of sexy ladies since the Pussycat Dolls!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Meet my Valkyrieeeeeeee- (coughs) Sorry. (coughs) A rose petal went straight into my larynx."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(a group of Valkyrie monsters circle around Rex and Weevil's monsters)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Whoa. I never thought we'd get our asses kicked so hard by a bunch of hot chicks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rex and Weevil's Life Points drop to zero)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah! (laughs) But I always secretly hoped."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Just call me Polyamorous Pete, because I'm going to f*ck everyone in this tournament! Especially Seto Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Kaiba in the control room, watching on the monitors)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "NOBODY F*CKS SETO KAIBA!! DO YOU HEAR ME?! I have never been f*cked!! There is not a single time in my life where I have been f*cked by anybody!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to the park, where Kaiba's voice is heard blasting through the overhead speakers)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(through the speakers) I am easily the least f*cked person on this entire planet! That one time with Yugi doesn't even count. I don't think anybody was even there to see it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to the control room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "So just to clarify, Seto Kaiba, never been f*cked."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(through the speakers) Ever!! (pause) Oh, God. Roland, please tell me I wasn't broadcasting that to the entire theme park."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to the park)",
+      "text": "(cut back to the control room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(over comms) I'm afraid so, sir."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Okay. Ummmm... find a way to blame this on Wheeler!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(over comms) Yes, sir. I will let everybody know that you have been f*cked, and Joey Wheeler was involved."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(through the speakers) Yeah, that's exact- NOOOOOOOOOO-"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to the park)",
+      "text": "(cut to the rest of the gang)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, man, I cannot believe he defeated Rex and Weevil."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, that was quite the upset. (pause) Hey, what else is on?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Put on Beast Wars!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Tristan, Beast Wars hasn't been on TV in ages."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "PUT ON BEAST WARS! (end of episode)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to the park)",
+      "text": "(cut to the end screen, while Jack Black's 2006 Kids Choice Awards song plays over it)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Credits",
+      "text": "SPECIAL THANKS TO OUR PATRONS"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to the park)",
+      "text": "SHINYROD STUDIOS"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to the park)",
+      "text": "CHAZZ PRINCETON"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to the park)",
+      "text": "JACK KATZ"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to the park)",
+      "text": "JOE FERRI"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to the park)",
+      "text": "MOLLY FRANKLIN"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to the park)",
+      "text": "NICK NAPOLITANO"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to the park)",
+      "text": "SPEKTRALNILPFERD"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to the park)",
+      "text": "STEFANIESUNSHINE"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to the park)",
+      "text": "THALANDOR46"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to the park)",
+      "text": "WANDERGIRL106"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to the park)",
+      "text": "(cut back to Yugi, caption: [created by LittleKuriboh])"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "So after every card activation, the next card that is activated is the first one to be resolved in the Chain. And that's why they call it Chaining, you dumb motherf*ckers."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi, it's Season 5. I really don't think we need you to explain basic card game mechanics at this point."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, this coming from the guy who announces that it's time to duh-duh-duh-duel every time a card game starts."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "How are they gonna know, Yugi? How are they gonna know if I don't say it? How...are they going to know...what time it is...if I don't tell them?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I guess you're right, Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeaaaaah. Sounds like it's time to sha-sha-sha-sha-sha-sha-sha-shut up!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut back to the park)",
+      "text": "5x03"
+    }
+  ]
+}

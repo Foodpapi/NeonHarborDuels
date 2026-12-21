@@ -1,1 +1,857 @@
-{"id": "1_35", "machine": 1, "episode": 35, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Yugi vs. Pegasus: Match of the Millennium, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 35. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Yugi vs. Pegasus: Match of the Millennium, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Yugi vs. Pegasus: Match of the Millennium, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_35",
+  "machine": 1,
+  "episode": 35,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Yugi vs. Pegasus: Match of the Millennium, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 18,
+  "abridgedTitle": "Turn Around, Bright Eyes",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(image from the Japanese version--a purple silhouette of Yami giving a mind crush, with the words \"Fair play, Fair duel\"-- appears with the classic Capcom sound)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Pegasus' Castle"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Maximillion Pegasus",
+      "rivalPreset": "host",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(voiceover, shuffling his deck) My grandpa's deck has served me well."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "But if I'm going to beat Pegasus, I'm going to have to remember everything Gramps ever taught me about card games."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_shop"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Playing card games is just like making love. You usually do it on a table, and you always feel deep shame when it's finished. Also, the older you get, the less fun it is."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "So remember, always wear a condom when playing card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Flashback to game shop",
+      "text": "End flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(voiceover, looking down at his deck) Hmm. I should probably wash my hands before using these."
+    },
+    {
+      "type": "talk",
+      "speaker": "Flashback to game shop",
+      "text": "Title Sequence: Rammstein's \"Wollt ihr das Bett in Flammen sehen?\" plays"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Croquet",
+      "text": "The final round of the Duelist Kingdom tournament shall now commence. Will Yugi Moto please enter the duel arena?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "(Yugi enters the arena while Joe Esposito's \"You're the Best\" is heard)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "(Tristian, Joey, Téa, and Bakura watch from above)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I'm bored."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(pats Tristan's shoulder) Hush, Tristan. This crappy tournament will be over soon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hey, Joey, let's ditch Tristan and Bakura."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Duh, okay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "(Joey and Téa walk away)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "I can't believe they just ditched us like that! I mean, you'd have to be a total jerk to walk out on someone when— (Tristan starts running away) Hey, where are you going?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(stops running) I'm ditching you too, because you smell. Bye! (runs off)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "(Bakura's face grows evil)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "(voiceover) Run while you can, mortal. Soon, I will rule the world. (closeup on Bakura's face) And then we'll see who smells....it'll be you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Croquet",
+      "text": "(as Pegasus makes his entrance, \"March & Fanfare\" by The Bobs plays in background) And now, introducing the creator of card games! Ladies and gentlemen, I give to you, Mr."
+    },
+    {
+      "type": "talk",
+      "speaker": "Croquet",
+      "text": "Maximillion Pegasus!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Excellent. Soon, my evil plan to steal an object from a small child will be complete!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You mean you arranged this whole tournament just to steal my Millennium Puzzle?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Exactly."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Did you even consider just asking me for it? I mean, do you have any idea how much time and money you've wasted with this whole facade?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(points at Pegasus) People have died because you wanted a necklace! I killed a gay clown, for Ra's sake!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "(holds up a card) Look, are you going to play a children's card game with me or not?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(also holds up a card) I suppose I might as well."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "Dungeon"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(he is wearing a knight's suit of armor) This heavy suit of armor is perfect for sneaking around!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard 1",
+      "text": "(heavy clanking noises in background) Did I hear something just now? Nah. Must have been the wind. Yeah, that's definitely the sound that wind makes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "My voice gives me super strength! (he knocks the guard unconscious) But it also helps that I'm wearing a suit of armor. (he discovers Mokuba in the nearby cell) Hey, it's Mokuba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "If I rescue him, then I'll be a hero, and Joey's bootylicious sister will be all over me! (he takes the keys from the floor, then starts to unlock the celldoor) Score!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "(cell phone from inside Croquet's suit rings)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Croquet",
+      "text": "(answers phone) Yes, what is it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard 2",
+      "text": "(shown inside control center) There's been a breach! Mokuba Kaiba has escaped!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Croquet",
+      "text": "I thought I told you never to call me at this number."
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard 2",
+      "text": "(offscreen) But I miss you! It feels like we've grown so far apart!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Croquet",
+      "text": "(now shown with Bakura, Joey, and Téa watching from above) That's because I don't love you anymore."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "(voiceover) Sounds like Tristan found Mokuba. I think I'll pay him a little visit. (chuckles as he walks away)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Where do you think you're going, limey boy?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "(talks in bad British accent, but doesn't turn around to see Joey) Um...I have to go do British things. Like drink cups of tea and eat Bangers and Mash. That sort of thing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Because I'm British."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, okay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Look! I think something exciting is happening!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Blah, blah, card games blah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "(takes out card from his hand) Blah blah blah, attack mode blah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Blah, blah, blah?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "(arms wide) Blaaahhh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oops. My mistake."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "Dungeon"
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard 3",
+      "text": "We've got you surrounded. Now give the boy to us."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(he is carrying Mokuba on his back) Over Mokuba's dead body!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "(closeup on his face) Lay one finger on the boy and you mortals will rue the day you were ever born!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Bakura, don't be a hero! They have invisible guns!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard 4",
+      "text": "(pointing his finger like a gun, as does Guard 3) And we're not afraid to use them!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "(holds up Chain Energy card) Well, I have something far more powerful than invisible guns!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard 4",
+      "text": "There's no such thing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Why don't you see for yourself, then? (magically activates the card)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard 4",
+      "text": "(wrapped in rope) Well, whaddaya know? He was right."
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard 3",
+      "text": "(also wrapped in rope) Now I just feel silly."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Bakura! I had no idea you were Spider-Man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "That's because I'm not. Now, follow me. We have to get out of here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "You mean...you’re NOT Spider-Man?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "No, I'm not- (Tristan looks extremely depressed) ...OK, yes, I'm Spider-Man. Happy? Now will you just follow me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hooray! I'm friends with Spider-Man! (runs off)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Introducing the fabulous Toon Summoned Skull! (the monster appears and winks at Yami. \"You Make Me Feel (Mighty Real)\" plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's like something out of HP Lovecraft... only gay!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "Dungeon"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(singing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "Is he strong? Listen, bud."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "He's got radioactive blood."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "Look out!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "There goes the Spider-Man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Oh, stop it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "You can't possibly win, Yugi-boy. With my Millennium Eye, I can see into the very recesses of your mind, showing me every card in your deck!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "Inside Yugi's mind"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "He's right. We can't win like this. Our only hope is to switch minds. That way, he won't be able to predict our strategy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Couldn't I just Mind Crush him?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You can't fix all your problems by Mind Crushing people."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, come on. Just one little Mind Crush. It'll barely hurt him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "No! Bad Pharaoh! No Mind Crush!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You never let me have my way, do you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "And now, I'm going to take this duel to the Shadow Realm!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "See? This wouldn't be happening if I had just Mind Crushed him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Listen, mister, do you need a time-out?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling arena",
+      "text": "Dungeon"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Hand over the boy, Tristan, or I'll swallow your soul!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "But... why?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Ever since Yugi defeated me in a duel, I've been looking for a new body. One without a soul. Mokuba's should do just fine."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "But... why?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Because I'm evil!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "But... why?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "I don't know, I'm just evil! What do you expect?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "But... why?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Well, I suppose my parents never loved me enough. They were always dressing me like a girl. Do you know they wanted to call me Florence? Who names a boy Florence?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Idiots, that's who! And I'll tell you another thing-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Look out! Flying Mokuba! (he throws Mokuba at Bakura)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "What the deuce?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "My voice knows kung fu! (he hits Bakura who falls to the ground)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Oh, bugger."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "And now to defeat the evil villain once and for all by throwing him carelessly in a random direction. Go, Millennium Frisbee!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "(offscreen, as Millennium Ring is tossed like a Frisbee down into the forest) Noooooooooooooo!...twinkle."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I'm bored again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "My nipples are sensing that Yugi is in great peril!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Mine too!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(returns carrying both Bakura and Mokuba) Hey guys, you’ll never guess what I’ve been doing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "We don’t care."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "Shadow Realm"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Your mind shuffle strategy won’t work against me here, Yugi-boy. That weak body of yours can’t survive in the Shadow Realm."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "He’s right. I can feel my life force being drained away. It’s like I’m watching an Uwe Boll movie. Spirit, you have to take over for me. I’m too weak."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, come on. You can take him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "No, really. I think I might be dying here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don’t be such a drama queen."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Spirit... Tell Téa... I love her..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No! Yugi! You can’t be dead! If you were dead 4Kids would have censored it! Yugi! Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "(\"Bright Eyes\" by Art Garfunkel plays as a montage of Yugi plays.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Holy crap!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I’m hungry!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I felt a disturbance. As if Yugi cried out in terror, and was suddenly silenced."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "He needs our help! Remember the friendship pact we made in the first episode?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "How could we forget? It took weeks to get that stuff off my hand."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yugi, wherever you are, we believe in you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Never give up, no matter what happens!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "And could you possibly bring me something to eat? Maybe some French fried potatoes?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "Shadow Realm"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Poor Pharaoh-boy. Without Yugi, your mind is an open book. Now, let’s see what card you’re holding! What in the name of Liberace is happening? Yugi’s friends!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "They’re stopping me from reading his mind! This is inconceivable, not to mention extremely cheesy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Pegasus! You’ll never understand the importance of friendship!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "As long as Yugi has us, he’ll always have the strength to fight!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I’m just here for the food!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And now, I summon LittleKuriboh Impostors!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "No! There’s so many of them! I can’t tell which one is the original!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And that means you’ll never be able to watch the abridged series ever again!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "No! I can’t live without \"Yu-Gi-Oh: The Abridged Series\"! It’s so important to me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don’t worry, Pegasus. There’s always \"Naruto: The Abridged Series\". But as everyone knows, that’s just not quite as good!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Oh, noooooooooooooooooooooooo!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yug, you won! I mean, you really-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Back off, he’s mine! Um, Yugi, I just have this one thing to say: (starts singing) Did you ever know that you’re my heeerooo..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yeah, thanks, Téa. Anyway, we should probably go-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(singing) Cause you are the wind beneath my wiiings. (pauses) Okay, I’m done."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Let’s go rescue Grandpa!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Hey! How the bloody hell did I get up here? And what in the name of buggery happened to my Millennium Ring?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I threw it away because it was evil!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "That was a prized family heirloom, you giant wanker!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "But it was evil! If Freddy Krueger and Jason Voorhees got married and had a baby, your ring would be the baby!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Freddy would never marry Jason! Besides, Freddy’s already married... to his job."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "(Yugi, Tristian, Tea and Joey run away)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "(voiceover) Now that Pegasus is weakened by his duel with Yugi, it’ll be the perfect opportunity to steal his Millennium Eye!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "By the way, if you’re wondering how I managed to get my ring back, then I’m just as confused as you are! Watch out, Pegasus! Florence is back!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "Ending: Spiderman theme plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[that’s the last time you’ll ever see Tristan do anything]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "Stinger"
+    },
+    {
+      "type": "talk",
+      "speaker": "Priest Seto",
+      "text": "(as Leonidas from 300) You threaten my people with slavery and death!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard",
+      "text": "(as Persian messenger) This is madness!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Priest Seto",
+      "text": "Madness? THIS... IS... SPARTA!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "Post-ending: Castle"
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard 3",
+      "text": "I told you we should have used the visible guns, but no-o-o! You had to have the INvisible guns because they’re magical and oooooo..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard 4",
+      "text": "Yeah, way to kick a guy when he’s down, Greg. Maybe if we had an invisible TANK..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard 3",
+      "text": "Oh, shut up! Just shut up!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dueling Arena",
+      "text": "1x18"
+    }
+  ]
+}

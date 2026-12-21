@@ -1,1 +1,660 @@
-{"id": "1_63", "machine": 1, "episode": 63, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Playing with a Parasite, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 63. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Playing with a Parasite, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Playing with a Parasite, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_63",
+  "machine": 1,
+  "episode": 63,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Playing with a Parasite, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 31,
+  "abridgedTitle": "Perfectly Ultimate Bunghole",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[intro]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And now for something completely different: card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Battle City"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Mai Valentine? How in the heck did you get four Locator Cards? Did you sleep with Kaiba or something?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Is it so hard to accept that I actually won some card games for a change?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Get your Kaiba-loving boobies out of my face!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(with a clock in the background): I still don't know what time it is."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Marik, who is inside the body of Strings, watches as Yugi walks past.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(speaking through Strings): I'll tell you what time it is, you fool! Time for you to say your prayers!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Because I, the evil Marik Sebastian Ishtar, have taken control of the most evil Steve in all of Stevedom! Steve the Mime!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "With his help, I shall defeat you and then conquer the world! A-ha-ha-ha-ha, a-ha-ha! (A bird lands on his shoulder.) Oh, hey, look, a bird! Isn't it just the cutest little guy?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I mean, No! I-In my new world, all birds shall be enslaved! Especially this one, and he shall be named Mr. Tweetums! For it is very evil! A-ha-ha-ha-ha-ha! Now be gone, Mr."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Tweetums! I am trying to stalk my nemesis!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Title sequence"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Fanboy",
+      "text": "Hey, it's Jonouchi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Fanboy",
+      "text": "Jonouchi-chan, I'm your biggest fan! Can I have your autograph?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Sorry kid, I think you've got me confused with someone else."
+    },
+    {
+      "type": "talk",
+      "speaker": "Fanboy",
+      "text": "Nope! You're Jonouchi-chan! Your best friend is Honda-kun! I'm a fanboy, so I don't like to watch the dubbed episodes. Gomennasai!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(thinking): This kid ain't makin' any sense! Maybe if I sign his deal, he'll leave me alone. Or at least stop usin' all those crazy words. (aloud): TA-DA! See?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I signed it, Joey Wheeler."
+    },
+    {
+      "type": "talk",
+      "speaker": "Fanboy",
+      "text": "But your name is Jonouchi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "No, it's Joey Wheeler."
+    },
+    {
+      "type": "talk",
+      "speaker": "Fanboy",
+      "text": "Can I glomp you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "No, that's okay, um, Here, I'll let you hold my Duel Disk if you promise not to touch me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Fanboy",
+      "text": "Sugoi! Jonouchi-chan is kawaii! Arigatou!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, A-ri-ga-to back at ya, pal. Just remember, you treat a Duel Disk just like a woman. You fasten it to your arm and place trading cards inside it at regular intervals."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "And another thing--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Fanboy",
+      "text": "(running away): Gomennasaiii Jonouchi-channn!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "F*cking fanboys!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Why are we randomly hanging out together?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, look! That kid must've stolen Joey's duel disk! This looks like a job for Ineffectual Minor Character Man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nice job, Tristan! Be careful, he's a fanboy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Want me to break his neck?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Maybe later."
+    },
+    {
+      "type": "talk",
+      "speaker": "Fanboy",
+      "text": "I'm really sorry, Jonouchi! I just got so sick of writing horrible fanfiction! So I wanted to find other ways to ruin my favorite show for everybody else! Gomennasai!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "He keeps talking in that crazy alien language! Let's break his neck!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyehh, I still don't get why you tried to steal my Duel Disk."
+    },
+    {
+      "type": "talk",
+      "speaker": "Fanboy",
+      "text": "It wasn't my idea; somebody else put me up to it. He was short, had blue hair, and wore glasses!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I implicitly believe you, thieving child!"
+    },
+    {
+      "type": "talk",
+      "speaker": "TRISTAN, JOEY and TÉA: Milhouse?!?",
+      "text": "(In a dark alley somewhere)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Heh heh. So like, did it work?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Fanboy",
+      "text": "Yeah. I put the card in Jonouchi's deck, just like you told me to."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Cool. Heheh. Now I can like, do something! Or something."
+    },
+    {
+      "type": "talk",
+      "speaker": "Fanboy",
+      "text": "What about the rare card you promised me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Ohh yeah, um, here you go!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Fanboy",
+      "text": "But I can't even see what this card is!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "That's because I gave you the uncensored version of Enchanting Mermaid. Heheh. You can totally see her boobs! Oh, hey, check this out, heh heh eh heh heh, Loogie Gun!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "(shoots fanboy with slime gun) Heh heh, heh HEH heh heh. Heh, loogies are cool!"
+    },
+    {
+      "type": "talk",
+      "speaker": "TRISTAN, JOEY and TÉA: Milhouse?!?",
+      "text": "(At the hospital. The Trauma Center theme song plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Over Loudspeaker",
+      "text": "Doctor Stiles, please report to the infirmary."
+    },
+    {
+      "type": "talk",
+      "speaker": "TRISTAN, JOEY and TÉA: Milhouse?!?",
+      "text": "(At Serenity's room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "What's wrong, Nurse Cameltoe?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nurse",
+      "text": "Sorry to bother you, Serenity, but if you happen to see a little boy, please let us know. He's recently recovered from a seizure after watching an episode of Pokémon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Nurse",
+      "text": "And now, he's convinced he's Ash Ketchum. He keeps calling me \"Nurse Joy\", it's quite annoying."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Didn't we already make a gazillion Pokémon references?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nurse",
+      "text": "Yes, but this one is actually relevant. Now if you'll excuse me, I have to go practice being unsympathetic towards sick people. Hurry up and get better."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Hmm, I wonder if my blindness will give me super powers, and inexplicable attraction to Jennifer Garner. Hey, what's that noise?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kid",
+      "text": "(Pokémon theme plays in background): Hey, I'm Ash Ketchum, Pokémon Trainer!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Oh, for the love of--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kid",
+      "text": "I'm gonna be the best Pokémon Trainer the world has ever seen."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "I don't care."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kid",
+      "text": "Are you Misty?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "No, I'm not Misty."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kid",
+      "text": "Come on, Pikachu! We gotta beat Team Rocket!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Okay, where the hell is the panic button?"
+    },
+    {
+      "type": "talk",
+      "speaker": "TRISTAN, JOEY and TÉA: Milhouse?!?",
+      "text": "(Cut to Joey and the others, facing Weevil)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Weevil Underwood! So it was you who tricked that kid into stealing my Duel Disk for no apparent reason! That gives me rage of the Brooklyn variety!"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Joey vs. Weevil Underwood   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Heh heh. Yeah. It's like, Revenge will be mine, and stuff. Breakin' the law, breakin' the law!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What are you talking about? Yugi was the one who beat you in Season One. What's your beef with loveable ol' Joey Wheeler?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Um, heh. I don't know. I don't even think we've met before. But like, apparently, I hate your guts. Heh. Now let's go play a children's card game and stuff."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Anime Milhouse is a jerk!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Check it out! Heh, I'm gonna summon my rarest monster. The Perfectly Ultimate Great Moth!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Perfectly Ultimate Great Moth?!? That's one of the most powerful cards in all of Duel Monsters!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh yeah? Well, I summon the Swordsman of Landstar!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "The Swordsman of Landstar?!? That's one of the most powerful cards in all of Duel Monsters!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "(Caramelldansen playing in background): Heheh, you activated my Trap, buttmunch! Now all your monsters will be forced to dance uncontrollably to crappy Japanese pop music!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I beg to differ! I summon Jinzo, negating the effects of your internet cliché."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[I hate that song]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "So like, I used that kid to sneak a parasite card into your Deck. Forcing all your monsters to become Insect-types!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyehh, It's like something out of David Cronenburg's remake of The Fly! Except it isn't happening to Jeff Goldblum, so it's less repulsive!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Jeff Goldblum?!? He's one of the most powerful cards in all of Duel Monsters!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I thought Kaiba said this tournament was gonna adhere to the rules. Weevil should be disqualified right now!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Face it, Joey, Kaiba hates you more than George Lucas hates Star Wars! He's probably just laughing at you, right now!"
+    },
+    {
+      "type": "talk",
+      "speaker": "TRISTAN, JOEY and TÉA: Milhouse?!?",
+      "text": "(KaibaCorp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[meanwhile, at kaibacorp]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Teeheehee."
+    },
+    {
+      "type": "talk",
+      "speaker": "TRISTAN, JOEY and TÉA: Milhouse?!?",
+      "text": "(Back to the Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "I summon my Insect Queen! Heh heh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Insect Queen?!? That's one of the most powerful cards in--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Everyone Else",
+      "text": "SHUT UP!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Well, it is."
+    },
+    {
+      "type": "talk",
+      "speaker": "TRISTAN, JOEY and TÉA: Milhouse?!?",
+      "text": "(Back at Serenity's Room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "So... is my brother winning, or...?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kid",
+      "text": "(Pokémon theme continues in background): Come on, Misty! We have to get to Viridian City!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "I'm not going anywhere. I'm recovering from the operation that I didn't have."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kid",
+      "text": "You're funny, Misty! Hey, remember that time when you got freaked out by those Bug Pokémon?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "No."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kid",
+      "text": "You were all like, \"Ahh! Those are Bug Pokémon! I do not like them!\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Hey, Ash?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kid",
+      "text": "Yeah, Misty?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "That doctor told me you have cancer."
+    },
+    {
+      "type": "talk",
+      "speaker": "TRISTAN, JOEY and TÉA: Milhouse?!?",
+      "text": "(Theme music ends)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kid",
+      "text": "Oh. Is that some sort of new Pokémon that can't be found in the Johto Region?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "No, it's cancer."
+    },
+    {
+      "type": "talk",
+      "speaker": "TRISTAN, JOEY and TÉA: Milhouse?!?",
+      "text": "(Back to the Duel between Joey and Weevil; Insect Queen has destroyed one of Joey's monsters, Special Summoning an Insect Monster Token)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Ewww, his Insect Queen is eating my monsters!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "And it turned them into Smooze!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "No, not Smooze!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Nothing can stop the Smooze!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Now I'm gonna destroy your mighty Insect Queen with a magical can of bug spray. Seriously. That's how I defeat you. Clearly this is a victory for the record books."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Let that be a lesson to ya, Weevil - minor characters from season one stand absolutely no chance in this tournament. That's why I'm gonna take you out, one at a time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "'Cause I'm Joey Wheeler, card game warrior."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Would you like to see my bunghole?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Okay, Tristan, now you can break his neck."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "(neck breaks) Aah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Yeah, I can break necks with my mind."
+    },
+    {
+      "type": "talk",
+      "speaker": "TRISTAN, JOEY and TÉA: Milhouse?!?",
+      "text": "End. \"Nothing Can Stop The Smooze\" from My Little Pony: The Movie plays. A picture of Jeff Goldblum as a Yu-Gi-Oh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "TRISTAN, JOEY and TÉA: Milhouse?!?",
+      "text": "card appears with the caption \"Must Go Faster...\" in its description."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[jeff goldblum > exodia]"
+    },
+    {
+      "type": "talk",
+      "speaker": "TRISTAN, JOEY and TÉA: Milhouse?!?",
+      "text": "Stinger: Kaiba throws Mokuba Kaiba into the blimp before jumping on while \"Move Bitch\" by Ludacris plays.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "TRISTAN, JOEY and TÉA: Milhouse?!?",
+      "text": "The logo for Pokémon X appears"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "http://pokemonx.comicgenesis.com"
+    },
+    {
+      "type": "talk",
+      "speaker": "TRISTAN, JOEY and TÉA: Milhouse?!?",
+      "text": "(hey, at least he updates...)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "If you enjoyed all the unfunny Pokémon references in this episode, then you'll just love Pokémon X. God, I hate shameless plugs..."
+    },
+    {
+      "type": "talk",
+      "speaker": "TRISTAN, JOEY and TÉA: Milhouse?!?",
+      "text": "2x09"
+    }
+  ]
+}

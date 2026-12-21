@@ -1,1 +1,1496 @@
-{"id": "1_182", "machine": 1, "episode": 182, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "A Duel with Dartz – Part 6", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 182. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"A Duel with Dartz – Part 6\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "A Duel with Dartz – Part 6"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_182",
+  "machine": 1,
+  "episode": 182,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "A Duel with Dartz – Part 6",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 82,
+  "abridgedTitle": "Bullseye",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Previously, on the Yu-Gay-Oh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to the previous episode)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's over, Dartz! Nothing you can do or say will stop us from defeating you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "You ain't go no fwiends..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, no, now I'm sad. This is a very emotional scene, so please don't look directly at my butt, no matter how distracting or sexy it might be."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "I !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah? Well, I summon a monster with infinity +1 Attack Points! ( appears alongside )"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Oh ho ho, then I summon a monster with infinity +2 Attack Points!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, no fair! I'm gonna tell mom you're cheating."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Nuh-uh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yuh-huh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Nuh-uh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yuh-uh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Nuh-uAAAAHHHHHHH!!! ( emerges from the background and swallows Dartz, then retreats back from whence it came)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yugi appears and turns his head back)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: Yugi's back. But more importantly, we all saw the Pharaoh's butt."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Yugi face to face with Yami, now back inside Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh, I'm so happy to be reunited with you. And now, we finally get this big emotional payoff to our separation--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(interrupts, in an annoyed tone) Yes, totally. Hey, Yugi, can you go back inside the puzzle so I can play a card game with a giant monster?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh. OK, but after that, we'll have the big emotional payoff, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Eh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "This time, on the Yu-Gay-Oh, mayn..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to the sunken city of Atlantis rising out of the ocean over [https://en.wikipedia.org/wiki/Electric_Eye_(song) The Hellion] by Judas Priest and the"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[https://en.wikipedia.org/wiki/Br%C3%BCtal_Legend Double Fine] jingle)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Dartz must be waiting for us on that island. We have to get up there and duel him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I don't understand Yug. Didn't you just beat that guy?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yeah, but Dartz has been preparing for this moment for 10,000 years. We didn't defeat him. We just unlocked his second health bar."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "We better go back inside Dartz's hideout and figure out how to get up onto that island."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(off screen) Mr. Kaiba, we have a helicopter. We can take you all up there right now if--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(ignoring him) Kaiba's right. Atlantis must be connected to this place via some kind of magical portal. That's the only way we can get up there and challenge Dartz."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Hello?! Helicopter. Right here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TRISTAN: (carrying Rafael on his shoulder) If only we had some way to follow you and make sure you get back safely."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "I'll just be over here with my invisible helicopter then."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(to Yugi) Yugi. Promise me you'll come back."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Don't worry, Tea, I'll make it back OK. After all, I promised you we'd go on that date together."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "What? I don't remember that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well, before all that Orichalcos started, you said you'd go see a movie with me, remember?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh. Um... I... think... I thought I was talking to the Pharaoh when I suggested that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh. Well now, this is just really awkward."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "But I mean I don't mind watching something on Netflix with you guys when you get back it's jus--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yeah, you're just making it worse. Anyways, I'm gonna go face my nemesis up on that floating island."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, Yugi! Make sure you get Knuckles the Echidna's autograph for me! I LOVE him!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the title intro and opening sequence plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to the inside of Dartz's temple, in which Kaiba and Joey walk through the main hall and turn left. Yugi runs right behind them)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Wheeler, who said you could come?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(offscreen) I gotta come Kaiba. [https://ygotas.fandom.com/wiki/My_Cards_Will_Go_On My sister needs the prize money for her eye operation.]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That is all kinds of not what's happening."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(as Kaiba and Joey are chatting, Yugi's millennium puzzle begins to glow)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Wow. My eBay sensors are tingling. There must be some rare cards nearby. The Egyptian god cards!"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi, Kaiba and Joey",
+      "opponent": "Dartz and the Orichalcos God",
+      "rivalPreset": "boss",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(Yugi pulls out a card out of each of the three statues' mouth) Kinda weird how the god cards are totally OK with being held hostage by an evil organization bent on destroying the"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "world, but they'll [https://ygotas.fandom.com/wiki/Chenquieh! resort to literal divine intervention because a dude tried to paint them]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami appears to Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Have you ever been painted without permission?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well, no."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Then don't judge."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Joey and Kaiba, where they stand in front of a portal)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, look, Kaiba. A hole. Must be like looking in a mirror for you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I don't get it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You know, 'cuz you're a... an A-hole."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That doesn't make any sense, why would I be a hole?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(catches up to the duo) You know Joey, if you have to explain your joke, or it's a reference, then it really isn't funny."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Eh, you guys are no fun, let's just go in there."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the trio walk into the portal simultaneously)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You know, we really have no idea where this portal will take us, but I have total confidence in this decision."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the portal transports the trio into the Atlantis ruins)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "So this is the lost empire of Atlantis."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And just like the Disney movie, it looks like this place was also a colossal failure."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, do you think we should all head for that obvious giant glowing beam of light?"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, but not because you suggested it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well, it's been five seconds since the Pharaoh's been on screen, so I better tag out."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to the floating island of Atlantis)",
+      "text": "(the Millennium Puzzle glows and Yami takes Yugi's place)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Why wasn't I on screen for five seconds?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to the floating island of Atlantis)",
+      "text": "(cut to the ruins, where the camera views in on Dartz, encompassed in ice)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Whoa, check it out. Dartz turned himself into a human popsicle. Hey Kaiba, I'll give you $10 if you put your tongue on that thing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Ten whole dollars? Oh, my God, hold me back."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to the floating island of Atlantis)",
+      "text": "(Dartz appears in the sky and the trio looks up to him as he speaks)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Hey, I'll toss in another $10 if you wanna put your tongue on Seto Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Dartz! Come down from there at once! I am not playing a card game with the ceiling. Not after what happened last time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Why, what happened, Yugi?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I sent the ceiling to the . And ever since then, it's been impossible to sleep at night when it rains."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Oh, my! Since I couldn't claim the Phawawoh's wife force, I've given the Gweat Weviathan the next best thang: my own soul dude! (laughs)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Guy sure has a high opinion on his soul."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Oh, it ain't just me, bro. Oh, no, no! But don't take my word for it. You can just ask the Gweat Weviathan when he gets here!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(laughs) (the beam of light is shape shifted and dives down into the water to retrieve The Great Leviathan from the water as Dartz speaks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "He then twists his tail around the floating island and reveals his face to the trio) And look at that, he showed up. It's good timing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "By the hoary hosts of Horus! He's huge!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, and I'm pretty sure he's trying to mate with the island."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It doesn't look nearly enough like a dragon for me to be into that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Ey, lookie here, mayn. My brand new Gweat Weviathan has himself a shiny new hood ornament, courtesy of yours twuly: it's me! Dartz! I'm the hood ornament."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Dartz, you fiend. You did the thing that Marik did with his Egyptian God card in the last season's climatic Duel except slightly different!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Does your evil know no shamelessly ripped off bounds?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(with his armed) I was done with this season like two seasons ago. Let's take this mook out card game style."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm down for that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Alright, then let's finish this fight together..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "...by Summoning the monsters that represent the bonds of our true destiny!"
+    },
+    {
+      "type": "talk",
+      "speaker": "All",
+      "text": "(simultaneously) The three dragon knights of legends: , , and !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "OK, guys. Take them out."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "You heard the mayn, Leviathan. Take them out."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to the floating island of Atlantis)",
+      "text": "(Leviathan roars and fire pelts of crystal towards the knights, which explode and takes them all out upon contact)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wait, what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "FOOLISH JOEY WHEEWER! Did you weally think that the dragon knights who were destined to defeat me would actually defeat me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I mean, kind of. Otherwise, why are we even here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You know technically, I never said it was time to Duel, so we should really get a do-over on that turn."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "The onwy turn you're going to be taking is for my Weviathan. Because the Gweat Weviathan 'bout to get turnt up when it absorbs your wife force!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to the floating island of Atlantis)",
+      "text": "(Leviathan's tongue fires and grabs the entire trio, then he pulls them all up into his body)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh! But I don't want to be a symbiote. NYEEEEH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Nyeh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(at the same time as Yami) Joey nooooooise!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(evilly laughs) I'm sure you've all seen enough hentai to see where this is going."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "The joke's on YOU, Dartz, because I haven't see any hentai."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Kaiba, I know we're all about to die, but I feel especially bad for you right now. Like wow. Like wow."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Don't fight it, boys. Let the despair swallow you and become one with the Great Leviathan."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "He's right. I can feel all my sadness. My regret... stronger than it's ever been."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh. All the times I could've told my sister I loved her. All the times I let my friends down."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "All the times I had to listen to Joey Wheeler talking."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "All the times Kaiba got on my nerves."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "All the times Joey expected me to respond to another stupid thing he said!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "All the times Kaiba sucked!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Enough! Don't you see? This is what Dartz wants. He wants us to consume ourselves with our negativity or hate. If we want to escape, we must do the opposite."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You're gonna have to EILIJ that one Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "EILIJ?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "\"Explain It Like I'm Joey.\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey! What Yug means is we've got to be positive. We gotta open up our hearts and fight against our despair with happiness. So come on, Kaiba. Show us some love, man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "OK. Uh, I really, really, like Yugi and Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's it, Kaiba! You're doing it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Beating them in card games and making them look weak is just the best-- (the symbiote begins to suck Kaiba in) Oh, my God, it's not working at all!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(he sinks completely into Leviathan)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba, no! OK, Joey, it's up to us. We have to think positive."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Remember all those times we won card games through skill and strategy and knew exactly what we were doing the whole time?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to the floating island of Atlantis)",
+      "text": "(the symbiote sucks Joey into Leviathan's body)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It's not working, Yug! Oh, God, why did I use so much?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "They're gone. It's all up to me now. (he begins to sink into Leviathan's skin) I... I don't know if I can do this. I'm the Pharaoh. I'm not supposed to be the one feeling love."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm the one who's supposed to feel loved by other people."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to the floating island of Atlantis)",
+      "text": "(Yugi appears to Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "And we do, Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Believe me, you don't make it easy, but we love you. You're our friend. You're my partner. There must be something that you unironically love about us in return."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I... I love... the way Joey fights for the people he loves. I love Téa's stupid friendship speeches. I love Tristan's ability to break people's necks with his mind."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "But most of all... (out loud) I LOVE YOU, YUGI!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to the floating island of Atlantis)",
+      "text": "(three primary color beams of light shoot out of Leviathan's body, with each beam playing the notes of an F-sharp chord)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "THE FRIGIDITY F*CK, MAN?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "In the name of the Pharaoh, and those I care about, I summon a force beyond compare!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to the floating island of Atlantis)",
+      "text": "(an explosion takes place inside Leviathan, which hurdles Yami, Kaiba, and Joey out backwards into the air)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Aahhhh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(at the same time) NYYYEH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(as the trio plummets towards the ground) Aw, come on-- Oh, come on, mayn! Oh, come on, mayn! Don't tell me he Summoned the-- OH, DAMN IT TO HELL! The Egyptian God Cards!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": ", , and the ! Perhaps it's time for good ol' Dartz to skee-daddle."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to the floating island of Atlantis)",
+      "text": "(Leviathan begins to fly away, the trio of monsters follow suit)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You're not going anywhere, Dartz."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to the floating island of Atlantis)",
+      "text": "(Yami, having already swapped with Yugi, shoots up into the sky in pursuit of Dartz)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "OK, how the f*ck did he do that? I guess there's a jet-pack inside the too."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to the floating island of Atlantis)",
+      "text": "(An explosion takes place below the clouds, dissipating them, and the trio of monsters catch up with Dartz and the Great Leviathan. Yami then appears alongside Slifer)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "DARTZ. You besmirched my good name, you took my God cards, you separated me from my partner, and you made me use public transportation. But the line must be drawn here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "This far, no further! I won't allow you to wipe out the human race."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Why do you even care, mayn?! None of this matters to you! You're already dead! Blah, blah, blah, omae wa mou shindeiru."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Funny thing about that Dartz. You see, for the first time in a long while, I feel very much alive. But you're about to be the opposite. Go, my Egyptian God cards!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Engage the Great Leviathan in the coolest beam battle anime has ever seen!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to the floating island of Atlantis)",
+      "text": "(as Yami is speaking, all three monsters spew a beam of energy towards the Great Leviathan, who, at the same time, spews his own beam of energy towards the trio."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to the floating island of Atlantis)",
+      "text": "Both beams meet, creating a shock-wave in the sky)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(seeing the shock-wave from the ground) What do you suppose is happening up there?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(looking up) I don't know, probably the coolest beam battle anime has ever seen?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Glad we came all the way up here so that we could not know what was going on."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to the floating island of Atlantis)",
+      "text": "(back in the sky)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Ooh, victory eludes you Pharaoh! Even combining your God cards are no match for the Great Leviathan. AIn't this the most epic Duel?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Are you saying \"do\" or \"Duel\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's kinda hard to make out. Are you saying \"Duel\" or \"do\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "I mean, I mean... it's 'dool'. Uh... i-it's 'dool'. You know, like it's..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "I don't know, mayn, it's a very distracting thing to ask in the middle of a-- (the trio's combined beam of energy begins to push back on Leviathan's attack) W-Wait, wha-wha-wha?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "No, no, no, no, NO! (the combined beam hits Leviathan, knocking him backwards) Come on, mayn, not the Great Leviathan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to the floating island of Atlantis)",
+      "text": "(Leviathan then explodes, leaving Dartz stuttering in disbelief)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(continues) I WAITED TEN THOUSAND YEARS ON THIS PWAN!! Man, it was tight! It was so tight, why'd you go and loosen my tight ass pwan mayn?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "We had motorcycles and we did it before it was cool! Well, it was never really cool, but still nonetheless, we did it before everyone else did!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(The Great Leviathan's dead corpse falls and sinks into the ocean) Ah god damn it, it's the second worst day of my wife!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Well, actually the worst day was when my wife became a furry."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to the floating island of Atlantis)",
+      "text": "(all the ghosts from the collected souls begin to appear in the sky)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "The Leviathan! It's gone!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "And everyone's souls are going back to where they belong."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Does this mean I can take back all the nice things I said?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Kaiba, you said like one nice thing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And I'm taking it back."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to the floating island of Atlantis)",
+      "text": "(the floating island of Atlantis begins to rumble under the trio's feet)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Uh oh, the island feels unstable."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, it's probably because Kaiba's ego is too heavy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Less old jokes, more running!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the island begins to shake and crumble)",
+      "text": "(all three run towards the portal)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Come on, guys, we're almost through this filler arch! We just gotta jump through that plot hole and we'll be fine. Last one through is a loser."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the island begins to shake and crumble)",
+      "text": "(Joey and Kaiba run through, but Yugi stops in front of the portal)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wait, Yugi. (he appears to Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh? What is it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "If we go through that portal, we'll be a loser."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, no, Pharaoh. It's just a figure of speech."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(appearing behind Yami and Yugi) And speaking of speeches mayn, it looks like you spoke too soon, you little b*tch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's Dartz! Somehow he survived certain destruction. Again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "My soul still resides in the Leviathan dude! And so long as humanity's evil exists, so will my great beast."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "In that case, so long as I reject the idea that humanity is inherently evil, you will be powerless to hurt me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh, I don't think that's how this works."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't worry, Yugi. I've seen this trope before. We're fighting on the conceptual level now rather than a physical one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(The Great Leviathan stares down Yami) If I believe strongly enough that humanity is still good, then his attack should have no effect on me. So bring it on, Dartz!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hit me with your best shot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "As you wish, mayn!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the island begins to shake and crumble)",
+      "text": "(The Great Leviathan charges towards Yami and bites him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "AAAAAAAHHHHH!!! YUGI! I F**KED UP! I don't think any of this is a metaphor! OH, F**K, IT HURTS!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "OH, F**K, F**K, S**T, F**K, F**K, S**T, F**K, F**K, S**T, F**K, F**K, S**T, F**K, F**K!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh, do something! Summon Dark Magician--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "DOES IT F**KING LOOK LIKE I CAN SUMMON F**KING DARK MAGICIAN RIGHT NOW??!! Wait... I can feel the Leviathan's power weakening."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The more I embrace this pain, the more I accept it's a part of me, the more control I have over it. If I can just concentrate, it'll keep shrinking until it no longer exists."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Leviathan shrinks and fades out of existence) Ugh, manly fainting noises."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the island begins to shake and crumble)",
+      "text": "(Yami starts to fall backwards, and Yugi breaks his fall)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh! What happened? Is the Great Leviathan--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": ".--gone. It forced me to confront the ugliest parts of myself. But fortunately for everyone, even the ugliest parts of me are damn good looking."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "If only Dartz had understood that true evil could never overcome the power of sexy anime characters."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the island begins to shake and crumble)",
+      "text": "(Dartz, having collapsed from the previous battle, wakes up in his younger form)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "My son, it's been a long time."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the island begins to shake and crumble)",
+      "text": "(Ironheart and Chris appear in front of Dartz)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Look, Yugi! It's Ironheart and Chris. And Sky, the dog. Easily the breakout character of the season. Right up there with [http://ygotas.wikia.com/wiki/Ghost_Nappa Ghost Napa]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Father! And my daughter Chris! Is that really you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wait, Chris is his freaking daughter?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Chris",
+      "text": "Yup, that's me! I'm Dartz's daughter."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "But didn't Dartz kill you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Chris",
+      "text": "Yup. He did. Kinda seems it should've been a bigger deal than it was, huh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "The last thing I remember is my hot Atlantean wife [http://yugioh.wikia.com/wiki/Iona Queen Iona] turning into some sort of creature."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "He recalls nothing of the time he was corrupted by the Orichalcos. That means my son is totally redeemed."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wait, so because he doesn't remember doing it, he's in the clear? Didn't this entire season hinge on the fact that I might be an evil person, but I just didn't remember it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Why does HE get a fresh slate?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "You're welcome to try and explain what happened to him if you like."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "All right. Dartz, 10,000 years ago, a bunch of green rocks fell from the sky that made you try and kill everybody because a giant worm told you to."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "I'm--I'm sorry, beg your pardon?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You know what? It doesn't matter."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "Thank you for bringing peace to our family, except for Dartz's wife who apparently didn't deserve to be reunited with him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Uh, we were on the rocks actually, so it does make sense."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "The inconsistent magic portal should now return you safely to your friends."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, Yugi, you ready to get the f**k out of this season?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You said it partner. (they semi hug each other and walk together into the portal)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "They seemed nice. I wish I could remember our friendship."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ironheart",
+      "text": "You actually tried to murder them several times and used the Orichalcos to split them apart."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Father, what on Earth is a, uh, Ori- ori-Orichalcos, you said? OriCHALcos? O-RI-CHAL-COS. HA, HA, HA! Orichalco-"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the island begins to shake and crumble)",
+      "text": "(The KaibaCorp helicopter lifts off and flies away while the floating island of Atlantis crumbles into the ocean and sinks)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, look! Atlantis has fallen. That's what the in-flight movie is on this helicopter ride. It's Gerard Butler's best performance yet."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I never thought I'd say this, but I'm not in the mood to stare at Gerard Butler right now."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_hospital"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "(laughs) Hey, Weevil. Check it out. We're in... de ward."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Ohh, yeeaahh. Heh-heh-heh."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "(Both Weevil and Rex start laughing. In the next hospital room over, their laughing wakes up Alister)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "(thinking) Oh. I'm alive. I don't remember much of what happened, but that childlike laughter I can hear reminds me of my brother Mikey. (out loud) Don't worry, Mikey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "I'll be coming home real soon, just as soon as I remember what country I'm from."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "(laughs from the next room over) He said \"come\"--"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "(cut to a beachside home, where Valon wakes up)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Tell me it ain't so! Blimey! Last thing I know, I'm hitting on some bird, then I wake up here! (One of Valon's cards falls to the ground) Huh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "(he gets out of bed, then walks outside to the patio) Well, I gotta admit: this ain't the first time I've woken up in a strange girl's bed only to find out she's given me herpes."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "(cut to the beach, where Mai drives her motorcycle alongside the water)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "(thinking) I hope Valon appreciates my gift. The way I now appreciate the gifts my friends have given me. Joey, I'm sorry for how I've treated you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "And no matter where life takes me, you'll always be in my heart. I only hope wherever you are right now, you can spare a thought for me."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "(cut to the helicopter, where Joey and Tea are looking out the window)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, check it out down there. That big boobed bimbo on the motorcycle just totally flipped over on the beach and got a face full of sand. Why the big boob blonde bimbo babe lady?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Wait, look! Over there! It's Yugi, he's alright!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "(the helicopter descends down to where Yugi is standing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh! We're getting rescued. Isn't that super special... Pharaoh? (he glances over to see Yami watching the sunset over the horizon) Oh I get it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You're trying to come up with a funny one liner to say about our friends don't deserve to rescue you. Or that you're grateful you won't be stuck on a beach with me anymore, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No, Yugi. I'm not doing any of those things. I'm just enjoying being with you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh. It's been so long since we started this adventure together. But it feels like it's been even longer since I saw him like this: like a complete person."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "He looks so happy to be with me again. Well, from now on, it's him and me. Together. And nothing is ever going to split us apart again."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "(end of episode, music begins playing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "CREDITS:"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "Next Season, Yami Leaves Forever."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "Yu-Gi-Oh the abridged series. Final Season, coming 2019."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "(Editor's Note: Due to circumstances and the pandemic, the final season began in 2021, not 2019)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "(the music fades away, cut to a blooper scene)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "[Caption: \"extra special thanks to Takahata101\"]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Orichalcos? The Orichalcos. Hmm, it's a sexy word, it really is."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "(credits resume)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "PATREON @ patreon.com/littlekuriboh"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "SPECIAL THANKS TO:"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "Christopher Wells"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "Alabama 10"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "ImDuckDamnYou"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "Obeymyshinyrod"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "Garrett"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "Firemunc"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "Iana Kellogg"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to a hospital)",
+      "text": "SomeguyzFatCat"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's Puppy",
+      "text": "The Kauffman Family"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's Puppy",
+      "text": "Jaber Al-Eidan"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's Puppy",
+      "text": "Charles Dooley"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's Puppy",
+      "text": "Michael J.D. Holmes"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's Puppy",
+      "text": "Gavin Markee"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's Puppy",
+      "text": "Rose Heart"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's Puppy",
+      "text": "Lacrymosai"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's Puppy",
+      "text": "Wandergirl108"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's Puppy",
+      "text": "Laura Wuestner"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's Puppy",
+      "text": "Ethan Riback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's Puppy",
+      "text": "FullmetalFlam3"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaiba's Puppy",
+      "text": "4x19"
+    }
+  ]
+}

@@ -1,1 +1,1016 @@
-{"id": "1_168", "machine": 1, "episode": 168, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Paradise Found", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 168. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Paradise Found\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Paradise Found"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_168",
+  "machine": 1,
+  "episode": 168,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Paradise Found",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 78,
+  "abridgedTitle": "Binary Sunseto",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(previous episode)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Narrator",
+      "text": "Previously, on Yu-Gi-Oh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(carrying Alister) I have made love to this man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Huh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I mean, I have played a card game with him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, right, right right, right right."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Roland runs into the scene)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Mr. Kaiba! is now owned by Dartz!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What's that now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wait, didn't that character used to be a Nazi or something?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, we're not doing that anymore. It was stupid."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Then why are we doing any of this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Narrator",
+      "text": "This time, on ..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(offscreen, angrily) Oh come on, this is nothing like Dungeon Dice--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to helicopter flying over a valley)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I can't believe my company has been stolen for, like, the third time in a year! You'd think that after a while, our stock would be affected by that. But it turns out, no."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, you're not a really good boss, are ya?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Take that back, Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Name one of your employees."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That's easy. Mokuba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Yay! I'm an employee."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay, name another."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Um...uh... (Kaiba's henchmen stand near him) Uh... (pilot turns to Kaiba) Seto Kaiba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(title sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to helicopter flying by an aurora)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Mr. Kaiba, we have a team on the ground transmitting the images from the Atlantean ruins. We should have them in the next few minutes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh right. The plot. Using this computer uplink, my men will have the Atlantean text to us in no time. (starts up his computer; Windows XP opening jingle sounds)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Fascinating. With these modern computer devices, you can replicate any image you desire."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Back in my day, I would be forced to command my slaves to chisel pictures into a nearby wall."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "These days, most artists expect to get paid, Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I did pay them. In exposure."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Attention isn't the same as money."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No, no, no, no, I mean actual exposure. They'd be out there in the desert for hours just drawing for me. The sun is a cold and yet also very hot mistress."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to ground crew transferring Atlantean data)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Employee",
+      "text": "Triangulating the uplink. Atlantean text should be reaching you momentarily, Mr. Kaiba. (biker gang breaks into the building)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bikers",
+      "text": "We're bikers, we're bikers... (repeats into the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Employee",
+      "text": "Oh, no! I'm being attacked...by bikers apparently!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "By the patented petite patootie of Ptolemy! Those bikers are, like, everywhere, man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, apparently Dartz will spare you from being wiped out with the rest of humanity if you have basic knowledge of how a motorcycle operates."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "We have the images. Now we don't have to go to the museum ourselves."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Shouldn't we still go check to see if your guys are OK?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Nah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I'm glad we're not going to Florida because now our near-death experience on that train has been rendered a completely unnecessary waste of our time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm also glad we're not going to Florida as it means that we are not going to Florida."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to the desert)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "(on a laptop) We're receiving the files now. Loading the images."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(via video chat) Wait, aren't you in a moving vehicle in the desert? How do you have Internet?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Turns out Duke doesn't just transmit music when he talks. He also generates a powerful broadband signal."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I'm bringing 4G back."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "I'm afraid the quality of these images is much worse than I feared. Unless you clear them up, I can't read a thing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Dude, didn't you find these carvings yourself? Why don't YOU have any pictures of them?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "The field of archaeology moves so fast that I didn't have the time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "So in other words, it's because you're old and technology scares you? Great."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Are you one of those video games the kids are all raving about?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(sarcastically) Yes professor, I am a video game. Beep boop and such. (Caption: actual 4kids dialogue) We'll meet you guys at the pier."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Which pier?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You know, the pier."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "What pier? Where?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm really not sure how I can be more specific than that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Okay. Bye Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, goodbye... you. (video chat ends)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Yami inside helicopter)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "OK, does anyone know who the hell that was?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That settles it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Because they seem to know who I am."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "We have to go to KaibaCorp! It's the only place we can enhance these images."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh come on. Surely it's not the only place we can do that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, like I'm sure any of you unemployed middle class high school students has access to Adobe Photoshop."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I do!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Legally."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I mean, I know people who do."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Set course for KaibaCorp's West Coast offices! (cut to helicopter in the sky) Conveniently located adjacent to everything else that's happening this season."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to pier, Duke waves in the helicopter as Rebecca and Professor Hawkins look on)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Good thing San Francisco isn't known for having a multitude of piers, or this place might've been hard to find."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(to Roland) Take Rex Raptor and Alister to the nearest medical facility. I'm feeling generous."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "But sir, all local hospitals report they're too full due to an unusual number of monster attacks the world over. We have perfectly good medical equipment that we could-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Take them to a medical facility. I'm feeling generous."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Yes sir."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the helicopter flies back up)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "So are we just never going to talk about the fact that we left Weevil Underwood's body in the middle of the desert? No remorse for that whatsoever? OK then."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Now that all the protagonists have arbitrarily united, it's time to go save my company from Dartz."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Let me come with you. I want to get that Dartz creep for what he did to my Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm sorry Rebecca, what we must do is not something that can be undertaken easily. It is a dangerous task that will put our very souls to the test."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "What are you going to do?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "We are going to go get some photographs enhanced...on a computer. It is our destiny."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "I feel like that's something literally anyone can do."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And yet, destiny chose me and Kaiba. And not you. So there."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "This isn't some kind of field trip kid. But I guess you can tag along if you want."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "(angrily) I'm no kid!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Whatever you say, kid."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Don't call me a kid!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Hey, did anyone lose a kid? Because there's a kid here yelling at me in a kid voice about how much they love to be called a kid. Anybody? OK, free kid right here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "First come first serve on the kid. Half price off kids in aisle 12."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey Téa, let's go tell the police what's going on!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Tristan, what makes you think the police can help?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Téa, this is America! Everyone knows the justice system is super effective here! (laugh track is played in background)."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to KaibaCorp; Yami and Kaiba are running)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba, where are we?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "A secret underground tunnel to my KaibaCorp U.S.A. branch. This way, we'll get inside undetected."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "OK, but why are we sprinting?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Because if I can't beat you in a card game, I can at least beat you in a race to the elevator."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "We'll call it a draw."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(elevator bell dings, its doors open, and music begins playing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Draw my ass, Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "OK, fetch me a pen and paper and I'll draw a straight line on it. (elevator door closes)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Tea and Tristan talking to two police officers)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "And so then after our friend lost his soul to a super buff guy who'd spent half his life living on a deserted island, we all decided to go to Florida."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "You see, there's a museum there where all of Professor Hawkins' research is. And the only way we could access it was by taking a train all the way to the East Coast."
+    },
+    {
+      "type": "talk",
+      "speaker": "Officer",
+      "text": "Why didn't you just get someone to email that stuff to you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Are you suggesting that there are massive plot holes in Tea's story?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Officer",
+      "text": "Yeah. I mean, don't get me wrong, it's exciting, but when you really examine any part of her story for more than a minute, it all kind of just falls apart."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "OK, but wait! I'm almost to the part where we met two ghosts in the California desert who just happened to be related to the guy we're fighting."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh God, you're right; it's all just bullshit, isn't it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to the elevator)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "So... can I add you on ?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Sure, just text me your friend code and I'll add you later."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "OK, what's your number?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I gave to you during Battle City. You took out your phone and you made a big deal about saving my contact info."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Right, yes. Um... you're going to have to give it to me again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Did you seriously delete my- (elevator suddenly stops) What the--?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(an smashes into the elevator and then jumps out)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Was that yet another friend of yours Yugi?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You seriously think that was one of my friends?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It kinda looked like Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You know, it might've been Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(punches the elevator control box) Breaking stuff will fix it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(elevator bell dings and opens partly; Kaiba and Yami both pull the doors the rest of the way open) If I'm right, we should be on floor 35, which is housewares and giant"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "terrifying monstrosities that will eat your face! (various monsters surround the duo)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "(over speakers) Need some help boys?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Rebecca, where are you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Rebecca, Joey, Duke, and Professor Hawkins. Rebecca is typing on a laptop)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Watching you guys. I've hacked into KaibaCorp's mainframe and now I have access to all systems."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "That is definitely what hacking looks like. A bunch of 0's and 1's. This is so friggin' accurate."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "So I could just push one little button and let you guys into the computer room, but... you have to apologize for calling me a kid first."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Yami and Kaiba)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yugi, I think this kid is trying to ask us something, but unfortunately, I don't speak kid, do you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm bi a lot of things, but lingual is not one of them."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Rebecca and the rest of the gang)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "And I guess that's about as good as I'm going to get. Opening the mainframe doors."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(doors open, Kaiba runs to the computer)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "This giant computer is for some reason the only thing that can enhance photos apparently."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(Kaiba swipes one of his cards into the reader) Computer, it'd be real nice if you could identify me."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Computer",
+      "text": "Passive aggression detected. Douchey scowl acknowledged. Seto Kaiba identified. (screen reads Seto Kaiba - OK) Welcome back, asshole."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Computer, reboot with backup system! (computer reboots) See, all the screens turned from red to blue. That means all the bad stuff in the computer is gone now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I know nothing about computers, but that sounds about right."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "These images from the museum are extremely high quality, so I had to bring them on the most futuristic storage hardware known to man: a 5 1/2 inch floppy disk."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm an ancient Egyptian pharaoh and even I feel old right now."
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "(images of the Atlantean ruins appear on the monitors)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Computer, analyze the Atlantean inscriptions and cross-reference with every known archaeological database!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "( appears on one of the images) Or just draw The Seal of Orichalcos on there; that works too."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "What's it say, Gramps?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "\"After its ten thousand-year long slumber, the will swallow the sun and paradise will rule once more.\" It must be referring to Atlantis."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "By the come-hither glance of Cleopatra! Atlantis! That makes perfect sense!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Didn't we know all about Atlantis this whole time? Isn't that why you guys wanted to check out the museum in the first place? How is this new information in any way?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kaiba, sometimes I just like to blow off steam by reacting to obvious statements that everyone already knew about as if they were massive plot twists."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Why don't you give it a whirl?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Okay, I guess that could be fun. Hang on--that insignia on the carvings: it's the same insignia used by the secret Illuminati-style organization that bought out my company!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I thought Dartz was the one who did that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And now I'm going to reveal who is in charge of that organization!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I mean, it's obviously going to be Dartz."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, no! Yugi! The man in charge of the organization that has taken over my company: it's Dartz! I can't believe what a twist this is! (Yami glares at Kaiba) Too much?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Way too much. (the monster army breaks through the doors) Oh no! We have to get out of here!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "(Kaiba makes it to a nearby elevator)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, look. I won the race to the elevator; how did that happen?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(runs up to Kaiba) Confound your elaborate trickery, Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "(the elevator takes Yami and Kaiba to the top; both run away from a pursuing and ; , , and burst through the elevator doors)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "This is exactly why I never visit the American branch of my company!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Are you frequently hunted by bloodthirsty monsters out here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "If by monsters you mean shareholders, then yes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey Kaiba, wanna reenact a scene from Back to the Future Part II?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'd rather throw myself off the roof."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Right-o! (he and Kaiba jump off the roof, only for the to pick them up)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Suck it, monsters that are not dragons! Thank God for Microsoft Flight Simulator!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(Barox and Lesser Dragon attack the jet, causing it to plummet to the ground) Damn you, Microsoft Flight Simulator!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(Yami and Kaiba jump out of the wrecked jet) Dartz, you might have taken control of my company and blown up one of my buildings, but you weren't able to stop us from enhancing"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "some photographs! So who's laughing now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kinda seems he would."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It's totally him, isn't it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "(ending; Duke sings \"4GBack\" to the tune of SexyBack)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I'm bringing 4GBack. Yeah! You other networks don't know how to act. Yeah! So if you're lonely and you wanna chat. Yeah! Just call Duke Devlin; there's an app for that. Yeah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "CAPTIONS:"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "[that's the second plane kaiba's crashed in as many episodes]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "http://patreon.com/littlekuriboh"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "SPECIAL THANKS TO"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "DuelingDestiny"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "Stafan Nelson-Lindal"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "arisune"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "Robert Roosingh"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "Laura Wuenster"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "The Kauffman family"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "lana kellogg"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "Charles Dooley"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "obeymyshinyrod"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "Lacrymosai"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "Wandergirl108"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "FullmetalFlam3"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "Mura Casardis"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "Joe"
+    },
+    {
+      "type": "talk",
+      "speaker": "(computer scans Kaiba's right eye)",
+      "text": "4x15"
+    }
+  ]
+}

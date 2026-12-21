@@ -1,1 +1,522 @@
-{"id": "1_3", "machine": 1, "episode": 3, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Journey to the Duelist Kingdom", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 3. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Journey to the Duelist Kingdom\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Journey to the Duelist Kingdom"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_3",
+  "machine": 1,
+  "episode": 3,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Journey to the Duelist Kingdom",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 3,
+  "abridgedTitle": "My Cards Will Go On",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm not actually in this episode... has anyone seen my agent?"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well, Grandpa's a drooling vegetable. And now, thanks to Pegasus, he's lost his soul too. I've just gotta save him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "But first, I should probably figure out how to get down from here. Hello? A little help here? Anybody?"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, it's another video! I wonder if Pegasus wants my soul too?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey's room",
+      "text": "He puts the video in the player"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "What's up big brother?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It's my sister who sounds nothin' like me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "The doctors have been so busy trying to figure out why my voice is so high-pitched, they've neglected to treat my eyesight! So I'm going blind. Well, seeya later! ..or not.."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I guess my soul ain't good enough for Pegasus."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I've decided to accept Pegasus' invitation and travel to his private island where I'll be completely at his mercy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It's a shame rich megalomaniacs are immune from the law, otherwise we could just call the police!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Cash sure does do terrible things to people. It's like the old saying goes: Money is the root of all-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey look! This tournament has a prize of three million dollars!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Cha-ching! Duelist Kingdom, here I come!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey Joey, remember the time we became friends?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "Flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Give me back my Millennium Puzzle you big dickweeds! Waaaah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "We're tormenting you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "End flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Actually Joey, I was talking about the part after that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh.. oh yeah, now I remember!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "Flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I mean it guys, give it back!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "We're still tormenting you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "End flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Man, good times!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "No Joey, I mean the time when I saved you from that bully!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Huh.. no.. no, I don't remember that.."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "But I was all heroic and stuff!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, remember the time me and Tristan took your Millennium Puzzle?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "Flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Waaaahahahaaah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Torment!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "End flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Remind me why we're friends again?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "Attention Duelists! My hair is telling you that it's time for you to board! Anyone caught without a crazy hairstyle will NOT be permitted to enter the Duelist Kingdom!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey! But my hair's all blonde and poofy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard",
+      "text": "Sorry sir, but it needs to be at least twice the size of your head for it to count."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "He's with me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Guard",
+      "text": "Wow! Your hair's crazy enough for two people! Okay he can go."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Thanks Yug. Man, your hair really is crazy. What the heck's your secret?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "L'Oréal. Because I'm worth it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Come on, Tristan! Let's sneak on board like Solid Snake!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Don't our parents even care that we're missing?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Is that a Lightforce Sword in your pocket or are you just happy to see me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Check it out, Yug. It's a pair of giant breasts attached to a woman."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "The name's Mai Valentine. It's not a very subtle pun, but then again, nothing about me is very subtle."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Boooobiiiiies."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I'll crush you when we get to the island."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "With your boobies, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What's wrong, Téa?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I need to use the bathroom, but the lady who dubs me won't admit it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "In another few hours the sun will rise!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "What the f*ck does that mean?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "At the boat for Duelist Kingdom",
+      "text": "Text appears on screen: (seriously, he actually says that... wtf?)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hey, isn't that Bakura?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Bakura? The limey kid from school?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "What's he doing here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Who cares? He's not even a main character!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Woah! Uh-huh-huh.. Come to Raptor."
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Mai Valentine vs. Rex Raptor   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Tell you what, Rex, if I win this duel, I get to use your room. But if you win, then I'll give you a kiss!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Cool. Then I, like, won't be a virgin anymore."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex's room on the boat",
+      "text": "On deck"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Heh-heh, hey Yugi, heh-heh, like, give me your cards or something. Heh-heh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well, you're clearly evil, but I see no reason not to trust you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Say goodbye to Exodia! (throws Exodia overboard) Heh-heh-heh-heh, yeah, heh-heh that was cool, heh-heh-heh (leaves)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Holy cow, I never even saw that coming!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I'll save 'em! (dives after the cards)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex's room on the boat",
+      "text": "The theme from Titanic plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Must.. risk.. life.. for cards!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex's room on the boat",
+      "text": "Yugi dives in after him to save him"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex's room on the boat",
+      "text": "Music stops"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey! Get a room you two!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Get out, loser! (Chucks Rex into the hall)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uh.. did I just score?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Boat hallway",
+      "text": "On deck"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Sorry you almost drowned, guys."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "If it's any consolation, the sun will be up in a few hours!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Man, I can't believe I didn't save your cards! Compared to this, my sister's imminent blindness seems like a minor inconvenience!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Your sister? How come you never mentioned that sub-plot before?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "My parents got divorced a long time ago, because I tried teaching her how to drive."
+    },
+    {
+      "type": "talk",
+      "speaker": "Boat hallway",
+      "text": "Flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Joey! Stop this crazy thing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Apply the handbrake, ya dumb broad!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Boat hallway",
+      "text": "End flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Boat hallway",
+      "text": "TRISTAN (thinking): If she's going blind, I might actually have a chance with her!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Boat hallway",
+      "text": "Morning"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "We'll both do our best, Joey! You for your sister, and me for my Grandpa."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I'm not even sure why I bothered coming!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, look! I was right about the sun!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Boat hallway",
+      "text": "End"
+    },
+    {
+      "type": "talk",
+      "speaker": "Boat hallway",
+      "text": "Stinger:"
+    },
+    {
+      "type": "talk",
+      "speaker": "Boat hallway",
+      "text": "ADIMRAL ACKBAR: It's a TRAP! (Trap Hole appears on screen)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Boat hallway",
+      "text": "1x03"
+    }
+  ]
+}

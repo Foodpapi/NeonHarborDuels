@@ -1,1 +1,863 @@
-{"id": "1_75", "machine": 1, "episode": 75, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Friends 'Til the End, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 75. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Friends 'Til the End, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Friends 'Til the End, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_75",
+  "machine": 1,
+  "episode": 75,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Friends 'Til the End, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 36,
+  "abridgedTitle": "The Man Who Would Be Steve",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's the Yu-Gi-Oh! drinking game! Take a drink every time we mention \"friendship\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(A small counter with the Millennium Puzzle beside it appears on the lower-right corner of the screen.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Joey sees the helicopter land.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(off-screen, in the helicopter): Check it out, bro! Joey's down there!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(off-screen, in the helicopter): Quick, Mokuba! Land on top of him!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(inside the helicopter)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No, wait! Something is wrong! (cut to an evil-eyed Joey) He looks slightly more brain-dead then usual. (Cut back to Yami) I wonder how this will affect..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Zooms in on Yami's face) our friendship! (Friendship count: 1)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I still say we land on him. (Yami glares at him) Come on, it'll be funny."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Title Sequence"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Once more, those fools have fallen into my evil clutches. Now I shall force Yugi to duel the one he loves most... and according to all the fanfiction I've read, that would be Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "But Master Marik, it is obvious that Yugi is in love with Téa."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "What? No way! That's insane! What kind of messed-up fanfics have you been reading?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Joey! Snap out of it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(echoing voice) There is no Joey. There is only Steve."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(also with an echoing voice) That's right, Pharaoh. Our names have both been legally changed. We take orders from Marik now. (slowly) Tehehehehe!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Téa has been Steved! This is horrible... and yet strangely erotic."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "They've been brainwashed, Seto!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Personally, I blame the rap music."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "In this duel, once a player's Life Points reach 0, they will have 30 seconds before the anchor drags them to the bottom of the sea."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "The winner will be given the chance to free himself. However, if neither duelist wins by the time the counter reaches 0, then they will both drown."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Stop this duel immediately! It violates Battle City tournament regulations, just like 90% of the other duels that I refused to stop."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I wouldn't do that, Kaiba! If you interfere in this duel, then your precious Téa will be crushed to death."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No! Not Téa! ...Mokuba, which one is Téa? Is that the one with the pointy hair and the Bullwinkle voice?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "In the city"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "When I take off my bandages, I want the first thing I see to be my big brother playing a card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Don't hold your breath! I hear card games are very rare on this show."
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve 1",
+      "text": "We want the girl."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, back off! I already called dibs."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "Back at the docks"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It's useless, Pharaoh. No matter what you do, one of your friends (count: 2) is gonna die."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Forget my \"friends\" (count: 3)! What the hell happened to my jacket? It's bloody freezing out here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Don't worry, Pharaoh! I shall sing the most beautiful song in the world and the Power of Friendship (Count: 4) will do the rest!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(singing) \"Once upon a time I was falling in love...\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(while Téa continues singing) Suddenly, drowning sounds a lot more appealing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "Back to Tristan carrying Serenity. They are surrounded by three Steves"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve 2",
+      "text": "Looks like there's nowhere left to run, kid."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Bring it on, you lousy Steves!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "one of the Steves gets hit by a die as \"SexyBack\" plays in the background"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve 3",
+      "text": "Ahh, that barely hurt!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "You guys are making me sexy. You wouldn't like me when I'm sexy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's the witch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "Back at the Docks"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh! You have to let me take over! I'm the only one who can break through to Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, yeah? How do you figure?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Have you seen my face? Seriously, I'm so cute people have mistaken me for a baby panda. Just one whimper out of me and he'll be the Joey we know and love again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You mean you're not a baby panda?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "N-n-nope."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wow, you're good."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Joey, you have to remember our friendship (count: 5)! Remember that we are friends (count: 6), and friends (count: 7) don't give up on each other because of their friendly (count:"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "8) friendship (count: 9)! BFF (count: 10), man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Oh, what the [EFF!] is this bullcrap? I wanted to duel the Pharaoh, not this little dickweed! This gives me effeminate fury!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Take my puzzle, Joey. It used to represent my main character status, but now it's become a symbol of our everlasting friendship (count: 11), and I want you to have it, but I"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "swear, if you get so much as a scratch on it I'm gonna kick your blond butt into next week."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yugi's... puzzle..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Do as I command, Steve! Take his puzzle and throw it into the ocean! The power of my midriff compels you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I will obey... Master Marik."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Wake me when somebody summons a God card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "Back in the city, with \"SexyBack\" playing it the background when Duke Devlin speaks"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Those Rare Hunters are right behind us!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "We gotta get out of here! Did you bring your broomstick?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "For the last time, I'm not a witch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "In that case, it looks like I'll have to do this the hard way. Take care of my love interest while I'm gone."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Don't worry, Serenity. You're in good hands with Duke Devlin. Very good hands."
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve 2",
+      "text": "Hey, get out of our way. We have official Steve business to take care of."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I don't think so!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve 5",
+      "text": "Just who in the hell do you think you are?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "The name's Tristan Taylor, and for the next 5 minutes, you guys are officially my bitches."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "Mai almost hits Duke and Serenity with her car as they cross the street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Hey, buddy, watch where you're walking! Didn't you see the red light?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Yeah, but I figured that it was just because I'm surrounded by hos. (Mai's face looks shocked) Oh no I didn't!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "In a park; the three Rare Hunters are sprawled around beaten"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What country are you from?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve 4",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "\"What\" ain't no country I've ever heard of. They speak English in What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve 4",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "English, mother[bleep]er, do you speak it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve 4",
+      "text": "Yes, I speak English!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Describe what Marik Ishtar looks like."
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve 4",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Say \"what\" again! Say \"what\" again, I dare you, I double-dare you, mother[bleep]er, say \"what\" one more Goddamned time!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "Duke, Mai and Serenity drive up to Tristan"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Hey, Tristan, check it out! Can you say, \"Duke Sandwich\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "Back at the Docks"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I command you to throw that piece of puzzle into the ocean! Friggin’, friggin’ do it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(thinking): This is just like before, when I first met Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "Flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I won’t let you hurt them! They’re my best friends (count: 12)!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Even if they always steal my lunch money and give me wedgies, flush my homework down the toilet, beat me up, set fire to my comic books, and throw my ancient Egyptian artifacts"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "into the pool."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "BULLY: I’m going to become a motorcycle-riding security guard. In the future!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "What does that have to do with anything?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bully",
+      "text": "Nothing whatsoever!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It is heavily implied that you are kicking the ever loving crap out of me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(voiceover): And as Yugi filled his pants with urine, I finally understood the true meaning of friendship (count: 13)."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "End flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Hey, what’s the [EFF!]ing holdup!? Stop having a flashback and throw that [EFF!]ing puzzle."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "No... I... can’t... do it..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "Téa continues singing \"Total Eclipse of the Heart\"; Tristan and others arrive"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What’s going on here? Why’s Téa singing? And why’s Joey dueling a baby panda?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "It’s a long story."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I’ve got time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It’s over, Yugi! I activate Meteor of Destruction!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yugi! Oh god, what have I done!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "Glass shattering sound; Marik’s control releases"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You did it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Oh, no, what kind of cheesy Care Bears bull[bleep] ending is this!?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I activate Mystical Rift Panel! Now I can aim your attack wherever I choose to, Joey, and I choose myself."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yugi! No!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I just wanted you to know how important your friendship (count: 14) is to me, Joey. It means even more to me than card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You can’t mean that!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yes, I do. And so, I’m willing to sacrifice myself and go to the Shadow Realm in your place."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Um... yeah... about that... This isn’t actually a Shadow Game, Yugi. You’re really going to die."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey, [bleep] off. Don’t yank my chain."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "No, seriously, you’re going to drown."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "What! Hey, I take it back! Your friendship (count: 15) isn’t worth that much!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeah?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hell, Tristan’s a better friend (count: 16) to me than you are!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "In your face, Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve 6",
+      "text": "This isn’t looking good. I’d better kill the girl."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Time to do what I do best!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "He locks on to Steve 6’s hand using V.A.T.S. system from Fallout 3, throws card and knocks controller out of the Steve's hand"
+    },
+    {
+      "type": "talk",
+      "speaker": "Steve 6",
+      "text": "Dude! Uncool! Who does that?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "This is for making me waste a perfectly good trading card. (he tackles Steve 6)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "The real \"Total Eclipse of the Heart\" plays as Meteor of Destruction hits Yugi"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "God, no friendship (count: 17) is worth this much pain."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yugi! Oh, God, I’ve gotta save him!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "Serenity removes bandages from her eyes and opens them"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "I can see!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Here I come, Yug! (Swings from chain while making Tarzan yell) Nyeaaa--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "It’s my brother!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "--aaah! Whiplash!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "Anchor falls, taking Yugi and Joey with it"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Come back, baby panda!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(thinking) Must... risk life... for best friend (count: 18). (He unlocks Yugi’s leg cuff) Goodbye, Yugi. Don’t remember me as Steve. Remember me as Joey Wheeler."
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Joey Wheeler",
+      "rivalPreset": "academy",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "Yugi resurfaces"
+    },
+    {
+      "type": "talk",
+      "speaker": "Everyone",
+      "text": "Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "If Joey's dead, can I have his trading cards?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Quick, somebody get this guy some bamboo!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "‘Kay. (Sees Serenity diving) Woah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "As the final refrain of \"Once upon a time I was falling in love...\" plays, Serenity dives in and saves Joey. They resurface together"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Serenity? You saved me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "When I opened my eyes, the first thing I saw was you. I just had to rescue you, Joey, because no matter what happens between us I will always love my big brother."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, I didn’t get a word of that. By the way sis, you still owe me for those driving lessons."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "Song ends"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey, Joey, “How did it come to this,” I mean “After all we’ve been through? Two of a pair, now on opposite sides.”"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, “From the very start with honor we’ve dueled.” ‘n stuff. “Watched each other’s backs and,” you know, “battled with pride.”"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "“We’re closer than brothers. And now we have to fight each other.”"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(singing) “And we trust our fate to the heart of the cards!”"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "“No matter what!”"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(off-screen): “We’ll let the games begin.”"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "“No matter what!”"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "“We’ll let the best man win.”"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking) I love this song."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "Ending: \"No Matter What\" plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[duke is the fourth jonas brother]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "(count: 19)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "(The caption and friendship counter disappear in time with the last two beats of the song.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "Stinger"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bobasa",
+      "text": "I can break his [bleep]ing back. Break his back, make him humble, and then [bleep] his ass."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "Post-ending: At a hospital. The friendship counter reappears."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Don’t worry, Bakura. Soon you’ll be right as rain and you’ll be able to play with your friends (count: 20) again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(thinking) Ooh, I can’t wait. Hehehehe..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "(Fade to black)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside, on the docks",
+      "text": "2x14"
+    }
+  ]
+}

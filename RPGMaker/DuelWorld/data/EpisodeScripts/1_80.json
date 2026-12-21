@@ -1,1 +1,522 @@
-{"id": "1_80", "machine": 1, "episode": 80, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Lights, Camera, Duel", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 80. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Lights, Camera, Duel\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Lights, Camera, Duel"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_80",
+  "machine": 1,
+  "episode": 80,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Lights, Camera, Duel",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 38,
+  "abridgedTitle": "Magnum Farce",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I just realized what the \"D\" stands for in \"Yu-Gi-Oh! 5D's\"! Don't watch it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Somewhere in Battle City, not far from KaibaCorp Stadium. Yugi and the others walk through the many buildings in town.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Man, this tournament feels longer than any given Metal Gear Solid cutscene, and only slightly less interactive. But at least we're on our way to the Battle City finals."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I sure hope we don't encounter any more intrusive subplots."
+    },
+    {
+      "type": "talk",
+      "speaker": "Magnum",
+      "text": "Did somebody say, \"intrusive subplot\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(offscreen) Oh, son of a bitch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Title sequence"
+    },
+    {
+      "type": "talk",
+      "speaker": "Magnum",
+      "text": "(a la Troy McClure) Hello, I'm Jean-Claude Magnum. You may remember me from such films as \"Teenage Space Ninjas from Outer Space\", \"Devil Ninja vs."
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Mai vs. Jean-Claude Magnum   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Magnum",
+      "text": "Santa Claus\", and \"Devil Ninja 2: Electric Boogaloo\". (Posters of said movies appear onscreen, one at a time, as Magnum describes them.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "OMG! Jean-Claude Magnum? I'm your number one drooling idiot fanboy! Hey, do you mind if I start incessantly quoting all your movies? Cause I really, really, really like doing that!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Magnum",
+      "text": "Mai Valentine! I'd recognize that cleavage anywhere."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wow Mai, I can't believe you're being seduced by my favorite thinly-veiled parody of a Belgian kickboxer! You should ask him to autograph your boobs!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Ooh, better idea, ask him to autograph my boobs!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Magnum",
+      "text": "I've been stalking you for the past year, Mai. Ever since you beat me in a children's card game, I haven't been able to get you out of my head."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Sorry pal, but I already have a love interest."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Who's that, Mai? Is it Tristan? It's Tristan isn't it? For the love of God, tell me it ain't Tristan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "It's you, Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "But you're ten years older than me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I know; creepy, isn't it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Actually, this is the closest thing this show has to a normal relationship."
+    },
+    {
+      "type": "talk",
+      "speaker": "Magnum",
+      "text": "You may be a cradle-robber, Mai, but I still want you to be my wife. Whatd'ya say, sugartits?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(SexyBack plays in the background as Duke speaks)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I know how she feels. Guys are proposing to me all the time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Duke, I already told you I was joking!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Sorry, Jean-Claude, but I would never marry someone so selfish and superficial."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "But Mai, isn't that exactly what you were like in season 1? Face it, the only difference between the two of you is about twenty pounds of silicone!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "My breasts are not fake!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Everyone",
+      "text": "Riiight."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(chimes in) I don't believe you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Magnum",
+      "text": "If you won't marry me, Mai, then I'm gonna challenge you to a duel. And if you lose, you have to become my wife!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I accept for no adequately-explored reason."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey, I have a rather pertinent question. What does any of this have to do with anything?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Seriously, aren't we trying to save the world from imminent destruction by vaguely evil forces? When did the love life of Mai Valentine become so freaking important?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Is the next plot point going to revolve around Bakura's stamp collection?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I summon my--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(interrupts) It just pisses me off, is all."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I summon my Amazon Warrior, in Attack mode."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(summons Xena)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Magnum",
+      "text": "Your Amazon Warrior is no match for my army of celebrity ninjas!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(summons Gray Fox, Sub Zero, Naruto, and Michelangelo)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(from the bottom right corner of the screen) Why is everybody in this guy's Deck a f**king ninja?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "C'mon Mai! I know you can beat this assclown!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "But Joey, I thought you were Jean-Claude Magnum's biggest fan; why the sudden change of heart?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I've tried to deny it, Yug, but I can't hold it back anymore. I think I've felt this way from the moment I first laid eyes on her."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You mean--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yes. I am in love with Mai Valentine...'s breasts. Even if they are as real as a three-dollar bill."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "My breasts are not fake!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Everyone",
+      "text": "Riiight."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(chimes in) I don't believe you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Magnum",
+      "text": "When I win this card game we'll be married, Mai. But you won't just be marrying me; you'll be marrying the Church of Scientology."
+    },
+    {
+      "type": "talk",
+      "speaker": "Magnum",
+      "text": "That's right, babycakes; I'm a member of the Hollywood cult, just like every other deluded celebrity you used to like, such as Isaac Hayes, Jason Lee, and Rufus the Naked Mole-rat."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, that's just what this franchise needed. Another brainwashing evil cult! Seriously, that's what, five now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "When I grow up, I wanna be just like Mai."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Serenity, if I didn't pay for your eye surgery, what the hell makes you think I'm gonna pay for breast implants?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "My breasts are not--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Everybody",
+      "text": "(Interrupts) Riiight."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(chimes in) I don't believe you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Magnum",
+      "text": "I don't care if your breasts are fake, Mai. I just want you to be my wife."
+    },
+    {
+      "type": "talk",
+      "speaker": "Magnum",
+      "text": "And also for you to pledge millions of dollars to the Church of Scientology so that we can finally defeat the Evil Galactic Overlord Xenu and protect the hapless thetans all over"
+    },
+    {
+      "type": "talk",
+      "speaker": "Magnum",
+      "text": "the world from being thrown into volcanoes!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "(appears on the bottom of the screen as Magnum speaks) THIS IS WHAT JEAN-CLAUDE MAGNUM ACTUALLY BELIEVES"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "So let me get this straight. The only characters on this show who represent America are Jean-Claude Magnum, Rebecca Hawkins, Maximillion Pegasus, and Bandit Keith."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Is it just me, or is Yu-Gi-Oh the most xenophobic show ever?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I play Cyber Harpies! Destroy his remaining life points!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Magnum",
+      "text": "I can't believe you beat me for a second time!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I can't believe we found a duelist even worse than Mai!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I can't believe we actually acknowledged this worthless episode!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I can't believe it's not butter!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Magnum",
+      "text": "If you won't marry me, then I'm going to kidnap you instead, since that appears to be the default response to anything on this show!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "A deceitful Scientologist! Who would have thought?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Magnum",
+      "text": "Come to me, Mai! We have to appear on Oprah so I can proclaim my love to you while jumping on her couch like a giant infant!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ninja",
+      "text": "Geez, lady. Those fake boobs are heavy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "My breasts are not (falls) faaaaake!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Magnum",
+      "text": "She's going to fall to her untimely death! What would L. Ron Hubbard do?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I see London, I see France, I see Mai Valentine's underpants!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Joey, stop gawking at my nethers and save my butt!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Aww, can't I do both?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Just shut up and catch me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Okay, but whatever you do, don't let go until I say--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Joey gets crushed by Mai's Breasts with a squeaky toy like noise)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "It finally happened! I killed a man with my breasts!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Magnum",
+      "text": "So Maaai, I don't suppose you're not still sore about the whole 'attempted kidnapping' thing, are ya?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Sorry, Jean-Claude asshole, but I'd rather have fake breasts than a fake religion."
+    },
+    {
+      "type": "talk",
+      "speaker": "Magnum",
+      "text": "Looks like you win this round, Xenu."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Thanks for saving my life, Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Think I um be having da concussions now, anyanye."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Now we can finally walk down this road and go to the Battle City finals which is exactly what we were doing before we were sidetracked by this redundant sh*tfest of an episode."
+    },
+    {
+      "type": "talk",
+      "speaker": "Naruto",
+      "text": "(from the bottom right corner of the screen) Why is everyone in this show a f**king duelist?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Ending, \"Naked Mole-Rap\" plays in background"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[jean-claude magnum will be back in \"ninjapocalypse now\"]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Stinger, from Samurai Deeper Kyo"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(as Yukimura) So what do you plan to do once you reclaim your body?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(as Kyo) Well that should be obvious. The first thing I'm gonna do is get laid, and then I'mma get laid again, then do some crack and get laid some more."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's what I'm all about, getting f*cked."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "That Jean-Claude Magnum, what a douchebag! I haven't been this disappointed by a talented actor since Christian Bale in Howl's Moving Castle."
+    },
+    {
+      "type": "talk",
+      "speaker": "Howl",
+      "text": "(with the audio of Christian Bale's on set rant) [https://youtu.be/zuJCGGTPY5w I want you off the f*cking set, you prick! Are you professional or not?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Howl",
+      "text": "Do I f*cking walk around, am I gonna walk around and rip your f*cking lights down, in the middle of a scene?!?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Howl",
+      "text": "Then why the f*ck are you walking right through, 'ah da dah da dah da daah' like this in the background? What the f*ck is it with you?!?]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "2x16"
+    }
+  ]
+}

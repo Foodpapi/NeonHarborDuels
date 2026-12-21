@@ -1,1 +1,697 @@
-{"id": "1_93", "machine": 1, "episode": 93, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "A Duel with Destiny, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 93. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"A Duel with Destiny, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "A Duel with Destiny, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_93",
+  "machine": 1,
+  "episode": 93,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "A Duel with Destiny, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 44,
+  "abridgedTitle": "Ishizu Explains It All",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Team Four Star's \"Dragonball Z Abridged\" opening)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "KAISERNEKO: The following is a fan-based parody. Dragonball, Dragonball Z, and Dragonba—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(interrupting) Yo Kaiser, I'm happy for you, and I'mma let you finish, but \"Yu-Gi-Oh! Abridged\" is one of the greatest shows of all time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Mai's soul has been sent to the Shadow Realm! Well ain't that a kick in the teeth..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm afraid even friendship cannot save her now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: Bull crap!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TRISTAN: Three duels into the semi-finals and three people have been hospitalized. I wonder if there's a connection."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(Sexyback playing in background) Wanna know the best thing about unconscious chicks? They can't say no."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Everyone turns to look at Duke)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "What?! Oh yeah, like I'm the only one thinking it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Title sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(Through Kaiba's coat collar) I've almost finished analyzing the Egyptian text, Seto. I'm using Babel Fish, so the translation should be about 38% accurate."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Thank you, talking collar."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Man, a talking collar. As if his coat wasn't bad-ass enough."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's like he's wearing K.I.T.T. from Knight Rider."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well, it looks like my opponent has decided to concede. They must have realized that it was pointless to even face me on the field of battle."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Their chances of victory were so slim that—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "(interrupting) Hello."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Damn it! Okay, nevermind."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yugi! What's that thing?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's Ishizu! She's the one who told me about my ancient past, even though I already kinda knew about it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "She's a mysterious character shrouded in mystery, which is just another way of saying she's boring as all get out."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(Sexyback) I'd hit it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Ishizu! Help me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Sorry Marik, but your sister's in another castle!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(trapped in hourglass) No! [http://knowyourmeme.com/memes/what-is-this-i-dont-even What is this I don't even.]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Sorry I'm late, I was stuck on this really difficult Professor Layton puzzle. You know the one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "How in the hell did you enter my tournament and get to the semi-finals without my knowing about it? Seriously, you'd think I'd keep tabs on stuff like that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "I achieved victory with my Millennium Necklace. It allows me to perceive the future."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "So you cheated, just like everybody else here. Nice. Good to know my Battle City Rules were completely ineffectual."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, I didn't cheat!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You're not even in my tournament, Wheeler."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Ah-bah-dah-nyeah?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "I'm here to save my brother's soul. He has been consumed by a great evil, and I intend to rid him of it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(thinking) Good luck with that, chucklenuts! I've been om-nom-nomming on his soul for a good ten years now, and I happen to like the taste. Mmmmm, that's good Marik soul."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Look, I don't believe in any of this bullsh*t! You wanna know what I believe in? Trading cards, and lots of them."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "So put up your f*cking dukes bitch, because you are going down, KaibaCorp style!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "You may not believe, Kaiba, but by the end of this duel you will know that there is an even greater power at work here, a power that threatens the very fabric of our existence."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'm not interested in your fairy tales! Unless they involve unicorns. I like unicorns."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(through collar) Me too!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Shut up, talking collar."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "We are all of us part of an online phenomenon known as \"Yu-Gi-Oh: The Abridged Series\", created by a chubby British guy in his mid-twenties, and 4Kids wishes to see this show"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "cancelled."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Here, let me pretend I'm interested. \"Gee, Miss Ishizu, why would they wanna do that?\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Because Yu-Gi-Oh! is a product under their control, and right now, most of the interest in Yu-Gi-Oh! stems from our world, but our universe has grown tired and cliché."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Our characters have become nothing more then vessels for lame catchphrases. For example, Joey saying \"Nyeh\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Kaiba saying, \"Screw the rules, I have money\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Haven't said that in years."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Or Tristan saying... pretty much anything."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Goddamnit, Nappa!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "If that's true, then why don't you have a catchphrase?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Because shut up. There is a prophecy Kaiba, a prophecy that speaks of our world being destroyed, and unless I defeat you, that prophecy will come true."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well good, because I wouldn't want to live in a world where a worthless character like you can defeat me. My turn!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I activate my Crush Card Virus, leaving you with no monsters to attack me with. And now Virus Cannon, send her magic cards to the graveyard! Hah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Now do you understand why so many people love me, even though I'm the biggest dick in this entire show? It's because I'm Seto freakin' Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Accept no substitutes; I just ruined your entire deck in a few measly turns, and now it's just a matter of time before I destroy you with the very card you gave to me, Obelisk the"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Tormen—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "(interrupting) Exchange of Spirit!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Exchange of what now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Now we must swap the cards in our decks with the cards in our Graveyards, leaving me with all the cards I need, and you, Kaiba, with only six."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(beat)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "FUUUUUUUUUUUUUUUUUUU—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Mokuba is in the control room watching \"Eden: The Zhang Chronicles\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zhang",
+      "text": "You my Wang, G?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Wang",
+      "text": "Yes, I am Colonel Wang."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zhang",
+      "text": "Can I touch you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Canned Laughter)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Hahahahahaha! It's funny because \"wang\" means \"penis\"!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(On computer) —UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Oh no, Seto's in danger! I must save him! To the Mokuba Mobile!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Batman scene transition music, featuring Mokuba's soul card from Duelist Kingdom)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(thinking) I wonder how that milkshake's doing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Vroooom— Mokuba Mobile away!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "There isn't a Mokuba Mobile."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "—UUUUUUUUUUUUUUUUUUUUUUUUUU—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Big brother! Are you okay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "—UUUUUUUUUUUUUUUUUUUUUUUUCK! (gasps) Mokuba! She's crippled my deck! What the hell do I do now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Kick her in the nads!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "She doesn't have those things!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "In that case I'm all out of options!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Thanks, Mokuba. As always, you've been a big help."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "No problem, bro!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(thinking) Ya~awn! This card game needs more imminent death. I think I'll go find Odion and murder him a little. Then maybe I'll give the Pharaoh the biggest hug of his life!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(Millennium Rod glows) Oh fudge, I could've sworn I'd set this thing to vibrate!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Obelisk, I command you to—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Voice",
+      "text": "Wait, Kaiba, you must not use Obelisk. The future depends on it... and so does the past."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Kaiba begins having a vision)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What the— Just who the hell are you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "CYBERNETIC GHOST OF CHRISTMAS PAST: I am the Cybernetic Ghost of Christmas Past from the Future, and I am here to help you win this children's card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And, why would you wanna do that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "CYBERNETIC GHOST OF CHRISTMAS PAST: Oh well I'm glad you asked, because you see, (\"Prologue\" from Army of Darkness soundtrack starts playing along with the footage from"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[https://en.wikipedia.org/wiki/Casshern_(film) Casshern]) thousands of years ago, there was a bloody war between man and machine."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Mankind fought tooth and nail to defeat the rampaging devices, but their leader, Christian Bale, was blinded by greed and bitterness, and it was to be his downfall."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "For he was murdered in his sleep by his wife, Bryce Dallas Howard, who was, as it turns out, a deadly Cylon agent."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(music stops) Wait, I thought you said this all happened in the past?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "CYBERNETIC GHOST OF CHRISTMAS PAST: It did... and it will!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Look, can we just get to the part that concerns me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "CYBERNETIC GHOST OF CHRISTMAS PAST: It's all about you, isn't it, Seto Kaiba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well, yeah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "CYBERNETIC GHOST OF CHRISTMAS PAST: Very well. (music starts again) Thousands of years ago before Joss Whedon, you lived in ancient Egypt, and you were dating this really hot"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "chick."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I was?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "CYBERNETIC GHOST OF CHRISTMAS PAST: Yes. She was totally into you, for some reason."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Huh. Did we ever have sex?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "CYBERNETIC GHOST OF CHRISTMAS PAST: Yes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Was it... good?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "CYBERNETIC GHOST OF CHRISTMAS PAST: Noooooooooo."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(grunts)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "CYBERNETIC GHOST OF CHRISTMAS PAST: Kaiba, you must not use your God Card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "If you do, the fate of the world and your totally hot dragon girlfriend from the distant future will be in grave danger."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(music stops) Then how the hell do I defeat Ishizu?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "CYBERNETIC GHOST OF CHRISTMAS PAST: Ask yourself, \"What would Christian Bale do?\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I thought you said he was murdered... by his robot wife."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "CYBERNETIC GHOST OF CHRISTMAS PAST: Yes. Don't do that. I dunno, man, you should probably summon your Blue-Eyes or something."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Man, I really need to cut down on the drugs!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Blue-Eyes White Dragon Theme plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "So, you're going to attack me with Obelisk, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Actually, I changed my mind about that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "But this is what destiny told me you would do!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "F*ck destiny! I am Seto Kaiba, I make my own fate, and now I'm going to summon my Blue-Eyes White Dragon to destroy your remaining life points!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "But why, why would you do such a thing?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Because a robot from the future told me to!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(music stops, Ishizu stares at Kaiba with a blank look)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh what, like it's anything more ridiculous then half the stuff you've been coming out with."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "I lost! That giant rock lied to me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It looks like the rules (puts on sunglasses) just got screwed."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Ending, \"Won't Get Fooled Again\" by The Who, the opening to CSI: Miami, plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[millennium necklace... more like millennium sucklace]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, what's up? It's starting to bore me how much you suck! No seriously, you all suck. Boink! I broke your stupid crap, moron!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "My fists, they are made of steel!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Post Ending"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cybernetic ghost trying to hump Kaiba)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Please stop doing that..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "2x22"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Kaiba vs. Ishizu Ishtar   /   Memory Duel unlocked"
+    }
+  ]
+}

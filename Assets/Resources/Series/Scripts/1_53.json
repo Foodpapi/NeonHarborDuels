@@ -1,1 +1,679 @@
-{"id": "1_53", "machine": 1, "episode": 53, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Steppin' Out", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 53. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Steppin' Out\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Steppin' Out"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_53",
+  "machine": 1,
+  "episode": 53,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Steppin' Out",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 25,
+  "abridgedTitle": "Dirty Dueling",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The following card games take place between 9 PM and 10 PM."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Cleaning time!"
+    },
+    {
+      "type": "talk",
+      "speaker": "School hallway",
+      "text": "TRISTAN: Why are you so excited about cleaning crap off the floor, Joey?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Because my little sister is having her eye operation. She's gonna be able to see."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Groovy! Does that mean you used the prize money to pay for it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nah. My mom's paying for the operation. I spent the prize money on children's trading cards. (Tristan grabs Joey) Nyeh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Your sister's the sexiest thing I've ever seen! I'm going to sleep with her."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "If you do, I'll kill you with my bare hands."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "You're just jealous."
+    },
+    {
+      "type": "talk",
+      "speaker": "School hallway",
+      "text": "Title Sequence"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey, Téa."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside school, as it rains",
+      "text": "TÉA: Hey, what's up, Yugi?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I have a hypothetical question. Would you, by any chance, e-ever consider going on a date with me? I-I mean, just as a friend."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Not in a million years. Why?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(thinking) Damn it! I'll have to go with plan B. (aloud) Hey, Téa! The Pharaoh wants to go out with you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "What? The Pharaoh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yeah, he's pretty shy about it, so he wanted me to ask you for him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "That's so sweet! I never knew he could be so romantic--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(cutting her off) Yeah, he's a regular Casanova, now will you go out with him or not?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Well, it seems a bit weird. I mean, it'll be kinda like going out with YOU!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "So it's a date! See you tomorrow, Téa!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Wait! I didn't say yes!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(running away) Sorry, I can't hear you! The rain is really loud!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "What have I gotten myself into?"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I have a feeling today is gonna be super special awesome. Now, if I could just find the right outfit..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(as an apparition): Yugi, you look like a bondage slave."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Perfect. Girls love bondage slaves! ...Don't they?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "If you've set me up on a date with Téa, I'll NEVER forgive you. You KNOW how much I hate her constant friendship speeches."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Don't worry, Pharaoh. It's safe to say that today will be completely normal. (winks at mirror)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi, I can see you winking."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(approaches Téa) Ah, there she is. Okay, Pharaoh, you can thank me later. And remember, no hickeys! (switches with Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Huh? Yugi, you little [bleep]! You son of a [bleep]ing [bleep] [bleep] [bleep]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Téa overhears) I'm going to tear off your [bleep] and shove them right up your [bleep] [bleep] [bleep] [bleep] and then [bleep] [bleep] [bleep] [bleep] [bleep] on your [bleep]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "[bleep] [bleep] [bleep] with [bleep] [bleep] [bleep] in the [bleep] [bleep] and [bleep] [bleep] [bleep] [bleep] [bleep] your [bleep] [bleep] [bleep] so then you'll have to [bleep]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "sideways! (slight pause) [Bleep]! Hmm? (looks up and sees Téa) ...Hi there."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "Restaurant"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(thinking) This is a dream come true! I can't believe I'm on a date with the Pharaoh! I've got to play it cool. That means no friendship speeches."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "No matter how tempting it is, I mustn't do a friendship speech. I mustn't!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, Téa, what do you think of--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(cutting him off) Friendship is the best thing ever! Don't you agree? (pauses and thinks) Damn it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(bored) Sure, why not. So, what do you have planned for our date?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Well, we could either go shopping, (holds up a magazine article) or go to the local museum and check out this exhibit on ancient Egypt."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Huh. That exhibit looks fascinating. And it could hold all kinds of answers as to who I am and why I'm here. Téa, this could be the key to unlocking the secrets of my past!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Bor-ing! Let's go shopping instead!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(growls in irritation)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "Domino City"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(singing \"Something There\" from \"Beauty and the Beast\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "There's something sweet,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "And almost kind,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "But he was mean and he was coarse and unrefined."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "But now he's dear,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "And so unsure,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "I wonder why I didn't see it there before."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "[Bleep]-ing birds! (singing same tune, but with altered lyrics)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "This date is lame,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "It's such a bore."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "I'd rather be home playing card games more and more."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "If you ask me,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "Téa's a whore,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "But then that's nothing new, she was like that before."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "Arcade"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Now we're at the arcade!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I KNOW."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "(They join the crowd of people watching a video game resembling Dance Dance Revolution.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "(\"I Like Your Booty (But I'm Not Gay)\" by Insane-o-flex plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crowd Member 1",
+      "text": "Watching people dance is almost as much fun as watching people play card games!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crowd Member 2",
+      "text": "You said it, life partner."
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnny",
+      "text": "Okay, who else wants to be stepped on by Johnny Steps?"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Johnny Steps",
+      "rivalPreset": "performer",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "This game confuses me! There are no cards, or Life Points! How are you supposed to play it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "By acting like a total spaz! That's why I'm so good at it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnny",
+      "text": "Are you ready to lose to Johnny Steps?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "YOU are the one who is going to lose!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnny",
+      "text": "You're going to be so embarrassed, you'll wish you never stepped on my stage!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "You are the one who is going to be embarrassed!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnny",
+      "text": "Referring to myself in the third person makes me a bad guy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "(Zoom in on Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm pouting."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "(Johnny and Téa dance while Jamiroquai's \"Canned Heat\" plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnny",
+      "text": "(thinking) Oh, no! Johnny Steps is losing! And that's me! (starts attacking Téa) Time to step it up a notch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "AHHHHHHH! Somebody help me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crowd Member 3",
+      "text": "Oh, my God, he's assaulting that girl!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crowd Member 4",
+      "text": "Let's just stand here and watch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnny",
+      "text": "Johnny Steps is falling over! (falls as \"bad\" messages appear on game screen)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Teeheeheeheehee! Yatta!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Is the date over yet?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "Shoreline"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "This has been the best night of my life! I went on a date with a hot stud, and I kicked a guy's ass at DDR! What more could a girl ask for?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "By the way, why didn't you do anything when he was beating the crap out of me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I thought it was part of the game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "But.. He was attacking me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I know. It looked like fun."
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnny",
+      "text": "Mind if I STEP IN?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "First you attack me, now you're stalking me. Do I have to file a restraining order on your ass?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I've got a better idea. I'll challenge him to a children's card game! And if he loses, he has to leave you alone."
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnny",
+      "text": "And if Johnny Steps wins, Téa has to go out on a date with him... I mean me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Trust me, Johnny, you don't want that. She'll sing Disney songs and birds will randomly attack you!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnny",
+      "text": "You made a big mistake challenging Johnny Steps to a card game! You don't know who you're dealing with!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You are the one who does not know who he is dealing with! I summon the Bamboozled Celtic Guardian!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnny",
+      "text": "Johnny Steps summons the Guitar Hero! Now, Guitar Hero, play \"Hangar 18\" on Expert mode! Nothing can survive that attack!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kaibaland Dueling Arena",
+      "text": "(Megadeth's Hangar 18 solo plays as Guitar Hero attacks)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Celtic Guardian",
+      "text": "I'm so bamboozled. (explodes)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnny",
+      "text": "Don't worry, Téa, we'll be on our date soon enough."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "You're creepier than that guy from Perfect Blue."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm going to beat you, Johnny Steps, if my name isn't Yugi Moto! ...Which it isn't."
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnny",
+      "text": "Yugi Moto? No way! You're a legend! Johnny Steps can't compete with you. He's stepping out of this duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "How DARE you, Johnny! The fact that you gave up is more annoying to me than the fact that you assaulted me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnny",
+      "text": "Who cares? It's just a card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I've been holding in the biggest friendship speech of my life, and now you're going to listen to it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnny",
+      "text": "No! Please! Have mercy on Johnny Steps!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Subtitle",
+      "text": "[several hours later...]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "...And that's why friendship is the best thing ever!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnny",
+      "text": "(monotone) Yes. Friendship. Is great. Must. Go. Get. Friends."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Brainwashing people is fun!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes it is. I guess we have more in common then I thought."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Now we are at the museum!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I know. Inside that building lie the answers to questions I've been asking myself ever since the series began. Finally, I'll know the truth about my past."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Do you think they'll have DDR in there too?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Téa, it's Japan. Of course they will."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside Museum",
+      "text": "Ending: \"I Like Your Booty (But I'm Not Gay)\" by Insane-o-flex plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[that's the closest you're gonna get to yu-gi-oh: the abridged musical]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside Museum",
+      "text": "Stinger"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(as Arnold from \"Troll 2\") They're eating her! And then they're going to eat me! Oh, my Goooooooooooooooooooooood!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside Museum",
+      "text": "Post-ending: Restaurant"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(thinking) Look at him undressing me with his eyes! I wonder what he's thinking."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(thinking) Man, I hate milkshakes. (squeezes milkshake cup) Die, milkshake, die! That's right, milkshake, you have been defeated. Now you go to milkshake prison."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside Museum",
+      "text": "2x03"
+    }
+  ]
+}

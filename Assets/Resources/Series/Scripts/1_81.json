@@ -1,1 +1,781 @@
-{"id": "1_81", "machine": 1, "episode": 81, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Let the Finals Begin!", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 81. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Let the Finals Begin!\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Let the Finals Begin!"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_81",
+  "machine": 1,
+  "episode": 81,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Let the Finals Begin!",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 39,
+  "abridgedTitle": "Card Games At 20,000 Feet",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(intro)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "EA Sports: It's in the card game."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "In order for my evil plan to succeed, I must behave like one of Yugi's friends. Odion, you're the expert on being bland and one-dimensional. I command you to tell me your secret!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "I don't know. Mostly I just stand here and say, 'Yes, Master Marik'."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Sweet mamma-jamma! That is all you do, isn't it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Yes, Master Marik."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Friggin' layabout! As soon as we get back to Egypt, I'm docking your pay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Yes, Master Marik."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "And then it's bye-bye to your Gummi Bears collection!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Asshole."
+    },
+    {
+      "type": "talk",
+      "speaker": "(In the KaibaCorp stadium)",
+      "text": "(Title sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Look, Seto! Yugi and his friends have arrived!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Whoop-de-f***ing-doo."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gruber",
+      "text": "Velcome. I am Gruber, und zis is mein brother, Hans."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hans",
+      "text": "Ve need to be seeing your locator cards before ve are letting you pass."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "These guys are my elite KaibaCorp security agents."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, great security, Kaiba. We just walked through the front door, no problem."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "And by the way, good job holding the secret Battle City finals in the largest, most obvious building in the city."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I never would have guessed they'd be in the huge open-topped KaibaCorp stadium!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hans",
+      "text": "Do not disrespect ze Führer or ve shall be forced to shoot you in ze kneecaps!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gruber",
+      "text": "Heil Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You might want to tone it down a notch, guys."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gruber And Hans",
+      "text": "Ja, mein Führer."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, look! It's that mysterious yet highly attractive stranger that we met a few episodes ago."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Hello everyone! I have absolutely nothing interesting to say!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Wow, not only is he drop dead gorgeous, but his personality is vapid and uninteresting. He'll fit perfectly between my thighs! I mean, within our circle of friends."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(thinking) I don't trust this guy. Maybe it's the way he was ranting about destroying the Pharaoh right before he told all those Steves to kidnap us?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nah, I'm probably just being paranoid."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(presenting Marik to Yugi): Future husband, allow me to introduce my future sex slave."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey there. I'm Yugi Moto, gullible idiot in training."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Soon I shall destroy everything you hold dear! I mean, hello. I am Malik Blishtar, not to be mistaken with Marik Ishtar."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Your words sound vaguely suspicious, but I'm too distracted by your midriff to notice. Seriously, I bet you could grate cheese on those abs."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Yes, but the smell tends to linger something awful."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(thinking) I still think there's something fishy about that guy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Wahahahahaha! Destroy you all!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(thinking) Man, if I could only put my finger on it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hey, it's the other sexually ambiguous character!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Bakura, what are you doing here? You should be in the hospital."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Somehow I managed to cure my wanker's cramp, enter the tournament, win six Locator Cards, and find my way here on foot in less than one episode."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Bakura enters the stadium)",
+      "text": "YUGI, JOEY, TÉA, AND TRISTAN: Over-the-top anime reaction!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I can't believe we're expected to believe all this."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "And yet apparently we do. God, we're stupid! This must be what it feels like to be Tristan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Zack and Cody are my imaginary friends!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "I say, chaps, it appears there's another bloke coming this way."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "State your name."
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "I am Marik Ishtar. I like to take control of people's minds and dress in highly effeminate clothing. Also I have an irrational hatred for Gummi Bears."
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "I'm pretty much the worst boss ever."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "No, I'm not! I mean, er, who is this strange person of whom I've never heard of? He seems like a big, bald jerk!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Yes. I, Marik Ishtar, am a huge jerk."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Cut it out, you knobhead!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Yes. I, Marik Ishtar, am a knobhead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(offscreen) I COMMAND you to stop agreeing with me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Look, I don't know what the [bleep] is going on here, but you're on notice."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I don't take kindly to kidnapping and attempted murder, but since you have a God Card, I suppose I can allow you to be in my tournament finals."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "However, try anything funny and I'll probably issue you a stern warning and wag my finger at you. Then you'll be sorry."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Can't we just have this guy arrested, Seto?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "This is Japan, Mokuba. In this country, card games are the only law."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gruber",
+      "text": "Heil Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You know, it figures that the finals would be happening in the only building large enough to contain Kaiba's ego."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Odion enters the stadium)",
+      "text": "(Airship theme from Super Mario Bros. 3 plays in background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That's where you're wrong, Wheeler. There is no building large enough to do that. That's why the finals will take place in the sky."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Odion enters the stadium)",
+      "text": "(The KaibaCorp airship hovers overhead)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Man, that is the second largest card game-based zeppelin I've ever seen!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You know, some billionaires like to use their money to help society. Seto Kaiba spends it on enormous blimps and dragon-themed amusement parks."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Odion enters the stadium)",
+      "text": "(The airship lands)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gruber",
+      "text": "Everybody on board ze KaibaCorp doomship! Ve have free wi-fi und snacks for ze kids."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "We can take off now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gruber",
+      "text": "But mein Führer, ze final contestant, she has not yet arrived."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Then I guess it sucks to be them."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gruber And Hans",
+      "text": "Ja, mein Führer."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Odion enters the stadium)",
+      "text": "(Ishizu Ishtar approaches the ramp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Sorry I'm late. I was busy predicting the future."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hans",
+      "text": "Zen vy didn't you predict zat you vould be late?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Because shut up."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Odion enters the stadium)",
+      "text": "(The airship in flight)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gruber",
+      "text": "Attention, passengers! Ze finals shall commence in approximately two hours."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gruber",
+      "text": "In ze meantime, ve invite you to look out ze window at ze city below, which shall soon be demolished to make vay for Herr Kaiba's glorious utopian society. Heil Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gruber",
+      "text": "Long live ze master race!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Thanks for standing by me, Joey. You're the best brother a girl could ask for! Even though it took us about one and a half seasons to finally be in the same scene together."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Don't worry, Serenity, from now on I ain't gonna neglect ya. I'm going to treat you with the same respect I show Tristan and Téa."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Odion enters the stadium)",
+      "text": "(Téa, Tristan, and Duke Devlin enter Joey's room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "It's party time!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Odion enters the stadium)",
+      "text": "(\"Conga\" by Miami Sound Machine plays in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Tristan Taylor is in the hizzy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Who let you people in here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Let's raid Joey's minibar and get totally wasted!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I'm so naughty, I should be spanked!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Woohoo, best party ever!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "How the heck am I supposed to train for the finals with all this noise? Where the hell is that security?"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gruber",
+      "text": "Just vatch, Hans, he will be so excited."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Hey, what are you guys up to?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gruber",
+      "text": "Ve just wanted to show ze Führer our new KaibaCorp logo."
+    },
+    {
+      "type": "talk",
+      "speaker": "(In the hallway)",
+      "text": "(He holds up a symbol; it is the Nazi flag with the swastika replaced with the KaibaCorp 'K-C' logo)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hans",
+      "text": "Ja, ve spent veeks designing it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "My brother is way too busy to look at your stupid drawing!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking) I love [http://yugiohcardmaker.net yugiohcardmaker.net] so much. I could spend hours making these things."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside Kaiba's room)",
+      "text": "(Kaiba holds up a card called 'Lolpanther'. It shows Panther Warrior poking its head out of the ceiling, and its rules text says 'Ceiling Panther Warrior is watching you"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside Kaiba's room)",
+      "text": "masturbate ' )"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside Kaiba's room)",
+      "text": "(Back in Joey's room; loud slapping is heard in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Great, now Téa's pulled down Duke's pants and she's spanking him. That image is now burned into my retinas for the rest of my life."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Ehhhh! I'm so drunk right now. Maybe I should flirt with Serenity!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside Kaiba's room)",
+      "text": "(Zack and Cody appear in hallucinations)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cody",
+      "text": "Go for it, Tristan, she's ripe for the picking!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zack",
+      "text": "Yeah, Cody's right!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cody",
+      "text": "Wait, I thought you were Cody."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zack",
+      "text": "Does it really matter at this point?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Hey, Serenity, want to see the most beautiful thing in the whole world?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Okay."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside Kaiba's room)",
+      "text": "(Duke points out the window)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I call it \"my reflection\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Wow."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I know."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside Kaiba's room)",
+      "text": "(As Duke's SexyBack music continues, Tristan bursts into tears; Zack and Cody appear next to him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cody",
+      "text": "Aw, man! [bleep]blocked!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zack",
+      "text": "Don't be a jerk, Cody!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cody",
+      "text": "Dude, I'm Zack. You're Cody."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zack",
+      "text": "Maybe we're BOTH Cody."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zack And Cody",
+      "text": "O-o-ooh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside Kaiba's room)",
+      "text": "(In Marik's room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Curse these non-fluffy pillows! How do they expect me to concentrate on being an evil mastermind if I can't even get my [EFF!]ing beauty sleep?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside Kaiba's room)",
+      "text": "(In Odion's room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "And God bless Gruffy, and Grammy, and Tummy, and all the other Gummi Bears. Amen."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Another day, another predictable card game tournament. Gee, I wonder if I'll win?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, Yugi, did you notice anything strange about Bakura?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "No, why do you ask?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room)",
+      "text": "(cut to Florence eating a steak with exaggerated bloodthirstiness)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Om nom nom...!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No reason."
+    },
+    {
+      "type": "talk",
+      "speaker": "(In Yugi's room)",
+      "text": "(Joey's room. The first guard's face is on a video screen)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gruber",
+      "text": "Ze Battle City finals are about to begin. Everybody gather in ze main hall for ze pre-tournament milk und cookies. Heil Kaiba!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(to Joey) Hey Steve, good luck in the finals. Try not to get utterly destroyed by the evil Marik Ishtar… who I am not."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, thanks, Malik. You know, at first I didn't trust you, but let me tell you, pal, you're all right."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I like you too, Steve. That's why I'm going to kill you last!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Man, that is classic Malik! You are such a kidder!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It's showtime, Synergy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Yugi's room)",
+      "text": "(Yugi inserts his deck into his Duel Disk. He transforms into Yami as \"Truly Outrageous\" plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Yugi's room)",
+      "text": "End"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[even this show's filler has filler]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Yugi's room)",
+      "text": "Stinger"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Yugi's room)",
+      "text": "(A scene from the English dub of \"Enter the Shadow Realm\" plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I must find those fools. Hmm? What's this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Yugi's room)",
+      "text": "(Onscreen is \"Charlie Bit My Finger - Again!\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Yugi's room)",
+      "text": "(Yami Marik laughs)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Yugi's room)",
+      "text": "Post-ending"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Hmm, I could murder a cup of tea."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Yugi's room)",
+      "text": "(Fade to black)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gruber",
+      "text": "(pops up onscreen): Heil Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Yugi's room)",
+      "text": "2x17"
+    }
+  ]
+}

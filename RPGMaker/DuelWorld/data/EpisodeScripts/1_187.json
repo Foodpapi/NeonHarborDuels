@@ -1,1 +1,1191 @@
-{"id": "1_187", "machine": 1, "episode": 187, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Let the Games Begin!, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 187. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Let the Games Begin!, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Let the Games Begin!, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_187",
+  "machine": 1,
+  "episode": 187,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Let the Games Begin!, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 84,
+  "abridgedTitle": "The Curious Case Of Ekaf Eman",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the episode begins with the theme music from [https://en.wikipedia.org/wiki/The_Greatest_Showman The Greatest Showman]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Two planes using chemtrails create a message in the sky, and the camera pans out to show \"KC Grand Championship\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TRISTAN: (in background) Thank God for those planes or I wouldn't know what we were watching."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to the Kaiba Dome, where its roof opens to reveal a cheering crowd and Duel stage)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hot daymn! I can't believe I'm in the Kaiba Corp Grand Prix (pronouncing 'prix' as he did last episode)."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "And it looks like I'm gonna be Dueling the cast of Street Fighter II or something. I can't wait to take on Guile."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "[https://knowyourmeme.com/memes/guiles-theme-goes-with-everything His theme goes with everything!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to his friends watching in the crowd)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Ah, look at Joey up there thinking about dated internet references. That was me once."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: I'm just gonna say it: It's weird that we're hanging out with an old man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Check it out. Joey's showing his ruthless aggression."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Joey is shown taunting the other Duelers with a finger wag, The [https://www.youtube.com/watch?v=-cZ7ndjhhps John Cena theme song] plays in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(to the tune of the song) Nyeh, nyeh, nyeh, nyeeeeeeh! Nyeh, nyeh, nyeh, nyeeeeeeh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(facepalming) OK, maybe it's not just the old man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(holding up a peace sign) Hey what's up my Honda heads? (the camera pans to the Jumbo Tron) Don't forget to smash that 'Like' button and remember the KaibaCorp Granola Plex is"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "sponsored by [https://play.google.com/store/apps/details?id=com.plarium.raidlegends RAID:] [https://apps.apple.com/us/app/raid-shadow-legends/id1371565796 Shadow Legends]- (Tea"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "smacks the back of Tristan's head) HEY!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Not every camera is YouTube, Tristan."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Mokuba appears as the center stage rises above the crowd)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "MOKUBA: (singing to the tune of [https://en.wikipedia.org/wiki/The_Greatest_Show The Greatest Show])"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "🎵 Ladies and gents, this is the moment you've waited for."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "You've finished each stage of [https://yugioh.fandom.com/wiki/Yu-Gi-Oh!_Nightmare_Troubadour Nightmare Troubador]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "And the Summon mechanics don't make sense anymore."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Shuffle your deck, screw all the rules."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "The game is set. It's time to Duel!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Don't fight him if your monsters face down in defense mode."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "You're a [https://yugioh.fandom.com/wiki/Crush_Card_Virus Crush Card Virus] trap card waiting just to explode,"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Your Holograms dominate the Duel arena.",
+      "text": "If they step to you, then that just means they haven't seen ya."
+    },
+    {
+      "type": "talk",
+      "speaker": "Your Holograms dominate the Duel arena.",
+      "text": "It's magic, it's wizards all from Ancient Egypt."
+    },
+    {
+      "type": "talk",
+      "speaker": "Your Holograms dominate the Duel arena.",
+      "text": "Even all the science fiction cards if you'd believe it,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Your Holograms dominate the Duel arena.",
+      "text": "The sacrifices and devices make you forget that it's so very sloooow."
+    },
+    {
+      "type": "talk",
+      "speaker": "Your Holograms dominate the Duel arena.",
+      "text": "But tell me, do you wanna goooooo?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Your Holograms dominate the Duel arena.",
+      "text": "(Seto Kaiba arrives overhead in his Blue Eyes Dragon Plane. He then descends into the arena via his jetpack)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Your Holograms dominate the Duel arena.",
+      "text": "Where the dragons are all shining bright."
+    },
+    {
+      "type": "talk",
+      "speaker": "Your Holograms dominate the Duel arena.",
+      "text": "Where the Holograms are ready to fight."
+    },
+    {
+      "type": "talk",
+      "speaker": "Your Holograms dominate the Duel arena.",
+      "text": "And may I remind you this tournament's brought to you by..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Your Holograms dominate the Duel arena.",
+      "text": "Seto the Greatest Bro."
+    },
+    {
+      "type": "talk",
+      "speaker": "Your Holograms dominate the Duel arena.",
+      "text": "He sets 'em up, he knocks 'em down."
+    },
+    {
+      "type": "talk",
+      "speaker": "Your Holograms dominate the Duel arena.",
+      "text": "His opponents are all clowns."
+    },
+    {
+      "type": "talk",
+      "speaker": "Your Holograms dominate the Duel arena.",
+      "text": "Yet they are all weaker, just like Joey Wheeler."
+    },
+    {
+      "type": "talk",
+      "speaker": "Your Holograms dominate the Duel arena.",
+      "text": "(Mokuba hands the mic to Kaiba)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I am the greatest brooooooooooooooooooo! 🎵"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Did you like my song Seto?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Thanks, Mokuba. But if you ask me, you're the greatest bro."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Aww, thanks bro."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "But the song is about me, sooooo... can't argue with that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Right."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(the title intro and opening sequence plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Ladies and gentlemen, welcome to the KaibaCorp Grand Prix!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(offscreen) [https://ygotas.fandom.com/wiki/A_Grand_Day_In/Transcript You're a grand prick]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Before we announce the opening brackets of the tournament, allow me to unveil my newest KaibaCorp branded project: Blue Eyes White Dragon"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "[https://en.wikipedia.org/wiki/Non-fungible_token NFT's]. Available now!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(the crowd begins to boo Kaiba)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(continues) What's happening? Mokuba, why are they booing me? You told me people would go for this."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(Yami appears to Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, Yugi. Do you wanna take over as main character for this part of the show?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh, if I have to suffer through the filler arc, so do you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Nyeh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I have officially decided that we are no longer doing Blue Eyes NFT's. (the crowd cheers him) Yeah, that's right! I have immediately flip-flopped on my decision."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Clearly I am the greatest businessman who ever lived. A prodigy. Praise me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Joke's on him, I already bought a bunch of them."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Ladies and gentlemen, the first round of the KaibaCorp Grand Prix is about to begin."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(offscreen) You're a first round."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "The matches will take place throughout the theme park, likely derailing the vacations of countless paying customers."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(the Jumbo Tron shows roller coaster footage as he speaks) Now thrill as the big screen behind me displays an exciting card game between a doctor and a small child."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(a doctor and Leon meet)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Doctor",
+      "text": "I'm afraid even if you win this Duel, you'll still owe me about $25,000 in co-pay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Was das f**k?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(the Jumbo Tron switches its camera feed)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "The action is just getting heated up. (the feed switches) But enough of that crap, let's cut to this old man standing around waiting for his opponent."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "That'll put butts in the seats."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "I'm very lonely."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh that's Grandpa, hope he's OK."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Go back to the kid and the doctor!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I think Joey's supposed to be Dueling him, but where is he?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(the group looks to see Joey singing & frolicking with two hot dogs in his hands)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "🎵 Hot dog, jumping frog. I'm from Brooklyn- 🎵"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Joey! You're supposed to be Dueling Grandpa right now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Sorry, Yug. I saw these rice balls and I had to get them. They look delic-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(angrily) Joey! Those aren't rice balls, they're hot dogs!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh, that sounds like something someone trying to take my rice balls would say."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "STOP IT, JOEY!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I'm afraid I can't hear you with these rice balls near my eaaars."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "You're gonna be late for your first card game. If you don't get there in 10 minutes, you'll be disqualified!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Eh, forget about it. I'll get there super quickly using the power of the maaantaaaase."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "The... what?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You know, maaantaaaase."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "What's he trying to say?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I think he means 'montage.'"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "That's what I said. Maaantaaaase."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(Duran Duran's \"[https://en.wikipedia.org/wiki/Hungry_Like_the_Wolf Hungry Like the Wolf]\" begins to play."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "A quick montage shows Joey in a jungle, crossing a river in a boat with his friends. He runs through bushes, avoids a snake, and runs into a swarm of bats)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(singing as the montage plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "🎵 Straddle the line with discord and rhyme."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "I'm on the hunt, I'm after you"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "Mouth is alive, with juices like wine"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "And I'm hungry like the wolf. 🎵"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(as he swats at the bats)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "Hey! Get these friggin' gay people away from me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I can't believe after 15 years, he still gets those confused."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(the montage resumes. Joey continues singing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "🎵 Stalked in the forest, too close to hide"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "I'll be upon you by the moonlight side. 🎵"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(Joey runs towards a pyramid in sight. Mokuba and Ekaf Eman are standing awaiting him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(panting) Nyeh nyeh nyeh nyeh nyeh nyeh nyeh nyeh nyeh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(as Joey 'nyeh's') Five, four, three-"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(Joey reaches him and places his hands on his shoulders)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I made it! Hey wait a minute, how the hell did yous get here before maze? I mean us? I Duran Duran all the way over here!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "My montage was set to the [https://en.wikipedia.org/wiki/Kidz_Bop KidzBop] version of the song. It's much shorter."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Aww, man, defeated by KidzBop once again."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(the rest of his friends catch up to him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "OMG, this Duel had better be good or I just ran through the jungle for f**king Grandpa vs. Joey. I could watch that at home."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "If you kids are done messing around with your [https://en.wikipedia.org/wiki/Fidget_spinner fidget spinners], I'd like to play a geriatrics card game, I mean children's card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "I'm definitely a young man somewhere in his late 20's."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh hey, it's Yugi's grandpaaaae. What's up Yugi's grandpaaaaae?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "I do not know of this 'grandpa' of whom you speak. I am Ekaf Eman, mistakenly referred to as Ekaf Enam in the previous episode because someone didn't double check the script."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Grandpa must've finally flipped. He thinks he's a young Duelist just like us."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hawkins",
+      "text": "Hmm, perhaps I can explain."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Professor Hawkins! I thought we ditched you back at the rapids. Or at least I'd hoped."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hawkins",
+      "text": "Nope. I fought off that crocodile with my bare hands. It all started when I got a phone call from your grandfather..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(we cut to a flashback. Ekam Eman is sitting at a phone booth in an airport)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekan Eman",
+      "text": "Hellooooooo? Is that Yugi? I'm at the airport and I can't remember how I got here. And I think I picked up someone else's luggage."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekan Eman",
+      "text": "It looks like they're going to some sort of tournament. Anyway, whomever you are, can you come pick me up? I don't have any money for cab fare. Heeeelp!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(end of flashback, cut back to present day)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hawkins",
+      "text": "And so I Venmoed him some money for cab fare and... here we are."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "[https://ygotas.fandom.com/wiki/Everybody_Hates_Mako/Transcript Holy s**t on a s**t sandwich with s**t on top]! And also the bread is made of s**t. What's for dessert?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's even more s**t."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Tristan's right. Grandpa must be trying to relive his glory days. (an eagle screeches) Joey has no idea what he's up against."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Grandpa's a master strategist who taught me everything I know. Of course I had to unlearn most of it when the game started to actually have rules, but still."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "My move! I summon Wandering Mummy in Attack Mode. Pretty fresh, huh? (displaying an ATK of 1500) [https://en.wikipedia.org/wiki/Moves_like_Jagger I've got the moves like Jagger]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "If by that you mean [https://en.wikipedia.org/wiki/Mick_Jagger you have the moves of a man in his late 70's], then yeah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I attack with Swordsman Landstar and then I activate Graceful Dice to boost his attack."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "Ha! You activated my legendary Gambler trap card. Sit on it ya turkey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "That is really kind of super weird how that card looks just like you. Who made that thing? How do they know you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(an arm reaches out of the trap card and deflects Joey's die, scoring a 4) Oh, and now it's growing an arm out on nowhere! Seriously, are we not gonna talk about how weird this is?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Joey! Don't be fooled by his disguise! You're actually Dueling Grandpa."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(looking at Tristan) Tristan, I'm gonna need you to dial back the Tristan by about a 9 if that's OK. (looking forward) Skull Dice, back me up here!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(he chuckles, throwing another die)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "I hereby request that you check yourself before you wreck yourself young man."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(Joey's die is again deflected by Gambler's die, then Wandering Mummy attacks and destroys Swordsman Landstar)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What?! How does he keep countering all my foolproof random number generator based tactics?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "Slow your roll home slice. Clearly you've underestimated me because of my youth and vigor."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "But I assure you behind this smooth, baby bottom like complexion lies the rugged spirit of a veteran."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I can't believe Grandpa's acting like this during a card game. Like he's a totally different person or something."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(Yami appears to Yugi) This is so embarrassing for everyone who knows him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, that's cringe AF man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "I activate the spell card \"Ancient City.\" Speaking of ancient things, how about those [https://en.wikipedia.org/wiki/VHS VHS] tapes? No thanks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "I'll stick with [https://en.wikipedia.org/wiki/DVD DVD]'s: the new hotness."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Huh. Grandpa loved VHS tapes, but this guy doesn't. Maybe he's not Grandpa."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "And now my Ancient Giant, bust a move all over that young whippersnapper's candy ass! Who is the man? Why good heavens, I believe it is me! I am the man! Who is the man?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, you just asked that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "Yes, and I've forgotten who it is again?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "C'mon Yugi's grandpaaaae. You're using a deck full of cards that say the word 'ancient' on them. That's kind of a dead giveaway that you're Yugi's grandpaaaae, Yugi's grandpaaaae."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "You'd best not be dissing my cards home skillet or I'll be forced to get jiggy all over this Duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Aw, c'mon, Yugi's grandpaaaae."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I don't know Joey. He's making a persusasive argument. [https://en.wikipedia.org/wiki/Gettin%27_Jiggy_wit_It He did say \"jiggy with it.\"] He must be 25 at most."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Well since he's so young, I'm sure he won't mind me cleaning his clock with my Goblin Attack Force! (displaying an ATK of 2300)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "Not so fast! (he stretches out his right hand, a bone cracks as he does so). Yeow! My arthritis... which I got from..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "uh, playing too much [https://en.wikipedia.org/wiki/Fortnite Fortnite] of course. I activate Ordeal of the Traveler. This card should make things more interesting."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "More interesting than a children's card game? Now THIS I'd like to see."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, good luck."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "(continues) This lets me choose one card from my hand and then you must guess whether it's a spell trap, or monster card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "Better hurry or I'll forget what it is myself, eh, because I'm so young."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(to Joey) Joey, remember most Duelists fill their decks with monster cards and only support them with spells and traps. There's basically a 1/3rd chance that he's holding-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yug, never tell me the odds. I just don't understand them. I think it's a... trap card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "(imitates a buzzer) Wrong! It's a monster."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Did you just burp into your mask or was that supposed to be a buzzer in a game show?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "(imitating another buzzer) Sorry I just had an eggwich before the Duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Joey! You don't stand a chance against this guy. He's so hip and with it. He calls egg sandwiches \"eggwiches.\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Maybe Professor Hawkins can talk some sense into your grandpa, Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I don't think so. [https://ygotas.fandom.com/wiki/A_Convenient_Truth/Transcript He's still kind of traumatized by the fact this his house was blown up by bikers in the last"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "season.] He's not gonna be much help."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(The camera zooms in on Hawkins' face. The bikers' \"We're bikers\" mantra is played on repeat as an explosion is heard in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(continues) I swear, we hang out with way too many grandpas and not nearly enough parents."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(as evidenced by the next scene. Rex and Weevil snicker as they stand outside Kaiba Land)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Uh, check it out, Weevil. We're at Kaibaland and they're having a grand prix. (pronouncing 'prix' as Joey does, they snicker)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "There's gonna be like no wait times on the rides. It's gonna rule!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "No, dumbass, we're not here to ride anything! We're here to score."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Oh, yeah. (snickers) We should check out that ride where it spins real fast and the centrifugal force makes you fall into a bunch of girls' bo-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Jeremy Scott",
+      "text": "SKIP! (ding)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(cut back to Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "With my Ancient Dragon on the field, it's only a matter of time before I end this Duel. (he displays an ATK of 2800) I believe the kids have a saying for moments like this."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "I think it's [https://en.wikipedia.org/wiki/YOLO_(aphorism) YOLO]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It's really not, and we really don't. Ancient Dragon... let me guess: your cards are just as old and out of touch as you are, huh, Yugi's grandpaaaae?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Don't you use Thousand Dragon?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Tristian, this is a Duel, not a Q&A. Now I activate Landstar Forces, allowing me to summon all Landstar monsters in my hand to the field."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Come on out Bloodborne Landstar, Dark Souls Landstar, and [https://residentevil.fandom.com/wiki/Jack_Krauser Krauser] from [https://en.wikipedia.org/wiki/Resident_Evil_4 Resident"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Evil 4] Landstar. Now I sacrifice all these video game references to summon Guilford the Lightning!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(displaying an ATK of 2800) He's gonna make short work of your Ancient Dragon and attack your Life Points directly."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "Unfortunately for you Joey, as long as my Ancient City is on the field, my Ancient Dragon can keep coming back. Much like the pain from my old war wound."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "I mean, skateboarding injury."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Their attack points are equal. Are they gonna finish each other off?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "[https://en.wikipedia.org/wiki/SexyBack If I still had my theme music], I'd be making so many sex jokes right now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "[https://yugipedia.com/wiki/Giant_Trunade Giant Trunade]! This card returns all the spells and traps on the field to our hands. So say goodbye to your Ancient City!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "NOOOOOO! [https://en.wikipedia.org/wiki/We_Built_This_City You killed this city! You killed this city with your trap hole! Hoooooole!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hawkins",
+      "text": "It's OK Solomon. At least your real house hasn't been destroyed. Unlike mine. Unrelated, but do you mind if I move into the basement with you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Now that your city is gone, your dragon ain't coming back and your Life Points are mine for the taking. Any last words Ekaf?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "Yes Joseph. You have indeed bested me. It would seem that I have trained you well."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "It brings a tear to these old eyes to see you now standing across from me having surpassed everything you once were. I finally truly feel as though I can retire as a Duelist."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "Happy in the knowledge that my star pupil has exceeded my expectations. Now if you'll permit me, I shall voluntarily surrender this Duel and end my career with my dignity in tact."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nah, screw that, old man. You're going down. Goblin Attack Force, attack his Life Points and end this!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "Wait, no, my dignity! (they attack and beat up Ekaf, dropping his LP from 1200 to 0) My skateboarding war wound!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Sorry Yugi's grandpaaaae. I couldn't help but remember you made me mop the game shop every night you were teaching me. So I had to clean the floor with you so to speak."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "No hard feelings right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "Surprise! (he takes his mask off) It was me, Yugi's grandpa, the whole time! Fooled ya didn't I?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, not really."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Holy f**k! Are you guys seeing this? It's Yugi's grandpa! How did he do that?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Well, I won in the first round of the tournament. I sure hope this wasn't the last Duel I win in the entire series, because that would really sad. Right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(Spoiler alert: It is) Guys come on, back me up here. Give me some support."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I still can't believe it's Grandpa."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ekaf Eman",
+      "text": "Haha! Suckers!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(end of episode)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "CREDITS:"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(the John Cena theme song plays in the background and Joey sings to the tune of the song as he did before)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Captions",
+      "text": "THANK YOU FOR YOUR PATIENCE."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "SPECIAL THANKS TO OUR PATRONS:"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "Charles Dooley"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "Shinyrod Studios"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "Stephen Cover"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "Chazz Princeton"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "Clefairy"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "Jack Katz"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "Molly Franklin"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "Nick Napolitano"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "Skyela Sanchez"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "specktrainilpferd"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "StefanieSunshine"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "Thalandor46"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "truman mitchell"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "Wandergirl108"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "(credits end, Rex and Weevil ride rides)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "[created by LittleKuriboh]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the arena erupts into cheers and applause)",
+      "text": "5x02"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Joey vs. Solomon Moto   /   Memory Duel unlocked"
+    }
+  ]
+}

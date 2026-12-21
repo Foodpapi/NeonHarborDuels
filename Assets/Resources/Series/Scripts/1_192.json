@@ -1,1 +1,1396 @@
-{"id": "1_192", "machine": 1, "episode": 192, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "A Brawl in a Small Town, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 192. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"A Brawl in a Small Town, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "A Brawl in a Small Town, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_192",
+  "machine": 1,
+  "episode": 192,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "A Brawl in a Small Town, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 87,
+  "abridgedTitle": "Kink of Games",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Establishing shot of a Blue-Eyes White Dragon shaped train car passing the Kaiba Dome while it makes the motor sound from The Jetsons."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "BLUE-EYES WHITE DRAGON TRAIN CONDUCTOR: (off-screen) And on your left, you'll see Seto Kaiba's House of the Dragon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "KaibaCorp employees are unable to comment on the ongoing lawsuit with George R.R. Martin."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Dissolve to inside the Kaiba Dome where graphics of Ziegfried, Joey, Rebecca, and other duelists from throughout the tournament are shown on the overhead screens."
+    },
+    {
+      "type": "memory",
+      "memoryId": "match2",
+      "text": "Leon vs. Rebecca   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "Everybody give it up for your tournament finalists: Rebecca Hawkins and a bunch of other people! I think one of them is Mokuba. Uh, never mind."
+    },
+    {
+      "type": "talk",
+      "speaker": "Announcer",
+      "text": "I have been informed that that is not in fact Mokuba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Cut to Kaiba and Mokuba in a booth over the audience."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I can't believe people paid actual money to see this."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Josh enters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Josh",
+      "text": "Mr. Kaiba, as you requested, we've conducted an in-depth investigation of the tournament entrant calling himself Ziegfried von Schroeder."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Thank you, not-Roland."
+    },
+    {
+      "type": "talk",
+      "speaker": "Josh",
+      "text": "Umm...sir?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, that's how I tell you two apart. The other guy's Roland, and you're...not."
+    },
+    {
+      "type": "talk",
+      "speaker": "Josh",
+      "text": "Well, my name's actually-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Don't care, gimme! (Kaiba takes the paper from Josh and looks at it.) This just says \"He's gay\". In really large font."
+    },
+    {
+      "type": "talk",
+      "speaker": "Josh",
+      "text": "Yes, sir. That is what came up when we did a Google search. (beat) I mean, investigated him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Do you really think I needed to be told this? I happen to have the most cutting edge gaydar modern technology can afford."
+    },
+    {
+      "type": "talk",
+      "speaker": "Josh",
+      "text": "Yes, sir. (beat) Uh...is it true what they're saying? About the budget cuts?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, you mean the rumor going around that I've spent so much money on this tournament that we don't have any left for the animation?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Josh",
+      "text": "Is that a thing or...??"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Of course not! This is KaibaCorp, baby! We've got plenty of money left over."
+    },
+    {
+      "type": "talk",
+      "speaker": "Josh",
+      "text": "Uhhh, right."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "When it cuts back to Kaiba, his eyes look noticeably mismatched."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Trust me, not-Roland. The animation is going to be fine."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Creepy music plays as it cuts back and forth between Kaiba and Josh. Every time it cuts back to Kaiba, his right eye is farther down his face than the last."
+    },
+    {
+      "type": "talk",
+      "speaker": "Josh",
+      "text": "Ummmm..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Just..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Josh",
+      "text": "Oh dear."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "...fine. (Following an uncomfortable pause, the music stops and Kaiba's right eye is shown melting down his face.) CARL! That's your name! You're Carl. I remember!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Josh",
+      "text": "It's actually Josh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well now you've been upgraded to Carl. And if you don't like it, you can find another job. What do you think about that, Carl?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(Josh just stares at him.) Yeah, you're welcome, Carl!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[Title sequence]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Fade in to Yugi and his friends coming off the Blue-Eyes White Dragon train."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I wanna ride [https://en.wikipedia.org/wiki/Space_Mountain Space Mountain]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "For the last time, Tristan, [https://en.wikipedia.org/wiki/Disney_Experiences wrong theme park]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh man, I'm in such a funk. I couldn't even muster the energy to flash my titties at the camera at the end of the ride. You always gotta flash your titties at the end of the ride."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I've never done that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "THAT'S CUZ YOU'RE A PRUDE!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Arthur leans over the rail and talks to Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Yugi! Solomon's in danger! (Yugi and Joey stare blankly at him.) Solomon is the name of your grandfather."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh no, Grandpa! Is he alright?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Did he watch another cursed video tape?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "When do I get to meet Mickey Mouse?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "I was watching over him in the hospital when suddenly he vanished."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Flashback to Solomon in his hospital bed - lying in a crouching position facing away from Arthur, but with his butt out - as Arthur sits beside and watches him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Ohhh, the pain."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "I must say, hell of a dumper on you there, Solomon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Arthur, it really means a lot to me that you could be here today. I...don't know how many years I have left, and honestly, it helps to know that...you'll always be by my side-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Sorry, I'm bored. I'm going to walk out of the room now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Arthur walks away."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Wait, stop! I'm having emotions at you!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_hospital"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "I honestly can't tell if this is a hospital or a mall. (Arthur then sees Rebecca on a TV screen.) Oh, wow! Incredible! I've always wanted a television just like this!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "And it's got Auto Motion Plus! SCORE! Wait till I tell Solomon about this free TV situation!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Cut back to Solomon's hospital room. A doctor is standing by and the bed is empty. Arthur runs in and looks around, confused."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "But by the time I got back to his room forty-five minutes later, he'd up and disappeared as if by magic."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Back to present day."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "How come Grandpa always gets to be the damsel in distress?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Hey, at least he gets to do something. I'm just very sexy set dressing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Tristan slides into frame, obscuring Téa and Duke, as a cartoon sliding sound plays."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I can't wait to ride [https://en.wikipedia.org/wiki/Shrek_4-D Shrek 4-D]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Téa shoves Tristan out of frame."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "THAT ONE ISN'T EVEN DISNEY."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Don't sweat it, Yug. We'll find your gramps. And we absolutely won't tell everyone how you blew chunks like three times on the Blue-Eyes White Dragon coaster."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "We would never!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "And we definitely wouldn't invent a humiliating nickname to use in reference to it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Tristan gets up from behind Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Duke's right! We'd never call you Pukey Muto."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You guys are the best."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Back at ya, Pukey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Cut to Rebecca."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Where's Yugi? (exhales) How am I supposed to be parasocial all by myself?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Arthur approaches Rebecca and keels over, out of breath."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Rebecca! (pants) I have something important to tell you. (pants) Hang on. (groans) It's, uh... (groans) ...so important. Ohhhh God, it's so important! (groans) Vital, really!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Is it about Yugi? Is he okay? Did he cheer for me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Gimme a sec. (exhales and groans) Okay. (groans) There's only a ten-minute wait for the [https://yugioh.fandom.com/wiki/Battle_Ox Battle Ox] bumper cars!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Grandpa, I'm here to duel, not to ride stuff."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Okay, but your last duel involved riding the ferris wheel, and I...may have gotten jealous and bought an all-day"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "[https://en.wikipedia.org/wiki/Virtual_queue_systems_at_Disney_Parks FastPass] for the entire park."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Grandpa, if my boyfriend Yugi - who is totally my boyfriend - won't be here to cheer me on, the least you can do is be there in his place."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Alright, I suppose. But if we get back and the wait time is thirty minutes or more, I'm going to throw such a tantrum all the way home."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Cut to Roland with a microphone in the Kaiba Dome."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Ladies and gentlemen! Are you ready...to be severely underwheeeeeeeeeeeelmed? Our semi-final matchup sees Ziegfried von Schroeder taking on Balfry Ginger IN SPACE!"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Zigfried vs. Balfry Ginger   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Sounds cool, right? Well you won't get to see any of it. And Rebecca Hawkins is up against Leon Wilson!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "They're dueling in the miniature town that Seto Kaiba had built so he could feel as big as his ego!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Cut to Kaiba sulking in his office watching."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Honestly, it should've been way smaller. Like matchbox sized."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Back to Roland in the Kaiba Dome."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "One more announcement. Could the owner of a small old man who wouldn't stop talking about kids these days and their Gwen Stefani and their iPods and their social medias and their"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "seat belts, please come collect him at the park entrance. Thank you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Yugi and his friends meet up outside the Kaiba Dome by a statue of Blue-Eyes White Dragon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You guys see him anywhere?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I don't see anyone."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Oh my God, you guys. Don't look now, but there's a dragon right behind you. (referring to the statue) No sudden movements."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Téa points to a scroll hanging from the statue's hand."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hey, what's that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I said no sudden movements, Téa!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Yugi takes the scroll and unravels it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It looks like some kind of scroll."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Guys, you're moving so suddenly! Stop it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It's a souvenir map of Kaiba Land!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "The map shows plain boxes with a red X over one of them."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I love how detailed it is. Look. You can go to the blue square, or the other blue square."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Wait, look! I just noticed that that one square... (points to the red X) ...is slightly different than the others. That must be where the restrooms are."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Or, more likely, where my grandpa is."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Either way I'm gonna take a s**t when we get there."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Cut to the miniature town where Leon and Rebecca are preparing to duel, as a group of kids cheer."
+    },
+    {
+      "type": "talk",
+      "speaker": "Luke",
+      "text": "Go Leon! Show her who the real child is in this children's card game!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Another kid that looks suspiciously like [https://en.wikipedia.org/wiki/Naruto another Shonen protagonist], and sounds like"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "[https://abridgedseries.fandom.com/wiki/Ninjabridge_(LittleKuriboh) another abridged version of said protagonist], cheers."
+    },
+    {
+      "type": "talk",
+      "speaker": "Anime Kid",
+      "text": "JUMP-ERE! DANTE BIO, REBECCA-SAMA-SENPAI-SANSABA!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "First I'll summon-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Anime Kid",
+      "text": "KUN!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Pause."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "First I'll summon my [https://yugioh.fandom.com/wiki/Forest_Wolf Forest Volf] in Attack mode."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "How cute! Just like Little Red Riding Hood! (Forest Wolf howls as it eats Rebecca's [https://yugioh.fandom.com/wiki/Fire_Princess Fire Princess], making a cartoon chomping sound"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "play.) WHAT THE HECK!?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "On the internet we call that vore, sweetie."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Well I call it gross!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Oh my-! Zen you are definitely not going to like my [https://yugioh.fandom.com/wiki/Gingerbread_House Gingerbread House] card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Leon activates his Gingerbread House Continuous Spell Card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Why? Is it gonna eat me? (The Gingerbread House then suddenly sticks its long purple tongue out from its mouth and toward Rebecca, as gross tongue licking noises can be heard.) OH"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "MY GOSH IT'S GONNA EAT ME!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Nope. (giggles) Just your [https://yugioh.fandom.com/wiki/Luster_Dragon Luster Dragon]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "(Gingerbread House uses its tongue to grab Rebecca's Luster Dragon, and then spits out a bigger, rounder version of it, making the Yoshi spitting sound effect from"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "[https://en.wikipedia.org/wiki/Super_Mario_World Super Mario World] play.) And then it will spit him out again!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "And that would be inflation."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Stop describing the kinks in my duel, Grandpa!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Cut to Arthur with the kids, looking in awe."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "I'm just trying to educate the other children, dear."
+    },
+    {
+      "type": "talk",
+      "speaker": "Anime Kid",
+      "text": "AWAKENING-NOJITSU!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Cut to Yugi and his friends outside a Chinese restraurant."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "According to the map, Grandpa should be right in here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I'm gonna order da gabagool!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Joey, this is a Chinese restaurant."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "And I'm sayin' they better have gabagool."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Yugi reaches for the doors and opens them."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Grandpa? If you've racked up another huge lunch bill like at the Sizzler last time, I'm not paying for it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "[https://www.urbandictionary.com/define.php?term=dag+yo Dag, yo]! This is one classy joint!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Guys, don't look now, but there's another dragon. (referring to the dragon statue on the ceiling) So don't make any sudden-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Grandpa, in Chinese garb, then strikes a gong with a mallet, introducing Vivian Wong. As she spins, the Spin Jump sound from Super Mario World plays."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Introducing her leggy loveliness: Miss Vivian Wong!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "Yugiiiiii-! So glad you could drop by!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey, Téa. Would you say that luring me to a restaurant by kidnapping my grandpa is a red flag?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "That's a pretty big one, gotta say."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "I wasn't kidnapped! I was just very horny! Allow me to flash back as far as my memory will allow me. Which, at my age, is about two hours ago."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Arthur in the hospital lobby.",
+      "text": "Flashback to Arthur in the hospital as he walks out of Solomon's room."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Yap yap yap - I swear he never stops going on. (Vivian then enters from the left and stands by the door.) \"Oh, I'm hurt! Oh, boo-hoo!\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "I was still in agony from the mortal wound I had suffered... (Cut to closeup of Vivian's feet as she walks into the room.) When suddenly I heard the sweetest sound."
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "Hey, old-timer! Where does it hurt?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Ohhh. [https://en.wikipedia.org/wiki/My_Neck,_My_Back_(Lick_It) My neck, my back, my tushy, and my]- (It is implied that Vivian strikes Solomon.) CRAAAACK!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "Solomon blinks repeatedly in surprise."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "And just like that, I felt slightly less constant pain than usual."
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "Let's say you and me get out of here and make our lives your grandson's problem."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "YOU HAD ME AT GRANDSON'S PROBLEM."
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "Well it was the last thing I said."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Come again?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "Back to present."
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "Forgive me, Yugi-! But there are only so many ways a girl can get a guy's attention."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Okay, I know in the manga I put my life in danger to get Yugi's other half to notice me, but this is not it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "When Duke Devlin thinks you've gone too far, you've gone too far!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "I may have been eliminated from this trivial tournament. But the real prize is still up for grabs. Yugi, I'm challenging you to a children's card game...for adults."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "No way, man! Adults only children's card games are forbidden!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "What do I do? On the one hand, this seems like another red flag. On the other, I just can't say no to a duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "Yami's spirit then appears beside Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi, what have I told you? The only response to a woman showing interest in you is to send all of her monsters to the God damn Graveyard!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh, would you duel her for me? You are the one that wears the pants in this partnership."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "We both wear the same pair of pants, Yugi. I just fill them out nicer."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Trust me, I notice."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "Yugi and Yami switch places as the 4Kids Yu-Gi-Oh! theme song plays."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yu-Gi-Ohhhhhhhhhhh-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "The music then abruptly stops as it cuts to Yami physically standing around Joey, Téa, and Tristan."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "-ohhhhhhhhhhhhhh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You transformed already, man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, sorry! I was miles away. Here I come, Vivian! (Yami dramatically leaps up onto a table.) Vivian Wong! Try not to be too intimidated by my crotch as I accept your challenge!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "Téa pops up from the bottom of the screen slobbering."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Humina-humina-humina-humina-hubida-hubida-hablablhablhabhlahh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "Cut to Ziegfried's duel with Balfry, as the latter grovels in defeat."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "In space, no one can hear you scream. But they can hear your Life Point counter dropping to zero. Balfry Ginger has been eliminated by Ziegfried von Schroeder!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "Cut to Kaiba and Mokuba watching the duel from their booth."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "This embiggens my shoulders!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "Cut back to Leon and Rebecca's duel, where we get an [https://tvtropes.org/pmwiki/pmwiki.php/Main/FetishFuel incredibly plot-relevant shot] of"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "[https://yugioh.fandom.com/wiki/Cinderella Cinderella's] feet as Leon equips her with the [https://yugioh.fandom.com/wiki/Glass_Slippers_(anime) Glass Slippers] Equip Spell."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "I equip Cinderella with Glass Slippers! Now Cinderella, hit zem with some bippity-boppity-boo!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "Cinderella kicks off the Glass Slippers, as clips of Peach from Super Smash Bros. play, hitting Rebecca directly with them."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Cinderelli, Cinderelli, night and day it's Cinderelli..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "When it cuts back to Leon, he has [https://yugioh.fandom.com/wiki/Tom_Thumb Tom Thumb] on his field in Defense Position."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Und I follow up by summoning Toon Link to ze field! Not to be mistaken for [https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film) live-action Link, coming soon to a theater"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "near you]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "[https://yugioh.fandom.com/wiki/Ruby_Dragon Ruby Dragon]! Make sure Cinderella gets to the ball! (Rebecca's Ruby Dragon attacks and destroys Cinderella.) The Dragon Ball."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "And I hope your Toon Link is carrying a fairy, cause he's about to KYA his last HIYA!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "Ruby Dragon prepares to attack Tom Thumb, but Leon reveals his facedown [https://yugioh.fandom.com/wiki/Negate_Attack Negate Attack] Trap."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "NEGATE OF THE ATTACK! Have to started to notice a theme with mine deck, little girl?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Preeetty sure we're the same height."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Zat's right! Zey're all stories that have been - or are going to be - adapted into live-action cinema! Haha! I call it my Disney+ deck! Speaking of which, do you know She-Hulk?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Vell now you do. (Leon Normal Summons [https://yugioh.fandom.com/wiki/Globerman Globerman].) She-Hulk!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Okay, but I like all those movies. So none of these jokes are funny to me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "It doesn't have to be funny as long as it leads to my monster destroying your dragon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Globerman",
+      "text": "HULK OVERHEAD SUPLEX!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "Globerman attacks Ruby Dragon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Und you only had to watch like a dozen other tings to understand all of that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "I'm lost. Which one is Henry Cavill playing now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Anime Kid",
+      "text": "SUPERHERO FATIGUE-NO-JITSU!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "Cut back to Yami's duel with Vivian."
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "Hey, Yugi-! Is that a Kuriboh in your pocket, or are you just happy to see me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I think you'll find it's a Kuriboh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "Yami summons Kuriboh to the field."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kuriboh",
+      "text": "Do the la-la-la-la penis joke."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Your successful attempts at flirtation will not succeed, Vivian! My game face is on. I'm afraid when I'm play a card game with someone, it is impossible to arouse me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "Oh, too bad."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Unless I'm playing against a dude, in which case it's super hot for some reason."
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "Oh, I'm afraid I'm all out of dudes. (Vivian summons Dragon Lady.) But I do have my [https://yugioh.fandom.com/wiki/Dragon_Lady Dragon Lady], who gets to attack twice when I halve"
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "her Attack Points! (Dragon Lady attacks and destroys Kuriboh, then attacks Yami directly."
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "As Yami is struck, a stock woman's scream sound effect plays.) Mmmm, I do so love hearing men cry out helplessly."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's not what that was!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "Uhhh...really? Because it sound just like-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Nope! That was the sound of me summoning [https://yugioh.fandom.com/wiki/Big_Shield_Gardna Big Shield Gardna] in Defense mode! (Yami summons Big Shield Gardna.) See? There he is."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "In Defense mode. Game face, baby."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "Cut to Téa, Joey, Tristan, and Duke sitting at a table eating."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Are you and Big Shield Gardna related,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "What? No. Why?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "You know. Téa Gardner, Big Shield Gardna-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "You think his first name is \"Big Shield\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Of course not! \"Shield\" is his middle name. Duh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Duke, can you weigh in on this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "I'm just here for the food."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "Yami Fusion Summons [https://yugioh.fandom.com/wiki/Dark_Paladin Dark Paladin]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Now behold as I fuse my [https://yugioh.fandom.com/wiki/Dark_Magician Dark Magician] and my [https://yugioh.fandom.com/wiki/Buster_Blader Buster Blader] in order to summon the"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "mighty Dark Paladin! The only other time I brought out this monster, it was in order to defeat my all-time rival, Seto Kaiba, in the Battle City tournament semi-finals."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "But I suppose there's no harm in using it to prevent a woman from annoying me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "Oh, Yugi. Fight back all you want. But when I beat you, and I will beat you, you will kneel and agree to serve my wishes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What's gonna do what now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "That's right! Why do you think they call it an adult children's card game? The victory conditions are simple. Lost to me and you will become my love slave."
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "(As she says this, on-screen text appears that reads \"[actual jp yugioh plot point]\".)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You're...actively trying to make me your love slave?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "Yes! It's very sexy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Is it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Vivian Wong",
+      "text": "Mmhmm!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "When it cuts back to Yami, he's switched places with Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You know what? I'm just gonna go make a quick phone call. One sec."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "Cut to some time later, where we see Yugi and the others make it to see the rest of Rebecca's duel, while police sirens and cars driving off can be heard in the background."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "And that's when I called the police on her ass and came over here. How's your duel going?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Well nobody's trying to make me their love slave, thank God."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Right? Isn't that f**ked? It's f**ked, isn't it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "Now with mine [https://yugioh.fandom.com/wiki/100-Year_Awakening Sleeping Beauty] card, I can use her powers in order to take control of your"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "[https://yugioh.fandom.com/wiki/Diamond_Head_Dragon Diamond Head Dragon]! Just like in the movie."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "Leon activates 100-Year Awakening to Special Summon [https://yugioh.fandom.com/wiki/Thorn_Princess Thorn Princess], then targets Rebecca's Diamond Head Dragon with Thorn"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "Princess's effect."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Wait. When did Sleeping Beauty gain the power to control dragons?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "It's in there someone, I assure you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Are you thinking of Maleficent? She turns into a dragon, but she's not-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leon von Schroeder",
+      "text": "HOW DARE YOU EXPLAIN THE PLOT OF A DISNEY MOVIE TO ME WHILE I'M KILLING YOU! Diamond Head Dragon, wipe out her remaining Life Points so she will stop correcting me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "Diamond Head Dragon attacks Rebecca directly, reducing her Life Points to 0."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "REBECCA: (screams)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "YUGI, ARTHUR, JOEY, SOLOMON, and TÉA: REBECCA, NO!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I like The Lion King myself."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I'm proud of you, Rebecca. Normally it's Joey getting this far into the tournament and then totally blowing it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Yugi! I just wanted to make you proud! And also to make out with you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yep, this is exactly how it usually goes with Joey as well."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "[\"He's Got a Kink\" from American Dad plays over the end card. On-screen text reads:]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "Special Thanks to our $50+ Patreon Pledgers!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "* Jack Katz"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "* Chazz Princeton"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "* Molly Franklin"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "* Kuriqa Sukunami"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "* spektralnilpferd"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "* StefanieSunshine"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "* Thalandor46"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "* Wandergirl108"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "* Joe Ferri"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "* Marcus Arata"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "* S.E. Holmes"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cut to Solomon crying in his hospital bed.",
+      "text": "[created by littlekuriboh]"
+    }
+  ]
+}

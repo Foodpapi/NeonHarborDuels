@@ -1,1 +1,1085 @@
-{"id": "1_96", "machine": 1, "episode": 96, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Showdown in the Shadows, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 96. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Showdown in the Shadows, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Showdown in the Shadows, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_96",
+  "machine": 1,
+  "episode": 96,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Showdown in the Shadows, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 46,
+  "abridgedTitle": "Melvin'd",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(\"Through the Fire and Flames\" by Dragonforce plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Captions",
+      "text": "LittleKuriboh Presents"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "In Association With Kroooze"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "A LittleKuriboh Production"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Yu-Gi-Oh! the abridged series"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Episode 46 - \"Melvin'd\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Opening sequences are done by image splicing and artwork by Kirbopher)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to Florence on the left and Melvin on the right battling with light sabers (Note: Melvin's lightsaber comes out of the Millennium Rod while Florence has a normal lightsaber)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "on top of the blimp. After several clashes, cuts to dramatic close-up of Melvin and Florence's faces during a stalemate clash)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "You can't win, Melvin. If you strike me down I shall become more powerful than you can possibly imagine."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Bullcrap. If I strike you down you'll be as dead as Naruto the Abridged Series."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Yes, but with me gone, you'll have my fangirls to deal with."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Perhaps we should settle things a little more traditionally. With a children's card game!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut back to normal Yu-Gi-Oh! scene footage instead of spliced images and digital drawings)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "But not just ANY children's card game. A shadow children's card game! Ahahahahaha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "God, is that really how I used to talk back in season one? I must've sounded like a total wanker."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(Appearing to Florence's right as a ghost) Yes, you did, you sounded exactly like a wanker."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "I was being rhetorical, Marik."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "A rhetorical WANKER!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "But before we begin this duel to the death, I have just one question. Could I get a hug?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "I'm not going to hug you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Maybe we should hug him, Bakura. I mean, he seems like an okay guy."
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Yami Marik vs. Bakura   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Marik, that's your evil alter ego. He killed your father and made your life a living hell, remember?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Huuuug?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I still think you should hug him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "I'MN NOT BLOODY HUGGING HIM!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Fine! DON'T hug me! It makes little difference. Once I beat you, your show will be canceled faster than you can say \"created by Joss Whedon\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "I'll be DAMNED if this show is going to be canceled before I get the screentime I was promised in my bloody contract!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Then face me, Florence, and suffer the wrath of the Egyptian Gods! Gahahahahahahahaha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Oh, I get it. He was implying that you wanted me to sleep with you. Ha! That IS pretty funny! After all, I'm waaay out of your league."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Sod off, Marik!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to inside the Millennium Puzzle)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi, what are you doing in my soul room?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I got bored, came to visit. Hey, do you have Nintendo in here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Um, Yugi, this room is the manifestation of my inner turmoil. My eternal quest to unravel the truth behind my mysterious past—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "So, what? You don't have Nintendo?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No, Yugi. I don't have Nintendo."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Your soul is LAME!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Back on top of the blimp with Florence, Melvin and Marik)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I don't know why you're so hellbent on saving your series, Florence. After all, you could always go be on that spin-off show. What was it called again? Zorc and Pals?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Yes, well, I'm afraid that show was already canceled a few months back."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "What happened to Zorc?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "He got himself a job on a new series: The Suite Life of Zorc and Cody."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to original digital images and image splicing by Kirbopher for several sequences)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Opening sequence of \"The Suite Life of Zorc and Cody\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mr. Moseby",
+      "text": "Well, it seems our hotel is being visited by a very special VIP guest. Zack, Cody, I want you both on your best behavior."
+    },
+    {
+      "type": "talk",
+      "speaker": "Cody",
+      "text": "Don't worry, Mr. Moseby! We promise we won't do anything baaaaaad!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zorc",
+      "text": "That's right! We'll be good little boys!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cody",
+      "text": "Come on, Zorc! Let's go play a practical joke on that VIP guest Mr. Moseby was talking about!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zorc",
+      "text": "Hooray! I love practical jokes!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cody",
+      "text": "Okay! When he comes around the corner, we jump out and scare him!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zorc",
+      "text": "Got it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cody",
+      "text": "Wait for it... NOW!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Zorc breathes fire on the guest with his dragon head)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Guest",
+      "text": "Oh, my God, I'm burning! Ahhh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zorc",
+      "text": "Hooray! I love practical jokes!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cody",
+      "text": "Holy [bleep]! I think he's dead..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zorc",
+      "text": "(voiceover) Stay tuned for our cameo on Hannah Montana!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to Hannah Montana. Zorc has stepped on Hannah)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Cody",
+      "text": "Holy [bleep]! I think she's dead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Change back to normal scenes; cut to top of the blimp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Hey, hey, Bakura, guess who I am. (in an annoying and stereotypical ghostly tone) Ooh, Bakura, you must believe in the Heart of the Cards because I am the Pharaoh! Ooh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Yes, Marik. Very amusing..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(still in stereotypical tone) Ooh! Yugi, you must summon the Celtic Guardian! The fate of the world depends on it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Thank you Marik, that's quite enough alre—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(still annoyingly) The Celtic Guardian, Yugi! It is your destiny!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Uh, sometimes I wonder which Marik I despise more..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Hug?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "NO HUG!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(still being stupid) Yugi, you should totally hug him!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "SHUT UP!! BOTH OF YOU, PLEASE, JUST SHUT UP!!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "TÉA: Yugi, I just woke up in Bakura's room and he—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Whoa, whoa, back up! You were sleeping in BAKURA'S room? And, here I thought you had CLASS, Téa! (cough-laugh) Actually that's a lie, I never thought that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yugi, this is SERIOUS! Bakura's MISSING!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "And you woke me up because...?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "It means his room is free! We can totally party in there!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Damn skippy, we can!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "(On top of the blimp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "And now, Mega Ultra Chicken, ARISE from your grave!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Stay on target!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Oh, bollocks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Stay on target!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "I believe we're royally screwed."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "STAY ON FRIGGIN' TARGET!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "What could I possibly use to defeat an Egyptian God card?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(once again in a stereotypical ghostly tone) Ooh! The Celtic Guardian, Yugi! Ooh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "(yelling) I DON'T HAVE THE BLOODY CELTIC GUARDIAN! HOW THE BLOODY HELL AM I SUPPOSED TO USE A BLOODY CARD I DON'T BLOODY HAVE?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "AND EVEN IF I DID BLOODY HAVE IT, HOW WOULD IT WORK AGAINST A BLOODY EGYPTIAN GOD?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(still in stereotypical ghostly voice) Because the fate of the world depends on it, [https://www.urbandictionary.com/define.php?term=Aibou Aibou]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "What the bloody hell does \"aibou\" mean?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "[http://seventh-star.net/wikific/Puzzleshipping I think it's Japanese for \"Gay\"]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "If you're done fighting with your girlfriend, we have a card game to finish."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "He's not my girlfriend!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "You tell him, honey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Now I shall use Mega-Ultra Chicken's secret ability that I just this second made up to convert my Life Points into Attack Points, merging me with the beast itself!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Prepare yourselves to become part of Internet obscurity! Say hi to [http://knowyourmeme.com/memes/im-the-juggernaut-bitch the Juggernaut] from me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Don't worry, Bakura! This is the part where Yugi shows up and saves everybody from certain damnation! ...Any minute now."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "(Cut to inside the blimp, where Yugi and the main cast are having a party in Bakura's room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "JOEY AND TRISTAN: PARTY TIME!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You know, Téa, I can't help but think I should be doing something very important right now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yeah, it's called making out, preferably with me."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "(Back on top of the blimp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Huh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "So much for that. Still, it was a good show while it lasted. Remember that one time when I said \"I don't care\"? HILARIOUS!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Yeah. I suppose there's only one thing left to do."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Right."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "(Music for the song, \"Stand by Me\" begins)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Do-do-do do. Do-do-do do. Do-do-do do. Do-do-do do. Do-do-do do. Do-do-do do. Do-do-do do. Do-do-do do. (continues)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(singing lyrics to the song)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "When the night has come, and the land is dark,"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "And the mo-oo-on is the only light we'll see-ee."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "No, I won't be afraid, no, I-I-I wo-on't be afraid,"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "Just so lo-oo-ong as you sta-and, stand by me."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "And Bakura, Bakura, stand, by me."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "Oh, sta-aa-and, by me."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "Oh oh, stand by me, stand by me..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "(Melvin has Mega-Ultra Chicken destroy Florence and Marik while they sing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Hear that, Florence? That's the sound of the fourth wall, collapsing! Any final remarks before your series concludes?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Just the one. Tell my fangirls, I love them. (vaporizes)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Ahahahahaha! Hey, LittleKuriboh, where's the new episode? Ahahahahahahahahaha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "(Back inside the blimp; Ghost Nappa is playing in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Téa, did you hear something just now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "The only thing I can hear is the sound of you NOT making out with me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I don't know, it sounded kinda like our show being—"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "(Yugi is cut off by the screen and sound becoming nothing but static)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "(Credits appear and scroll, while Marik continues singing \"Stand By Me\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "{| class=\"mw-collapsible mw-collapsed wikitable\" style=\"margin-left:auto; margin-right:auto;\" width=\"66%\""
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "!Show Entire Credits"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "|-"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "| Thankyou for watching"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "Yu-Gi-Oh! the abridged series"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "Starring"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "[in order of appearance]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "LittleKuriboh .......... Yugi Muto"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "LittleKuriboh .......... Joey Wheeler"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "LittleKuriboh .......... Tristan Taylor"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "LittleKuriboh .......... Téa Gardner"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "LittleKuriboh .......... Seto Kaiba"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "LittleKuriboh .......... Grandpa"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "LittleKuriboh .......... Yami"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "LittleKuriboh .......... Mokuba"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "LittleKuriboh .......... Pegasus"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "LittleKuriboh .......... Bakura"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "LittleKuriboh .......... Rex Raptor"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "LittleKuriboh .......... Weevil Underwood"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "LittleKuriboh .......... Serenity"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "LittleKuriboh .......... Hair Guy"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "LittleKuriboh .......... Mai Valentine"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "LittleKuriboh .......... Bee Kid"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "LittleKuriboh .......... Mako Tsunami"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Inside the blimp, in Yugi's room)",
+      "text": "LittleKuriboh .......... Pink Shirt Kid"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... PaniK"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Florence"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Zorc"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Croquet"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Bandit Keith"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Zombie Boy"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Sid"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Zygor"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Para & Dox"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Shadi"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "Safty .......... Rebecca Hawkins"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Professor Hawkins"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Duke Devlin"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Marik Ishtar"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Odion"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Ishizu"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Johnny Steps"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... \"Steve\""
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Espa Roba"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Steve Arkana"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Steve the Mime"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... The Moonsteves"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Jean-Claude Magnum"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Hans & Gruber"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "Zack & Cody .......... Themselves"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "Takahata101 .......... Ghost Nappa"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "somatosensation.......... Veronica Ishtar"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Hank Ishtar"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "LittleKuriboh .......... Melvin"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "Linkara .......... Merchant"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "Kirbopher .......... ?????"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "GanXingba .......... ?????"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "MasakoX .......... ?????"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "KaiserNeko .......... ?????"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "Lanipator .......... ?????"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "Takahata101 .......... ?????"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "|}"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "If the sky that we look upon, should tumble and fall, and the mounta-aa-ins should crumble to the sea."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I won't cry, I won't cry, no, I won't shed a tear, just as lo-oo-ong, as you sta-aand, stand by me. And Bakura, Bakura, stand, by me. Oh, stand, by me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Woah oh, stand, stand by me, stand by me."
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "(Lyrics switch to \"Beautiful Girls\" by Sean Kingston)"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "You're way too beautiful, girls. That's why it'll never work, You'll have me suicidal, suicidal..."
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "(Cut from black screen to mysterious base. Clips from Sonic X and other 4Kids shows are shown on the screens around him.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "(voiced by [http://www.youtube.com/kirbopher15 Kirbopher]) Gentlemen, everything is going forward as planned. Now that Yu-Gi-Oh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Abridged has been canceled, we can proceed with phase two: the complete and total domination of the world-wide media network by 4Kids Entertainment!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "But first, we must decide how to deal with Yugi and his friends."
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "(Each member of the Big Five is shown on each of the five screens in front of him.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "(voiced by [http://youtube.com/ganxingba GanXingba]) Death by drowning!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nezbitt",
+      "text": "(voiced by [http://www.youtube.com/masakox MasakoX]) Death by robots!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnson",
+      "text": "(voiced by [http://www.youtube.com/kaiserneko Kaiser Neko]) Death by justice!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leichter",
+      "text": "(voiced by [http://www.youtube.com/lanipator Lanipator]) Death by bad publicity!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "(voiced by [http://www.youtube.com/takahata101 Takahata 101]) Death by penguins!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Hmm... All of these are very good ideas, good ideas indeed, except for yours, Crump; that was dumb, and so are you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "Oow."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "But I have something even better in mind. Heheheh, who is the green-haired rich spoiled brat screwing the rules now, Seto? Heheheheh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Big Five",
+      "text": "Hahahahahahahaha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "HAHAHAHAHAHAHAHAHAHA!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "Penguins..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[see you in season three]"
+    },
+    {
+      "type": "talk",
+      "speaker": "LittleKuriboh .......... Kaiba's \"Ghost\"",
+      "text": "2x24"
+    }
+  ]
+}

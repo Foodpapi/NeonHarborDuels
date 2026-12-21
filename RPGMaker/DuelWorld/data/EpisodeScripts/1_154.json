@@ -1,1 +1,1041 @@
-{"id": "1_154", "machine": 1, "episode": 154, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "My Freaky Valentine – Part 3", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 154. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"My Freaky Valentine – Part 3\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "My Freaky Valentine – Part 3"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_154",
+  "machine": 1,
+  "episode": 154,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "My Freaky Valentine – Part 3",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 70,
+  "abridgedTitle": "A Convenient Truth",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Thanks for putting down Pokémon GO for two seconds to watch this video."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Pegasus' private compound; Yami and co. walk into a room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(SexyBack plays in background) Here it is, guys. I seduced the computer into telling me where Pegasus is. This room is the only place he could possibly be."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "She didn't give you any nasty STD drives, did she? Eh? Get it? Computers?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Leave the bad sex jokes to the professionals, Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "So how do we get in?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Simple. Pegasus sent me this card in the mail. Now stand back and let the King of Doors handle this. Boo-yah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(swipes the card into the scanner, but it fails to work) Hang on, let me try again. Boo-yah! (tries again, with the same result) Hmm... it appears my boo-yah'ing has no effect."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, try flipping the card a different way and then swipe it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I got this, Joey. Boo-yah! (swipes the card, but it fails)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You just swiped it the same way as before."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No, I didn't. Boo-yah! (swipes the card; nothing happens)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Again, you just did it again, the same way as before..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(ignores Joey and swipes the card to no effect) Boo-yah! Maybe if I try whispering it. (whispers) Boo-yah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to other side of the door)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: Try wrapping it in a plastic bag and then swipe it. That always works."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "We don't have one of those, Téa!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TRISTAN: I do!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I don't. Boo-yah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut back to Yami and co.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Look, just let someone else try it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, yeah, I'm sure that when YOU try to do what I'm doing, that will (rolls his eyes) magically fix it. That makes sense."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Well, there's no need to be sarcastic, I was trying to--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(swipes the card and fails once again) Boo-yah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Try believing in the heart of the cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(everyone laughs)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(opening sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Tristan successfully opens the door.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Boo-yah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nice one, Tristan. How'd you get the door open?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "He must have used some manner of dark sorcery."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "No, I just flipped the card the other way."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Quiet, you sorcerer!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(lights turn on, revealing various Duel Monsters decorations)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "WEEVIL: Whoa! This place rules! Heheheh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Yeah. Uhuhuh. We could film a crappy '90s music video here. (with Weevil) Breakin' the law, breakin' the law! Breakin' the law, breakin' the law!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(everyone glances at Kaiba)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Don't look at me; I didn't bring them."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(a hologram of Pegasus appears)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Help me, Obi-Wan Kenobi-boy. You're my only hope."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Pegasus!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No, it's just a hologram."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Impossible! He can't just Summon himself to the field; it's not even his turn yet! Disqualification!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "If you're seeing this, Yugi-boy, it means I'm either dead, leaving behind a very fabulous-looking corpse, or my soul has been captured by the leader of the Orichalcos."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "The leader of the Orichalcos, huh? That guy sure is mysterious."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I wonder who he is?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Who cares, Yugi?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "He's the one who has been orchestrating all these monster attacks across the world. I first learned of him when he tried to take over my company."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Interesting. Someone tried to take over KaibaCorp, too. Fascinating."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Whoever he is, he must be made to pay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "WHO CARES, YUGI?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "His name is Dartz, and he plans to amass enough souls to summon the Great Leviathan and lay waste to all mankind."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Wow, Dartz. This guy sure is a piece of work. I care a lot about all of this information."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Huh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "WHO CARES, YUGI?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "The only way to defeat him is with a special card that I've hidden somewhere in this room. Think strategically, though. Where can one find an extra card?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, that's obviously Pot of Greed over there."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "How can you be so sure? Nobody even knows what Pot of Greed does!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And neither do I. But I can tell it's that one because it's animated differently than the rest of the stuff in here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Tristan finds the card in the Pot of Greed replica)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "That's weird. It's just a blank card with nothing on it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Maybe it had something very kinky on it and 4Kids had to censor it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Speaking of kinky stuff, I'm just glad this Pegasus hologram can't flirt with me like the real one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "I also hid a special surprise for Kaiba-boy somewhere on my person. If he wants it, he has to come get it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I hope it's another rare card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "No, it's my di-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Kaiba and Mokuba abruptly leave on their Blue-Eyes White Dragon jet)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Wow, he did not wanna stick around."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "You think he's going to get Pegasus' special surprise?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'll leave that up to the fanfic authors."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "So that's settled, right? We have to find Dartz."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Maybe we should check a British pub. They're always playing darts in those things."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hold up, ya'll! Rebecca's grandfather Professor Hawkins was conveniently studying ancient Atlantis right before all this bru-ha-ha. We should go visit him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Guys, my joke about pubs."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "But how are we supposed to find him? He could be literally anywhere."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's okay. I randomly know his home address."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "See, 'cause it's funny 'cause \"darts\"-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And he just happens to live a few hours away in a mansion in a desert."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's also a game you play--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "A lot of convenient shit just happened real fast."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's season 4. You get used to it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "--in a pub."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to desert; Mai is enraged at Rafael and Valon)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "What the hell were you thinking?! I had Wheeler right where I wanted him and you interfered!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Back off, lady. He saved your soul and this is how you repay him?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Nah, mate, it's fine. I can stand up for meself... (stands up, then falls) I guess I can't stand up for meself."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "From now on, both of you, stay out of my way!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "You have no idea of the danger you're in."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Okay, I'm back up. (rises, then falls)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "That dragon Wheeler Summoned? It's an ancient monster that can only be controlled by a chosen Duelist."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "(struggling to stand up) Hang a tick, let me--waugh! (falls) Never mind."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Are you serious? It's a trading card! There's no destiny involved! It's about who's stronger! Any man can wave that fancy dragon card around and act tough!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "Not all men."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(beat; Mai angrily drives off and Valon succeeds in standing up)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "I can see why you like her, Valon. She's as wild as she is determined."
+    },
+    {
+      "type": "talk",
+      "speaker": "Valon",
+      "text": "Yeah, and she's got a nice bum."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "That, too."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Valon falls down again)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Rebecca riding her horse)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Whoa, Copernicus! I sure love living in the middle of the desert with my stuffy old grandpa who spends all his time reading books."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Maybe one day, I'll know what it's like to have an actual friend! (giggles) I wonder what important research my grandpa's doing today?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Arthur doing research in his office)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Eureka! This proves my theory! Magnifying glasses make stuff look bigger! Now where's that copy of Giant Gozongas Monthly?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Life couldn't be more peaceful."
+    },
+    {
+      "type": "talk",
+      "speaker": "Bikers",
+      "text": "(from overhead) We're bikers. We're bikers. We're bikers. We're bikers. And occasionally we fly helicopters and kidnap old men, but mostly we're bikers."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "That must be one of those black government helicopters my grandpa is always posting about on the Internet... only painted white!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Unhand me, you monsters! (cut to Arthur being kidnapped by the bikers) I'll write a highly unfavorable research paper about you! With inconclusive findings!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Biker 1",
+      "text": "This guy makes me sick. I bet he hasn't ridden a motorcycle in his life!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Biker 2",
+      "text": "Yeah, he probably drives a Vespa."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(all bikers laugh)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Biker 3",
+      "text": "Good one, Todd."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(all bikers climb into the helicopter with Arthur in tow; one of them slams the helicopter door shut)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "No! Grandpa! Ride like the wind, Copernicus! (rides toward the helicopter, but the Hawkins mansion explodes behind her, knocking her forward) Great. Our house burned down again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "And this time, I can't blame it on my evil teddy bear. At least my parents weren't in there this time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(evening; Yugi and co. arrive at the burned down mansion)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, my God! What happened here? Rebecca? Rebecca, where are you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, you were right in front of me the whole time; seriously, how the f*ck did I not see you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Yugi, my grandpa... he... (cries, running into Yugi and hugging him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "There, there, Rebecca. Let me guess, your grandpa tried updating his iPhone and somehow managed to burn the house down. My grandpa does that all the time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "No, Yugi. He was kidnapped, by bikers! I was riding my horse, Copernicus--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Copernicus? As in the guy who discovered the sun was the real center of the solar system?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Yes, he loves sugar cubes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "The horse or the guy?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "My grandpa, Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Your grandpa loves sugar cubes? Kind of random information to be giving me right now, Rebecca, but uh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "He's been kidnapped! You have to help! I don't know what to do without him! (cries into Yugi's chest)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I feel like I should be concerned, but I just can't stop thinking about how Copernicus is a stupid name for a horse."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Rebecca's trailer)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Is this some sort of ancient device your grandfather was studying?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "That's a kettle."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Ke-ttle. We can learn so much from our ancestors."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You guys, Dartz must have kidnapped the professor for some reason."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "But, why?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yeah, if they wanted him, they could have challenged him to a Duel and taken his soul."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Oh, my grandpa doesn't have time for children's card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(with eyes glowing red) The f*ck you say?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "I think they were after this. (reveals her Orichalcos stone necklace)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "The Orichalcos stone."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "I turned it into a cute necklace to remember you, my love."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You know that thing takes people's souls and I found it on a dead guy, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "(gives the necklace to Yugi) That just makes it more romantic!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(beat)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(off-screen) Who wants food?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Duke cooking pasta for dinner)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(singing to the tune of SexyBack)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "I'm making us a snack. Yeah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "That Guy Fieri don't know how to act."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "I'm just so concerned, Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I know. Tristan's voice IS weird, but you get used to it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "The people who took my grandpa... they left this note. (hands a card to Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It says they've got your grandfather hostage in Death Valley."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Death Valley? That's like a half hour away!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "How very convenient. I love Season 4."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "But Yugi, how are you going to stop them?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Don't worry, Rebecca. I have a very particular set of skills. Skills I have acquired over a very long career."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Skills that allow me to activate Polymerization and fuse two monsters in order to Summon Gaia the Dragon Champion. I will find the people who took your grandpa."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "And I will beat them in a card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "You can take Copernicus."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Okay, but I refuse to call him that. (cut to Yugi approaching Copernicus) Okay... horse. Time to rescue a guy I interacted with a few times."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, Yugi. You should let me take over while we ride the horse."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "And why would I let you have the big heroic moment?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Come on, just while you're getting on. You're way too short to do it by yourself."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Fine. But you better let me take over again after we get up there. (gives control of his body to Yami as he gets on Copernicus)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Psyche, Yugi! (Passionate Duelists plays as he takes over Yugi's body) Giddy-up, hyah, hyah! (rides off) That was acting, children! Bravo for me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh-nyeh-nyeh! Nyeh-nyeh-nyeh-nyeh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What is it, boy?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Rebecca's grandfather is in trouble?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh-nyeh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "And Yugi went to go rescue him?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh-nyeh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Wait, who's that? (cut to Arthur limping back to camp) It's the Professor! And he's conveniently escaped! (Joey attacks Arthur) No! Bad Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Put down that nice professor of archaeology! (sternly) Drop him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "According to my research, I'm in a crapload of pain."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "(cut to Yami riding on Copernicus)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(telepathically) Hey, Pharaoh. I just wanted you to know, before we Duel the pants off this guy, I'm really happy to call you my partner."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(telepathically) Same, Yugi. You know what they say: (singing) You've got a friend in me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(joins in) You've got a friend in me. You've got troubles, and..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(both struggle to sing the rest of the song, before ending with, \"You've got a friend in me\".) Well, we really didn't know that song as well as we thought we did, did we Pharaoh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, I've never even heard the song. I just started singing it."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "(ending; \"The Real Folk Blues\" from Cowboy Bebop plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[See ya, duelist cowboy...]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "(stinger; cut to Rebecca's trailer; Joey is eating from the fridge)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Okay, who let the dog in the fridge again? (Joey turns around, with several sausage links in his mouth; Tristan kicks Joey) Bad Joey! I'm a responsible pet owner."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[Thanks to our $50+ tier Patreon pledgers]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "Robert Roosingh"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "rukatofan"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "fedexfan1993"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "Damian Horsely"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "Charles Dooley"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "Vicky Emm"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "Ben Barker"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "Chandra"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "wandergirl108"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "Victor Dettlaff"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "James Smith"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "obeymyshinyrod"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "Luke Vermulm"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "[You can help us make more content at"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "www.patreon.com/littlekuriboh"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "or by continuing to be awesome!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "Thanks!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut outside)",
+      "text": "4x07"
+    }
+  ]
+}

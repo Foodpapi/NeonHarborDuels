@@ -1,1 +1,1091 @@
-{"id": "1_143", "machine": 1, "episode": 143, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "One for the Road", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 143. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"One for the Road\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "One for the Road"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_143",
+  "machine": 1,
+  "episode": 143,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "One for the Road",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 62,
+  "abridgedTitle": "Winged Dragon of Rawr!",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "Previously..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TRISTAN: (voiceover) Previously, on Drooling Monsters..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(voiceover) DUEL Monsters, ya nimrod!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I'm back, baby!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, it looks like Marik isn't Marik anymore! He's actually Marik!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I can't see sh**, but it sounds very confusing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "So wait, is that the evil Marik, or the EVIL Marik?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "The evil Marik."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Oh, now I'm up to speed."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(as an eye) Enough of this! Marik, I command you to win this game and take the Pharaoh's power into your hands! Then we will rule the world together."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "But you're just an eyeball now. How're you going to rule anything?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I will... blink at things. Angrily, until they submit."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "No! I'm through with people telling me what to do! From now on, the only person who tells me what to do is me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "But— that's exactly who I am!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "There's only room for ONE Marik Ishtar on this planet... (his hand moves to his Duel Disk in order to surrender the Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(over Marik's speech) Wait—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "...and it's not the Marik Ishtar that's not me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(over Marik's speech) Wait-wait-wait-wait-wait-wait-aaaahhhhh! (his eye vanishes with a pop)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yugi's spirit is freed and falls to the ground)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Woooh... Hey, my crotch is back!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Good to know, Yugi. It looks like Marik's evil half didn't stand a ghost... of a chance!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "That... joke doesn't really work in this context, Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "F**k you, it was funny!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(opening sequence; title reads Yu-Gi-Oh! the ruined series)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "GRUBER: (offscreen except for his hand, which he raises to declare the duel over) Marik Ishtar has surrendered! Yugi Muto is ze winner of the Battle City Tournament!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, piss on that!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "If you'll all excuse me, I have prepared a list of people to thank who got me this far. (clears his throat) Me? There we go!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Piss on you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yug! You won! Just like you did in the last tournament and every similar encounter up to now!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: What an unpredictable adventure full of twists and turns!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I liked the part when we stood nearby and watched the important thing happen!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Piss on all you guys! This was supposed to be MY tournament! I spent, like, five hours arranging it! Five. Whole. Hours."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, man, it looks like Kaiba's got a severe case of butthurt. Somebody call the wambulance!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Nobody call the wambulance!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Hello, wambulance? My brother's butt is hurting!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba, hang up that phone!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(offscreen) But bro, your butt!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I won't let my tournament end on such a mushy, positive note."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'm going to do something so horrible, that it will steal all the attention from you guys and put it right back where it belongs: with Seto Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What are you going to do, blow up the island and kill everybody?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Nnnnooooo....?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You sound like you're going to do that now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "C'mooooon, are you kiddiiiing? C'moooooon, who do you take me fooor? C'moooooon! (to Mokuba) Mokuba, ready the thermal charges."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "'Kay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Here, Pharaoh. I bestow unto you the last of the Egyptian God cards: The Winged Dragon of R—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(upon taking the card) I thought it was called \"Mega Ultra Chicken\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Oh, that's right. I guess I forgot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That is inexcusable. You should be ashamed of yourself."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I mean, it's just a trading card..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Stop ruining Yu-Gi-Oh!, Marik!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Pharaoh, it is now time for me to reveal the secret that I've been holding my entire life! Take a look at thi—! (He tries to take off his shirt, but fails halfway through."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "He tries again two more times, but fails) God damn it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That is very impressive, yes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "No not this, I'm trying to... (tries taking his shirt off again and again) Frig! Damn it! Somebody help, I'm stuck!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm very glad that I could be here for this moment."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Shut up! (tries removing his shirt) Odion, help me get undressed, please!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Would you like your feety pajamas, Master Marik?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "No, I don't want my friggin' feety pajamas!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Odion succeeds in removing Marik's shirt, revealing the tattoo of the Egyptian Gods on Marik's back)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "O.M.E.G.! Baby got back! Big time!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Homina-homina-homina, hoo-wee!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, good, now his pants are coming off too. Great."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Homina-homina-homina... (her eyes roll up)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Behold, Pharaoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm beholding..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "The secrets to unlocking your hidden memories..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Uh-huh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "...is written upon my back!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Please don't turn around."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(revealed to be completely naked; his lower body is blurred off) And now, my debt to you has been repaid!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, my God, a giant cock!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Inscribed upon my back are the answers to the mysteries of life, the universe and everything!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Shame I couldn't read it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It was all written in Egyptian."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "But, you're a Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "But I don't have my memories, so the whole language thing is kind of a moot point."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I've been carrying this secret on my back for years just waiting for you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, maybe if somebody bothered to write it in English..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "It's supposed to help you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Sorry, but I think I actually know LESS about what I'm supposed to do now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Geez."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Gotta say, it's a pretty sweet tattoo, though."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I know, right? All the dudes love it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What's that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "All the ladies love it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, okay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(offscreen) Uh, Marik, could you put some pants on? (cut to Joey and a moaning Téa) I think Téa is clinically brain-dead right now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Now that Marik's evil half has been sent to the Shadow Realm, all those he has banished are free to return."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Like Mai! And that other guy! What's his name? Barry?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, Barry! Good guy! I'm sure there will be absolutely no negative consequences to this."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(an afterimage of Florence appears behind Yami, laughing evilly) Nope, it's all good in the hood."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Let's go check on Mai!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Bet she's busy macking on some dude! Am I right? Eh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Mai's room on the blimp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, I wasn't right, she's in a coma. Sorry. My bad."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Mai, are you okay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "SERENITY: Joey, she won't wake up! I think she's going to be in a coma forever!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "No! Mai! This can't be happening! I love you! I was gonna spend the rest of my life with you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "(opens an eye) Psych! I'm not really in a coma. (places an arm around Joey) I was just messing with you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Serenity was in on it, too."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "(laughs) You should see the look on your face, big brother!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "(gives Joey a noogie) Tricking people into thinking I'm a brain-dead vegetable for five seconds was hilarious!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I've seen some f**ked up things in my time, but that was the f**kest uppest."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to the kitchen room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What the hell is a \"kitchen room\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the door opens, revealing Bakura eating from the pantry)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I hope they have a bathroom room."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Hello, blokes! I was bloody famished! But this nosh is scrum-diddly-umptious!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Bakura, that food was meant to go to all the starving kids back home!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Oh, bollocks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You monster."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I knew he was evil."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Stop ruining Yu-Gi-Oh!, Bakura!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to the blimp's cockpit)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hans",
+      "text": "Und now, ve vill fly away from ze island at breakneck speed! (flicks the switch, but it fails) Aw, Scheiße."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, why ain't we taking off?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gruber",
+      "text": "Something appears to be wrong with ze engines."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to the engine room with the alarm setting off)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Hey, Mokuba, I'm doing a really hard crossword puzzle. What's an eight-letter word that means \"to deliberately destroy, damage or obstruct, especially for political or military"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "advantage\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Uh...\"sabotage\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Bingo."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(beat)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "You're not really doing a crossword, are you, bro?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No. No, I'm not."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to a helicopter about to take off)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Just think, Joey. If you hadn't passed out, they wouldn't have sent this helicopter to help you, and we would still be stuck on the island."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[actual 4kids dialogue]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(unenthusiastically) Oh, yeah, thank God I was almost brutally murdered. What a relief. That is a huge load off of my mind, thank God that I almost was killed. You suck, Téa."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the helicopter takes off)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I knew Kaiba didn't have the Kuribohs to blow up the island. Deep down inside, he's really just a soft-hearted, sentimental— (several seagulls fly away as the Duel Tower explodes)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That cold-hearted son of a bitch! Next time I see him, he gets a kick in the Kuribohs!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "I wonder if Kaiba's okay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Eh, he's gotta be toast. Goodnight, sweet douchebag. And a flight of Blue-Eyes White Dragons sing thee to thy— Nyeeehhh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Holy crap, it really is a flight of Blue-Eyes White Dragons!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Kaiba laughs as he leaves on his Blue-Eyes White Dragon jet)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Ah, my bad, Kaiba's not dead. Apparently, he survived by hiding inside a Fisher Price toy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What in the flying blue crap is that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It's my own personal Blue-Eyes jet! Jealous, Yugi?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Of your completely ineffectual, impractical, totally-not-aerodynamic-at-all, childish-looking rocket ship? Oh, definitely! You don't look silly, Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba, you like the jet, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(whispering) He's insaaane!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "See? Mokuba's having a good time!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "About that whole \"trying to murder us\" thing..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "[http://knowyourmeme.com/memes/your-argument-is-invalid I have a Blue-Eyes White Dragon jet, your argument is invalid] (flies away while laughing maniacally)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And suddenly, card games on motorcycles don't seem quite so ridiculous."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Kaiba and Mokuba on the jet)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Okay, Mokuba, let's go build Kaiba Land!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Yay! Even though Kaiba Land was already featured in Season One, we're going to go build it! Again, I guess! Yaaaay!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Screw you, continuity!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Domino Pier at sunset; Come Sail Away by Styx plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Pharaoh, I cannot thank you enough for helping my brother."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Yes, apparently, losing that card game made me not insane."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Who needs expensive therapy when you have expensive trading cards?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Thanks to you, Pharaoh, I am now able to go back to my normal life, living underground in the middle of buttf*ck nowhere guarding some dead guy's tomb."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Oh, thank the gods you helped me out."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Try not to go crazy again and kill everybody."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I promise nothing."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You know, I think I'm kinda gonna miss that homicidal maniac."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, I quite enjoyed that one conversation I had with him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "There goes a man with a very sexy midriff."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Learned something about you today, Tristan."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(SexyBack plays in background) I should go, too. This whole experience has given me some ideas. I'm going to host a Dungeon Dice Monsters tournament in Domino City."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "And the winners of each game have to give each other their rarest dice."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "So it's just like Battle City."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "No, it's nothing like that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Only with dice."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Yyyeah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Get out of here, ya hack!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the Ishtars leave on a boat)",
+      "text": "(cut to Joey and Mai)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Mai, don't go!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I have to, Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "But I probably love you and stuff."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Really? Tell me one thing about my character that doesn't involve my breasts."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Well... you've got a great ass."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "(leaves on her car) Bye, Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wait, come back, Mai! Apply the handbrake, ya dumb broad! Man, this is like, the third time a girl has rejected me for insulting her and treating her like a piece of meat."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I wonder what I'm doing wrong?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the Ishtars leave on a boat)",
+      "text": "(cut to Kame Game)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Battle City's over. But there's one more thing we have to do."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Joey deserves a fair Duel to win back his Red-Eyes. Unfortunately for him, he's Dueling me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Maybe we could go easy on him this one time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi, he uses Swordsman of Landstar. Unironically. He deserves everything he gets."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I gotta get out of here. I just hope I don't wake Grandpa (is about to leave the shop, but stops when Solomon calls him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Yuuu-gi! Are you trying to run away from home again?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "No, of course not, Gramps! Why would I wanna leave? You're such great company. I love having to change your bedsheets every five hours. And oh, man, your war stories..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "they're so... captivating."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "That reminds me, did I ever tell you about the time I single-handedly slaughtered an entire squadron of— (Yugi leaves) Wait, where did he go? Did I imagine all of that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Do I even have a grandson? (cut to outside of the game shop) Hello? Am I in Fight Club?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the Ishtars leave on a boat)",
+      "text": "(cut to Yami and Joey Dueling in Domino City at dawn)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It's just you and me, Yug. Time to put my experience to the test!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You bet, Joey! And remember: if you believe in the Heart of the Cards, you can accomplish anything! (activates his Duel Disk)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[several turns later...]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, thanks for playing, Yug!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wha— how the hell did you beat me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Like you said, I believed in the heart of the cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "But, I made all of that s**t up. I— I mean, um, uh, maybe we don't talk about this next season, okay? I... have a reputation to uphold and all."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Sure thing, Yug. But oh man, what a Duel, huh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, it was... quite a contest."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Totally had you on the ropes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Eh, uh, it was touch and go."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I can't believe I beat you with Swordsman of Landstar!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Stop ruining Yu-Gi-Oh!, Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the Ishtars leave on a boat)",
+      "text": "(ending, \"Come Sail Away\" plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[duke's originality ended up landing him a job with EA]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the Ishtars leave on a boat)",
+      "text": "(stinger; cut to blimp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(as Jesus Quintana) Are you ready to be f**ked, man? I see you rolled your way into the semis. Dios mio, man. Liam and me, we're gonna f**k you up."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(as The Dude) Yeah, well, you know, that's just, like, your opinion, man."
+    },
+    {
+      "type": "talk",
+      "speaker": "(the Ishtars leave on a boat)",
+      "text": "(post-ending; cut to a brain-dead Téa)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(the Ishtars leave on a boat)",
+      "text": "3x16"
+    }
+  ]
+}

@@ -1,1 +1,881 @@
-{"id": "1_74", "machine": 1, "episode": 74, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "The Rescue", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 74. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"The Rescue\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "The Rescue"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_74",
+  "machine": 1,
+  "episode": 74,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "The Rescue",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 35,
+  "abridgedTitle": "A Tale Of Two Tournies",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It was the best of card games, it was the worst of card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Inside helicopter"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "According to the computer, it should take us exactly one episode to reach our destination."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "An entire episode just sitting in a helicopter? How the hell are we going to pass the time?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, we could either play a card game..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Without super-advanced holograms? Are you out of your mind?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Or we could flashback to previous episodes in an attempt to save the animators time and money."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Wouldn't that just piss off all our viewers and send our ratings plummeting into the ground?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yup."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Let's do it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Title Sequence"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Say, Kaiba. Do you remember the first time you and I met?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Actually, no. You did that Mind Crush thing to me, so everything's sort of a blur. In fact, I kind of think you gave me brain damage."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, I do. It was a long time ago, when the video quality wasn't very good, and the audio was all muffled and scratchy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Flashback to Episode 1. It is in the form of a silent movie and Kaiba has a mustache and monocle."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "'Your brash nature offends me, Mr. Moto! I shall soon put an end to your impertinence!'"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "'You have assembled several creatures!'"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "'Surely this is a violation?'"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "'My affluence makes a nonsense of the regulations!'"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(End flashback; cut back to the helicopter.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Huh. I don't remember ever growing a mustache. But I do remember when Pegasus held the Duelist Kingdom tournament."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Flashback to Pegasus's castle)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "I'm going to host an official card game tournament on my own private island. And there's not a damn thing Konami can do about it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "EPISODE 2"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(pulls out a video cassette) What is this strange device?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I believe it's called a video tape."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "(Pegasus in the TV) I'm in your TV, kidnapping your grandpa. (grandpa with his hands on the TV)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 3"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "We have to go rescue him!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I'm the Jar Jar Binks of this show."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "Attention Duelists! My hair is now an internet phenomenon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "The name's Mai Valentine, no relation to Faye Valentine."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Exodia go down the hole. Hehhehheh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 4"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Let the Duelist Kingdom Tournament begin!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Did anyone else just notice how Yugi suddenly got a lot bigger?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I get bigger sometimes, too. My mom says it's perfectly natural for a boy my age."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I gotta win this tournament for my loli sister, Serenity."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 6"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Losing a children's card game has caused me to have an existential crisis."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "(Bodyguards appear at the door with invisible guns)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bodyguard 1",
+      "text": "Freeze, or we'll shoot you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Go right ahead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Bodyguard 2",
+      "text": "Bang, bang!! Ba-dow, ba-dow, ba-dow!! Bang!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, no. You got me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Bodyguard 1",
+      "text": "Hey, stop making fun of our invisible guns."
+    },
+    {
+      "type": "talk",
+      "speaker": "Bodyguard 2",
+      "text": "Bang!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bodyguard 1",
+      "text": "Larry, stop it."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 7"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gay Clown",
+      "text": "I am the ghost of Seto Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, well I'm Knuckles the Echidna."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'm the Goddamned Kaibaman."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 8"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "I'm here to join you on your adventure. I hope you don't mind, but I brought my fan-girls with me."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "(Cut to millions of fan-girls in white shirts screaming)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "God, it's like hanging out with the Jonas Brothers."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 11"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(to Kaiba) I hate you, Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And I despise you, Wheeler."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[fangirl interpretation: they must be in wuv!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 12"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "(Zombie Boy, Sid, and Zygor roll an enormous rock over a cave's entrance, trapping Yugi and his friends inside.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bandit Keith",
+      "text": "That outta show those no-good terrorists."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 13"
+    },
+    {
+      "type": "talk",
+      "speaker": "Para",
+      "text": "When we're through with you, you will want to submit."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dox",
+      "text": "If you ask me, this clip show is a pile of horseshi--"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 14"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yugi, if you don't let me win this duel, I'll kill myself."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(sarcastically) Oh, no, that would be terrible. What ever would we do without you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Yousa tinkin yousa people gonna die?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Shut up, Tristan."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 15"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Losing a children's card game has caused me to have an existential crisis!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I have prepared a friendship speech for such an occasion..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Never mind, I'm all better now."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 18"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Woohoohoohoohoo!! If I weren't so very camp, I'd probably make a credible villain."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You wanna know the main flaw in your evil plan, Pegasus? You based it around a f***ing card game... for children!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Oh, poopie!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 19"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I spy, with my little eye, something beginning with I. Guess what? It's your eye."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "But that doesn't start with..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "(Yami Bakura removes Pegasus's Millennium Eye)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "It turns out that Pegasus was just trying to bring back his dead wife. I guess that kinda makes up for all the horrible stuff he put us through."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "...Not really."
+    },
+    {
+      "type": "talk",
+      "speaker": "Shadi",
+      "text": "Allow me to bamboozle you with my cryptic nonsense that won't pay off for about five seasons."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey, I just realized, I don't even know your name."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "My name is Yami."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "(with audio of Lex Luthor shouting \"WROOOOOOONG!\"): [lol, 4kids!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "End flashbacks"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "How come I don't remember any of this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Because you were a trading card at the time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, I'm sure you couldn't possibly forget what happened after Duelist Kingdom..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "Flashback starts"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 20"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "This is my best friend, Teddy. Pull his cord and he says an evil backwards message!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Teddy",
+      "text": "(this message backwards) You've got way too much time on your hands!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Squeeze his paw and he spews blood!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 21"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "The graphics for my Duel Monsters video game are incredible! It's just a shame about the Nintendo Wii version."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 22"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(SexyBack plays in the background) I'm Duke Devlin. Worship me, won't you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Musn't... look... directly... at his face... So beautiful... no words to describe it!... They should have sent a poet."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "Flashback ends"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "These flashbacks are making me airsick."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, do you guys remember the first episode of season 2?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, God. I'm gonna open a window."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "Flashback starts"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 23"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bandit Keith",
+      "text": "I'm taking this Egyptian artifact back to America! Where it belongs!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Secretly, unbeknownst to Yugi, I am in control of Bandit Keith's mind. Also, I'm not wearing any underwear."
+    },
+    {
+      "type": "talk",
+      "speaker": "Bandit Keith",
+      "text": "Yah! I don't wanna be an American idiot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I have placed my soul inside the Millennium Puzzle. Because apparently, I can do that."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 24"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Allow me to explain everything."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Your exposition is nothing but a load of crap. But your God Cards are very impressive."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 25"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Serenity's hot!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "She mah sister!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "She's still hot, asshole!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey, Téa, since I almost died in the previous episode, would you go on a pity date with me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Finally, a genuine excuse to dress like a slut."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "[http://wiki.ytmnd.com/Epic_Maneuver Epic pouting maneuver]."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 26"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Allow me to explain everything. Again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I instantly believe you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "By the way, your name is definitely Yami."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": ": [4kids'd]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "My Battle City tournament will rock your face off. Only the best duelists in the world get to compete, even though more than half of the competitors are the losers from Duelist"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Kingdom."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 28"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "That Rare Hunter stole my Red Eyes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Give Joey back his Red Eyes!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rare Hunter Steve",
+      "text": "OK. Geez!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Here you are, Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I don't want it any more."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "God! Make up your mind."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 29"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roba",
+      "text": "I have tremendous psychic powers!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Stop yelling at me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roba",
+      "text": "What? This is my normal speaking voice."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 30"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "(Arkana and Yami singing \"Magical Trevor 4\" as their Dark Magicians attack and destroy each other.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 31"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "This is a bug hunt, Joey! A bug hunt! Game over, man! Game over!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 32"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(as Strings): I have no personality whatsoever. Cower before my blandness!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 33"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "We should be partners."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "You mean like partners in crime?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, that's precisely what I meant."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "EPISODE 34"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Marik has kidnapped my friends!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Then let's get inside this helicopter and go rescue them!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "Flashbacks end"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And then we got inside the helicopter."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, those were some good times. Feels like it was just last week."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Indeed, and now we're going to save my friends, if my name isn't Yami."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Hey, Yugi, remember when this episode began?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "Flashback starts"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "Intro sequence plays again"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "Cut to logo with \"You'll Never Stop The Abridged\" (to the tune of We Didn't Start the Fire) playing in the background"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[this episode is dedicated to everyone out there making their own abridged series]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "Stinger"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "GOZABURO KAIBA: I... drink... your... milkshake! (sucking sound) I drink it up!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "Post-ending"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, Kaiba. Remember when I cameoed on Naruto the Abridged Series?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "Flashback starts"
+    },
+    {
+      "type": "talk",
+      "speaker": "Naruto",
+      "text": "Hey, Sasuke, in the English Dub, I sound like I smoke too much! Believe it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(with Sasuke behind him) Hey, when do I get paid for this?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Scene cuts to Yugi's house.)",
+      "text": "2x13"
+    }
+  ]
+}

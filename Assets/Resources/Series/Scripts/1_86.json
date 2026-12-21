@@ -1,1 +1,922 @@
-{"id": "1_86", "machine": 1, "episode": 86, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Awakening of Evil, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 86. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Awakening of Evil, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Awakening of Evil, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_86",
+  "machine": 1,
+  "episode": 86,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Awakening of Evil, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 42,
+  "abridgedTitle": "So Long & Thanks For All The Trading Cards",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Opening)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You know, you can go ahead and skip this episode. I'm sure nothing significant will happen. It's probably just filler."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(On the Duel Deck)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I can't believe Joey is dueling Marik!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yep, that sure is the current situation!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(thinking) Those fools are foolish enough to think that Odion is me! Yet secretly, unbeknownst to them, I am actually me! And I hold the real behind my back!"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Joey vs. Odion   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "You know, I do hope nobody looks in my general direction. Otherwise my whole evil plan is totally [EFF!]ed."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Title sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, Baldy! You don't have any hair! You know why? Because you're bald! Seriously, look at how bald you are!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You know, if you had a comb you wouldn't know what to do with it because you're so bald! God, you're bald."
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Are you done pointing out that I'm bald?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Ehhh, no."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Has the card game started yet?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, it's been going for the past two hours. This is still the first turn."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Are card games always this slow?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Actually, this one's going pretty quickly. We should probably tell Joey to slow down a little."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(thinking) Odion, summon your most powerful monsters and lay waste to Stevie's !"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "(thinking) As you wish, Master Marik. (speaking) I summon the unstoppable force that is... the Gummi Bears!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(From left, Grammi, Gruffi, Cubbi, Tummi, Sunni and Zummi Gummi appear onscreen.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(thinking) Yeess— wait, WHAT?! The friggin' Gummi Bears? No, for the love of crap, summon something a little more intimidating, Odion!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "(thinking) Very well. (speaking) Prepare yourself, Mr. Wheeler, for the next card I play will be the final instrument of your destruction."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(thinking) Yeess, yeess, YEESS."
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "The Easter Bunny."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Yea— No-o-o-o, frigging hell, Odion! Why are you such a giant BABY?! (the word \"baby\" echoes)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Flashback to when Odion was a baby)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "(as a baby, same voice as adult version) Waaah, waaah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mrs. Ishtar",
+      "text": "Oh, my! Somebody left a perfectly good baby on our doorstep. I shall do the only humane thing and take you deep underground to raise you in an environment of cruelty and"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mrs. Ishtar",
+      "text": "restraint. Is that what Baby wants? Cruelty and restraint? Yes, it is! Coo-chee-coo!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mr. Ishtar",
+      "text": "For thousands of years, our family has guarded the pharaoh's tomb. Now, you and I must have a child so that the tomb keeper's legacy can be passed down to another generation."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mr. Ishtar",
+      "text": "Sooo... are you pregnant yet?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mrs. Ishtar",
+      "text": "No."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mr. Ishtar",
+      "text": "...How about now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mrs. Ishtar",
+      "text": "Still nothing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mr. Ishtar",
+      "text": "Now? (Timeskip to baby Ishizu) Oh, look, another baby! I knew you were hiding one somewhere. At last, I have the son I always wanted."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mrs. Ishtar",
+      "text": "Actually, she's a girl."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mr. Ishtar",
+      "text": "What? But she's got a—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mrs. Ishtar",
+      "text": "—umbilical cord."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mr. Ishtar",
+      "text": "Ooohhh.....oh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mrs. Ishtar",
+      "text": "Odion, I know your father can be rather difficult at times, but the truth is, he does love you as his own flesh and—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mr. Ishtar",
+      "text": "Hey, Veronica, are you talking to that fake, not-real son of mine again?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mrs. Ishtar",
+      "text": "Yes, dear."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mr. Ishtar",
+      "text": "Okay, tell him I hate him!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Mom, I just want dad to accept me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mrs. Ishtar",
+      "text": "Your father is just going through a lot of stress right now, what with the redecorating and everything."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mr. Ishtar",
+      "text": "Hey, Veronica, I'm thinking burgundy for the wallpaper in the sacrificial chamber. What do you reckon?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mrs. Ishtar",
+      "text": "Sounds good to me, Hank."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mr. Ishtar",
+      "text": "You don't even know what burgundy is, do you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mrs. Ishtar",
+      "text": "Be patient. Someday you will be a tomb keeper. I promise. Just so long as we don't have—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Timeskip to baby Marik)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mr. Ishtar",
+      "text": "Hooray, another baby! Geez, Veronica, these things are just flying out of you! You know, I can't decide if he should be called \"Marik\" or \"Malik\". What do you think, Veronica?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mrs. Ishtar",
+      "text": "I think I'm... dying... Hank."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mr. Ishtar",
+      "text": "Marik, it is! Be right back, I'm going to go point this kid at the moon. I'm pretty sure that's one of our ancient traditions."
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Mom! Don't go!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mrs. Ishtar",
+      "text": "It's okay, Odion. Remember, I will always love you. Promise me... you'll take care of your brother and sister."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mrs. Ishtar",
+      "text": "And whatever you do, don't let Marik grow up to be a giant douche like his father."
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Mom!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Mr. Ishtar points Marik at the moon while Christopher Cross's song \"\"Arthur's Theme (Best That You Can Do)\" plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(same voice as now) Excewent! Wahahahahaha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Some years later)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Wheee! Ancient Egyptian basketball sure is fun, Odion! Ahh! I just wish it didn't involve so many poisonous snakes!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mr. Ishtar",
+      "text": "Odion, why did you kill my pet cobra, Cornelius?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "I was only trying to protect Marik!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mr. Ishtar",
+      "text": "Cornelius just wanted to play! You know how much he loved basketball! He was like the son I never had until I actually had one, and now, he's DEAD!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mr. Ishtar",
+      "text": "I will never forgive you for this, Binky-Boy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "I made you some soup, Master Marik."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Unless your soup is the flavor of vengeance, I am not interested! So tell me, Odion, is it vengeance-flavored soup?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Uuuuuuuum, no. But it does have lentils in it. Lentils sound kinda like vengeance."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "[EFF!] your [EFF!]ing lentils! I'm sorry, Odion. I didn't mean to lash out at your soup. I'm just scared because soon I will receive the tomb keeper's initiation!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "That doesn't sound so bad."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "They're going to carve open my back and burn an intricate symbol into my flesh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Ouch. Still, it could be worse."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "And then they are going to make me watch Beverly Hills Chihuahua!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "That's part of the ancient ritual?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Apparently."
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Don't worry, Master Marik. I will go to your father and ask him if I can take the initiation in your place."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mr. Ishtar",
+      "text": "D'oh! Ha ha ha ha ha! ...oh, wait, you're serious. Yeah... no, that's not happening."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(as Chihuahua Song is playing in the background) No, please! I hate live-action Disney movies! Especially ones that involve talking animals! Odion, save me from the CGI chihuahuas!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Are you alright, Master Marik?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "I've been tortured by my own father, I'm going to spend the rest of my life underground, and I just watched the worst Jamie Lee Curtis movie since Christmas With the Kranks!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(Dual voice) How the [EFF!] do you think I feel, Binky-Boy?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Check it out. I got me a kick-ass face tattoo."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Is that supposed to make me feel better?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Yes... is it working?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Not really..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(End of flashback; back on the blimp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Geez... even in my own flashbacks I'm a minor character."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(thinking) Odion, I command you to summon Mega-Ultra Chicken!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "But Master Marik, this is your card!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(voiceover) Actually, I had my Rare Hunters create a perfect forgery. Okay, so there were one or two minor complications along the way. But it's the result that counts."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rare Hunter gets blasted)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(aloud) Ewww... geez, his brain's leaked right onto the new rug. That'll take forever to get out. Okay, people, we're gonna need another Steve."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(End flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "(thinking) But, Master Marik!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(thinking) Do it, Odion! Do it in the name of Marik Sebastian Ishtar III!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Arise, Mega-Ultra Chicken, ARISE!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, no!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, no!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Oh, no!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking) Oh, God, yes!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "+100 DEAD PUPPIES"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Brace yourself, Mister Wheeler, because you're about to lose the rest of your Life Points!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Be very careful, Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[actual 4Kids dialogue]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yeah, great advice, Pharaoh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mega-Ultra Chicken",
+      "text": "Infidels!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Uh-oh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mega-Ultra Chicken",
+      "text": "Thou hast angered the God of Trading Cards! (lightning starts raining from the sky) Now you will never again see the light of day!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Joey, be very, VERY careful!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "My brother!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Odion, get down from there!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "No, Master Marik. This... is the way it must be. Mother, I... finally got to be a tomb keeper, just... like you always wanted. I can only hope you're proud of me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "She's not even your real mom, douchebag!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Odion is struck by lightning and his fake Millennium Rod gets shattered as \"Brain Damage\" by Pink Floyd starts playing in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "By the Gods! The Millennium Rod is made of delicious cheese!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Help me! Odion!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "(falling over in slow motion) I tried... my best... to serve you, my master. I tried. I tried— (hits the ground and the music stops) Ow, my face."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Ohhhhhhh [EFF!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(is almost hit by lightning) Nyeh! Man that was a close one. I sure am glad lightning never strikes twice in the same— (is struck by lightning) Irony! (collapses)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "IF ONLY he had been careful!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, Joey! Is it okay if I date your sister!? (Joey remains silent) ...I am going to take your silence as a yes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(In Joey's dream)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What the? Where am I?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Wake up, Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Your friends need you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wake up? Why, am I dreamin' or somethin'?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Of course you're dreaming! I mean, when was the last time any of us actually attended class?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I can't believe it! All my pals are here! There's Yugi, Téa, Duke, Mai, Serenity— though I'm not sure what Bakura's doing here..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "C'mon, Joey! It's time to get up and prove yourself!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Dat's right! Watch me, guys! Joey Wheeler's gonna kick some—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Back on the blimp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gruber",
+      "text": "Marik Ishtar has been defeated!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wah? What happened?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You won by default, Joey! Truly this is a victory for the forces of justice!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Malik Blishtar is actually Marik Ishtar?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Yes, it's true! I am Kira— I mean Marik."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And there's the obligatory Death Note reference. I never thought we'd sink that low."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Pharaoh! I've been waiting for this moment for almost an entire season! Finally, we meet face to face!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "And now, I shall take great pleasure in (dual voice) annihilating you once and for all, Binky Boy! (Regular voice) Arggh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Oh, no! This is terrible!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What the heck's goin' on?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Master Marik has a darker side, brought upon by years of physical abuse and live-action Disney movies."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Aw, c'mon, how bad could he possibly be?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Let me put it this way... you guys are all totally f***ed. Tell the Gummi Bears... I love them... Ugh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "AHHHHHHH!!!!..... YAHHHH!!!!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[to be continued]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[just kidding]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Get out of my frigging head, you frigging frig stick! GYAHHHHHHHHHHH!!!!!!!!!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Transforms into Melvin)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I... live... again! At last, I am rid of that wretched fool Marik, and I have all of you to thank. Now, who wants a hug?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(offscreen) I do!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Tristan, no! He's just going to stab you or something!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Don't listen to him, Tristan. He just wants all the hugs to himself."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Why would I want all the—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(interrupts) I am in control of your mind!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No, you're not."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "That is exactly what I wanted you to say, mindslave!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Look, we're not intimidated by your silly behav—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "(interrupts) I am the KING!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You're a loony."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Binky-Boy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Look, what gives you the right to just waltz into our show and declare yourself the new villain?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Everybody's been expecting me to duel Marik, not his imaginary childhood buddy Melvin."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "The Marik you knew is a nobody. His evil plans involved trivial things like pushing you off a boat! I am more evil than he could ever hope to be."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Prove it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Remember [http://teamfourstar.com TeamFourStar]?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, they were suspended. What's your point?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "That... was ME!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Dramatic chords play. Everyone looks horrified. Kaiba smiles.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[http://knowyourmeme.com/memes/its-over-9000 +9001] DEAD PUPPIES"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Oh, my GOD! Who's TeamFourStar?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Ending. \"Chihuahua\" plays in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[remember, you can't spell \"melvin\" without \"evil\"]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Stinger, from Clerks the Animated Series)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Jack Atlas",
+      "text": "Oh, my God! The kid in the helmet—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Yes... look at him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Post Ending. \"Chihuahua\" plays in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Greaaat, now I can't get that [EFF!]ing song out of my head. Thanks, Odion. Thanks a bunch..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "2x20"
+    }
+  ]
+}

@@ -217,7 +217,7 @@ namespace NeonHarborDuels.Bootstrap
             StartCampaignDuel(opp, won => { if (after != null) after(); else ShowSacredRpg(); });
         }
 
-        public void StartCampaignDuel(SacredOpponent opp, Action<bool> after, string actor = null, bool concordance = false, SacredOpponent loan = null, string avatar = null)
+        public void StartCampaignDuel(SacredOpponent opp, Action<bool> after, string actor = null, bool concordance = false, SacredOpponent loan = null, string avatar = null, Action cancel = null, string playerName = null)
         {
             if (opp == null) return;
             SacredRpg.Boot();
@@ -250,7 +250,7 @@ namespace NeonHarborDuels.Bootstrap
             if (nativeDuel)
             {
                 var duel = FindObjectOfType<DuelDebugView>();
-                if (duel == null) { Debug.LogError("Missing campaign duel view."); Complete(false); return; }
+                if (duel == null) { Debug.LogError("Missing campaign duel view."); if (cancel != null) cancel(); else Complete(false); return; }
                 var events = EventSystem.current;
                 bool restore = events != null && events.enabled;
                 if (restore) events.enabled = false;
@@ -259,7 +259,8 @@ namespace NeonHarborDuels.Bootstrap
                 {
                     if (restore && events != null) events.enabled = true;
                     if (currentScreenObject != null) currentScreenObject.SetActive(true);
-                    Complete(winner == 0);
+                    if (winner < 0 && cancel != null) cancel();
+                    else Complete(winner == 0);
                 }
                 // A generic executor ("Test" = DoEverythingExecutor) plays any deck list; the
                 // archetype-specific ones only act on the cards they know.
@@ -275,7 +276,7 @@ namespace NeonHarborDuels.Bootstrap
                 root => new SacredDuelScreen(this, root, main, extra,
                     opp.mainDeck ?? Array.Empty<int>(), opp.extraDeck ?? Array.Empty<int>(),
                     opp.displayName, actor == null ? "Back to Hub" : "Withdraw",
-                    Complete, actor, concordance, avatar));
+                    Complete, actor, concordance, avatar, cancel, playerName));
             Log("sacred rpg duel vs " + opp.displayName + ".");
         }
 
@@ -398,7 +399,7 @@ namespace NeonHarborDuels.Bootstrap
 
         // -------------------------------------------------------------- helpers
 
-        private void ShowScreen(string name, Color background, Func<Transform, IGameScreen> build)
+        private void CloseScreen()
         {
             if (currentScreen != null)
             {
@@ -411,7 +412,28 @@ namespace NeonHarborDuels.Bootstrap
                 UnityEngine.Object.Destroy(currentScreenObject);
                 currentScreenObject = null;
             }
+        }
 
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        internal bool JumpForPlaytest(int machine,int episode)
+        {
+            if(!NeonHarbor.DebugTools.DeckDebugAccess.Enabled || SaveData.Current.ReadOnly ||
+                Resources.Load<TextAsset>($"Series/Scripts/{machine}_{episode}")==null) return false;
+            CloseScreen();
+            if(!NeonHarbor.Crown.Simulation.SeekEpisode(SaveData.Current,machine,episode)) return false;
+            NeonHarbor.Series.YugiWorldScreen.ResetVisit();
+            SacredRpg.Boot();
+            SacredRpg.EnsureSave();
+            SaveData.Current.Save();
+            if(machine==1 && episode==1) ShowYugiWorld();
+            else ShowSeriesWorld(machine);
+            return true;
+        }
+#endif
+
+        private void ShowScreen(string name, Color background, Func<Transform, IGameScreen> build)
+        {
+            CloseScreen();
             currentScreenObject = UIFactory.CreatePanel(uiRoot, name, background);
             currentScreen = build(currentScreenObject.transform);
         }

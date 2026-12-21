@@ -1,1 +1,1327 @@
-{"id": "1_114", "machine": 1, "episode": 114, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Brothers in Arms — Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 114. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Brothers in Arms — Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Brothers in Arms — Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_114",
+  "machine": 1,
+  "episode": 114,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Brothers in Arms — Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 55,
+  "abridgedTitle": "Stepbrother's Sin",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(standard flying cards opening)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Chris Rock was right, this job is easy! Now where's my millions of dollars?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to an abandoned Kaiba Land)"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Noah Kaiba vs. Kaiba   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Noah's virtual Kaiba Land is a weak approximation of the real thing. I mean, where are all the disappointed cries of small children? Where are the humiliating mascot outfits?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(He enters a subway station inside Kaiba Land) And why the hell am I able to get onto any given ride in less than 3 hours?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(From under the subway tunnel comes a bullet train which looks like Blue-Eyes White Dragon, as the original \"Thomas the Tank Engine and Friends\" theme music plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Narrator",
+      "text": "Thomas was very cross because he'd been turned into a dragon, and all the other trains didn't want to talk to 'im. \"What a load of wankers\", said Thomas."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "A Blue-Eyes White Dragon train? I have the weirdest boner right now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(title sequence: Yu-Gi-Oh! The Cancelled Series)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to the Blue-Eyes White Dragon Train over a field of lava and rock outcroppings. The original Thomas theme music plays again.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Narrator",
+      "text": "Thomas was very happy to drop off Seto Kaiba in the middle of a pool of boiling hot lava, where he was about to play a children's card game with his evil stepbrother Noah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Narrator",
+      "text": "\"What a lovely thing to do\", said Thomas."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(Steps off the Blue-Eyes White Dragon train) Noah, I'm surprised. I had no idea they let out kindergarten this early. Did you have fun playing with the Flintstones phone?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Funny. Did you enjoy your little tour through Kaiba Land?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I did, actually. I forgot how entertaining the 'It's a small world compared to my ego' ride was."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "I'm glad, because that was the last shred of happiness you're going to feel before I defeat you and take control of your body!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Am I supposed to feel intimidated right now? Because I kinda don't."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Why not?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well, for starters, you're what, ten years old?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "No, I'm ten and a half!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, see, I don't usually get bossed around by infants. Seriously, it's like I'm being threatened by Mokuba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Now allow me to put this into terms a child like you will understand: It's time to yabba-dabba-Duel!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yugi, Joey, Téa, Serenity, Duke, and Robot Monkey Tristan enter)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Check it out, gang, Noah's dueling Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "How the hell did you guys get here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Flashback to Joey holding Robot Monkey Tristan upside-down by the legs)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(voiceover) Well, it all started when I picked up my monkey and then I started to spank it in front of EVERYBODY—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut back to Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "On second thought, I don't think I want to hear this story."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Kaiba, listen to me! I know how you can defeat him! You know how you usually suck at this game? Try doing the opposite of that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yugi, so help me, God..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Or better yet, why don't you just let ME Duel him? I'll even do it with a handicap! I'll use your lame-ass Deck."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "The day I let you touch my deck is the day I admit that I love my brother. This is between me and the Munchkin."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Really, Seto, all that posturing will only get you so far."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah, yeah. By the way, how exactly do I become a member of the Lollipop Guild?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "I'm going to enjoy taking control of your body, Seto. I think the first thing I'll do is make a big donation to the local children's hospital."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "And I'll give all the KaibaCorp employees a raise."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You will do no such thing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Oh, I think I will. And then I might even make Mokuba the vice-president!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Bastard! Why are you so cruel?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "You have no idea what it's like to wake up one day and realize you're not even real!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "(Cuts to a lifeless Noah hooked inside of a machine) Just an artificial intelligence floating around inside a machine! The loneliness, the isolation..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(interjects) The wet pants."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "The wet pa— Shut up!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(laughs) Ahh, you peed yourself. No, sorry, tell your story, I'll be quiet."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "My life used to be perfectly normal. I had everything an ordinary kid would have: Violins, (cuts to picture of Noah playing a violin), horses, (Cuts to picture of Noah on a"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "horse), maids... (Cuts to picture of Noah being attended to by 4 maids)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "How the hell is that ordinary?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, maybe if you're Richie Rich."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "What, do you guys not have those?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "But then, in one moment, I lost everything... (Cuts to Noah falling through a black background, and a car crash is heard)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That reminds me of a joke."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "...my tragic death reminds you of a joke."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Why did the obnoxious, green-haired punk cross the road?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "WHAT?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "To show his friends that he had guts. And MAN, did he have guts!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "That's not funny."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I guess you had to be there."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "I WAS!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And that's why it's so funny!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cuts to Noah walking in the virtual world)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "(voiceover) My father constructed an entire virtual world to be my playground, built to suit my every whim. But eventually, I grew weary of my digital prison."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "And now I seek to return to the real world!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, hey, I have another joke."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Another one?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Why did the paramedic cross the road?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "I don’t—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Because there was a dead kid lying in the middle."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "I’m going to destroy you now. Brace yourself, Seto, because things are about to get REAL wet."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What are you gonna pee yourself again?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Meet my Deck Master, Shinato's Ark! (Shinato's Ark is seen floating above Noah) Get it, Seto? My name is Noah, and my Deck Master is an ark!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "A Bible reference? That seems a little inappropriate for a kids’ show."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I don’t know, Kaiba, it doesn’t seem nearly as bad as your costume from last year’s Halloween party."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cuts to Kaiba tied on a rock with arms wide open)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Can you guess who I am?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "WITTY PHANTOM: Uh…"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I’m Jesus!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cuts back to Noah)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "You’ll never beat me, Seto! And do you know why you’ll never beat me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Because if I beat you up you’ll go crying to mommy?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "No, it’s because—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Waaaaaah! Mommy! The big mean CEO jerk beat me in a card game! He.. he’s just so rich and successful and perfect and... it just makes me so mad! Waaaaaah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "I don’t—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Waaaaaah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "I don't—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Waaaaaah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "STOP THAT."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Wah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "(Displaying a distorted face, thinking) Huhuhuh! Poor Seto! He has no idea what’s about to happen!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, my God! What’s wrong with his face? Guys, are you seeing this? What the hell’s wrong with his face?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(Displaying a distorted face himself with Yugi in a chokehold) I fail to see the problem!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What the hell is wrong with everybody’s face?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "You can’t defeat me, because I possess the person you care about more than anyone else in the world!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Unless you’ve somehow kidnapped me without my knowledge, I think that’s impossible."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Behold, Seto! (Mokuba appears in front of Noah) Your little brother now obeys my every command!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Come at me, bro."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba! Snap out of it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "That won’t work, I’m afraid. I brainwashed him to believe anything I say! Watch: Mokuba, which is your favorite Yu-Gi-Oh spin-off?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Yu-Gi-Oh! GX."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Closely followed by ZEXAL."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "That is messed up."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You monster! He’s just a child! He doesn’t know what he’s saying!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "How does it feel, Seto? Knowing you’re about to lose your company and the only person who ever really loved you? (sniggering) HAHAHAHAHAHA!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba… You have to listen to me. Remember all the good times we had!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Flashback of Mokuba locked in a prison from \"Busted Rhymes\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Pegasus, I’m gonna make you pay for stealing my cards!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "And for kidnapping me, right Seto?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Shut up, Mokuba, Mommy and Daddy are talking."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Flashback of Mokuba watching TV from \"Egyptian Exhibition Expo 2007\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Hey big brother, can I watch SpongeBob?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Shut up, Mokuba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Third flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What do you think, Mokuba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I’m not Mokuba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Shut up, Mokuba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Fourth flashback, Mokuba is holding a microphone while standing in the center of a crowded stadium)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "And here to make a very special announcement, my big brother, Seto!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(clears throat) Shut up, Mokuba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The crowd cheers)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut back to Mokuba)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I don’t really remember any…"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No, Mokuba… You have to understand. Whenever I told you to shut up, what I was trying to say is that I lo… I luuuh… I luh… Ugh… Sorry, threw up in my mouth a little."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What I’m trying to say is: I love you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Seto… You really mean that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yes, Mokuba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey Yug, do Kaiba’s fingers look like they’re crossed behind his back?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Huh, now that you mention it…"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey Kaiba! How come your fingers are crossed behind your back?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Don’t listen to that guy, Mokuba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "What, what is he saying?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "He said… uh… Blah, blah, blah, I’m a crappy Duelist."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Blah, blah, blah, I am not!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Hey, Wheeler, does it look like my fingers are crossed now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Uh, no, actually, it just looks like you’re flipping me off… Hey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Seto, I love you too!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "No, Mokuba, what about all the donuts I promised you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "My brother is worth all the donuts in the world!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "But he doesn’t love you the way I do!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I’m kind of okay with that actually, there’s only so much weird touching I can take. I’m gonna need a lot of counseling… I’m coming bro!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: Kaiba chose his own brother over the Duel!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "And that’s why he’ll never be King of Games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Kind of a dick thing to say, Yug."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yeah, but I’m still the king, bitch."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Fine! So what if I lost Mokuba? I can still win this duel! Reveal my deck master’s true form! Mecha Shiva!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mecha Shiva",
+      "text": "(as Noah merges with it after rising from the ground) Mecha Shiva! Mecha Shiva! Mecha Shiva! Mecha Shiva! Mecha Shiva! Mecha Shiva…"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba…"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Mecha Shiva fires a beam at Kaiba and Mokuba, turning them into stone)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, my God! He turned them both into statues! And Kaiba’s statue is smiling!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It’s the puppy apocalypse!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(crying) Shoulda gone with the donuts…"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "(inside Mecha Shiva) HAHAHAHAHAHA! Now nothing can stop me from entering the real world!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "If you ask me, it sounds like someone needs a spanking. And I don’t mean the good kind of spanking! I mean the bad kind! Which could be good if you like that sort of thing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "But it’s going to be bad. In a good way."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Have we met?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The name’s Yami! And I’m the guy who’s gonna be doin’ the spankin’!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Oh, not cool! He totally stole my move!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "In case you haven’t noticed, I just won the Duel! Kaiba’s body is mine! I’m free!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hah! You call that a body? On a scale of one to me, he rates a measly six and a half! And that’s being generous."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "And what? You think you’re a better candidate?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Are you kidding? No, look at this body! I’m sexy and I know it! I work out! Plus I’m the King of Games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Would you rather be Kaiba and live the rest of your life knowing you’re only second best? Or stand tall at the top of the mountain? My body, Noah: Take it or leave it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I have the weirdest boner right now…"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Interesting. Very well, I shall allow you to continue the duel from where Kaiba left off."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Sounds good to me. I’ll even use Kaiba’s lame-ass deck."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(unable to speak fluently since he was turned into a statue) Humph! Humph!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hm, let’s see what card he has…"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(He takes Kaiba's cards on the floor. His hand contains Mind Haxorz, Niwatori, Blue-Eyes Toon Dragon, Shining Friendship, Kaibaman and Watapon.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, hoho, no! You’re kidding me! He uses this?! I thought that card was banned years ago!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(offscreen) Noooooooo… Kaiba has Watapon?! (onscreen) Oh, my God, I’m so blogging about this when we get home!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Son of a bitch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, Joey! Watapon! Am I right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Heh! What a noob!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Ghnuuuh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Now, let’s make this Duel quick, because I have an urgent hair sharpening appointment I have to get to!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "You’re wasting your time! You can’t defeat someone with my powers! I have a brain the size of a planet! In this world, I am a god!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Prove it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I don’t believe you, prove you’re a god! Do something impressive. Make me like Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "I can’t do that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Tch! Some God you turn out to be!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "I AM A GOD!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I had no idea that gods still wet the bed."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Fool! You have incurred my anger! Now watch as I turn your friends into stone! First, Duke! (turns Duke into stone)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(SexyBack is playing, but the music is stiff)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Huh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Then Serenity! (does the same with Serenity)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "SERENITY: Aaaaaah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "No, Serenity! Great, now I’ve gotta win another tournament to fix this."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Then Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeeeeeeeh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And nothing of value was lost."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Then Téa!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Aaaaaah! Pharaoh… I… love… you…"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Wonder who THAT was."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "And finally, the robot monkey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No! Not the robot monkey! Oh… Manly fainting noises! Such… power… It’s… inconceivable… oh, I can’t take it… losing… consciousness… smugness… fading… it’s… over… I can’t go on…"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(appearing as a ghost) Don’t lose hope, Pharaoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What? Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "If you can’t believe in yourself, then believe in the Yugi who believes in the heart of the cards!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Both of them are taken to Yugi's soul room)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Ah! Where are we, my soul room? Aaah! (seeing Joey, Tristan, Serenity, Téa and Duke) Ghosts! Begone foul beings!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Pharaoh, it’s us! Your friends!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Begone foul beings! (Kaiba and Mokuba appear as well) Wait, what are you doing here Kaiba? Are you also one of my friends?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Only for the purposes of this hallucination."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Are you going to tell me how to win this duel?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No, I’m here to warn you that if you so much as think of using my Blue-Eyes in this duel, I will never forgive you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Very well, Kaiba. I promise not to use your Blue-Eyes cards…"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Good."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "...unless it’s absolutely necessary."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No! Not even if it’s necessary!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay, okay, geez! Why don’t you just marry the Blue-Eyes if you love it so much?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Believe me, I’ve looked into it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yugi, take my card!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "And my card!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TRISTAN: I’m just here for the food!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Take my card, Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "And my card!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "GIMLI: [http://knowyourmeme.com/memes/you-have-my-sword-and-my-bow-and-my-axe And my axe!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami wakes up)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "How dare you treat my friends so shamefully?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Why do you keep fighting? There’s nothing in your deck that can stand up to my—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, there’s something in my deck alright…"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "What is it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, you’ll find out, I’m about to Summon it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Tell me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The card I have is… Kuriboh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kuriboh",
+      "text": "Do da la, motherf*cker!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Oh come on, that pitiful little card cannot—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kuriboh",
+      "text": "Do da onomnomnomnomnomnomnom! (leaps at Noah and bites his arm)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Ahh! Gross! Mommy, get if off me, get it off!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kuriboh",
+      "text": "Do da laaaaaaa…"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Noah flings Kuriboh away)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Yuck! Note to self: Remember to get my shots when I enter the real world!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And now, with Kaiba’s blessing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Ugghhhhh…"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I summon his most powerful lame-ass monster! Attack, Blue-Eyes Ultimate Dragon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "AAAAAAAH! I can’t lose! I won’t lose! (his Life Points hit 0)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Kaiba, Mokuba, Duke, Serenity, Joey, Téa and the robot monkey are back to normal)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh? We’re back!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yugi must have won the duel with Kaiba’s lame-ass deck!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Aaaaand f*ck my life."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Thanks for telling me you love me, Seto."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Aaand f*ck my life hard."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Bro fist? (Kaiba punches Mokuba) Owww! That wasn’t a bro fist at all!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Felt like one to me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "You’re not getting away that easy! Your nipples belong to me! I want your body, give it to me! Let me in… let me in!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I have the weirdest boner right now!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Dark clouds begin to appear)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "GOZABURO: (offscreen) Oh, yes, that’s right… touch him… squeeeeze him… make him work for it… That’s it, Noah! If you don't get the cash, you don't get the ass!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Onscreen, he is shown as an image in the dark clouds) ...What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Ending: The original Thomas theme music plays again)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[apply for membership at [http://thelollipopguild.com thelollipopguild.com] serious applicants only!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Stinger: cut to a palace in Ancient Egypt)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Atem",
+      "text": "This castle is in unacceptable... condition! UNACCEPTABLE! One million years' dungeon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Post-ending: Cuts to Dark Magician tied on a rock with arms wide open)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "DARK MAGICIAN: Hey, hey, hey! Happy Halloween, everybody!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Let me guess, you're Jesus."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician",
+      "text": "This is awkward."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah. Looks like one of us is gonna have to go home and change. And it's not gonna be me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "3x09"
+    }
+  ]
+}

@@ -1,1 +1,976 @@
-{"id": "1_147", "machine": 1, "episode": 147, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Legend of the Dragons", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 147. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Legend of the Dragons\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Legend of the Dragons"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_147",
+  "machine": 1,
+  "episode": 147,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Legend of the Dragons",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 65,
+  "abridgedTitle": "Puzzled Shipping",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(standard flying cards opening)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "This show is so infrequent that the last new episode came out was when I was still pharaoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Joey and Tristan restraining Rex and Weevil)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey Yug, look what we found!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "They followed us home! Can we keep them?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(cut to the whole gang) Guys, you can't own people, no matter what the voice in my head tells me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Please, please, please, please, please, please, please, please! (Tristan: Please! I have nothing else in my life! Please!)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Okay, but I'm not housebreaking them. That's Tristan work."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Yay! Responsibility! (he and Joey drop Rex and Weevil)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "You dumbasses! Uhuhuh. We have, like, important information about, like, all the stuff that's happening, and stuff."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah, heheh. And stuff. Heheh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Eh, you guys and important don't usually go together."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "I remember it like it was yesterday. Uhuhuh. (flashback) It was yesterday. Weevil was being a buttmunch."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "(Rex bumps into Weevil on the street; they then race down the city block and bump into Gurimo) And then, there was, like, this dude. Uhuhuhuhuh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "And, then like, some stuff happened. (cut to Rex with a woman) Oh, and I totally scored."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah, heheh. With a chick."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "(pushes Weevil aside) Shut up, Weevil. Only I scored."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(end flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Did this person happen to mention anything about a seal? Perhaps one Orichalcos-themed?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Who, the chick?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Yeah, she said lots of stuff. Uhuhuhuh. With her boobs."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Yeah, heheheh. \"Greetings, I am boobies. Heheh. Pleasure to meet ya\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Are we sure these guys ever had souls in the first place?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(title sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Yugi and friends walking on the street)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You know, ever since the city was attacked by hordes of monsters, it's been real peaceful."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: Yeah, what with all the fear of death."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "We should have giant monster attacks more often."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rebecca runs to the group)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "There you are! I missed you so much! (hugs Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Uhh, sorry, random fangirl, but you must have me mistaken for Bakura. HE'S the one who enjoys getting assaulted."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Don't you recognize me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, so you're someone from my past that I haven't seen in a really, really, long time?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Yup."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Are you my parents?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh, Yug, it's just that crazy broad, Rebecca from Season 1!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Huh. She seems...different somehow. (he contrasts Rebecca's past appearance with her current appearance) Oh, right she's wearing glasses. That must be what it is."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "You never accepted my friend request on [https://www.facebook.com Facebook]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, well, I rarely even use my-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "(interrupts and hugs Yugi again) Accept my friend request! Otherwise, we can't be friends IRL!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, right, cause that's how that works."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "First, Rex and Weevil, now this chick! Who're we gonna bump into next, huh? Freakin' Johnny Steps?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "How do you know who that is?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Let's go to the museum! My grandfather has made some amazing discoveries! Plus, we can discuss our BUDDING relationship on the way!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Sure, my good pal Téa would be very supportive of that. (a jealous Téa emerges from behind the pair) If there's one thing she likes, it's when people get real friendly with each"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "other."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(rising up behind Yugi and Rebecca) STOP ABUSING THE CONCEPT OF FRIENDSHIP!!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Domino City Museum)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Yugi, I have learned something truly extraordinary!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Tell us, oh wise one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Five thousand years ago, the Egyptians would seal monsters into giant tablets and force them to do their bidding, in a kind of (stutters to find the right words)...competitive"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "combat."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(short pause)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Right... that's... yeah, we know."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "These were the Shadow Games, and they almost threatened to destroy the world."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(yawns) Yeah, ok, yeah, ok..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "But a great Pharaoh was able to banish the darkness and save us all."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(sarcastically) Oh, my God! This is an eye-opening discovery! You must have spent years researching it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Even though you could find that exact same information on the back of any given Yu-Gi-Oh! DVD! (holds a copy of Yu-Gi-Oh!: Pyramid of Light)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "There's more; I recently stumbled upon the lost city of Atlantis."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[actual 4kids dialogue]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I read a great book about that once!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Uh, how does that, in any way, add to the conversation?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(short pause)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(quickly) Okay, I admit it; I never read the book."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(flashback; Arthur and his team arrive at Atlantis' ruins)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "In Atlantis, I found many carvings on the walls that looked exactly like Duel Monsters. (end flashback; Arthur shows the group the photos he took of the carvings)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Do you know what this means?! This discovery could completely rewrite history!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(looking through the photos) No, it would just mean there would be even more history...nothing would have to be rewritten. It would just be longer."
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "History itself is in peril!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I read a great book about history once."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "If my theory is correct, there is a parallel world connected to ours inhabited by Duel Monsters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "(Paul Blart is among the Duel Monsters montage) And all throughout history, people have been able to release them into our dimension!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Professor Hawkins, did you, by any chance, get your archaeology degree from the University of Phoenix?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Why, yes I--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(interrupts Arther) Online?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "I fail to see how that--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(interrupts Arther again) Noooow it all makes sense. By the way, I took this shiny, green stone from the guy I killed. (digs into his pocket and shows Arthur the pendant he took)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I read a great book about killing once."
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "Remarkable. (takes the pendant) I shall have to study this. (looks at the pendant up close several inches from his face)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(pause)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I read a great book about--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Arthur",
+      "text": "(interrupts Téa) Analysis complete! It's definitely a shiny, green stone!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "This guy's dumber than me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Rebecca kicks Tristan's shin)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(clutching his leg in pain) Ow, my penis!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Serves you right for being a boy who isn't Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami appears to Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(telepathically) Hey, Yugi. You gonna hit that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(telepathically) Mmm...No."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Shame. (pause) Damn shame."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to temple)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Welcome back, my fewwow Orichalcamaloses! Pwease step fowward, and tell me of yo' quest."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "We weren't able to get the Pharaoh's soul, but we did get our hands on his God Cards. (opens a case containing the God Cards)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "(proceeds to take the God Cards from the case) Wighteous, man! With these here Gawd cards, nothing can stop me from wealizing my plan for pawawyzing the entire world!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Watch as I wewease the Gweat Weviathan! (places the God cards in niches in the temple)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rafael",
+      "text": "You're going to release a violin?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "No, mayn, a Weviathan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Alister",
+      "text": "You're going into retirement? But you're so young!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "A big monster."
+    },
+    {
+      "type": "talk",
+      "speaker": "Henchmen",
+      "text": "Ooooohhhh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Your dyk can't save you now, Phawoh! (laughs evilly as the energy from the God Cards is released from the temple)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to Yugi having a nightmare)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, no! I'm having that nightmare again where Pegasus's protege blames me for his master's death and kidnaps Téa! Also, something-something Wicked God Cards!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "And Bandit Keith is a zombie!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Voice",
+      "text": "Yugi! We need your help!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yugi is taken to the inside of the Millennium Puzzle)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Did you hear that, Yami? A girl!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Indeed! We must hide the comic books and action figures!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kuriboh",
+      "text": "(on a staircase, bouncing up and down) Do-dala! Do-dala! Do-dala! (leaves)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I think that Kuriboh wants us to follow him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I don't know. The last time I was lured in by some hairy balls, it was not a pleasant experience. Oh, who am I kidding? It was very pleasurable. (short pause) Yugi. Balls."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Uh, yeah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(cut to a door)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "A door!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Stand back, Yugi! Let the pro handle this! (grabs door handle; opens door) King of Doors, bitch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "This place looks like it was designed by Frank Miller."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Where dem hoes at?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(a silhouette of a girl is running down the corridor)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Girl",
+      "text": "Follow me, Pharaoh! I'll explain everything!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "DERE dem hoes at!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami and Yugi are falling in the sky and see a castle below them)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I had no idea there was a portal to Middle-Earth in my soul room."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "This isn't Middle-Earth, Yami. Just because you see a castle it doesn't immediately suggest--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(interrupts Yugi) Then what about that over there? (cut to a grotesque-looking eye) That's two points for Middle-Earth, zero for Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey, I want a point!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(both are enveloped in light and pulled in towards the castle)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey, your ball's bigger than mine! I resent that!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the pair arrives at the castle interior and land holding hands)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Aaaannnnd...ship confirmed."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Dark Magician Girl appears in front of the pair)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician Girl",
+      "text": "I'm grateful to see both of you here!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Lookin' good, Gandalf. Been hitting that Thighmaster?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician Girl",
+      "text": "Uuuhhh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(quickly) Three points."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician Girl",
+      "text": "Both of our worlds are connected. Kind of like the movie,\"'Tomorrowland\", only it's not a pile of sh*t. We have a symbiotic relationship with your universe."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician Girl",
+      "text": "But unfortunately, a gateway has been forced open between our worlds and unleashed a terrible beast!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Voldemort, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "That's not even--never mind."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(quickly) Four points."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician Girl",
+      "text": "These three dragons saved us from the beast 10,000 years ago. But then they turned to crystal, sleeping for several millennia."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You know who'd like it here? Kaiba. What, with all the dragons and stuff? Let's not tell him about it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician Girl",
+      "text": "Legend states that three brave heroes will succeed in waking the dragons."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(pops up from the lower right hand corner of the screen) Hey, that's the title of this season!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(The title of the fourth season of Yu-Gi-Oh!, Waking The Dragons appears next to Tristan) Bye now! (leaves, title goes with him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician Girl",
+      "text": "I believe that you, Pharaoh, are one of those three warriors. Now retrieve the sword and release the dragon Timaeus!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Let's do it, Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I've been so patient!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(both grab the sword plunged into Timaeus and struggle to pull it off)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It's pretty tight in there."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Maybe if we had some manner of lubricant."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Try smacking it! I hear that helps."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hyah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami proceeds to hit the sword as Dark Magician Girl watches)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician Girl",
+      "text": "(unamused) I was not prepared to watch this happen today."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yugi and Yami pull the sword free)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician Girl",
+      "text": "At last, the dragon Timaeus is freed from his prison! And now he has bonded with you, Pharaoh! His power to do with as you wish."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Speaking of power, Pot of Greed, what does it do?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh, you know what Pot of Greed does! Everyone knows!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Quiet, Yugi! We must learn of their culture."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yugi and Yami are taken back to the game shop; Yugi leaves the game shop to see his grandpa standing alone)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Grandpa! What's going on out here?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "History is being rewritten as we speak!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Okay, so you're a lost cause."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yugi meets up with his friends)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It's not looking good, Yug. If that thing is as dangerous as it looks, we may as well close the book on our lives."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(a large, green crystal in the sky absorbs energy)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I read a great book about books once."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "This is the best damn Cirque du Soleil show I've ever seen! (the crystal cracks to reveal a yellow, glowing eye)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "Attack them, Weviathan! Weave no twaces! Weak yo havoc, mayn!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the Leviathan releases a columned gust of wind that envelops Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yugi! Noooo!!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "If...even...one of you...makes a Sharknado reference, I will wrench you so hard, when-- (Yugi's Duel Disk glows; he takes out a card) Wait! This card! It's the Legendary Dragon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Try this on for size, you Sauron-looking motherf*cker! (summons Timaeus, who breathes a stream of fire at the Leviathan's eye)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Five points."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dartz",
+      "text": "What the heww, Weviathan?! We had an agweement! You agweed to not be a wittle bitch, but now you're being a wittle bitch! (as the eye disappears) Aw, God, aw, worst day of my life."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yugi examines the card he just used; Dark Magician Girl appears in front of Yugi)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician Girl",
+      "text": "Thanks to you, Pharaoh, evil has been thwarted. But the great beast is not done yet."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician Girl",
+      "text": "The legend states he will return at the end of the season, where you will be powerful enough to stop him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(Yami appears next to him) Okay, since we did your dirty work, can we ask another question about the spirit world?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dark Magician Girl",
+      "text": "Very well."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Okay, so here's what confuses me about--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(interrupts Yugi) What does Pot of Greed do?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(ending)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[Rex and Weevil were put up for adoption the next day]"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_shop"
+    },
+    {
+      "type": "talk",
+      "speaker": "(stinger; cut to game shop)",
+      "text": "created by LittleKuriboh"
+    },
+    {
+      "type": "talk",
+      "speaker": "(stinger; cut to game shop)",
+      "text": "edited by [https://www.youtube.com/user/1KidsEntertainment 1kidsentertianment]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(stinger; cut to game shop)",
+      "text": "(cut to Yugi's room, Yami is humming the Lord of the Rings theme while Yugi sleeps; Yugi gets irritated enough to wake up)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh, I'm trying to sleep!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Six points!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(stinger; cut to game shop)",
+      "text": "4x02"
+    }
+  ]
+}

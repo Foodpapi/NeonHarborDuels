@@ -1,1 +1,931 @@
-{"id": "1_125", "machine": 1, "episode": 125, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "The Darkness Returns — Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 125. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"The Darkness Returns — Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "The Darkness Returns — Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_125",
+  "machine": 1,
+  "episode": 125,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "The Darkness Returns — Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 58,
+  "abridgedTitle": "Desperately Dueling Susan",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Flying cards opening)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "This show doesn't make references. Everyone else is just referencing ME!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(On the top of the [https://yugioh.fandom.com/wiki/Alcatraz Duel Tower])"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I'm warning you, Melvin. Don't even think about pulling any funny business during this duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Don't worry, Susan. This is going to be a fun, clean game. No bloodshed whatsoever."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Well, good."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Tell me, would you prefer to be burned alive or just asphyxiated?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh? But you just said—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I assure you, both methods are quite clean. No muss, no fuss."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Go hump a stump, pineapple head!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Burned alive, it is."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "This is going to be one satisfying duel. Not only do I get to see [https://yugioh.fandom.com/wiki/The_Winged_Dragon_of_Ra_(character) the Winged Dragon of Ra] in action, but I"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "also get to watch Wheeler lose in the most important duel of his life."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "If I still believed in [https://en.wikipedia.org/wiki/Santa_Claus Santa Claus], I'd think today was Christmas."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TRISTAN: Stupid Kaiba! Santa Claus IS real! I know because I met him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Tristan, we keep telling you: that was a homeless man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "But he asked me to sit in his lap."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, he did."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "And I did."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, you did. Merry Christmas, Tristan."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Title sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Why the long face, Susan? Are you worried about that girl I sent to the Shadow Realm?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Actually, I have a long face 'cause I'm a poorly-designed anime character."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "It just so happens I have a postcard from her right here. (holds up a postcard with a picture of himself on the front) It says: \"Dear Susan, I'm having lots of fun on my vacation."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "The tentacle monsters have been especially friendly. And I can practically feel myself wasting away to nothing. Hope you're doing well. Thanks for not saving my soul."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Sincerely, a whore.\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Are you here to talk, Melvin, or are you here to duel?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(thinking) I always thought those were the same thing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "If it makes you feel any better, you'll soon be joining her! Because this duel is now a [https://yugioh.fandom.com/wiki/Shadow_Game Shadow Game]!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Seto, Melvin's invoking the power of Satan again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Eh, I'll allow it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "This Shadow Game will be like no other. For in this duel, when we lose [https://yugioh.fandom.com/wiki/LP Life Points], the damage will be taken out on our bodies as well."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What happens when my Life Points reach zero?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "That depends. Have you been a good Susan or a bad Susan?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "My name is NOT—"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Joey's [https://yugioh.fandom.com/wiki/Panther_Warrior Panther Warrior] is electrocuted and Joey screams in pain)"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Yami Marik vs. Joey   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "A very bad Susan indeed. And when your Life Points hit zero, you'll go where all bad Susans go: Card Game Hell."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No, not Card Game Hell! It's just like the real world, only there are no card games. It's awful."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "The shadows are growing impatient, Susan. They're on a very tight schedule. They need to get to work by nine o'clock."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What are you even saying right now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "It's your turn, frig-face!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, right! I [https://yugioh.fandom.com/wiki/Summon summon] [https://yugioh.fandom.com/wiki/Scapegoat Scapegoat] to protect my Life Points!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Scapegoats",
+      "text": "[https://en.wikipedia.org/wiki/Perfect_Hair_Forever Dodabaabaabaabaabaabaabaabaabaabaabaabaabaa.]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Those are some annoying Scapegoats."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Now, Panther Warrior, attack Melvin's monster and take his Life Points!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Panther Warrior attacks and destroys Melvin's [https://yugioh.fandom.com/wiki/Gil_Garth Gil Garth], knocking Melvin back)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Hrrr! (chuckles evilly) Thank you sir, would you like another?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wait, don't you mean, \"may I have another?\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "With pleasure!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wait, no—"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Joey is shocked offscreen, with Téa, Yami, Tristan and Duke watching)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "([https://en.wikipedia.org/wiki/SexyBack SexyBack] plays in the background) This Melvin guy is nucking futs!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Indeed. This duel has more tension in it than Téa's bra straps."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Jiggle, jiggle!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "The shadows are hungry! They haven't eaten since breakfast and they're on a cleansing diet."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "It's your move, frig-for-brains!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, okay! I activate a [https://yugioh.fandom.com/wiki/Spell_Card Magic Card] I like to call, \"[https://yugioh.fandom.com/wiki/Question Question]\"! 'Cause that's what it's CALLED!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It's the name of the CARD! That's why I like to CALL it that! QUESTION!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "This card lets me summon the monster at the bottom of my [https://yugioh.fandom.com/wiki/Graveyard Graveyard], unless you can guess which monster it is!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "No! I've been monologuing for so long that I've completely forgotten which monster I [https://yugioh.fandom.com/wiki/Destroy destroyed] first!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "And here comes [https://yugioh.fandom.com/wiki/Jinzo Jinzo]! (thinking) I remember when I first got this card from Espa Roba back in season 2."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Flashback to unused scene from episode 29)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You know, we're actually a lot alike, Roba brothers. We both care about our families, even if everybody else thinks we're just a bunch of freaks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Espa Roba",
+      "text": "We're not freaks! We are perfectly normal carnival folk! Now, would you like to purchase our baby? We no longer have any use for it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(End flashback)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "That baby was worth every penny. I wonder how Serenity is getting along with it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Cut to blimp with Serenity holding the Roba baby)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roba Baby",
+      "text": "This diaper doesn't deserve a spot on my bum, but it might make a good coaster for my drink!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "(on the phone) Yes, hello, I'd like to put a baby up for adoption."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Cut back to Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Hey, Seto. It looks like Joey might actually win."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba, if Joey wins this duel, I will gladly give you control of [https://yugioh.fandom.com/wiki/KaibaCorp KaibaCorp]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Yay! I will call it Mokusoft and we will develop frustrating [https://en.wikipedia.org/wiki/Microsoft_Windows operating systems] that nobody wants to develop for!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah. You do that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Enough of this! It's time to summon my [https://yugioh.fandom.com/wiki/Egyptian_God Egyptian God] card!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "TÉA, JOEY, YAMI, MOKUBA and DUKE: Egyptian God card?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Egyptian God ca—aww..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Now, to bring forth my great beast by speaking aloud the ancient Egyptian chant! (recites Green Eggs and Ham by Dr."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Seuss in reverse in the background: I do not like them in a house. I do not like them with a mouse. I do not like them here or there. I do not like them anywhere."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I do not like green eggs and ham. I do not like them, Sam-I-Am.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Pharaoh, you speak Egyptian, right? What's he saying?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Um... I'm pretty sure he's saying, \"Does anyone know where I can find the train station?\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I don't think that's what he's actually saying."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Téa, I'm the Pharaoh. I think you'll find that I practically invented the language."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Then why was there a word for trains before trains even existed?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, Téa, we also had a word for \"annoying naggy bitch\" long before YOU existed. Go figure."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Such a wise culture."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Arise, chicken! Arise! Hahahaha! Behold, my Egyptian God card!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Egyptian God card?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No, Tristan, we're not doing that anymore."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Aww..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Cut back to blimp with Serenity watching over Mai and the Roba baby crying in the background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roba Baby",
+      "text": "Wah! Wah! Wah! I'm a baby! (continues in background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "I swear, if I have to put up with this baby for one more minute—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Hello, Serenity. I imagine you're quite worried about your brother right now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Huh? Oh, um, yes. I'd give anything to be watching him duel. Would you mind watching this baby while I go support him?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Of course, Serenity. Go be with your brother."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Roba Baby stops crying)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Thank GOD—I mean, thank you, Ishizu."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Hello there, little guy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roba Baby",
+      "text": "This poo doesn't deserve a spot in my diaper, but it might make a good coaster for my drink!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Oh, God, what have I agreed to?"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Cut back to Duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Prepare yourself, Susan, to face the wrath of Mega-Ultra Chicken!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Okay, [https://en.wiktionary.org/wiki/hax hacks]! I call hacks!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "What? Hacks?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You totally hacked that card!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "The frig makes you say that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Well, how else would you unlock Moltres when you're not even in the Kanto region?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "...You realize of course that you deserve to die for that joke alone."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Totally worth it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Attack, Mega-Ultra Chicken! Wahahahahahaha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Joey screams in pain as the attack connects)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Egyptian God card?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "The goof, the goof, the goof is on fire! He don't need no water, let the motherf***er burn! Hahahaha! There's no way he could withstand an attack like that, heheh—"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Smoke clears to reveal Joey still standing)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "NANDA?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Joey! He's okay!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Now all he has to do is declare an attack and he's won the duel!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Come on, Mokusoft!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I've made a terrible mistake."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(thinking) I gotta win this Duel. But I can barely find the strength to stand."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "[https://en.wikipedia.org/wiki/The_Empire_Strikes_Back (An apparition of Yami appears in front of Joey)]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Joey. You must go to the Dagobah system. There, you will meet Yoda, the duelist who trained me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yoda? Dagobah system?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Haha, I'm just messing with you, Joey. I just love to project myself into people's minds and quote Star Wars at them."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I think I'm gonna die, Yug."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Use the Force, Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Kidding! The Force isn't real. But you should totally believe in the [https://yugioh.fandom.com/wiki/Heart_of_the_Cards Heart of the Cards]. Because that is a thing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(SexyBack plays in the background) Joey looks like he's going to collapse at any moment!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "No! Joey can still win this game! All we have to do is believe in him with all of our might, and he'll be okay! (closes her eyes and starts chanting) Believe. Believe. Believe."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Duke, Tristan and Mokuba join her chanting)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "What the frig is this bulls***?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Eh... nyegh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Joey collapses before he can declare an attack with Gearfried the Iron Knight)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Well, that happened."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Okay, so... which one of y'all motherf***ers didn't believe hard enough?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What' s that? Sorry, I wasn't paying attention. What are we doing?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Pharaoh, you just made Joey lose a card game."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "No I didn't."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yes, you did!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well, you made me lose all the joy in my life. So we're even."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "You just cost me my own company, you son of a bitch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Bakura appears as a thought bubble over Yami's head)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Check his pulse, Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, guys. Remember when Bakura said to \"check his pulse\"? Wouldn't it be funny if—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "He doesn't have a pulse!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I suppose you're going to blame me for that as well, Téa."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(impersonating Téa) Yes. Oh, Yugi, let's go on a date, and talk about how we're friends, and friendship and all that stuff. (normal voice) That's what you sound like."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "No! My brother!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's okay, guys. I know [https://en.wikipedia.org/wiki/Cardiopulmonary_resuscitation CPR]! (shouting at Joey) Wake up! Wake... up! Why aren't you waking up?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I'm gonna call a real doctor."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Maybe punching him will work!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Tristan tries to punch Joey, but Duke stops him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(SexyBack plays in background) If any of you ladies require CPR, then I am fully qualified."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Joey is carried away on a stretcher)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Come on, guys, what's the big deal? I've been dead for thousands of years and yet nobody makes a fuss over that!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, I see, he gets his own stretcher while I have to walk around like everybody else, is that it? I was dead first, you know! This is BS, man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Ending sequence; \"Fire Water Burn\" plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[whose baby is that anyway?]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(The postcard shown by Melvin earlier is now onscreen. It reads, \"[https://rivan145th.tumblr.com/post/38108804549/oh-hey-one-last-thing-cardgamesftw-is-down Greetings from the"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "Shadow Realm!]\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Stinger)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Cut to scene from episode 113)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "LEICHTER: (in Tristan's body; voiced by Sean Schemmel) You can't begin to imagine what monster lurks in my deck!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "Tell me, did you sail across the sun? Did you make it to the Milky Way to see the lights all faded And that heaven is overrated?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leichter",
+      "text": "Oh you'll find out; I'm about to summon it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Post-ending: cut to Tristan still holding Joey)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Joey! Wake up! Duke is making out with your sister! It's really gross! Joey! We have, like, a whole deep-dish pizza and nobody's eating it! Oh, wait... you're from..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "you're from Brooklyn... that's not Chicago. You're not from Chicago, Joey! Joey, I farted and it smells really bad! You should wake up and smell it! What else should I say?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Joey... Joey, there is the... vagina! I don't know. Joey, Mai just woke up and she's walking around topless! I don't think we're going to survive. Um... Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "In a few hours, the sun is going to rise!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "(Screen fades to black)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[blooper]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Now all he has to do is declare an attack— (starts speaking incomprehensibly) That's all he has to do. Right there."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I shall call it Mokusoft and we shall make develop things that are developed by me! (snickers) That's what we'll do!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Darkness surround the arena)",
+      "text": "3x12"
+    }
+  ]
+}

@@ -1,1 +1,1162 @@
-{"id": "1_111", "machine": 1, "episode": 111, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Merger of the Big Five — Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 111. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Merger of the Big Five — Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Merger of the Big Five — Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_111",
+  "machine": 1,
+  "episode": 111,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Merger of the Big Five — Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 54,
+  "abridgedTitle": "They Saved Tristan's Brain",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Standard Flying Cards Opening)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I used to be a Duelist like you, [http://knowyourmeme.com/memes/i-took-an-arrow-in-the-knee but then I took] a card game to the motorcycle."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to the middle of a desert highway)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Don't worry, Kaiba. Now that we've teamed up, your evil step-brother won't stand a chance."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You're joking, obviously. What could I POSSIBLY stand to gain from teaming with you idiots?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Constant support?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "(\"Sexyback\" plays in the background) Catchy theme music?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Shipping fodder?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TRISTAN: (still a robot monkey) Bananas!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA: Also we have THESE! (stands in front of Kaiba with her arms stretched wide and her breasts pushed out forward)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Those are... very nice, but I'm not interested. I'm going after Noah, on my own terms."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "But does Noah have THESE?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "God, I hope not."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to title sequence, similar to that of Dragon Ball Z Abridged)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Marik sings to the tune of \"Cha-La Head Cha-La\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Doo be do bee do be do bee"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Cha-la, Frig Cha-la"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "This show's about people playing card games"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "And lots of ve-ry sex-y men..."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "(End title sequence. A logo appears: Yu-Gi-Oh! The Abridged Series)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(He stands on a cliff, high above Yugi and the others) Mwahahahahahaha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It's Tristan, the evil version!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "How can you tell?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "This one isn't drooling all over your sister."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Yes, it's me, Evil Tristan! And this time I didn't come alone!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "(as a ghost over Tristan's body) With all five of us controlling Tristan's body, there is no way we can lose."
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi and Joey",
+      "opponent": "Big Five",
+      "rivalPreset": "boss",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "(over Gansley's shoulder) Hey, Gansley! Dibs on the blonde guy's sister."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "You can't just call dibs on someone's body!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "Mmmmm, I'm afraid I just did."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(as Crump) I like redheads almost as much I like penguins. (licks lips)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "...Are we SURE that's not the regular Tristan?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "So it all comes down to this—the cast of Yu-Gi-Oh! Abridged versus [http://www.youtube.com/user/teamfourstar Team Four Star]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(correcting Tristan): KIDS."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Team 4KIDS."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What did I say?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Team Four STAR."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What is that, what even is that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I don't know, but you're going to pay, 4Kids! We're going to do to you what you did to One Piece—cut you into a thousand tiny pieces so that even your own creator won't recognize"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Nonsense! The test audiences loved our version of One Piece."
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "(Cut to Naruto The Abridged Comedy Fandub Spoof Series Show)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Iruka",
+      "text": "Guess what, Hokage? I was the guy who test screened the 4Kids One Piece dub!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hokage",
+      "text": "(deadpan) That makes WAY too much sense."
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "(cut back to Yu-Gi-Oh! Abridged)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Shouldn't you guys be challenging Kaiba? I mean, he's the one who pissed you off."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Kaiba's body belongs to Master Noah. As for the rest of you, Yugi's body will belong to Gansley."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Ergh, that freaky fish guy?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "I am not a freaky fish guy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Joey's body will belong to Leichter."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyehhh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Nesbitt will take Tristan."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Bananas!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Crump will take Serenity's body. (licks lips)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "SERENITY: Meep."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "And Johnson will take Duke."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "This is the only time I'm ever going to say this to anybody... but I would never let you have my body."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Wait, I didn't hear my name!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Yeah, you're free to go."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Why don't any of you want my body?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(offscreen) I want your body."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Why doesn't anybody want my body?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Well, nobody really wants Crump's sloppy seconds. Not even Crump."
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "(Cut to Kaiba climbing stairs somewhere)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, my God! So many stairs! I'd like to find whoever invented the stairs, and push him down THESE stairs, just to show him how stupid stairs are!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Then his legs will be broken, and he will no longer be able to climb the stairs any more!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "It'll be ironic, and then his wife will leave him and go be with the man who invented the elevator, because everyone knows that elevators are much sexier than stairs, and oh, my"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "God, I'm not even close to being at the top yet, why are there so many stairs?!?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "(Cut back to the main cast)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "There's nothing in your decks that can prepare you for this fight!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Is that so? Well look at your deck, then back to me, now look at your deck..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "...now back to me. I'm an ancient Egyptian Pharaoh! Hello, ladies! (His Duel Disk activates)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Even in this worthless body you're no match for us, Yugi!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's my worthless friend you're talking about. (He points in front of the screen) It's time to duel!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I can't let you do this alone, Yug."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You're right, Joey. With you by my side, you'll make the perfect distraction!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "A-Neyehh!?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Partner."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "A-Dyehh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Master Noah has placed each of us into this body. It's five on two, and the odds are in our favor."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Huh, five men in one body, eh? Sounds like a typical day for Mai Valentine. Am I right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yug, she's in a coma!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "AM I RIGHT?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It's just very inappropriate is all."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, but... am I right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "YUGI!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "JOEY! AM…I…RIGHT?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "(Cut to Kaiba at the top of the stairs at last)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking) By Richard Branson's beard! That's Kaiba Land... my amusement park! But Kaiba Land isn't going to be built for another 4 years!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "How could Noah possibly know what it looks like?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(opening his mouth, acting like Mokuba) But big brother, we already saw Kaiba Land in Season One!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(back to thinking) Shut up, Mokuba! (\"Mokuba\" echoes) ...Huh, just isn't the same when he's not here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "(Cut back to the card game)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hahahahaha! How does it feel, knowing you're about to be defeated by the most worthless Yu-Gi-Oh! character of them all?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The joke's on you, Team 4Kids, because Jaden Yuki isn't even in this duel!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Man, Tristan sounds so evil and threatening! It's nothing how he usually sounds! I'm freaking out here! It's just like that one time I watched the Singapore dub."
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "(Cut to the Singapore dub portrayal a la Teenage Mutant Ninja Turtles)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Dude, Yugi! I think Téa wants to date you! You should wear one of those awesome silver bracelets! Now let's get on our mondo-awesome skateboards and order some bodacious pizza!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Tubular idea, Pharaoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "(Cut back to card game)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Jeez, and people say MY accent is inappropriate."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Since I'm the Evil Tristan, I'm going to do the one thing regular Tristan never could!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You're going to get us to LIKE you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I'm going to destroy Tristan's best friend Joey Wheeler!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Woahohohohoh. You got it all wrong, pal. Yugi's his best friend, not me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, now, don't sell yourself short there, Joey. We all know you guys got along like a house on fire."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, a house filled with people burning to death. That was us. Come on, Yug, you guys were closer than brothers."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I HATED my brother."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, didn't even know you HAD one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's because I hated him! Besides, I distinctly remember you saying, and I quote, \"I am awfully fond of Tristan. Nyeh! Brooklyn rage!\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Well, I definitely recall you saying \"It's time to duel... with my best friend Tristan!\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That sounds nothing like me! When have I ever said any of those things?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "(Cut to Kaiba watching a projector film)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What the hell is this supposed to be? Noah's home movie collection? Nice outfit, dork."
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "(Scene changes to the film)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "I'm so happy, father. Nothing short of my untimely death could ruin things now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "(film cuts to a car)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Joey! Stop this crazy thing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Apply the handbrake, ya dumb broad!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "(Car crash, scene changes to Kaiba)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "(offscreen) Arghhh! How very untimely!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Did I just watch a snuff film?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "(Cut to Melvin still trying to access the door from the previous episode)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "9997!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bitchy Door",
+      "text": "Access denied."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "9998!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bitchy Door",
+      "text": "Access denied."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "NINE NINE NINE NINE!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bitchy Door",
+      "text": "Access APPROVED."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Yes! I am henceforth known as the ruler of all doors! Every single door shall bow before me and open at my command! I am the master of unlocking!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "(door opens, revealing a second door behind it)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bitchy Door",
+      "text": "Please enter secondary password."
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "NOOOO! CURSE YOU, DOOR! FROM THIS DAY FORTH I SWEAR VENGEANCE!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I SHALL HUNT DOWN YOUR KIND AND MURDER THEM INTO EXTINCTION— (Psychopathic Yami Face Thing happens) Oh, my God, what's happening to my face?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "This has never happened before, what the frig?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "(Cut back to card game)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Once we inhabit your bodies, we're going to enter the real world and take control of the Kaiba Corporation once more!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Really? You're... just going to walk up to Kaiba Corp looking like a bunch of school children and ask nicely if you can run the company?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "That is our flawless plan."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That plan is as stupid as I am pretty! And I don't know if you've noticed this, but I am a damn handsome man. Now watch this, Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm going to trick them into activating my trap card. Wink wink."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yug, ix-nay on the ap card-tray. (Yug, nix on the trap card.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Eep-kay iet-quay about the ap card-tray. (Keep quiet about the trap card.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I don't understand."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Ugi-yay, alking-tay about the ap card-tray is angerous-day. (Yugi, talking about the trap card is dangerous.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Did you go insane? Is that what's happening?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "He's speaking to you in pig Latin."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Silly Téa, pigs don't speak Latin. Nobody would understand them, it's a dead language. Now watch me totally trick these guys into activating my trap card. WINK WINK. …WINK."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Ugi-yay, I'm ying-tray to arn-way ou-yay. (Yugi, I'm trying to warn you.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Joey, you're Japanese, you're supposed to be speaking English."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Fine, your trap card isn't going to work!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Oh, it's a trap card."
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "(Trap card gets destroyed)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Good one, Joey. You made them see right through my elaborate ruse. You're the worst distraction ever."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "You couldn't begin to imagine the monster that lurks in my deck!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "[http://www.youtube.com/watch?v=zUxsVVU2PyA TELL ME!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Oh you'll find out! I'm about to summon it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "TELL ME!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "No I'm not going to t—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "TELL ME!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What's wrong with this guy?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, you should probably just tell 'im. He can be very insistent."
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "(Cut to various different places)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You'll never guess what I got you for Christmas, Pharaoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "TELL ME!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "SHIMON: My Pharaoh, is there anything else that I, a humble servant, can do for you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "TELL ME... a bedtime story."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hey, Pharaoh, you'll never guess what happens at the end of the new Twilight book!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I don't read CRAP."
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "(Back to card game)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "TELL ME!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Fine! Behold, our ultimate Five-Headed Dragon! Hahahahahahaha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't worry, Joey, we already defeated this thing in episode 21, remember?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, but in that episode we had Kaiba and Mai helping us out."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Oh, yeah. Hey, whatever happened to Mai anyway? Heh, probably off powdering her nose or something."
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "(Cut to a comatosed Mai in a hospital bed, then back to Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's funny because she's a woman. Am I right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yug, why do you hate women so much?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Why WOULDN'T I hate women? I mean they hate me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, that Marik chick is always saying how much she despises me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Err, Yug, I don't know how to tell you this, but Marik's a guy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What!? That's crazy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I know."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "But look at the way she dresses!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Totally a guy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's crazy... What about Bakura, is she—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Bakura's a guy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's crazy! And what about Téa, guy or girl?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "She's a girl."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Ohh... That's crazy! Anyway, I should probably finish this duel... but that's crazy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "OK, where was I? Oh, yes. (Yu-gi-oh English dub first season theme music plays) Now, Mirage Knight, wipe out their remaining life points and remove them from the virtual world"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "forever!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Noooooooooooo!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Ha, they went down faster than Mai Valentine after a couple of martinis! (He gives a thumbs up) Am I right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yugi, for the last time..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Am I right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yugi..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "TELL ME!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sparking!",
+      "text": "Ending: \"Dragon Soul\" from Dragon Ball Z Kai plays. A logo appears: Yu-Gi-Oh! the cancelled series"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[special thanks to kaiserneko, lanipator, takahata101, masakox and hbi2k for lending their voices to the big five]"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Wait, this seems familiar! There's only one player I know whose deck is filled with machine cards! (aloud) Show yourself!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Stinger: in an abandoned warehouse)",
+      "text": "(The player that Yugi mentions stands on his duel podium, and is dark-clothed and hooded. He takes off his hood and reveals himself as Bandit Keith.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Stinger: in an abandoned warehouse)",
+      "text": "BANDIT KEITH: (Mr. McMahon's voice) It's me, Austin!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Male Off-Screen Voice #1",
+      "text": "(WWE announcer Jim Ross) Aw, son of a bitch!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Male Off-Screen Voice #2",
+      "text": "(WWE announcer Jerry Lawler) WHAT!?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bandit Keith",
+      "text": "It's me, Austin! (closeup on Keith's eyes) It was me, all along, Austin!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Stinger: in an abandoned warehouse)",
+      "text": "(Post Ending: Noah banishing the Big Five)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "[https://en.wikipedia.org/wiki/The_Empire_Strikes_Back You five have failed me for the last time.] Now I'm going to banish you to the darkest corners of the Internet! Hahahahaha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "(at Megaupload) Hello? Is anybody there? Why is this place so empty?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnson",
+      "text": "(at The Dangerous Box) In all my years on the stand, I can honestly say, I've never seen so much slander."
+    },
+    {
+      "type": "talk",
+      "speaker": "Naruto",
+      "text": "(in one of two video screens on Chatroulette) Are you a naked girl?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nezbitt",
+      "text": "(on another screen) Negative. I am a robot."
+    },
+    {
+      "type": "talk",
+      "speaker": "Naruto",
+      "text": "A naked robot?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nezbitt",
+      "text": "Robots have no need for clothes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Naruto",
+      "text": "So why aren't you naked?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leichter",
+      "text": "(at [http://www.fanfiction.net Fanfiction.net]) Oh sweet lord of the south, I don't know what's worse. The grammar, the porn, or all this un-American japanimanay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Leichter",
+      "text": "Huh, wonder what happened to Crump."
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "(as Nightmare Penguin, at 4chan, with lots of penguin pictures) Penguins Penguins Penguins Penguins Penguins Penguins Penguins Penguins Penguins Penguins Penguins..."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Stinger: in an abandoned warehouse)",
+      "text": "(The screen blacks out with a thud)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Stinger: in an abandoned warehouse)",
+      "text": "(Post Ending 2: Giant Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Giant Yami, we've brought you a sacrifice so that your will might be appeased!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(His voice echoes like a giant's) Fetch me a better one!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Stinger: in an abandoned warehouse)",
+      "text": "3x08"
+    }
+  ]
+}

@@ -3,3 +3,12 @@ Wikipedia text is available under CC BY-SA 4.0; see
 https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License
 Only factual titles and short summaries are stored. Full episode transcripts are not
 downloaded or redistributed. All RPG dialogue in the game is newly written.
+
+Yu-Gi-Oh Abridged source (the "LK standard"): season listings and episode transcripts
+fetched from the Yu-Gi-Oh Abridged Wiki at https://ygotas.fandom.com.
+Community content there is available under CC-BY-SA:
+https://www.fandom.com/licensing
+The raw wikitext is cached under Docs/EpisodeSources/abridged/ and machine-1 episode
+scripts are built from it by BuildAbridgedEpisodes.py. Yu-Gi-Oh! and Yu-Gi-Oh! The
+Abridged Series belong to their respective rights holders; this is a non-commercial
+fan project.

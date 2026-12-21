@@ -175,6 +175,17 @@ namespace NeonHarbor.Duel
         System.Exception _failure;
         float _finishAt = -1f;
 
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        internal void WinForPlaytest()
+        {
+            if(!DeckDebugAccess.Enabled || !IsRunning) return;
+            _opening=null;
+            _launch=null;
+            _memories=0;
+            EndDuel(0);
+        }
+#endif
+
         void EndDuel(int winner)
         {
             _session?.Dispose(); _session = null;

@@ -1,1 +1,1447 @@
-{"id": "1_190", "machine": 1, "episode": 190, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Down in Flames, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 190. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Down in Flames, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Down in Flames, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_190",
+  "machine": 1,
+  "episode": 190,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Down in Flames, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 86,
+  "abridgedTitle": "Joey vs The Volcano",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The episode opens with a wide shot of the arena. Roland stands on a raised platform in the middle, microphone in hand.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Oh-h-h-h my god, he's got me out here doing announcements for a stadium full of people who are pissed off because they bought tickets expecting all the Duels to happen in the"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "arena. But of course, the Duels aren't happening in the arena, they're happening inside theme park rides or something. I mean, what the hell even is this tournament--?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Man",
+      "text": "(offscreen, speaking to Roland via a radio): Sir, your mic feed is live."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Um... (He clears his throat as we cut to a closeup of him; he makes a dramatic, sweeping gesture with his hand as the Super Smash Bros."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Brawl main theme plays.) I'll tell you what the hell it is: The KaibaCorp Grand Prix! (He pronounces 'Prix' as 'pricks'.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to a hallway where Yugi and the gang are watching Roland on a TV screen.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(angrily, to Roland onscreen) You are the one who is the grand prick!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to the arena's Jumbotron, which shows a bracket of eight Duelists on each side.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Take a look at these quarter-finalists. First up, it's Mighty Max-sized prodigy Leon Wilson versus Mad Max wannabe Ethan Shark."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "And before you ask, no, this Duel will not take place within the arena --"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(An angry fan throws a bottle of beer at Roland. It misses and shatters off-screen. The crowd then begins to boo at Roland.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(continues) I know, I-I-I know. I'm sorry. I-I agree with you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(Fans begin to riot in the stands; the sound of a blazing fire begins to be heard.) Folks, please stop setting fire to things. It'll ruin the tournament for everyone."
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Especially the folks who are on fire."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut back to the hallway, where Joey is now viewing the quarterfinal bracket on the TV.)"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Zigfried vs. Joey   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "So what? I got to Duel these guys, and then I win? Man, that's going to be a cinch. They're all tiny and square-shaped. Line them up. I'll knock them down like a bunch of dominoes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yugi, explain."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Joey, remember how we talked about how you shouldn't take everything on TV so seriously?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Yeah, man. One time I was watching TV and they had a report on the weather. Like that's a real thing. By the way, that Zigfried guy you're Dueling is right over there."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(He points his thumb toward Zigfried von Schroeder, who is sitting in a chair.) I bet he thinks rain is real. Dumbass!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Ah! He is significantly less tiny and square-shaped than I was led to believe."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "TBH, I'm surprised you even know your shapes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(he snaps at Rebecca): Hey, I can name all kinds of shapes! Triangle! Isosceles triangle! Parallelogram --"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Maybe we should stop yelling names of shapes at the small child."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I'm not done, Duke! Equilateral triangle! Okay, now I'm done."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "The only real weather report is \"weather\" or not Joey's going to flunk this Duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Tristan, you are giving me Brooklyn anxiety!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "How is that different from regular anxiety?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(she attempts to break the two apart, but is pushed back): Ow! I need more female friends. Sadly, I am in Yu-Gi-Oh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The opening title sequence plays.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Mokuba enters, flanked by two tall men in suits.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Okay, guys. Tournament's back on. Abe the Monkey Man, you're going to want to mop that up. Everyone else, follow me, and try not to step in any of that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(he extends a hand to Zigfried): Hey, Pinkie Pie! Looking forward to Dueling ya! You know, this is only the second time I've challenged the main antagonist of a story arc."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Last time it happened, I almost died. But I got better. Anyways, shake?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Hmph! Zat's funny. I didn't realize Abe's pet monkey was also entered into ze tournament."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Huh. Wonder what he meant by that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Caption: \"[8 and a half seconds later]\")"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to Joey chasing after Zigfried in the hallway.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, wait a minute! You did not just call me a monkey. Only Kaiba gets to do that. He has special privileges."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfired",
+      "text": "(he begins to walk away): Ja, I believe zat is called \"poopyshipping\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(grunts) It's puppy shipping, man! Puppyshipping! (The rest of the gang walk into the hallway behind Joey.) The only thing poopy around here are your chances of beating me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfired",
+      "text": "So impertinent. I look forward to pulling random cards out of a big pile of my cards to get rid of your cards and make ze numbers next to your face go (he imitates the sound"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfired",
+      "text": "effect of Life Points depleting) bleh-leh-leh-leh-leh-leh-leh-leh-leh and then bloop, because there are no more numbers. Not that I imagine you could count them!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I know plenty of numbers, man! Two! Fourteen! Kunai with Chain!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(he grabs Joey from behind): Joey, calm down! I can feel your nipples right through your jacket; you're so tense!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "For the last time, Tristan, stop going right to my nipples every time you want to know how I feel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Well, chat, it's time I go kick some Jabroni ass! Don't forget to post #BeckySweep when talking about my Duel, okay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Did you just call us \"chat\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "(to Yugi): Téa doesn't understand. She's not poggers like us, right, Yugi? (She walks off.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I'm not sure what any of those words are, but absolutely!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Hey, guys, there's something you should all hear."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(still holding Joey in an armlock): Okay, just give me a sec while I put Joey's nipples in a timeout. They're really out of control!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Someone in the Grand Prix mix is up to some tricks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "No way! They're getting their kicks via a Grand Prix fix?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Right. My big brother figured it out earlier by analyzing all the clues."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Flashback to Seto and Mokuba in an arena control room.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba, I just got an e-mail that says, \"LOL, I hacked your tournament. Sucks to be you.\" And it's from grandprixcontestant@aol.com."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "That could be anybody! Except Joey, I mean."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yes. Anybody except Joey, indeed. Someone in this tournament is trying to make a fool out of me. I bet it was Sherlock Holmes! That motherf*cker!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "He and I have been enemies ever since he entered the public domain, and I could no longer purchase the rights to his likeness. Mokuba, keep an eye on Sherlock Holmes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That motherf*cker... Oh, and everyone else, I guess."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(End flashback.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "We think someone's trying to sabotage the entire event. So, guys, please let me know immediately if you see anything remotely strange, no matter how trivial --"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(interrupting Mokuba): I saw something strange!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Tristan... Is it my hair?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Mmm... Yes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Okay, but if you see anything weird that isn't Yugi's hair, let me know."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami's spirit appears behind Yugi.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You know, it would probably look way more badass if you took that front bang and propped it up like a cool lightning bolt or something."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Pharaoh, please let me have my thing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut back to the arena, with the crowd roaring.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Now that we've successfully doused all the flames, it's time to get \"fired up\" for the next four rounds of the Kaiba Prix Grand Corp!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(offscreen): You're a grand corp!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to the Jumbotron displaying the quarterfinals bracket, then to a haunted house where Leon and Ethan stare down each other amidst creepy organ music, sinister laughter, and"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "eerie moaning.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "First up, it's Leon Wilson versus Ethan Shark, and it's taking place inside a haunted house!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "KaibaCorp would like to remind you that ghosts and supernatural entities are not real, so the scariest thing about this attraction is how many OSHA violations we made building it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to an amphitheater, where \"Sherlock Holmes\" and Balfry Ginger face off.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(continues): Then, it's fictional detective Sherlock Holmes going up against a character whose name you'd have to Google to remember."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to a volcano-themed room with small volcanoes spewing lava, where Zigfried waits for his opponent.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(continues): And, last but not least, in the depths of a volcano, Zigfried von Schroeder takes on the highly respected veteran Duelist, Joey Wheeler!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Joey enters the volcano room aboard a Blue-Eyes White Dragon-styled roller coaster car, as he \"nyeh\"s to the tune of \"it's a small world\".)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "♪ Nyehhh nyeh-nyeh-nyeh nyehhh nyeh-nyeh, nyeh-nyeh nyehhh nyehhh-- ♪ (The car stops at the volcano's platform, and Joey steps off.) Nyaww, it's over!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh hey, man, fancy seeing you here. I'm totally not bothered about the stuff that you said earlier. Not thinking about it constantly."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Definitely not eating away at me from the inside. Nyeh? (He notices three more roller coaster cars approaching, carrying Yugi and the others.) Oh hey, my rowdy friends are here!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Duke's been holding in a really funny joke since the start of the ride. (They step out of their cars.) Okay, take it away, Duke!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "This room... is the second hottest room... I've ever been in."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Let me guess, the hottest room was your bedroom, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "The hottest room..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, like I said."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "...was my bedroom."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh-h-h-h, what a surprise!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Duke Devlin, out."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to Kaiba in the arena control room, as he watches the quarterfinal Duels from multiple monitors lined along the top of the room.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "With this many screens, I can watch all the Yu-Gi-Oh! And when I've watched all the Yu-Gi-Oh!, I will become Yu-Gi-Oh! (beat) ...God, I need more hobbies."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut back to the volcano room. Joey has his Duel Disk ready.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "All right, Zigfried, I hope you're ready, 'cause Lady Luck and Joey Wheeler have been going steady since 1996!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(He draws his opening hand.) So let me just take a look at my opening hand here, and-- oh, shh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(He is instantly dismayed by his opening hand, which contains, from left to right: \"Landstar Shot\", \"Jinzo\", \"Red-Eyes Black Dragon\", \"Graceful Dice\", \"Polymerization\", and \"Hyper"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Refresh\". Zigfried smirks, while Yugi and the others are just as stunned.) ...s-s-s-surely, this will work. I play one card face-down and end my \"toin\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "That's all he's gonna do?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You heard him -- he ended his \"toin\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "But that's not gonna do anything!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(he does a facepalm): His \"toin\" is over, Téa! (beat) God!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "(thinking): I hope you're watching again, Herr Kaiba! Oh, who am I kidding? There's no one in ze world you hate more than Zigfried von Schroeder! Ooh-hoo-hoo-hoo-hoo-hoo-hoo-hoo!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut back to Kaiba in the control room, watching a particular person on the monitors above him.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking): There's nobody I hate more in the world than that man... Sherlock Holmes, that motherf*cker!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Back in the volcano room, Zigfried rolls up his sleeve to look at his watch as it approaches noon.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "(thinking): Und now that ze little hand and ze big hand are kissing each other on ze mouth with tongue, \"Operation F*ck Everything Up\" is about to begin!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(In the control room, an alarm blares. Kaiba gets up from his chair.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(sarcastically): Oh no! The computer is suddenly showing me meaningless charts and graphs! This is exactly what happens when someone hacks things!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Back in the volcano room, the volcanoes erupt violently, and huge plumes of lava rise from the pool of lava surrounding the platform.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(yelps as he frantically tries to avoid the explosions): Lava's shooting all over the place! Why did they put actual volcano stuff in this theme park, man?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Somebody must have hacked the volcano!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "So should we call off the Duel?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "No, let's just see what happens; it'll be fun."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to Rebecca in her Duel against Abe the Monkey Man aboard a Ferris wheel gondola.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Abe",
+      "text": "You know, I was really hoping I'd be dueling against Rex and Weevil. It would've made for some really funny \"spank the monkey\" jokes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Abe",
+      "text": "(Abe's pet monkey chatters and scratches its head.) What's that, little fella? (The monkey pulls up a card from Abe's hand.) Oh yeah, Maxx C, good call."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The Ferris wheel suddenly behaves erratically, jolting the gondola containing a yelping Rebecca and Abe, and sending Abe and his monkey to the floor."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Rebecca looks out the gondola window as the Ferris wheel spins faster.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "Help! This is totally ruining #BeckySweep!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to \"Sherlock\" and Balfry at the amphitheater.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "\"Sherlock\"",
+      "text": "(taking a card from his hand): I hate to admit it, but I never Googled your name, so I'm not sure what to call you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Suddenly, the amphitheater curtain falls, enveloping \"Sherlock\" and Balfry in complete darkness.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "\"Sherlock\"",
+      "text": "Oh thank God, now it's way less awkward."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(In the control room, Kaiba is investigating the matter when Roland barges in.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Mr. Kaiba, the hacking has caused the tournament to suck even more than it already did! What are your orders, sir?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'm trying to do my laundry! Can this wait?! (Thinking): Hang on... \"Hacking\"? My tournament? \"Suck\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Those words remind me of a person I met a long time ago, back when I was cute as sh*t."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Flashback to young Seto and Mokuba at a party in a lavish mansion, where their father Gozaburo is being introduced to a young Zigfried by his father.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "ZIGFRIED'S FATHER: An honor to meet you, Mr. Kaiba. I'm sure your sons will get along well with my own boy. He's a wide-awake nightmare."
+    },
+    {
+      "type": "talk",
+      "speaker": "Young Sigfried",
+      "text": "Oh-ho-ho-ho-ho-ho! I just love being raised by parents who love me, don't you guys? Isn't that ne-e-e-eat? Having parents, ja-a-a-a-a?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(voiceover): It was the worst birthday party I ever had. It's also the only one I ever had."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "You know what I love even more than ze parents thing? Hacking! (The chandelier lights start flickering.) Oh-h-h-h! Look, everyone!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "I have hacked ze lights so now they are \"fleekering\"! Look how they \"fleeker\"! I bet you are very impressed that I could do this with ze lights!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "What in blazes is going on?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Kemo approaches Gozaburo and cups a hand over his ear.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "(clears his throat): Uh, attention, Duelists. My hair believes that the lighting system for the building has been hacked."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gozaburo Kaiba",
+      "text": "But that's stupid. Oh, only a child would find that impressive. Like a, like a really dumb child."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Young Zigfried laughs maniacally as the flashback ends.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(voiceover): It was the most impressive thing I'd ever seen. If only my flashback wasn't filmed in black and white, I'd be able to recognize whoever that was."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Back in the volcano room.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Now I equip my \"Brigadier of Landstar\" with \"Landstar Shot\". Not only does it give my monster a boost of 600 Attack Points, it also makes for a sick reference to Kamen Rider Zolda."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "God, I wish Joey would stop talking about Kamen Rider."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(appearing in spirit behind Yugi): Joey had best watch his ass; he's not taking Zigfried nearly seriously enough."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh come on, you are not that much taller than me. Who is animating this episode?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Zigfried's Valkyries appear on the field.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Allow me to introduce my Valkyries! First up, it's Sporty Valkyrie; she likes long walks on ze beach und -- destroying your monsters!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "(\"Sporty\" Valkyrie Zweite destroys Jinzo.) Then we have Posh Valkyrie; she has lots of money and is fashionable, and she also loves -- attacking your Life Points directly!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "(\"Posh\" Valkyrie Erste strikes Joey.) And thirdly..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Let me guess... Baby Valkyrie?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Nei-i-i-i-in... (He draws a card.) I mean, ja-a-a-a-a..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "He is not beating those Pegasus ripoff allegations!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Luckily for me, your attacks didn't wipe out my remaining Life Points, 'cause I got me a Tauriner from Yakuza: Like a Dragon!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "God, I wish Joey would stop talking about Yakuza."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Since that's ze case, I end my turn, and my Valkyries must return to the safety of my deck."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "(His Valkyries vanish, and he holds his deck close to his cheek.) That's right ladies, Daddy Zigfried's got you. Mmm, you are so warm in my hands."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh my God! This guy talks to his cards? That's so weird! Isn't that right, invisible Pharaoh I talk to all the time who lives inside the triangle I hang from my neck by a chain?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, that's super freaky-deaky!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yugi nods in agreement.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(In the control room, Kaiba hits the Enter key on his computer keyboard.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Status report?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Man",
+      "text": "(on radio): Sir, we've isolated the virus and rebuilt the mainframe hard drive, so long as the firewall holds steady we should be--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Uh, uh, okay, none of those words make any sense in this context, man. Are you just making sh*t up?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Man",
+      "text": "(on radio): Uh, the antivirus software is isolating the malware--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Look, I'm a technical genius and none of the stuff you're saying is even real. It's like you're saying lines written by someone who has no clue how any of this works."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Try describing it in terms of card game mechanics."
+    },
+    {
+      "type": "talk",
+      "speaker": "Man",
+      "text": "(on radio): Oh, uh, the uh, we have attacked the virus' Life Points directly and it is currently unable to fight back because we activated Swords of Revealing Light."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, well, why didn't you just say so in the first place? (He hangs up.) Idiot! (He turns to Roland.) Roland, do you believe this idiot?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Mr. Kaiba, I know you staged this tournament because the company was in trouble, but it seems, with all the damages and the expenses, we're not really--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Hang on... (He swivels in his chair and it makes a squeaking sound.) You hear that? (He swivels again.) There's a squeak."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(He swivels again.) I don't know how, but they hacked my chair. Get the antivirus!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Sir?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You don't hear that? (He swivels again.) It's hacked. Un-hack it. Now!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "Are you... gonna... get off the chair first?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "No."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Back in the volcano room.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Und now, I activate Nibelung's Ring."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You did what with a nipple ring?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Nibelung's Ring attaches onto Joey's Swordsman of Landstar.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Now that Nibelung's Ring is upon your Swordsman's finger, he cannot attack. Not that I was worried about silly little Swordsman of Landstar!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I swear, it's like a million degrees in this room, and yet his spit still somehow keeps hitting me in the face from over there!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Meet my three goddesses: Blossom, Bubbles, und Buttercup! When they are not fighting crime and ze forces of evil, they give me ze ability to dictate the order of your next three"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "cards and force you to set one face down. Now, using Bubbles' effect, if I guess what kind of card that is, it is removed from play!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Und gee, I have no idea what it could be except I know exactly what it is; it is a monster!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Panther Warrior is revealed as Joey's face-down card; it rises into the clouds in the sky.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Aw, crap! There goes Panther Warrior, off to the Heaviside Layer."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Not Panther Warrior!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "That's one of Joey's all-time best cards!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Guys, did Joey's deck always suck?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I summon a Gacha Machine! It does random stuff depending on what numbers come up. It's highly unreliable!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Seriously, is it just me? What's wrong with his deck?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Und now say goodbye to your other face-down monster!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Joey's Goblin Attack Force suffers the same fate.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh come on, man, not my \"gahblins\"!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Those \"gahblins\" were one day away from retirement!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Alright, Ziggy, how's this for some Stardust? I activate my Gacha Machine to help me draw an extra card so you can't get rid of it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gacha Machine",
+      "text": "(sound effect from the Gotchardriver from Kamen Rider Gotchard): Gotchanko!! (The lever on its side is pulled, as if by an invisible force; its six slots land on the number 3.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hahah, three! That means I get to draw another card, and it's my trusty \"Suzuki Samurai\"!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "( Suzuki Sasuke Samurai is summoned, with 500 Attack Points, and unsheathes his sword. Fade to black and white as the camera closes in on him.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sasuke Samurai",
+      "text": "(thinking, in a monotone voice): Nobody will ever understand the pain I feel. The pain of having my name be mispronounced by a young blonde Brooklyn native from Japan."
+    },
+    {
+      "type": "talk",
+      "speaker": "Sasuke Samurai",
+      "text": "Damn you, Joey Wheeler! I will get you back... somehow!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(raising his voice): What's wrong with your deck, man?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to the haunted house, where Ethan's Life Points drop to zero. Leon, with all 4000 of his Life Points intact, makes a fist in triumph.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "(voiceover): It looks like Leon Wilson turned Ethan into shark bait!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ethan",
+      "text": "(in a painful Australian accent): Aw, if I coulda just gotten Beyond Thunderdome..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(In the arena, the crowd roars as the Jumbotron shows Becky aboard the Ferris wheel, waving to the camera, while Abe and his monkey hang their heads in defeat.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Roland",
+      "text": "And Rebecca Hawkins clears that one monkey guy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rebecca Hawkins",
+      "text": "(on the Jumbotron): A-a-and don't forget to write #BeckySweep when posting about my win. Thanks, chat!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to Kaiba in the control room.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Did that little girl just call me \"chat\"?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Back in the volcano room, Gearfried the Iron Knight is revealed from face-down position and ascends into the heavens.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Und now that I have \"Gear-freed\" your Gearfried from his mortal coil, I will follow zat up by playing my Swan Maiden, which lets me bring back one Valkyrie from mein hand."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(A swan takes flight from the Swan Maiden card and transforms into \"Posh\" Valkyrie Erste.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Oh hey, like Swan Princess!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "God, I wish Téa would stop talking about Swan Princess."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Go, my Valkyrie! Attack Shi-sash-ke Samurai... Shi-sash-ke... Shi... ze little man with the orange [indistinct] head!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Valkyrie Erste throws her sword at Sasuke Samurai.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sasuke Samurai",
+      "text": "(monotone): Noooooooo..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I activate Silver Dollar! It protects any monster with a thousand Attack or less!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The sword is revealed to have pierced a silver dollar coin, and is removed from Sasuke Samurai's body.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Sasuke Samurai",
+      "text": "(monotone): Yaaaaayyyyyy...!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The coin clatters to the ground.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "How do ya like that? Penny for your thoughts, Ziggy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Mein friend, with all the pennies you have in ze world, you couldn't afford even ze tamest of my daydreams."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Und speaking of dreams, it's time to wake up und smell your imminent defeat."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Buddy, I don't know what you're into, but I ain't smelling nobody's feet. Giant Trunade! With this card, I remove all your spells and traps from the field."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(A strong wind blows away \"Blossom\", \"Bubbles\", and \"Buttercup\".)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Ja, that is a good card, except for when I activate Apple of Enlightenment!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "This card allows me to draw one more card from my deck, und it also has the added bonus of making you look at her bare feet and feel really weird about it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The lady from the Apple of Enlightenment card descends in front of Zigfried.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Uh, ix-nay on the oot fetish-fay, an-may."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Next, I summon my Valkyrie Brunhilde, who gains 300 Attack for every Warrior und Dragon monster on ze field -- including yours!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Joey's come a long way as a Duelist. It would be a shame to see him fail now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yeah. So long as Joey doesn't fall back on all his old strategies like rolling dice and using nothing but monsters, he'll be just--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Graceful Dice! Skull Dice! Whatever this dice is! Monsters, monsters, nothing but monsters! Even more dice, somehow!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Joey, no! Think of everything you've learned since you started! This is like you're going back to square one!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(standing behind a spinning blue die making the tail attack sound effect from Super Mario Bros. 3): Sorry, Yug, I can't hear you over all these rolling dice."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I can't believe that guy beat me offscreen."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, I'm so glad you said \"screen\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Thanks to the power of random-ass numbers..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gacha Machine",
+      "text": "Gotchanko!! (Its slots land on the number 3 again.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(continues): I'm able to summon my Red-Eyes Black Dragon, my ace monster! It would be super-humiliating if you got rid of it without breaking a sweat."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Oopsie! It would appear I've equipped my Brunhilde with Enchanted Sword Nothung, increasing its strength und allowing it to destroy your dragon monster without even attacking!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh come on, man! Did you at least break a sweat?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Trust me, Wheeler. If I did, it was only because of ze heat. Now I activate Rainbow Bridge Bifrost!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Rainbow Bridge Bifrost? What does that do?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I know a lot of bi's, but Frost isn't one of them."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Now for every monster that has been removed from play, my Brunhilde gains 500 Attack."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "(Brunhilda gains 1500 Attack, taking it from 3500 to 5000 Attack.) I hope you're ready ready to hear your Life Points go bleh-leh-leh-leh-leh-leh-leh-leh-leh and then bloop!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "Brunhilde, show them why they call you Scary Valkyrie! Und attack!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Brunhilde destroys Joey's Maximum Six. Joey grunts in disgust as his Life Points fall to zero.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Guh, my Life Points!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "God, I wish Joey would stop talking about his Life Points."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "A pity. It seems you can bring ze dog to ze fight, but you cannot expect a fight from ze dog. Auf wiedersehen, Joseph."
+    },
+    {
+      "type": "talk",
+      "speaker": "Zigfried von Schroeder",
+      "text": "I'm going to walk away all confident now, but I actually have no idea how to get out of here. (He tosses a rose behind his shoulder as he walks away.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Joey hangs his head in defeat.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Seriously, bro, what is up with your deck?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Joey, are you okay? Do you need a minute? Talk to us!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hang on. I got to roll these dice to see how I feel. (We hear the sound of dice being shaken, then clattering on the ground as they are rolled.) It turns out I'm angry!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Back at the arena, the Jumbotron shows the matchup between Zigfried and Joey.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Wow! Joey lost in the second round."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Mokuba has joined his big brother Seto in the control room.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh, that's BS, man! Joey's a way better Duelist than that; he deserves better. (pauses slightly) I mean, uh... (sarcastically): Oh no! Someone must have hacked my brain!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Uh, Mokuba, do something!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "It's okay to say Joey's a good Duelist, bro."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah... yeah, he really is. (pauses) ...Never say that to his face, though."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The episode ends with \"The Powerpuff Girls\" ending theme by Bis.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Onscreen text reads:)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Special Thanks to our $50+ Patreon Pledgers!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Nick Napolitano"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Shinyrod Studios"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Jack Katz"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Chazz Princeton"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Molly Franklin"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Kuriqa Sukunami"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* spektralnilpferd"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* StefanieSunshine"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Thalandor46"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Wandergirl108"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "* Joe Ferri"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[created by littlekuriboh]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "5x04"
+    }
+  ]
+}

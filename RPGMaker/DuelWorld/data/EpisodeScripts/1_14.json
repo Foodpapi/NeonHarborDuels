@@ -1,1 +1,399 @@
-{"id": "1_14", "machine": 1, "episode": 14, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "The Light at the End of the Tunnel", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 14. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"The Light at the End of the Tunnel\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "The Light at the End of the Tunnel"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_14",
+  "machine": 1,
+  "episode": 14,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "The Light at the End of the Tunnel",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 10,
+  "abridgedTitle": "Both Of You, Duel Like You Want To Win",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[intro]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Who keeps throwing these cards at me? It's not funny, you know! Stop it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Dueling Field"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "(as her three Harpie Ladies are destroyed) No! My Harpies! (Closeup on Mai as her Life Points go down to zero) I can't believe I lost!"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Panik vs. Mai   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Panik",
+      "text": "Maybe next time you'll put more than three monsters in your deck. (holds out hand in offering) I'll be taking your star chips now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(runs onscreen with the others) Super Special Awesome Rescue! (They stop in front of Mai, who has just stepped down from her duel podium.) We heard screaming, is everyone okay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I lost another duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You were screaming because of that? What are you, five years old?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "It was very distressing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "We were trying to sleep! Honestly, this is exactly why I hate blonde people!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Calm down, Joey, you bloody yank!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Panik",
+      "text": "(pulling up Mai by the hand) She was my easiest victim yet. Her huge breasts were no match for my enormous chin."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Don't worry, Mai. Since I'm the main character, it'll be a cinch for me to win back your star chips. (His Millennium Puzzle glows) Time to recycle my sexy transformation sequence."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The Shaft theme song plays as Yugi transforms into Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's time to duel, sucker! Can you dig it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "That Yugi's one bad mother--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Shut your mouth!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I'm just talking about Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Then we can dig it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Neon Genesis Evangelion opening theme plays, with a montage of clips from Yu-Gi-Oh!, and the following subtitles:)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "The card game's thesis"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Kaiba's Duel Disk opening, the words \"DUEL DISK\", Yugi going through his deck, the word \"CARDS\", Yami holding a card with a bunch of his monsters behind him, a chest with the"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Millennium symbol sitting on a table, Kaiba in front of his Blue Eyes Ultimate Dragon, Pegasus's Millennium Eye, the words \"SUPER SPECIAL AWESOME\", Yami at the end of his sexy"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "transformation sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "will soon be set in defense mode"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the word \"MONSTERS\", Domino City with the sun rising over it, the word \"DOMINO\", the Kaiba Corp."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "building, the words \"KAIBA CORP\", one of Kaiba's scientists, a computer screen, Mokuba with a headset on, another of Kaiba's scientists, a whole room of scientists, a random goon,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "another goon, a card with Grandpa on it, the Big Five, Gozaburo Kaiba, Tristan's gravestone, Yugi and Yami's heads behind an outline of Yami, a card with Mokuba on it, Pegasus)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "with surging, hot life-points"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yugi looking in a mirror, the words \"GAME KING YUGI\", Joey taking a card from his hand, the words \"BONKOTSU DUELIST JOEY\", Téa, Tristan, Bakura, Duke Devlin, a duelist, Obelisk"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "the Tormentor, Blue Eyes White Dragon launching an attack, Dark Magician coming out of the Mystic Box)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "if you activate a trap card"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Kaiba, kid Joey running, Serenity, the Millennium Puzzle, the words \"DUELIST KINGDOM\", a glowing Yami outline with the Millennium symbol on his forehead, a satellite, Kisara,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Priest Seto, Pharoah Atem, the word \"ATEM\", Mai, another computer screen, Téa, four hands with a face drawn on them)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Embracing the Swords of Revealing Light"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yugi looking down, it zooms out to show Yami standing back-to-back with him, then zooms out more from his eye)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "young boy, play some card games"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(the \"Yu-Gi-Oh! the abridged series\" logo appears in front of an ancient stone carving)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Dueling Field"
+    },
+    {
+      "type": "talk",
+      "speaker": "Panik",
+      "text": "It looks like it's my lucky day, Yugi! Pegasus has offered a vast reward to anyone who can eliminate you from the tournament."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah, maybe you could use the money to buy yourself a voice that doesn't frighten small children."
+    },
+    {
+      "type": "talk",
+      "speaker": "Panik",
+      "text": "I'll teach you to make fun of me! (he pushes a button and mechanical cuffs grab Yami's legs)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hey, these things must come in handy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Panik presses another button and flames shoot at Yami, while \"Disco Inferno\" plays)"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Panik",
+      "rivalPreset": "host",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Yugi's in big trouble!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I agree with Mai's boobs!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "This is the worst vacation ever!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Panik",
+      "text": "Hahahahaha! It's so much fun being a bully!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You know something, chin-face? You look like the illegitimate offspring of Jay Leno and Tim Curry."
+    },
+    {
+      "type": "talk",
+      "speaker": "Panik",
+      "text": "(summons the Castle of Dark Illusions) With the Castle of Dark Illusions on my side of the field, my monsters will be hidden from sight, making things much easier to animate."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(Summons Winged Dragon, Guardian of the Fortress 1) I cast magic missile at the darkness, revealing your side of the field."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "I say, that was a superb strategical move at a critical juncture!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Who the hell said you could hang out with us?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Panik",
+      "text": "Thrill as I set all my monsters in Defense mode. Stalemates are very exciting."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Gee, this is a really lousy episode. It reminds me of our spin-off show, \"Yu-Gi-Oh! DMX\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Clips from Yu-Gi-Oh! GX, including portions of its title sequence, play along to DMX's \"X Gon' Give It to Ya\""
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Honestly, who would want to watch a cartoon about a bunch of rap artists playing card games?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, I like that show!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Touch me again, Tristan, and you're going home in a body bag."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "With my Catapult Turtle, I can launch my Dragon Champion toward your castle, shattering its flotation ring, thereby causing it to collapse on top of your monsters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "This card game is a load of bollocks!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Panik",
+      "text": "If I can't beat you, Yugi, then I'll kill you instead!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Johnny Cash's \"Ring of Fire\" plays while Panik causes the duel field to engulf Yami in flames)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Panik",
+      "text": "Why aren't you dead?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "As I explained earlier, I'm the main character. You, however, can just go right ahead and die. Mind Crush!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(He mind crushes Panik, then the flames disappear) Bullying is just wrong. Destroying people's brains with magical powers is a-okay!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Can I have my star chips back now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Only if you beg me. Come on, get on your knees."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "...You're kidding, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Did I stutter or something? Bark like a dog, woman!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "End. Neon Genesis Evangelion ending theme (\"Fly Me to the Moon\") plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[can you dig it?]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Stinger: Téa dances to Michael Sembello's \"Maniac\" and Yami looks bored"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "1x10"
+    }
+  ]
+}

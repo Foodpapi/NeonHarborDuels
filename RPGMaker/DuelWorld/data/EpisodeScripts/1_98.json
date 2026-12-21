@@ -1,1 +1,857 @@
-{"id": "1_98", "machine": 1, "episode": 98, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "A Virtual Nightmare!", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 98. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"A Virtual Nightmare!\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "A Virtual Nightmare!"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_98",
+  "machine": 1,
+  "episode": 98,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "A Virtual Nightmare!",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 47,
+  "abridgedTitle": "Beyond The Fourth Wall",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(flying cards opening)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yu-Gi-Oh! Abridged: It's just about the only show Nick Simmons didn't plagiarize."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The blimp is heading towards Alcatraz; \"Prologue\" from Army of Darkness soundtrack plays in background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "There it is. The KaibaCorp Duel Tower. The only structure large enough to hold my ego without collapsing. This is the last place I ever thought I'd be coming back to."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And yet, here I am."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "What's wrong, Seto?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(music stops)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Oh nothing. I was just thinking about my evil bastard of a father who adopted me so he could put me through hell and treat me like his own personal slave only to spurn my"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "affection at every opportunity."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Oh yeah... that guy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You know, Mokuba, being the cliché emotionally-void antagonist, I very rarely feel true joy. But it makes me positively ecstatic to know that he's dead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I may even do a twirl later once all this is over... and when nobody is looking."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "It sure is good to know that our father could never come back from the grave to try and ruin our lives through some highly improbable means."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You said it, Mokuba! Now patch me through to the crew. I feel like rubbing my wealth in someone's face."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I am so glad he said \"wealth\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Scene of Melvin on deck of blimp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Rahahahahaha! You won't be rubbing anything in my face, Kaiba, because unbeknownst to you, both your tournament and your series have been cancelled! Ahahahahahahahahah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Hello world! It's time to give Uncle Melvin a hug."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Title sequence: Yu-Gi-Oh! The Cancelled Series)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well, it's time for my weekly staring contest with the Millennium Puzzle! And while I may have lost the previous 68 rounds, today I'm feeling lucky."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(blimp begins to shake) What the— Oh no! Is it 2012 already?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Daeeeee! What the yiff is goin' on?! I think we hit an iceberg or something. I knew we should have made a sacrifice to Poseidon before we left!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Mmm...Joey's sister."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Duke Devlin puts the \"wet\" into wet dreams."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Stop it, you guys! You're making Poseidon angry with your sex dreams! Daeeeeeeeee!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Joey falls onto Tristan and Duke's bed with a squeak toy sound)"
+    },
+    {
+      "type": "talk",
+      "speaker": "All Three",
+      "text": "YAOI!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Oh, waking up next to a blonde and a brunette. It's just another morning... for Duke Devlin."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Back on the bridge)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Report!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hans",
+      "text": "Our navigation systems are offline! Ve are changing trajectory at an alarming rate!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Did you try pressing random buttons?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hans",
+      "text": "Sir, it iz highly unlikely zat zis vould—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well, do it anyway!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Hans types on the control panel randomly)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hans",
+      "text": "Ja, Herr Kaiba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yugi, what's that thing?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "That's Phallic Symbol Island. Many years ago, KaibaCorp was a company that designed military equipment. Weapons, vehicles, you name it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "But then I took over and we started selling far more useful things. Like trading cards and holographic monster projectors! This island was my father's base of operations."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(thinking) I had no idea Kaiba hated his own father so much. Perhaps he and I aren't so different after all."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Are you sympathizing with me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well, yeah, I mean—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well, stop doing that! I hate it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Computer",
+      "text": "Warning! Collision with ocean imminent! I hope you've played Bioshock!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Well, this just bites..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Blimp crashes into the ocean)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Everyone",
+      "text": "AAAAAAAAHHHHHHHHH!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(in background) Apparently, I'm fine."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Blimp recovers from the crash)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, is that all you got, Poseidon? You got nothin', man! Nothin'!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Whoa! Guys, check out the view screen!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Noah appears on the view screen)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Hahahahahahahahaha! Welcome."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Who are you, and why do you look like me back in Season zero?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Oooooooo, the forbidden season!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "All your questions will be answered in due course. In the meantime, prepare to be assimilated! Resistance is futile!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Do not attempt to adjust your television for I am controlling the horizontal and the vertical. Pay no attention to the man behind the curtain for he—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Hey, uh, question. Are you just going to paraphrase old movies and TV shows at us or are you actually going to do something?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Your mother."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Noah vanishes)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Hmph. Wonder who that was."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Music from Star Wars plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Seto! We appear to be locked on course for the giant ocean fortress directly beneath us!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "That's weird. I don't remember any of this happening in the manga."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Joey, I'm scared!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh, don't worry, Serenity. If we were gonna die, they've had killed us by now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Who said anything about dying? I'm scared they'll write me out of the show. I mean, what purpose does my character even serve at this point?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Uh, well, you're, uh, you're, em, uh, uh, uh—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "You don't even know, do you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Gimme a few minutes here, I'll think of something."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Blimp descends into the fortress)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Uh, uh, eh, uh, eh, yeah, that is to say, err— Aw dang it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Noah appears on a screen)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "OK, people, time to disembark. Look lively or I'll have to get deadly."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(guns come out of the wall)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Get real! What are those? Guns that shoot magical bullets that send us to the Shadow Realm?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, knowing 4Kids, they probably just shoot harmless rubber bullets that don't even—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(guns open fire)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Oops, my finger must have slipped. Disobey me again and it won't be an accident."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "We'll do anything you want! Just don't kill me! Or possibly Téa."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Make yourselves at home, gentlemen. Hahahaha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hans And Gruber",
+      "text": "Herr Kaiba! Can ve come vith you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I don't see why not."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "No! They have to stay here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "But why?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Because they're not Duelists!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hans And Gruber",
+      "text": "Yes ve are! Ve play ze game all ze time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "And I only play Dungeon Dice Monsters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Well, that's basically the same as Duel Monsters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duke Devlin",
+      "text": "Why does everybody say that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Serenity! I just realized why you're still in the show! So that Duke and Tristan have a reason to be here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "(sarcastically) Oh good, now I feel so much better about myself."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The group walks down a corridor)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "And then the talent agent says: \"What's the name of this act?\" And then the father says: \"The Aristocrats!\" ...why isn't anybody laughing?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey Tristan, remember back in season 1 when you were still funny?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Bright flash, The Big Five appear)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Ahhh! What the hell?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Team Rocket motto music from Pokémon anime plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Leichter",
+      "text": "Prepare for trouble!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nezbitt",
+      "text": "And make it double!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "To protect the world from Japanimation!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Crump",
+      "text": "To overthrow the Kaiba Corporation!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnson",
+      "text": "To denounce the meaning of the original dub!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "To extend our reach to the world above!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, it's those mooks from season 1 who tried to kill us in the Virtual World!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "The Big Five!"
+    },
+    {
+      "type": "talk",
+      "speaker": "The Big Five",
+      "text": "Team 4Kids, blasting off at the speed of light! Surrender now or prepare to fight!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "MEOWTH: Meowth! That's right!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You guys tried to take over my company. First by allying yourself with Pegasus, and then by trapping me in a video-game of my own design. You know what they say."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Fool me once, shame on you. Fool me twice, shame on me. Fool me three times, you're going to get curb-stomped by Seto Kaiba!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "Thanks to you fools, our minds have been trapped inside cyberspace. But since then, 4Kids took pity on us. They gave us new voices!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Your voices changed?! That's impossible!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "They also gave us a new job: eliminating all of you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yeah...I don't think so. I'll beat you all single-handedly and then return to running my tournament faster than you can say \"kay, thanks\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "You still don't get it, do you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Johnson",
+      "text": "There is no tournament. Your series has been cancelled."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "What the f*ck?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "It's true! 4Kids finally saw fit to pull the plug. From now on, if children want to watch anime on American television, they'll have to make do with reruns of Avatar: The Last"
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "Airbender!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Avatar isn't anime."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "It might as well be."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You guys are a bunch of senile deluded old men who think they know better than everybody else. No wonder you fit in with 4Kids."
+    },
+    {
+      "type": "talk",
+      "speaker": "Gansley",
+      "text": "We'll see how long you keep that attitude of yours when we defeat you and take control of your bodies!"
+    },
+    {
+      "type": "talk",
+      "speaker": "The Big Five",
+      "text": "Hahahahahahaha!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(holes open underneath Yugi's group)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Well, I don't see what's so— AAAAAAAAHHHHHHHHH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "AAAAAAAAHHHHHHHHH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "AAAAAAAAHHHHHHHHH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Téa! Serenity!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "AAAAAAAAHHHHHHHHH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Awww, that's cute. Duke and Tristan got their own little hole."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Mokuba runs up to Kaiba as a hole opens beneath him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Seto! I wanna ride the hole with you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Wait, no, AAAAAAAAHHHHHHHHH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Kaiba! Okay, look, uh, hold on, uh, let's just talk about this, okay? Uh, to tell the truth, I've always kinda liked 4Kids."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "That whole One Piece fiasco, heh, water under the bridge. So uh, how about we just talk about this and maybe we can come to some sort of— oh, who am I kidding, I can't do it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(a hole opens up and Yugi falls in) 4Kids suuuuuuucks!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(In Noah's lair)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "So as you can see, we're far too busy with other projects to even consider going back and dubbing season four. Please accept my apologies."
+    },
+    {
+      "type": "talk",
+      "speaker": "Jaden",
+      "text": "Awww, dizz-aaamn! But we still gonn' do the movie, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "I'll think about it, uh— hold on, I'm getting another call."
+    },
+    {
+      "type": "talk",
+      "speaker": "Jaden",
+      "text": "A'ight, catch ya on the flippity-flip, N-dawg."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Yes, yes, yes. What is it, Nezbitt?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nezbitt",
+      "text": "Master Noah, I have terrible news. 4Kids were just de-listed from the New York Stock Exchange!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "A trivial concern. So long as we still own the rights to Pokémon, we'll be just fine."
+    },
+    {
+      "type": "talk",
+      "speaker": "Nezbitt",
+      "text": "Um, yeah, about that... We don't have those anymore."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Really? When did this happen?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Nezbitt",
+      "text": "Several years ago, Master Noah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Why didn't anyone tell me?! Oh well, at least we still have One Piece."
+    },
+    {
+      "type": "talk",
+      "speaker": "Nezsbitt",
+      "text": "(coughs) Yes, a-about that..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Silent pause as screen pans out from Noah's lair)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Noah Kaiba",
+      "text": "Who the f*ck is Funimation?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Ending: Star Wars Gangsta Rap Theme plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[at least we lasted longer than firefly]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Stinger: scene of Téa encased in ice while dueling Crump)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I was frozen today!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Post-ending: Back at the blimp)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "98, 99, 100! Ready or not, here I come! ...to murder you! Wait, where the [bleep] is everybody? Hello? Aww, come on!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "I've been planning my vengeance for the past 10 years and they all just walk away?! Well, so much for that. What am I supposed to do now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Hmm...I wonder if those two German guys are still around..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Hans",
+      "text": "Nein! Ve are not on ze blimp!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Melvin",
+      "text": "Hello there! I mean, uh, guten tag! I don't suppose you'd be able to tell me what the German for \"hug\" is, would you? Ahahahahahahaha!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Hans And Gruber",
+      "text": "Ahhh! Achtung! Achtung! Kuscheln!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "3x01"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Kaiba simulation vs. Total Defense Shogun   /   Memory Duel unlocked"
+    }
+  ]
+}

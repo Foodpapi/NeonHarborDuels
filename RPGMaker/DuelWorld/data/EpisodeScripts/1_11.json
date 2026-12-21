@@ -1,1 +1,621 @@
-{"id": "1_11", "machine": 1, "episode": 11, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "The Dueling Monkey", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 11. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"The Dueling Monkey\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "The Dueling Monkey"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_11",
+  "machine": 1,
+  "episode": 11,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "The Dueling Monkey",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 8,
+  "abridgedTitle": "The Plot Thinnens",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yu-Gi-Oh! is a production of the Children's Television Workshop."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It sure is a shame that Mokuba got kidnapped again. If we'd been paying the slightest bit of attention, it probably wouldn't have happened."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, he gets kidnapped like once a week. I'm sure he's used to it by now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Duelist Kingdom, outside",
+      "text": "Dungeon"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "It feels like I'm dying inside!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Come on, lets go play some more card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey look! Some idiot dropped his cards!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(in a totally different voice from usual) Hands off, those are mine."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Tristan! What the hell happened to your voice?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It sounds all weird and stuff!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(still in the different voice, and from here on) What are you guys talking about?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Seriously, it sounds completely different!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Does it hurt to talk like that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "You guys! I've always sounded like this, I swear!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "That voice is all wrong."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What happened to the Tristan I knew and loved? This is unacceptable!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "Title sequence plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It sure feels good to know that my friends are backing me up."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Man Joey, these guys look like they're way out of your league. Maybe we should go looking for some three-year-olds."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "He'd be better off facing a Dueling Monkey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You guys are the worst friends ever!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "Mai appears"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Hello, Joseph, happy to see me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yes, talking cleavage, I'm VERY happy to see you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Say hello to your next opponent."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It's Rex Raptor! He was a Regional Finalist!"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match2",
+      "text": "Joey vs. Rex Raptor   /   Memory Duel unlocked"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Heh, you said 'region'."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I foolishly accept ya challenge!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Don't do it, Joey, he'll clearly wipe the floor with you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(offscreen) It is implied that I am punching you! (Mai looks shocked)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Gasp!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey, no fair! You can't punch me while I'm not onscreen!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "You had it coming! Ever since your voice changed, you've been like a totally different person. Well actually, you've been like the same person just with a totally different voice."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "But you know what I mean."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Good luck winning this card game without my help."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, 'cause you're usually such an important character!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "At the Dueling Field"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Just remember our deal, Rex. And watch out for his Time Wizard. That's what he used to defeat my Harpies."
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "You have herpes?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "HARPIES!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Stop saying herpes!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I'm gonna go find Tristan."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Whoa, I love it when he abandons me.."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "At a pond"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(splashing water onto his face) Must.. wash.. away.. the sin.."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey Tristan, what's up?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Yugi, what are you dong here? You should be helping Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Joey doesn't need my help. Don't you get it, Tristan? This is Joey's coming-of-age episode where he proves he's a real man by winning a children's card game all by himself!"
+    },
+    {
+      "type": "talk",
+      "speaker": "On Screen Text",
+      "text": "[seriously]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Well, he's got a hot sister, so I guess I can forgive him for assaulting me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "And that's what true friendship is all about!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "What?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Let's just go back."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "Back at the Dueling Field"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey Joey, I've returned to give you my support!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey Tristan! I don't care! (He summons the Time Wizard) Time Roulette Go!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "(The Power of Love plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "(The Time Wizard attacks, and a montage of scenes representing human evolution appear, along with the subtitle: YU-GI-OH PROVES CREATIONISM WRONG)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Rex Raptor",
+      "text": "Check it out. My dragon's stoned."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well done, Joey! You believed in the Heart of the Cards and it came through for you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Actually it was more like dumb luck."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Same thing, really."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "Night. Mai is standing in front of a forest."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Now that I'm all alone, nothing could possibly go wrong."
+    },
+    {
+      "type": "talk",
+      "speaker": "Panik",
+      "text": "(grabs her from the bushes) IT'S RAPING TIME!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "In a clearing, Yugi and pals are sitting around a campfire."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "There's something in the bushes!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "\"Ave Satani\" from \"The Omen\" plays, and Bakura walks out into the clearing. Subtitle: [cue screaming fangirls"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Hello guys, it's me, Bakura! I've been stalking you for the past five episodes! I hope that doesn't seem too suspicious."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Do we know you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "He does seem familiar somehow."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What's the deal with his inappropriate accent?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "\"The Omen\" theme continues with a close up shot of Bakura"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Let's all compare ourselves to our cards in order to set up a plot point for the next episode."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(holds up a card with the Star Wars Kid on it) I'm the Flame Swordsman!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "(his card has Man-at-Arms from He-Man and the Masters of the Universe) I'm the Cyber Commander."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(her card has Sailor Moon) I'm the Magician of Faith."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(his card has a Black Mage) And I'm the Dark Magician. What about you Bakura?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "This is my favourite card. (he holds up a card with Sephiroth and \"The Omen\" theme plays) Oops! Wrong one."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "(puts it away and brings up the Change of Heart) There we go, the Change of Heart! If you want to know how it works, we could have a duel right now! (\"The Omen\" theme)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "That sounds innocent enough!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "Bakura changes into Yami Bakura along with \"The Omen\" theme"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "By the way, there's something I'd like you to know."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You're a bunch of idiots."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "Bakura's Millennium Ring glows and everyone else faints"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "This came completely out of nowhere!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That's what you get for hogging all of my screen time, you little bitch. Now to take the Millennium Puzzle, and steal your role as main character."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(he reaches for the puzzle, but then it glows and Yugi changes to Yami) What in Zorc's name is going on?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Get your hands off my Puzzle, you limey fruitcake!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What say you and I have a card game to decide which one of us deserves to be the main character. And when I win, this show will be all mine!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Okay, but who are you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm Bakura!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Never heard of you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "End. \"The Omen\" theme plays."
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[yami vs bakura place your bets]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Onscreen Text",
+      "text": "AND NOW A VERY SPECIAL MESSAGE FROM THE CAST AND CREW OF YU-GI-OH..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hi folks. Here at Yu-Gi-Oh! we like to have a good laugh as much as the next guy. But there comes a time when the laughter must stop, and that's usually when somebody dies."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Recently, a treasured member of our cast passed away. His name was Tristan Taylor's Voice."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "He meant so much to all of us! He made us laugh, made us cry.. I can't believe he's really gone."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "When I first heard that Tristan's Voice had died, I couldn't believe what I was hearing! His voice was like family to me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "I was with him when his voice passed away. His voice had been struggling to overcome an addiction to alcohol, and, well, one thing led to another."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "RECONSTRUCTION"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Tristan's Voice, have you been drinking?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "TRISTAN'S VOICE: I can't remember because I'm so drunk!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey wait! Don't run with those scissors!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "TRISTAN'S VOICE: You're not the boss of me! (bampf!) OUCH!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh no. He's dead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "End reconstruction"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "What happened was just terrible. I'd never want anything bad to happen to my voice."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Neither would I!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And so, we dedicate this episode to the memory of Tristan's Voice. Goodnight, sweet prince, and a flight of angels sing thee to thy rest."
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "(Tristan Taylor's tombstone is shown, followed by an overlay image of Tristan's smiling face)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Onscreen Text",
+      "text": "IN LOVING MEMORY OF TRISTAN TAYLOR'S ORIGINAL VOICE"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "EPISODE ONE - EPISODE SEVEN"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "Stinger:"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "(as [http://wiki.ytmnd.com/Nintendo_64_kid N64 kid]) NINTENDO SIXTY FOUUUR!!!!!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside again",
+      "text": "1x08"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Mai vs. Island challenger   /   Memory Duel unlocked"
+    }
+  ]
+}

@@ -21,7 +21,7 @@ namespace NeonHarbor.Series
     {
         int TilePx => map == null ? 48 : map.tileSize;
         const float MoveSpeed = 5.5f;
-        const float CharacterSize = 48f;
+        const float CharacterSize = 64f;
 
         sealed class Line
         {
@@ -29,7 +29,7 @@ namespace NeonHarbor.Series
             public string text;
             public string[] options = new string[0];
             public Action<int> choose;
-            public Action show;
+            public string beat, type, deck, opponent, rivalPreset, cue;
         }
 
         sealed class CharView
@@ -66,6 +66,17 @@ namespace NeonHarbor.Series
 
         readonly List<Line> script = new List<Line>();
         int lineIndex;
+        readonly Line[] episode = Newtonsoft.Json.Linq.JObject.Parse(
+            Resources.Load<TextAsset>("Series/Scripts/1_1").text)["scenes"].ToObject<Line[]>();
+        Action onFinish;
+        RawImage dragon, visitor, leftHalf, rightHalf;
+        bool Has(string key) => SaveData.Current.HasFlag(Flag(key));
+        void Mark(string key)
+        {
+            SaveData.Current.SetFlag(Flag(key));
+            SaveData.Current.Save();
+        }
+
 
         public static string MapId { get => SaveData.Current.machineMap; set => SaveData.Current.machineMap = value; }
         public static int X { get => SaveData.Current.machineX; set => SaveData.Current.machineX = value; }
@@ -82,22 +93,30 @@ namespace NeonHarbor.Series
         public YugiWorldScreen(GameBootstrapper game, Transform root)
         {
             this.game = game;
+            SaveData.Current.seriesMachine=1;
             this.root = root;
 
             BuildViewport();
             BuildHud();
             BuildDialogue();
             BuildPause();
-            if (MapId != "yugi_street" && MapId != "yugi_shop" && MapId != "yugi_classroom")
-                LoadMap("yugi_classroom", 20, 19);
-            else LoadMap(MapId, X, Y);
-
-            if (!string.IsNullOrEmpty(ReturnLine))
+            if (Has("duelWon")) Judgment();
+            else if (Has("called"))
             {
-                string text = ReturnLine;
-                ReturnLine = null;
-                BeginDialogue(new[] { new Line { speaker = "Yugi Muto", text = text } });
+                LoadMap("yugi_kaibacorp",X,Y);
+                if (ReturnLine != null) Say("Yugi Muto",ReturnLine);
+                else if (!Has("deckReceived")) Play("arrival");
             }
+            else if (Has("shopVisit")) Night();
+            else
+            {
+                if (MapId != "yugi_street" && MapId != "yugi_shop" && MapId != "yugi_classroom")
+                    LoadMap("yugi_classroom",10,11);
+                else LoadMap(MapId,X,Y);
+                if (Has("joey") && !Has("kaiba")) Overheard();
+                else if (ReturnLine != null) Say("Yugi Muto",ReturnLine);
+            }
+            ReturnLine = null;
             tick = game.StartCoroutine(Tick());
         }
 
@@ -149,6 +168,11 @@ namespace NeonHarbor.Series
             box.offsetMin = Vector2.zero;
             box.offsetMax = Vector2.zero;
 
+            dragon = Raw(dialoguePanel.transform,"BlueEyes",Resources.Load<Texture2D>("Series/Art/ShopDragon"),
+                new Vector2(330,481),new Vector2(0,493));
+            dragon.gameObject.SetActive(false);
+            leftHalf = CardHalf(-1);
+            rightHalf = CardHalf(1);
             speakerImage = Raw(dialoguePanel.transform, "SpeakerArt", null, new Vector2(150f, 150f), new Vector2(-740f, -20f));
             speakerText = Label("Speaker", "", 26, new Color(0.35f, 0.92f, 1f), TextAnchor.MiddleLeft, -20f, 160f, 34f, 1600f, dialoguePanel.transform);
             bodyText = Label("Body", "", 24, new Color(0.95f, 0.96f, 1f), TextAnchor.UpperLeft, 120f, 40f, 110f, 1360f, dialoguePanel.transform);
@@ -162,6 +186,18 @@ namespace NeonHarbor.Series
             dialoguePanel.SetActive(false);
         }
 
+        RawImage CardHalf(int side)
+        {
+            var half = Raw(dialoguePanel.transform,side < 0 ? "LeftHalf" : "RightHalf",dragon.texture,
+                new Vector2(165,481),new Vector2(side*127,493+side*18));
+            half.uvRect = new Rect(side < 0 ? 0 : .5f,0,.5f,1);
+            half.rectTransform.localRotation = Quaternion.Euler(0,0,side*9);
+            half.gameObject.SetActive(false);
+            return half;
+        }
+
+        MemoryDuelMenu memories;
+
         void BuildPause()
         {
             pausePanel = UIFactory.CreatePanel(root, "Pause", new Color(0.01f, 0.02f, 0.05f, 0.94f)).gameObject;
@@ -171,16 +207,18 @@ namespace NeonHarbor.Series
             box.offsetMin = Vector2.zero;
             box.offsetMax = Vector2.zero;
 
-            Label("PauseTitle", "YUGI MUTO  /  MACHINE 1", 42, new Color(1f, 0.84f, 0.4f), TextAnchor.MiddleCenter,
+            Label("PauseTitle", "YUGI MUTO", 42, new Color(1f, 0.84f, 0.4f), TextAnchor.MiddleCenter,
                 0f, 280f, 76f, 800f, pausePanel.transform);
             MakeButton(pausePanel.transform, "Resume", "Resume", 460f, 58f, 0f, 180f, () => TogglePause(false));
-            MakeButton(pausePanel.transform, "Deck", "Edit my deck   F8", 460f, 58f, 0f, 100f, () => { });
-            MakeButton(pausePanel.transform, "Leave", "Leave machine  -  back to Nico", 460f, 58f, 0f, 20f, LeaveMachine);
+            memories = new MemoryDuelMenu(game,root,1);
+            MakeButton(pausePanel.transform, "Memories", "Memory Duels", 460f, 58f, 0f, 100f, memories.Open);
+            MakeButton(pausePanel.transform, "Leave", "Leave machine", 460f, 58f, 0f, 20f, LeaveMachine);
             MakeButton(pausePanel.transform, "Quit", "Quit game", 460f, 58f, 0f, -60f, game.Quit);
             pausePanel.SetActive(false);
         }
 
         // ---------------------------------------------------------------- map
+
 
         void LoadMap(string id, int spawnX, int spawnY)
         {
@@ -190,22 +228,33 @@ namespace NeonHarbor.Series
             if (playerImage != null) UnityEngine.Object.Destroy(playerImage.gameObject);
 
             map = RpgMap.Load(id) ?? RpgMap.Load("yugi_classroom");
+            if (mapTexture != null) UnityEngine.Object.Destroy(mapTexture);
             mapTexture = RpgArt.Render(map);
             mapImage = CreateRaw(worldRoot, "Map", mapTexture,
                 new Vector2(map.width * TilePx, map.height * TilePx), Vector2.zero);
 
+            if (map.id == "yugi_shop" || map.id == "yugi_street")
+            {
+                var group = new List<RpgNpc>(map.npcs);
+                group.Add(new RpgNpc { id="joey", name="Joey Wheeler", sprite="Joey", x=7, y=7 });
+                group.Add(new RpgNpc { id="tea", name="Tea Gardner", sprite="Tea", x=13, y=7 });
+                map.npcs = group.ToArray();
+            }
             foreach (var spawn in map.npcs)
             {
                 Texture2D tex = RpgArt.Character(spawn.sprite);
                 var image = CreateRaw(worldRoot, "Npc_" + spawn.id, tex,
                     new Vector2(CharacterSize, CharacterSize),
                     new Vector2(spawn.x * TilePx + TilePx * 0.5f, spawn.y * TilePx + TilePx * 0.5f)
-                        - new Vector2(CharacterSize * 0.5f, CharacterSize * 0.5f));
-                Label("NpcName", spawn.name, 17, new Color(1f, 0.95f, 0.8f), TextAnchor.MiddleCenter,
-                    0f, 30f, 24f, 170f, image.rectTransform);
+                        - new Vector2(CharacterSize * 0.5f, TilePx * 0.5f));
+                if (id == "yugi_kaibacorp" && spawn.id == "grandpa")
+                    image.rectTransform.localRotation = Quaternion.Euler(0,0,90);
+                else Label("NpcName", spawn.name, 17, new Color(1f, 0.95f, 0.8f), TextAnchor.MiddleCenter,
+                    0f, 44f, 24f, 170f, image.rectTransform);
                 chars.Add(new CharView { id = spawn.id, name = spawn.name, x = spawn.x, y = spawn.y, image = image });
             }
 
+            facing = Vector2.down;
             yugiTexture = RpgArt.Character("Yugi");
             playerImage = CreateRaw(worldRoot, "Yugi", yugiTexture, new Vector2(CharacterSize, CharacterSize), Vector2.zero);
 
@@ -218,6 +267,7 @@ namespace NeonHarbor.Series
             moneyText.text = SaveData.Current.simPoints + " DP";
         }
 
+        Coroutine transition;
         IEnumerator FadeThen(Action mid)
         {
             fading = true;
@@ -233,7 +283,7 @@ namespace NeonHarbor.Series
 
         void GoToMap(string id, int x, int y)
         {
-            game.StartCoroutine(FadeThen(() => LoadMap(id, x, y)));
+            transition=game.StartCoroutine(FadeThen(() => LoadMap(id, x, y)));
         }
 
         // ---------------------------------------------------------------- loop
@@ -242,6 +292,7 @@ namespace NeonHarbor.Series
         {
             while (true)
             {
+                if (!root.gameObject.activeInHierarchy) { yield return null; continue; }
                 HandleInput();
                 if (!Busy) Move(Time.deltaTime);
                 Draw();
@@ -253,9 +304,11 @@ namespace NeonHarbor.Series
 
         void HandleInput()
         {
+            if (fading) return;
             if (Input.GetKeyDown(KeyCode.Escape))
             {
                 if (dialogueOpen) return;
+                if (memories.Close()) return;
                 TogglePause(!paused);
                 return;
             }
@@ -280,7 +333,12 @@ namespace NeonHarbor.Series
             if (x == 0f && y == 0f) return;
             if (Mathf.Abs(x) > Mathf.Abs(y)) x = Mathf.Sign(x);
             else y = Mathf.Sign(y);
-            facing = new Vector2(x, y);
+            var heading = new Vector2(x, y);
+            if (heading != facing)
+            {
+                facing = heading;
+                playerImage.texture = RpgArt.Character("Yugi", x > 0 ? 1 : x < 0 ? 2 : y > 0 ? 3 : 0);
+            }
 
             Vector2 next = playerCenter + new Vector2(x, y) * MoveSpeed * TilePx * dt;
             if (!Blocked(next)) playerCenter = next;
@@ -308,7 +366,7 @@ namespace NeonHarbor.Series
             float camX = mapW <= viewW ? (mapW - viewW) * 0.5f : Mathf.Clamp(playerCenter.x - viewW * 0.5f, 0f, mapW - viewW);
             float camY = mapH <= viewH ? (mapH - viewH) * 0.5f : Mathf.Clamp(playerCenter.y - viewH * 0.5f, 0f, mapH - viewH);
             worldRoot.anchoredPosition = new Vector2(-camX, -camY);
-            playerImage.rectTransform.anchoredPosition = playerCenter - new Vector2(CharacterSize * 0.5f, CharacterSize * 0.5f);
+            playerImage.rectTransform.anchoredPosition = playerCenter - new Vector2(CharacterSize * 0.5f, TilePx * 0.5f);
 
             var c = Nearby();
             bool show = c != null && !Busy;
@@ -320,6 +378,12 @@ namespace NeonHarbor.Series
                 var exit = map.ExitAt(Mathf.FloorToInt(playerCenter.x / TilePx), Mathf.FloorToInt(playerCenter.y / TilePx));
                 if (exit != null)
                 {
+                    if (map.id == "yugi_classroom" && !Has("kaiba"))
+                    {
+                        playerCenter.x = (exit.x - .5f)*TilePx;
+                        Say("Joey Wheeler","Hey! You promised me a duel before we leave.");
+                        return;
+                    }
                     X = exit.spawnX; Y = exit.spawnY;
                     GoToMap(exit.target, exit.spawnX, exit.spawnY);
                 }
@@ -341,137 +405,128 @@ namespace NeonHarbor.Series
         {
             var c = Nearby();
             if (c == null) return;
-            switch (c.id)
+            if (Has("called"))
             {
-                case "joey": TalkJoey(); break;
-                case "kaiba": TalkKaiba(); break;
-                case "tea": TalkTea(); break;
-                case "grandpa": TalkGrandpa(); break;
+                if (c.id == "kaiba" && !Has("deckReceived"))
+                {
+                    Say("Seto Kaiba","Your grandfather is over there.");
+                    return;
+                }
+                if (c.id == "grandpa" || c.id == "kaiba")
+                {
+                    if (Has("deckReceived")) Offer("rescue");
+                    else Play("rescue", () => { Mark("deckReceived"); Offer("rescue"); });
+                }
+                else Say(c.name,"Over here, Yugi! Your grandpa needs you!");
+                return;
             }
+
+            if (c.id == "joey" && !Has("joey")) Play("class", () => Offer("class"));
+            else if (c.id == "grandpa" && Has("kaiba")) Play("shop", () => {
+                Mark("shopVisit");
+                Transition(Night);
+            });
+            else if (c.id == "kaiba") Say(c.name,Has("kaiba") ? "I heard you the first time." : "Some of us are trying to study.");
+            else if (c.id == "tea") Say(c.name,Has("joey") ? "Tristan's right behind us." : "Joey's been practicing since breakfast.");
+            else Say(c.name,"Come on, let's see that rare card!");
         }
 
         void RefreshObjective()
         {
-            var s = SaveData.Current;
-            string goal;
-            if (!s.HasFlag(Flag("joey"))) goal = "Episode 1  /  Talk to Joey in class";
-            else if (!s.HasFlag(Flag("kaiba"))) goal = "Episode 1  /  Speak to Kaiba";
-            else if (map.id != "yugi_shop") goal = "After school  /  Walk east to Grandpa's card shop";
-            else if (!s.HasFlag(Flag("grandpa"))) goal = "Episode 1  /  Duel Grandpa at the shop";
-            else goal = "Episode 1 complete  /  Esc - Leave machine to return to Nico";
-            objectiveText.text = goal;
+            objectiveText.text = Has("duelWon") ? "Episode 1  /  After the duel" :
+                Has("called") ? (Has("deckReceived") ? "Challenge Kaiba" : "Get to Grandpa") :
+                Has("shopVisit") ? "Later that night" :
+                !Has("joey") ? "Episode 1  /  Duel Joey" :
+                map.id == "yugi_shop" ? "Talk to Grandpa" : "Walk east to the card shop";
         }
 
-        void TalkJoey()
+        void Say(string speaker,string text) =>
+            BeginDialogue(new[] { new Line {speaker=speaker,text=text} });
+
+        void Play(string beat,Action done=null)
         {
-            bool won = SaveData.Current.HasFlag(Flag("joey"));
-            var line = new Line {
-                speaker = "Joey Wheeler",
-                text = won ? "Lucky break, Yugi. I'll get you next time - after school, maybe at the shop."
-                           : "Hey, Yugi! Class is over. How about a duel? I've been waiting all day.",
-                options = won ? new[] { "Rematch", "Walk away" }
-                              : new[] { "Duel with Yugi's deck", "Duel with my own deck", "Not now" }
-            };
-            line.choose = i => {
-                if (i == 2 || (won && i == 1)) { CloseDialogue(); return; }
-                StartDuel("joey", i == 0);
-            };
-            BeginDialogue(new[] { line });
+            BeginDialogue(Array.FindAll(episode,l=>l.type=="talk" && l.beat==beat),done);
         }
 
-        void TalkKaiba()
+        void Transition(Action change)
         {
-            bool heard = SaveData.Current.HasFlag(Flag("kaiba"));
-            var line = new Line {
-                speaker = "Seto Kaiba",
-                text = heard
-                    ? "So the old man runs a card shop, does he? I'll be there after school. Don't be late, Yugi."
-                    : "Hmph. You and your little card game. Some of us have better things to do.",
-                options = heard ? new[] { "Head to the shop after school", "Stay in class" } : new[] { "Leave" }
-            };
-            line.show = () => {
-                if (!SaveData.Current.HasFlag(Flag("joey"))) return;
-                SaveData.Current.SetFlag(Flag("kaiba"));
-                SaveData.Current.Save();
-                RefreshObjective();
-            };
-            line.choose = i => CloseDialogue();
-            BeginDialogue(new[] { line });
+            transition=game.StartCoroutine(FadeThen(change));
         }
 
-        void TalkTea()
+        void Overheard()
         {
+            Play("overheard", () => { Mark("kaiba"); RefreshObjective(); });
+        }
+
+        void Night()
+        {
+            LoadMap("yugi_shop",10,7);
+            mapImage.color = new Color(.38f,.46f,.72f);
+            foreach (var c in chars) c.image.gameObject.SetActive(false);
+            Play("night", () => Transition(() => {
+                LoadMap("yugi_kaibacorp",10,2);
+                Mark("called");
+                Play("arrival");
+            }));
+        }
+
+        void Judgment()
+        {
+            LoadMap("yugi_kaibacorp",X,Y);
+            Play("judgment", () => Transition(() => {
+                LoadMap("yugi_hospital",10,5);
+                Play("hospital", () => {
+                    var save = SaveData.Current;
+                    save.SetFlag(Flag("grandpa"));
+                    save.SetFlag(Simulation.Key(0,0));
+                    save.Save();
+                    game.ShowSeriesWorld(1);
+                });
+            }));
+        }
+
+        void Offer(string beat)
+        {
+            var match = Array.Find(episode,l=>l.type=="duel" && l.beat==beat);
+            bool final = beat=="rescue";
             BeginDialogue(new[] { new Line {
-                speaker = "Tea Gardner",
-                text = "Joey's been talking about nothing but that duel all morning. Are you really going to play him?",
-                options = new[] { "I will", "Maybe later" },
-                choose = i => CloseDialogue()
+                speaker="Yugi Muto",
+                text=final ? "I'll take you on, Kaiba. This one's for Grandpa." : "Okay, Joey. Shuffle up!",
+                options = new[] { final ? "Solomon's deck" : "Yugi's deck", "My deck", "Prepare first" },
+                choose = i => { CloseDialogue(); if (i<2) StartDuel(match,i==0); }
             } });
         }
 
-        void TalkGrandpa()
+        void StartDuel(Line match,bool story)
         {
-            bool kaiba = SaveData.Current.HasFlag(Flag("kaiba"));
-            if (!kaiba)
-            {
-                BeginDialogue(new[] { new Line {
-                    speaker = "Sugoroku Mutou",
-                    text = "Home already, Yugi? Tell me about your day. There's always a duel waiting in this shop.",
-                    options = new[] { "Leave" }, choose = i => CloseDialogue()
-                } });
-                return;
-            }
-            var line = new Line {
-                speaker = "Sugoroku Mutou",
-                text = "Joey told me you won. And that Kaiba boy was asking about my shop. Let me see what you've learned.",
-                options = new[] { "Duel with Yugi's deck", "Duel with my own deck", "Later" }
-            };
-            line.choose = i => {
-                if (i == 2) { CloseDialogue(); return; }
-                StartDuel("grandpa", i == 0);
-            };
-            BeginDialogue(new[] { line });
-        }
-
-        void StartDuel(string who, bool story)
-        {
-            CloseDialogue();
             X = Mathf.FloorToInt(playerCenter.x / TilePx);
             Y = Mathf.FloorToInt(playerCenter.y / TilePx);
-
-            var text = Resources.Load<TextAsset>("Crown/Rivals").text;
-            var rivals = Newtonsoft.Json.JsonConvert.DeserializeObject<Dictionary<string, SacredOpponent>>(text);
-            var template = rivals[who == "joey" ? "academy" : "king"];
+            SaveData.Current.Save();
+            var rivals = Newtonsoft.Json.JsonConvert.DeserializeObject<Dictionary<string,SacredOpponent>>(
+                Resources.Load<TextAsset>("Crown/Rivals").text);
+            var template = rivals[match.rivalPreset];
+            bool final = match.beat=="rescue";
             var opponent = new SacredOpponent {
-                id = "yugi_" + who,
-                displayName = who == "joey" ? "Joey Wheeler" : "Sugoroku Mutou",
-                mainDeck = template.mainDeck,
-                extraDeck = template.extraDeck
+                id = final ? "yugi_kaiba" : "yugi_joey", displayName=match.opponent,
+                mainDeck=template.mainDeck, extraDeck=template.extraDeck
             };
-            SacredOpponent loan = story ? rivals["king"] : null;
-
-            game.StartCampaignDuel(opponent, won => {
+            game.StartCampaignDuel(opponent,won => {
                 if (won)
                 {
-                    var save = SaveData.Current;
-                    int earned = save.HasFlag(Flag(who)) ? 25 : 100;
-                    save.simPoints += earned;
-                    save.SetFlag(Flag(who));
-                    if (who == "grandpa") save.SetFlag(NeonHarbor.Crown.Simulation.Key(0, 0));
-                    SaveData.Current.Save();
-                    ReturnLine = "+" + earned + " DP   " + (who == "grandpa"
-                        ? "Grandpa closes the shop early. The first episode is behind you - and Kaiba is already planning the next one. Esc, then Leave machine, returns you to Nico."
-                        : "You won. Kaiba is still in the classroom - go back and speak to him.");
+                    string key = final ? "duelWon" : "joey";
+                    if (!Has(key)) SaveData.Current.simPoints += 100;
+                    Mark(key);
                 }
-                else ReturnLine = "The memory rewinds. Your cards are safe. Try the duel again.";
+                else ReturnLine = final ? "Grandpa's counting on me. I have to try again." : "One more round, Joey?";
                 game.ShowYugiWorld();
-            }, "puzzle", false, loan, "puzzle");
+            },final ? "Kaiba" : "Joey",false,story ? rivals[match.deck] : null,"Yugi");
         }
 
         // ---------------------------------------------------------------- dialogue ui
 
-        void BeginDialogue(IEnumerable<Line> lines)
+        void BeginDialogue(IEnumerable<Line> lines, Action done=null)
         {
+            onFinish = done;
             script.Clear();
             script.AddRange(lines);
             lineIndex = 0;
@@ -486,10 +541,24 @@ namespace NeonHarbor.Series
         {
             if (lineIndex >= script.Count) { CloseDialogue(); return; }
             var line = script[lineIndex];
-            if (line.show != null) line.show();
+            dragon.gameObject.SetActive(line.cue=="card");
+            leftHalf.gameObject.SetActive(line.cue=="tear");
+            rightHalf.gameObject.SetActive(line.cue=="tear");
+            if (line.cue=="enter" || line.cue=="exit")
+            {
+                bool entering = line.cue=="enter";
+                if (entering)
+                    visitor = CreateRaw(worldRoot,"Kaiba",RpgArt.Character("Kaiba"),new Vector2(64,64),
+                        new Vector2(15*TilePx,6*TilePx));
+                else if (visitor != null) visitor.gameObject.SetActive(false);
+            }
+            if (line.cue=="puzzle") mapImage.color = new Color(1,.68f,.25f);
+            if (line.cue=="release") mapImage.color = Color.white;
             speakerText.text = line.speaker ?? "";
             bodyText.text = line.text ?? "";
-            speakerImage.texture = Resources.Load<Texture2D>("Sprites/Actors/" + SpeakerKey(line.speaker));
+            string portrait = SpeakerKey(line.speaker);
+            speakerImage.gameObject.SetActive(portrait != null);
+            if (portrait != null) speakerImage.texture = RpgArt.Character(portrait);
             for (int i = 0; i < choiceButtons.Count; i++)
             {
                 bool on = i < line.options.Length;
@@ -501,17 +570,17 @@ namespace NeonHarbor.Series
 
         static string SpeakerKey(string speaker)
         {
-            if (speaker == null) return "yugi";
-            if (speaker.IndexOf("Joey", StringComparison.OrdinalIgnoreCase) >= 0) return "joey";
-            if (speaker.IndexOf("Kaiba", StringComparison.OrdinalIgnoreCase) >= 0) return "kaiba";
-            if (speaker.IndexOf("Tea", StringComparison.OrdinalIgnoreCase) >= 0) return "tea";
-            if (speaker.IndexOf("Mutou", StringComparison.OrdinalIgnoreCase) >= 0) return "grandpa";
-            return "yugi";
+            if (speaker == null) return "Yugi";
+            if (speaker.IndexOf("Joey", StringComparison.OrdinalIgnoreCase) >= 0) return "Joey";
+            if (speaker.IndexOf("Kaiba", StringComparison.OrdinalIgnoreCase) >= 0) return "Kaiba";
+            if (speaker.IndexOf("Tea", StringComparison.OrdinalIgnoreCase) >= 0) return "Tea";
+            if (speaker.IndexOf("Solomon Moto", StringComparison.OrdinalIgnoreCase) >= 0) return "Grandpa";
+            return speaker == "Yugi Muto" ? "Yugi" : null;
         }
 
         void Advance()
         {
-            if (!dialogueOpen) return;
+            if (!dialogueOpen || script[lineIndex].options.Length != 0) return;
             lineIndex++;
             ShowLine();
         }
@@ -531,6 +600,9 @@ namespace NeonHarbor.Series
             script.Clear();
             dialoguePanel.SetActive(false);
             RefreshObjective();
+            var done = onFinish;
+            onFinish = null;
+            done?.Invoke();
         }
 
         // ---------------------------------------------------------------- pause
@@ -571,7 +643,7 @@ namespace NeonHarbor.Series
             if (t != null) t.text = text;
         }
 
-        static RawImage Raw(Transform parent, string name, Texture2D texture, Vector2 size, Vector2 pos)
+        static RawImage Raw(Transform parent, string name, Texture texture, Vector2 size, Vector2 pos)
         {
             var go = new GameObject(name, typeof(RectTransform), typeof(RawImage));
             go.transform.SetParent(parent, false);
@@ -606,7 +678,10 @@ namespace NeonHarbor.Series
 
         public void Shutdown()
         {
+            if(transition!=null) game.StopCoroutine(transition);
+            memories.Shutdown();
             if (tick != null) game.StopCoroutine(tick);
+            if (mapTexture != null) UnityEngine.Object.Destroy(mapTexture);
             X = Mathf.FloorToInt(playerCenter.x / TilePx);
             Y = Mathf.FloorToInt(playerCenter.y / TilePx);
         }

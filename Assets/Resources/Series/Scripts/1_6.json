@@ -1,1 +1,401 @@
-{"id": "1_6", "machine": 1, "episode": 6, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "First Duel", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 6. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"First Duel\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "First Duel"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_6",
+  "machine": 1,
+  "episode": 6,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "First Duel",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 5,
+  "abridgedTitle": "My Funny Skankentine",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(holding a box of cereal) Yu-Gi-Oh! is sponsored by [https://en.m.wikipedia.org/wiki/Cheerios Yugios]. They're Yugi-licious. Wait a minute— \"Yugi-licious\"? Is that even a word?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Off-Screen Voice",
+      "text": "It lets the kids know that they're tasty!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yes, but \"Yugi-licious\"? Are they supposed to taste like Yugi or something?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Off-Screen Voice",
+      "text": "Yami..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "How exactly do you go about testing something like that? I mean, besides the obvious method..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Off-Screen Voice",
+      "text": "Just... say... the line... you amateur."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Fine. Yugios! Apparently, they're Yugi-licious! OK, where's my [bleep]ing paycheck?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(New Title Sequence plays, with theme music from the original Yu-Gi-Oh! (season 0) anime (\"Kawaita Sakebi\")."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Yugi puts his deck in his pocket and whips his belt before transforming into Yami, who does a Mind Crush.)"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Even though I'm the clear underdog in this tournament, the fact that I'm a main character pretty much assures me a place in the finals!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yes, but the fact that you're a comic relief character means that you can't possibly win!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(falls over anime style) Nyeheheh..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "He's just overly excited, because this is the first episode that actually revolves around his character."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I can't wait until I get MY own episode!"
+    },
+    {
+      "type": "talk",
+      "speaker": "At Duelist Kingdom",
+      "text": "(crickets)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's never gonna happen, is it?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Do the words \"robot monkey\" mean anything to you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It's at times like this that I actually miss hanging out with my sister."
+    },
+    {
+      "type": "talk",
+      "speaker": "At Duelist Kingdom",
+      "text": "Flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Where are we, Joey? Where are you taking me, big brother?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "To the beach! That's what you said you wanted, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Actually, I'd much rather be at home playing video games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "We're going to the beach."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Joey, you're the world's best brother. Maybe one day, you'll win a card game tournament to help fix my eyesight."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Sorry, I didn't hear that. Your voice is just too high-pitched."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "I love you, Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nope, I didn't catch that either."
+    },
+    {
+      "type": "talk",
+      "speaker": "Serenity Wheeler",
+      "text": "Can we go home now?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Seriously, stop talking, ya dumb broad!"
+    },
+    {
+      "type": "talk",
+      "speaker": "At Duelist Kingdom",
+      "text": "End flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(thinking) I promise ya sis, I promise that I'll win this tournament and get the prize money."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Then you'll be able to afford speaking lessons, and you'll learn to talk good, like what I do."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "You lost, crybaby, now give me your star chips!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Since there's only one other female character on this island, that has to be Mai."
+    },
+    {
+      "type": "talk",
+      "speaker": "At Duelist Kingdom",
+      "text": "(Mai and the duelist she defeated are in front of a duel ring."
+    },
+    {
+      "type": "talk",
+      "speaker": "At Duelist Kingdom",
+      "text": "Mai is seen laughing, although her laughter is not heard, as she holds up her glove of star chips, including those she took from the loser.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Loser",
+      "text": "It's not fair! I thought disguising myself as a bee would help me to win!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Ain't it a little unfair for a grown woman to go around challenging children at card games?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Wow, Yugi, you have such small hands."
+    },
+    {
+      "type": "talk",
+      "speaker": "At Duelist Kingdom",
+      "text": "She takes his hand, and Téa goes nuts. The \"alert\" sound from Metal Gear Solid is heard as Mai grabs Yugi's hand"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I like that in a man."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "(in strange robotic voice) Back off, bitch, he's mine!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "My breasts challenge you to a duel!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Samurai Warrior Guy! Attack her Winged Aerobics Instructor!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Wait, Joey! In this episode, flying monsters have an advantage over land-based monsters for no adequately explored reason!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "How did ya summon that monster without even looking at ya card?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "I have ESP."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Woah! Too much information, lady!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "ESP! Not PMS!!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, so you're psychic."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Bingo. And it's not a trick, so don't even bother trying to figure it out."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wait a minute, you just sprayed all your cards with perfume!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "No way! How could an amateur punk like you see through my aroma strategy?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "It sure is lucky I don't still have that cold from the previous episode, otherwise I wouldn't have been able to notice something like that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Joey needs help, Yugi! Transform into your sexy alter-ego!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Ta-dada-da-dadaa! Puberty Power! (transforms into Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Don't let her boobies distract you, Joey! You can defeat her. Her cards share one very distinct weakness."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What's that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "They've all been censored by 4Kids."
+    },
+    {
+      "type": "talk",
+      "speaker": "At Duelist Kingdom",
+      "text": "Before and after shots of Cyber Bondage appear, along with the subtitle (nipples = bad, kids)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "That's right! With the power of 4Kids and sexism, I can win this duel! Time Roulette GO! (summons Time Wizard)"
+    },
+    {
+      "type": "talk",
+      "speaker": "At Duelist Kingdom",
+      "text": "The Time Wizard attacks, and the Time Warp song plays."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Thousand Dragon! Destroy all three of her Harpies at once!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Doesn't anyone in this tournament know the rules to this game?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "How... could I lose... to such an amateur?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "That's just what ya get for being a woman. With girly parts."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Well done, Joey. You won your first real duel. Just remember that you're nothing without me. NOTHING!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hooray for censorship! (the 4Kids TV logo appears above him)"
+    },
+    {
+      "type": "talk",
+      "speaker": "At Duelist Kingdom",
+      "text": "End"
+    },
+    {
+      "type": "talk",
+      "speaker": "At Duelist Kingdom",
+      "text": "Stinger:"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(as Luke Skywalker) Your overconfidence is your weakness."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(as The Emperor) Your faith in your friends is yours."
+    },
+    {
+      "type": "talk",
+      "speaker": "At Duelist Kingdom",
+      "text": "Kaiba appears on screen along with the text: guess who's back next week?"
+    },
+    {
+      "type": "talk",
+      "speaker": "At Duelist Kingdom",
+      "text": "1x05"
+    },
+    {
+      "type": "memory",
+      "memoryId": "match1",
+      "text": "Joey vs. Mai Valentine   /   Memory Duel unlocked"
+    }
+  ]
+}

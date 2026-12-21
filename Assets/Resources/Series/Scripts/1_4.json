@@ -1,1 +1,418 @@
-{"id": "1_4", "machine": 1, "episode": 4, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Into the Hornet's Nest", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 4. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Into the Hornet's Nest\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Into the Hornet's Nest"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_4",
+  "machine": 1,
+  "episode": 4,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Into the Hornet's Nest",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 4,
+  "abridgedTitle": "Lord of the Cards",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Instead of the regular intro, a Beavis and Butt-head-esque frame appears but with Rex and Weevil instead."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "The Beavis and Butthead intro music plays, and they are both doing their laughs."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "A title card appears saying:"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Yu-Gi-Oh!: Rex and Weevil in: Huh-huh, you said \"Man-Eater\" Bug!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wow, an entire island all to ourselves! It's sorta like that book, Lord of the Flies. Only with a lot less subtext, and a lot more card games!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Wasn't that the movie with the evil ring and the hobbits?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Why would any of those things be on this island, you idiot?"
+    },
+    {
+      "type": "talk",
+      "speaker": "On the boat",
+      "text": "A screen appears with Bakura and an arrow pointing to his evil ring, and an arrow pointing to Yugi labeling him as a hobbit"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I sure hope no one notices we're trespassing!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Goon",
+      "text": "Hey, you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "The irony!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Goon",
+      "text": "Quit drawing attention to yourself, you barely qualify as a sidekick."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Ahh-choo!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You wouldn't have caught that cold if it hadn't been for Weevil."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Actually, I wouldn't have caught it if you hadn't been a naïve moron and handed him your most powerful cards!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "No, it was definitely Weevil. He threw my grandfather's cards into the ocean, and I'll never be able to forgive him."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "It's sort of like the time Joey threw away a piece of your Millennium Puzzle!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yeah, except ya forgave me for that. Right Yug?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(with a very angry glimpse in his eyes) Sure Joey, sure."
+    },
+    {
+      "type": "talk",
+      "speaker": "They leave the boat for the island",
+      "text": "Flashback of Joey throwing away a piece of the Millennium Puzzle, while Ironside theme by Quincy Jones is played"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "Attention Duelists! If you can all stop staring at my hair for a moment, you'll see that Pegasus's castle is just behind me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "Please follow the unnecessarily long staircase to meet your host."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "My limey senses are tingling! (sees Bakura down in the forest)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "What is it, Téa?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I thought I saw Bakura again!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Maybe we should go check. He is our friend, after all."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "And let him cut into MY precious screentime? No way! Besides, it's not like he's a main character or anything."
+    },
+    {
+      "type": "talk",
+      "speaker": "They leave the boat for the island",
+      "text": "On top of the castle"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duelist 1",
+      "text": "Hey, check out all the obligatory cameos. Weevil Underwood, Rex Raptor, Mako Tsunami..."
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Weevil Underwood",
+      "rivalPreset": "mechanic",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duelist 2",
+      "text": "But where's the reigning champion, Seto Kaiba?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Duelist 1",
+      "text": "Didn't you hear? He was barred from the tournament because his name wasn't stupid enough."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Welcome to the Duelist Kingdom. Let me assure you that this tournament is 100% genuine and is not in any way an elaborate ruse thrown together at the last minute so that I can get"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "my hands on an Ancient Egyptian artifact. To advance to the finals, and the chance at three million dollars, you must each win ten star chips by betting them on card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Remember kids, gambling is good for you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "They leave the boat for the island",
+      "text": "Field"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Now that my cold is instantly cleared up, I can't wait to win this tournament and get the prize money!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "So you can pay for the operation, right?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What operation?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "The one your sister's getting."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What sister?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Hey, it's Weevil!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Weevil! I challenge you to a--"
+    },
+    {
+      "type": "talk",
+      "speaker": "They leave the boat for the island",
+      "text": "Weevil runs away"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Wait a minute, he's running away!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It's almost as if he doesn't want to play a card game with me."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Actually, dumbass, I was just leading you into this vague trap or something. Heh-heh-heh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Super Special Awesome Ultra Special Sexy Transformation Sequence GO! (Transforms into Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm back, baby!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Heh, two can play at that game, dillhole. Heh-heh-heh-heh-heh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Sweet mother of Osiris, he's transforming too! But who, or what is he becoming?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "I am Cornholio! I need T.P. for my bunghole! Heh-heh-heh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's time to duel, you strange silly person."
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Are you threatening me? I summon my Generic Insect. Heh-heh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Wow, look at all the phallic imagery."
+    },
+    {
+      "type": "talk",
+      "speaker": "They leave the boat for the island",
+      "text": "(Yami plays Horn of the Unicorn on his Feral Imp.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "What are you talking about, Téa? There ain't anything remotely suspect about this duel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Now, quiver in fear, as my Knight's mighty lance penetrates your moist cocoon."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Huh. I guess you're right."
+    },
+    {
+      "type": "talk",
+      "speaker": "They leave the boat for the island",
+      "text": "Mai arrives"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Hey look! Breasts have arrived!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "You guys are wasting your time. Yugi doesn't stand a chance! He's not nearly experienced enough."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Compared to friendship and compassion, experience is meaningless!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mai Valentine",
+      "text": "Keep telling yourself that, hun. What are you, a virgin or something?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "BITCH, I'LL SCRATCH YOUR EYES OUT!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Could you guys stop talking about sex? I'm trying to ogle Mai's cleavage here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I activate Deus Ex Machina!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Hey, heh-heh, no fair, heh-heh, you can't use Spell Cards during my turn!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Tell it to the writing staff. Summoned Skull! Destroy his cheap Mothra imitation!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Yay! We were totally ineffectual!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "I lost! Heh-heh... and stuff. Heh-heh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Maybe next time, you'll think twice before forcing someone to part with their valuables. Now hand over your star chips and kiss my feet!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Weevil Underwood",
+      "text": "Damnit! Heh-heh... this card game sucks. Heh-heh-heh."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Settle down, buttmunch."
+    },
+    {
+      "type": "talk",
+      "speaker": "They leave the boat for the island",
+      "text": "End. The theme music from Ironside plays again"
+    },
+    {
+      "type": "talk",
+      "speaker": "They leave the boat for the island",
+      "text": "Text appears on screen: [new episodes every week]"
+    },
+    {
+      "type": "talk",
+      "speaker": "They leave the boat for the island",
+      "text": "Stinger:"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "That's it! I have had it with these motherf*cking snakes on this motherf*cking plane!"
+    },
+    {
+      "type": "talk",
+      "speaker": "They leave the boat for the island",
+      "text": "1x04"
+    }
+  ]
+}

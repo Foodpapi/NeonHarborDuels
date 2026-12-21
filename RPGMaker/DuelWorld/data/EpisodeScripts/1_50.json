@@ -1,1 +1,616 @@
-{"id": "1_50", "machine": 1, "episode": 50, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "The Mystery Duelist, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 50. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"The Mystery Duelist, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "The Mystery Duelist, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_50",
+  "machine": 1,
+  "episode": 50,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "The Mystery Duelist, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 23,
+  "abridgedTitle": "Yami of Darkness",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(singing in tune of \"Don't Cha\") Don't you wish your card games were fun like mine?"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(thinking) This chain should help keep my Millennium Puzzle safe from the various villains who are always challenging me to children's card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(appears as a hallucination behind Yugi) Hey, give me some time with that mirror. I need to apply my makeup."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "God, you are such a slut."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yeah? Well...you're really small. Look at you down there! You're like Smally McSmall. ...that's your name."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_shop"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside Game Shop",
+      "text": "TÉA: Hey, Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey, Téa. What do you think of my new chain? Pretty pimp, huh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Teeheeheehee! It makes you look ridiculous!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well, I think it looks sexy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "You look about as sexy as Mr. T!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh, shut up! Let's just go to school, okay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Solomon Moto",
+      "text": "Hmm. I wonder who they were?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside Game Shop",
+      "text": "Title Sequence"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "And then this one time, at Duel camp, I put my Deck in my--"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(interrupts) Hey, what's that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "BANDIT KEITH: (disguised as fortuneteller) Step right up and I will reveal your future... in America!"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Bandit Keith",
+      "rivalPreset": "mechanic",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "What a crock!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Maybe he can tell me when I'll finally hit puberty!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside",
+      "text": "BANDIT KEITH: In order to tell your future, I'll need you to give me your necklace."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "My puzzle? No way! Without it, I can't pretend to be good at card games."
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "Look, do you want your damn fortune told or not?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well...okay then. (hands over the Puzzle)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "I predict that you are a gullible idiot... in America! (runs off with Puzzle) Mwahahaha! ...in America."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Yugi, I hate to break this to you, but you totally deserved that."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey, come back! You didn't even tell me my fortune! (chases) Hmm... he must be hiding inside this abandoned warehouse."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "Welcome, Yugi! I see you've fallen right into my trap... in America! Now let's have a children's card game to decide who gets to keep your Millennium Item!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "But, you've already stolen it from me. If anything, I should be challenging you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "Look, can we just play the card game?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You're new to this whole stealing thing, aren't you?"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_street"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Running!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "(very awkward, still British) Yo, Téa. How's it hanging, dude?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "What the hell did you just say to me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "I'm trying to sound more American, so people won't pick on me as much."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Well, stop it! You sound like you're from the 1970s!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Oh, come on, baby, cut me some slack. Let's hang out together. It'll be totally cool."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Somebody help! Bakura's gone insane!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Now that SHE’S out of the way, I can concentrate on finding gay people! (pulls out Millennium Ring) Come on, little gaydar, work your magic."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "It's time to duel! In America!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I don't know who you are, but I won't let you keep my puzzle. I summon the Frustrated Celtic Guardian!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Celtic Guardian",
+      "text": "I am so frustrated."
+    },
+    {
+      "type": "talk",
+      "speaker": "Bandit Keith",
+      "text": "Your frustrated elf is no match for my Machine monsters... in America! (\"Mr. Roboto\" plays in background)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(thinking) Wait a minute... those monsters look kinda familiar. (out loud) Who ARE you? Show yourself! (Bandit Keith throws off hood) Oh, my God, it's Bandit Keith! I had no idea!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Super special awesome plot twist!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "Yes, it's me, Bandit Keith. But I'm being controlled by somebody who isn't American."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You mean, you're being manipulated?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "That's right, little Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(speaking through Bandit Keith) With my Millennium Rod, I can take control of whoever I want."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "And you chose Bandit Keith? Why the hell would you choose Bandit Keith? He sucks!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "It's simple. Americans are very easy to brainwash. Isn't that right, mind slave?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "Whatever you say, Mr. President."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "We've gotta save Yugi! So let's just skip school for the fiftieth time."
+    },
+    {
+      "type": "talk",
+      "speaker": "(cut to Domino High School)",
+      "text": "TRISTAN: You'd think they would've expelled us by now."
+    },
+    {
+      "type": "talk",
+      "speaker": "Coach",
+      "text": "What is the meaning of this? You kids should be wearing your extremely tight gym shorts."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Nyeh, sorry coach, but there's been an emergency."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Somebody spoiled the new Harry Potter book for Téa, and she's very upset."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "All my fanfics are worthless now. (sniffles) Boo-hoo! Boo-hoo-hoo-hoo!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Coach",
+      "text": "My pink sweater is moved by your story. By all means, take the day off school!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Why didn't we just tell him the truth?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Because lying is fun!"
+    },
+    {
+      "type": "travel",
+      "map": "yugi_room"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "(thinking) It looks like my Millennium Ring has led me to this warehouse. I haven't seen gay readings this strong since that screening of Showgirls. Hmm..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "that looks like Bandit Keith and Yugi. Someone must be manipulating this duel. Someone with a Millennium Item!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "The Millennium Puzzle belongs to me! Wait a minute... this thing wasn't made in America! It must be destroyed! (smashes the Millennium Puzzle)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "No! My chick magnet!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "(swinging in on a rope) This looks like a job for Limey Man! (hits Bandit Keith)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Bandit Keith",
+      "text": "Whoaaawhoaaawhoaa in America! (falls off the platform)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Bakura! You saved me!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "I'm here to kick ass and drink cups of tea. And I'm all out of tea."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I can't believe he broke my puzzle. I guess I'd better start putting it back together."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(thinking) Yes, Yugi. And when you do, there'll be a part of my soul inside it! Then, in about five hundred episodes, I'll put my evil plan into motion!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I'm so diabolical it hurts. They don't call me Florence for nothing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Here, Yugi. You forgot this piece."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Hey, thanks! Wow, you're being really helpful today, It's... kinda weird."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "My mummy says I'm a good boy!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "You know, Bakura, I think I might be starting to respect you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Thanks, Yugi. Oh, bugger! (falls off platform) Oh, my sensitive little bottom!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Yeah, forget what I just said."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Catch you later, dude."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Bye, Bakura! Try not to get beat up on the way to school!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Florence",
+      "text": "Heh-heh... SUCKER."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "You have failed me Bandit Keith! And for that, you will suffer my wrath. (\"La Marseillaise\" plays in Keith's head)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "There's a voice in my head! And it's French! The exact opposite of American! (begins swinging a pipe around) No! Stop torturing me! Okay, I admit it!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "I'm not really American, I'm Canadian! Is that what you wanted to hear, you bastard? (starts a fire)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Look! That building's on fire! Somebody must be in big trouble!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Let's forget about Yugi and help these guys instead!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Uhhhhn! Uhhhn! God, what was I thinking, getting that chain? I must be the dumbest anime character ever."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "We're coming in! (touches door and hand sizzles) Ahaha! The door hurt me, Joey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Here, let me do it! (kicks at door) Nyeh! Nyeh! Nyeh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Getting so hot, I don't know if I'll make it."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(kicks at door) Nyeh! Nyeh! Nyeh! Nyeh! Nyeh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "It sure would be nice if my friends showed up to help."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(kicks at door) Nyeh-nyeh-nyeh-nyeh-nyeh-nyeh-nyeh-nyeh-nyeh-nyeh-nyeh-nyeh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Okay, seriously, where the hell are those guys?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(break in) Nyeh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Boo-yah!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "(runs out) Help! This building's haunted! By French people!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Yug'! What're you doin'? We gotta get outta here!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I...can't leave yet. Without my Puzzle... I can't be... a main character..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "We didn't start the fire! It was always burning, since the world's been turning! Oh, my God, it's my Yugi-muffin!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Don't worry, Téa. Aside from some third-degree burns and severe mental scarrin', he should be just fine."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "I'm a fireman!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside Warehouse",
+      "text": "Elsewhere"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "It seems Bandit Keith was a waste of time. It looks like we'll just have to try again tomorrow night."
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Gee, Brain, what're we gonna do tomorrow night?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "The same thing we do every night, binky-boy. Try to take over the world!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside Warehouse",
+      "text": "Ending: \"Pinky and the Brain\" theme plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[fyi, téa ships harry and hedwig]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside Warehouse",
+      "text": "Stinger"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(as Ash from \"Army of Darkness\") All right, you primitive screwheads, listen up. This... is my BOOMSTICK!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside Warehouse",
+      "text": "Post-ending: somewhere in Canada"
+    },
+    {
+      "type": "talk",
+      "speaker": "Keith",
+      "text": "(wearing a Canadian flag on his head) It sure is good to be back home... IN CANADA!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Outside Warehouse",
+      "text": "2x01"
+    }
+  ]
+}

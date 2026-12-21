@@ -1,1 +1,644 @@
-{"id": "1_19", "machine": 1, "episode": 19, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Double Trouble Duel, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 19. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Double Trouble Duel, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Double Trouble Duel, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_19",
+  "machine": 1,
+  "episode": 19,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Double Trouble Duel, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 13,
+  "abridgedTitle": "Busted Rhymes",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Intro"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The following cartoon is based on real events. Some names were changed in order to protect the innocent."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "In the cave"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "(heaving noises)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(to Tea and Bakura) Hey, why ain't you guys helping?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Get back to work, slave!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "I've got a bloody good idea. Let's use my Gaydar in order to locate some gay people. They'll be able to help us."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The others start following Bakura's lead)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Why would there be gay people down here?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Gay people like to hibernate in caves. I saw it on the Discovery Channel."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "Joey, that's bats."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Bats, gay people, same thing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The group finally stops in front of a dueling field.)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "It seems my evil ring was pointing to this room."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Oh, my God! This is unbelievable! Bakura actually did something useful!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The Village People's \"YMCA\" plays and the Paradox Brothers bounce onscreen, doing martial-arts-style moves and stances in time with the music.)"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi and Joey",
+      "opponent": "Paradox Brothers",
+      "rivalPreset": "synthetic",
+      "deck": "king"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "(over music) Oh, my. I wonder if those are the gay people?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "(over music) There is a slight possibility."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "The title sequence plays but still to the \"YMCA\" music"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "In a forest"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking) My brother's being held hostage, but I don't really feel like running, so I'm just going to walk briskly towards Pegasus's castle. Besides, he's probably okay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "In the dungeon"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "I can't feel my legs!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Back in the forest"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking) (pulls out a picture of Mokuba as a kid) This picture reminds me of when Mokuba and I were just small children."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "A title screen for \"Jim Henson's Kaiba Babies\" featuring \"Lil' Seto\" and \"Lil' Mokuba\" appears"
+    },
+    {
+      "type": "talk",
+      "speaker": "Voice",
+      "text": "(singing) Kaiba Babies, we make our dreams come true..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "flashback to orphanage"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(voiceover) We lived in an orphanage, because I had fired our parents. It was a very depressing time in my life, since I didn't have any money, so I was unable to screw the rules."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Mokuba was often bullied. And when you're getting picked on by orphans, you know you're a loser."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "LIL' SETO: Here's your toy back, Mokuba, that'll be five bucks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(voiceover) Whenever we felt slightly less miserable, we would play chess. But since it didn't involve dragons or expensive holograms, I found it extremely boring."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "LIL' MOKUBA: I love you, big brother!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "LIL' SETO: 'Kay, thanks."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "end flashback"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(thinking) That's odd. My Kaiba senses are tingling."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "(behind a tree) Attention, Duelists! (tries to attack Kaiba, but gets elbowed in the stomach) My hair is being assaulted!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Idiot. Next time you sneak up on somebody, try keeping your mouth shut."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(They both turn their attention towards the castle)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "I knew those child-grabbing classes were a waste of money."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "In the underground dueling field"
+    },
+    {
+      "type": "talk",
+      "speaker": "Para",
+      "text": "We are the Brothers Paradox!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dox",
+      "text": "And we love wearing women's frocks!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Para",
+      "text": "As villains go, we're kinda lame!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dox",
+      "text": "But never mind that, let's play a card game!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "We have to duel these guys as a team, Joey. That means you do everything I say, you got that?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Duh, okay."
+    },
+    {
+      "type": "talk",
+      "speaker": "Para",
+      "text": "We are villains who like to rhyme!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dox",
+      "text": "In fact, we do it all the time!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Para",
+      "text": "You may think it's rather crass..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Dox",
+      "text": "But you can stick your cards right up your nose!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Para",
+      "text": "You were supposed to say \"ass\", brother. I thought we rehearsed this!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Leave it to Beaver Warrior! (summons Beaver Warrior)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Para",
+      "text": "Wall Shadow! Destroy his Beaver Warrior!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Let this be a lesson to ya, Yug'. Never, under any circumstances, leave ya beaver exposed."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You're right, Joey. My beaver was on full display. Next time I'll take better care of my beaver."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I didn't know Yugi had a beaver."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "At the entrance to Pegasus's Dungeons"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "Attention, Duelists! My hair has security clearance to get through this door!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Why do you keep saying, \"Attention, Duelists\"? I'm the only other person here."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "(As door leading to dungeon opens) Hey, shut up, it's what I do, okay?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "At the dueling field"
+    },
+    {
+      "type": "talk",
+      "speaker": "Song",
+      "text": "(the Dark Magician is using the Mystic Box to destroy the Paradox Brothers' Jirai Gumo while Weebl's \"Magical Trevor\" plays) Everyone loves Magical Trevor, 'cause the tricks that"
+    },
+    {
+      "type": "talk",
+      "speaker": "Song",
+      "text": "he does are ever so clever..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Para",
+      "text": "You have tricked us with your magic box!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dox",
+      "text": "We invite you to suck on our co-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "[interrupting]: Cor, blimey! That was a smashing maneuver! Good show, chaps!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Stop being so British."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "In the dungeon, the mighty dungeon"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "So this is about the hundred-and-seventy-eighth time my brother's been kidnapped. Thanks for listening, by the way; it feels good to get this stuff off my chest."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "Attention, Duelist! My hair is DEFINITELY not leading you into a trap!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Listen, if you say one more thing about your hair, I'm gonna shave it off."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "You wouldn't have the guts."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Try me, big boy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "At the dueling field"
+    },
+    {
+      "type": "talk",
+      "speaker": "Para",
+      "text": "Against our Gate Guardian, you stand no chance!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dox",
+      "text": "I'm not wearing any underpants!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Para",
+      "text": "Is that true, brother, or are you just rhyming?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dox",
+      "text": "I didn't want to throw off our timing! ...But it is true."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Joey, it's time for a surprise attack!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "No worries, Yug', I got ya back."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Hang on a second, are we rhyming too?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Don't ask me, I ain't got a clue."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "This is like something out of Dr. Seuss!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "I can't stop staring at Yugi's caboose!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "Everyone seems to have gone all rhymey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Shut the hell up, you stupid limey!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Dungeon"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "So you wanna catch a movie later, or..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "Rejected! (activates the alarm, which sounds like the Red Alert from Star Trek: The Next Generation)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "The alarm! What the hell have you done?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Kemo",
+      "text": "That's for threatening my hair!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'll never forgive you for this--whoever you are. (runs off)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Dueling field"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I activate a spell that allows our monsters to trade places! Which would be completely useless in any other situation."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(the Dark Magician and Black Skull Dragon switch places with accompanying Star Trek sound effects)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Our phasers are at the ready, captain!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Make it so, number one!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The Black Skull Dragon destroys the Gate Guardian with phaser blasts)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tea Gardner",
+      "text": "All right, they won!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Now they've got all ten star chips!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Bakura",
+      "text": "And you know what that means!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "TÉA, BAKURA AND TRISTAN: This crappy tournament is almost over!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Para",
+      "text": "It seems that we ran out of luck!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Dox",
+      "text": "It's just a card game, who gives a fu-"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Dungeon"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Big brother! You came to rescue me again! What the hell took you so long?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "Hello, Kaiba Boy, I've been expecting you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Pegasus! I'm gonna make you pay for stealing my cards!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "And for kidnapping me, right, Seto?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Shut up, Mokuba. Mommy and Daddy are talking."
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "I'm afraid your princess is in another castle, Kaiba Boy. (he uses his Millennium Eye to steal Mokuba's soul)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "Big brother....! (fades)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What have you done now?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "I've turned Mokuba into a monster card, and he doesn't have any attack or defense points!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "You sick bastard! That makes him even more worthless than Kuriboh! Please, I'll do anything! Just don't release that card to the general public!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Maximillion Pegasus",
+      "text": "In that case, I want you to have a rematch with Yugi Boy! And this time, you have to win!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "I'll do it! But only to avenge the death of my little brother."
+    },
+    {
+      "type": "talk",
+      "speaker": "Mokuba Kaiba",
+      "text": "But I'm not dead, Seto!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Shut up, Mokuba."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "[end; the Muppet Babies theme plays]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[never leave your beaver unattended]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Stinger: Chibi video game versions of Mai, Yugi and Joey celebrating while the battle victory theme from Final Fantasy VI plays"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "1x13"
+    }
+  ]
+}

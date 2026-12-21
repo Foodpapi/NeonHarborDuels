@@ -1,1 +1,678 @@
-{"id": "1_65", "machine": 1, "episode": 65, "series": "Yu-Gi-Oh!", "protagonist": "Yugi Muto", "title": "Mime Control, Part 1", "deckPreset": "grandpa", "scenes": [{"type": "talk", "speaker": "Yugi Muto", "text": "Yu-Gi-Oh! — episode 65. The machine drops you into the middle of it."}, {"type": "talk", "speaker": "Joey Wheeler", "text": "Joey Wheeler steps into your path. \"Mime Control, Part 1\" — that is what this episode is about. Are you ready to duel?"}, {"type": "duel", "opponent": "Joey Wheeler", "deck": "story", "label": "Mime Control, Part 1"}, {"type": "walk", "to": "Joey Wheeler", "label": "Walk to Joey Wheeler"}, {"type": "talk", "speaker": "Yugi Muto", "text": "The duel is over. Another piece of this life is yours. The machine is already loading the next episode."}]}
+{
+  "id": "1_65",
+  "machine": 1,
+  "episode": 65,
+  "series": "Yu-Gi-Oh!",
+  "protagonist": "Yugi Muto",
+  "title": "Mime Control, Part 1",
+  "deckPreset": "grandpa",
+  "abridgedEpisode": 32,
+  "abridgedTitle": "The Worst Of Both Worlds",
+  "scenes": [
+    {
+      "type": "travel",
+      "map": "yugi_classroom"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "The episode starts with a parody of a Star Trek: The Next Generation two-part episode, \"[https://en.wikipedia.org/wiki/The_Best_of_Both_Worlds_(Star_Trek%3A_The_Next_Generation)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "The Best of Both Worlds]\"."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Previously, on Yu-Gi-Oh!..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Jean-Luc Picard",
+      "text": "(with Yami's voice): Mr. Worf, dispatch a subspace message to Admiral Hanson. We have engaged... the [https://en.wikipedia.org/wiki/Borg Borg]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Scene of the [https://en.wikipedia.org/wiki/USS_Enterprise_(NCC-1701-D) Enterprise] attacking the Borg with laser beams)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[ANCIENT EGYPTIAN PHASER BEAMS!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Commander Shelby",
+      "text": "(with Téa's voice): All you know is how to play it safe. If you can't make the big decisions, Commander, then I suggest you make room for someone who can."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(A Borg appears on the Enterprise bridge)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Worf",
+      "text": "(with Kemo's voice): Whee! (attacks the Borg and gets punched) Ow, my hair!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Jean-Luc Picard",
+      "text": "(is taken prisoner by a Borg) Hey, what the—?! Ah... aw... oh, God..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Geordi La Forge",
+      "text": "(with Serenity's voice): If we can generate a concentrated burst of power at that same frequency distribution..."
+    },
+    {
+      "type": "talk",
+      "speaker": "William Riker",
+      "text": "(with Joey's voice): How do we do dat?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Wesley Crusher",
+      "text": "(with Tristan's voice): The main deflector dish!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Jean-Luc Picard",
+      "text": "I am Locutus of Borg. From this time forward, you will service... us."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Dramatic pause)"
+    },
+    {
+      "type": "talk",
+      "speaker": "William Riker",
+      "text": "Mr. Worf. Fiyah."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to black)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "And now, the conclusion..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Title sequence)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(On Marik's ship)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(singing, to the tune of '[https://gilligan.fandom.com/wiki/The_Ballad_of_Gilligan%27s_Isle The Ballad of Gilligan's Isle]'):"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "Just sit right back, and you'll hear a tale,"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "A tale of a fateful trip!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "Master Marik, we should be arriving in [https://yugioh.fandom.com/wiki/Domino_City Domino City] in approximately four episodes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Excellent! That gives us time for at least one children's card game! By the way, from now on I want you to call me The Skipper."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "And you, you can be [https://en.wikipedia.org/wiki/Gilligan Gilligan]!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Odion",
+      "text": "As you wish, Master Marik."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Excellent! Now to awaken the newest addition to the family Steve!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to Battle City, where bystanders are looking at Steve the Mime)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Female Bystander",
+      "text": "Dude! [This street artist is a genius]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Male Bystander",
+      "text": "Dude! [I concur!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(telepathically to Steve): Rise and shine, my little mind puppet!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The mime jumps up and runs away)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Male Bystander",
+      "text": "Dude! [Dude!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to Yugi and Yami's spirit standing by a river in Battle City)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "I only just realized, Pharaoh, but you haven't got a reflection. Is there something you're not telling me?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Yugi, I'm an ancient spirit living inside your body. Of course I don't ha—"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Don't lie to me! You're a vampire, aren't you?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "It's the middle of the day."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well, that proves nothing."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I never should have let you read Twilight."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "(through Steve the Mime): We meet once again for the first time, Pharaoh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Marik, you coward! Why do you keep using innocent bystanders as pawns in your deadly game?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Innocent? Are you kidding me?! Have you SEEN this guy?! He's got piercings all over his body! You've got to be pretty (EFF!)ed up to agree to something like THAT!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "He's still a human being!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "He's also a mime."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Oh. In that case, yeah, I'll kick his ass!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Wonder Twin powers, activate! Form of... an Egyptian homosexual!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Now, Marik, I shall take control of Yugi's body to defeat you in a children's card game!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Oh, right, because when I take control of somebody to make them play a card game, that's pure evil, but when YOU do it, it's like you're Mother friggin' Teresa!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Geez, this guy's nothing but a whiny teenager with magical powers. He's [https://en.wikipedia.org/wiki/Harry_Potter_(character) Harry Potter], that's who he is."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yugi Muto",
+      "text": "Well, why don't you just suck blood from his neck, Nosferatu?!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to Yami Bakura standing outside [https://yugioh.fandom.com/wiki/Domino_City_Museum Domino City Museum])"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Interesting. My gaydar has led me to this museum. I hope it's not another false alarm."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "The last time this happened, it was at a Kevin Spacey autograph signing, and everybody knows he's as straight as a die. I like that word... DIE."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Inside the museum, in front of the [https://yugioh.fandom.com/wiki/Tablet_of_Lost_Memories Tablet of Lost Memories])"
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Oh, mighty giant rock, sometimes I think you are the only one who truly understands me. What's this? (shot of Yami Bakura) I sense an evil presence approaching."
+    },
+    {
+      "type": "talk",
+      "speaker": "Ishizu Ishtar",
+      "text": "Well, I wouldn't want to get involved with the plot, so I think I'll just go hide."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Such a powerful source of gay energy, and it's mine for the taking! ([https://yugioh.fandom.com/wiki/Millennium_Ring Ring] goes limp) Oh, blast..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "I knew I should have recharged the batteries before I left the house this morning. Hm?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Yami Bakura approaches the tablet)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Ahh, this is no ordinary giant rock. It's also a giant plot device. And very soon, I shall use it to destroy the Pharaoh and everything he holds dear..."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "give or take a few hundred episodes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut back to the duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "You call yourself a pharaoh, but you don't even know how to use your power. That's why destiny has chosen me to take it from you."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "What power are you talking about?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Foolish fool! I'm talking about the power to look good in leather."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "That power belongs to me, and me alone! And maybe [https://en.wikipedia.org/wiki/NSYNC 'N Sync], but mostly to me. And I won't let you take it without a fight."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "We'll see how strong you are when you're trapped inside my [https://yugioh.fandom.com/wiki/Nightmare's_Steelcage Nightmare's Steelcage]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(A large cage forms around Yami)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Urgh! Despite all my rage, I am still just a rat in a cage."
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(The [https://www.youtube.com/watch?v=NDv68Yvgalc Egyptian God Cards Theme] plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "And now, I summon the [https://yugioh.fandom.com/wiki/Egyptian_God Egyptian God card]: Slifer the Executive Producer!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Slifer",
+      "text": "[https://en.wikipedia.org/wiki/Sinistar (digitized roar) I hunger!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Holy [https://en.wikipedia.org/wiki/Mumm-Ra Mumm-Ra]! Look at the size of that thing! It makes Kaiba's ego look positively minuscule."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Hahahahaha! Cower in fear, Pharaoh. Because Slifer is going to executive produce the crap out of you!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Cut to Joey, Tristan, Téa, and Grandpa)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "Joey, what's the matter with you?! You haven't played a card game in one whole episode. You gotta get back in the game, man!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "No. From now on, I only duel minor characters from Season One. That's how I roll."
+    },
+    {
+      "type": "talk",
+      "speaker": "Tristan Taylor",
+      "text": "But Joey—!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "That is how I roll, Tristan!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Domino City",
+      "text": "(Kaiba and Mokuba enter)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "What the hell's going on here? I specifically requested that Joey Wheeler be banned from my tournament! Somebody must have f*cked up big time."
+    },
+    {
+      "type": "talk",
+      "speaker": "Joey Wheeler",
+      "text": "Hey, Kaiba! You're a minor character from Season One! How about a duel?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "There wasn't a single word you just said that didn't make me want to kill you."
+    },
+    {
+      "type": "travel",
+      "map": "yugi_kaibacorp"
+    },
+    {
+      "type": "talk",
+      "speaker": "Pilot",
+      "text": "Mr. Kaiba! Our scanners have detected that an Egyptian God card has been summoned somewhere in the city! If you climb on board, we'll take you to the signal's location!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "And now I have a boner."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's helicopter descends)",
+      "text": "(Cut back to the duel)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "You're finished, Pharaoh. For every card I have in my hand, Slifer's attack power increases."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "And with my [https://yugioh.fandom.com/wiki/Revival_Jam Revival Jam] in play, you can't hope to touch my [https://yugioh.fandom.com/wiki/LP life points]."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Now I play the [https://yugioh.fandom.com/wiki/Card_of_Safe_Return Card of Safe Return], which allows me to draw three more cards every time my Revival Jam is sent to the"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "[https://yugioh.fandom.com/wiki/Graveyard graveyard]. It's your move, Yugi! Bwahahahahaha!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "You know something, Marik? Dueling you is like playing on the Nintendo Wii: it got boring after about five minutes."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Silence! Soon you will be crushed, and people all over the place will marvel at my leather-clad tushy."
+    },
+    {
+      "type": "talk",
+      "speaker": "Slifer",
+      "text": "[https://en.wikipedia.org/wiki/Sinistar Run, coward!]"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(kneeling down) He's right. How can I hope to defeat an Egyptian God card?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "(offscreen) Quit your sniveling, Yugi."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Huh?"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Just because this guy has an Egyptian God card, it doesn't mean he's going to win. You and I both know that there's more to card games than having the most powerful monsters."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "A true duelist doesn't rely on his cards alone. If you want to win this match, you're going to have to take a page out of my book and screw the rules!"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "He's right! And I know just how to do it. (stands up) I'll use [https://yugioh.fandom.com/wiki/Brain_Control Brain Control] to take control of his Revival Jam."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Now, every time Slifer destroys my Revival Jam monster, he'll be forced to draw three new cards."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "And when Revival Jam returns to the field, Slifer's special ability means it has to attack any new monster that appears, starting the whole process over again."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "This will continue until he no longer has any cards left in his deck, rendering me the winner by default."
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "Yugi, you took advantage of a glaring flaw in the Duel Monsters rulebook. Truly, you are an honorable duelist."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "Fools! It doesn't matter if you take Slifer the Executive Producer, for I have an even stronger [https://yugioh.fandom.com/wiki/The_Winged_Dragon_of_Ra_(character) God Card] up my"
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "sleeve. Soon I shall arrive in Domino City, where my Steve squad is already preparing to capture your beloved friends Téa, Tristan, and Joey."
+    },
+    {
+      "type": "talk",
+      "speaker": "Marik Ishtar",
+      "text": "And don't bother trying to find them, for they are masters of disguise."
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Damnit! I have to save my friends. (runs off)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Seto Kaiba",
+      "text": "See, Mokuba? This is why I don't let you have friends."
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's helicopter descends)",
+      "text": "(Cut to Marik riding his motorcycle, while '[https://en.wikipedia.org/wiki/More_Than_a_Feeling More Than a Feeling]' plays)"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's helicopter descends)",
+      "text": "(Ending: the song continues through the cut to black)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Caption",
+      "text": "[nope, not even [https://en.wikipedia.org/wiki/Boston_(band) boston] can make marik look cool on a motorcycle]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's helicopter descends)",
+      "text": "(Stinger: Yami watches as [https://yugioh.fandom.com/wiki/Kuriboh Kuribohs] start multiplying and get sucked up by [https://yugioh.fandom.com/wiki/Relinquished Relinquished])"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "(as [https://en.wikipedia.org/wiki/Chef_(South_Park) Chef]): (singing, to the tune of '[https://en.wikipedia.org/wiki/Chef%27s_Chocolate_Salty_Balls Chef's Chocolate Salty"
+    },
+    {
+      "type": "talk",
+      "speaker": "Yami Yugi",
+      "text": "Balls]'):"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's helicopter descends)",
+      "text": "Say everybody, have you seen my balls"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's helicopter descends)",
+      "text": "They're big and salty and brown"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's helicopter descends)",
+      "text": "If you ever need a quick"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's helicopter descends)",
+      "text": "Pick-me-up,"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's helicopter descends)",
+      "text": "Just stick my balls in your mouth"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's helicopter descends)",
+      "text": "Oooooh!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's helicopter descends)",
+      "text": "Suck on my chocolate salty balls"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's helicopter descends)",
+      "text": "Stick 'em in your mouth and suck 'em"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's helicopter descends)",
+      "text": "Suck on my chocolate salty balls"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's helicopter descends)",
+      "text": "They're packed full of vitamins and good for you,"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's helicopter descends)",
+      "text": "So suck on my balls!"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's helicopter descends)",
+      "text": "(Post-ending: the bystanders are still waiting around)"
+    },
+    {
+      "type": "talk",
+      "speaker": "Male Bystander",
+      "text": "Dude! [I don't think he's coming back...]"
+    },
+    {
+      "type": "talk",
+      "speaker": "(Kaiba's helicopter descends)",
+      "text": "2x10"
+    },
+    {
+      "type": "duel",
+      "speaker": "Yugi",
+      "opponent": "Strings",
+      "rivalPreset": "host",
+      "deck": "king"
+    }
+  ]
+}
