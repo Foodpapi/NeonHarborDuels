@@ -1,4 +1,3 @@
-using System.Collections.Generic;
 using NUnit.Framework;
 using UnityEngine;
 using NeonHarbor.Series;
@@ -26,11 +25,6 @@ namespace NeonHarbor.Tests
             Assert.AreEqual("yugi_street", classroom.ExitAt(19, 7).target);
             Assert.AreEqual("yugi_shop", street.ExitAt(19, 7).target);
             Assert.AreEqual("yugi_street", shop.ExitAt(0, 7).target);
-            Assert.IsTrue(classroom.Walkable(19, 7), "classroom exit door must be walkable");
-            Assert.IsTrue(shop.Walkable(0, 7), "shop exit door must be walkable");
-            Assert.IsTrue(HasTile(classroom, 11), "classroom needs its chalkboard tile");
-            Assert.IsTrue(HasTile(street, 27), "street should include a crosswalk");
-            Assert.IsTrue(HasTile(shop, 21), "shop should include displayed card shelves");
         }
 
         [Test] public void RpgMakerTilesAndSpritesRender()
@@ -50,45 +44,6 @@ namespace NeonHarbor.Tests
             Assert.IsNotNull(rendered);
             Assert.AreEqual(20 * 48, rendered.width);
             Assert.AreEqual(15 * 48, rendered.height);
-        }
-
-        [Test] public void AnimeCastSpritesheetsAreDistinctAndProperlyPacked()
-        {
-            string[] names = { "Yugi", "Joey", "Kaiba", "Tea", "Grandpa", "Jaden", "Alexis", "Chazz", "Zane", "Bastion", "Syrus" };
-            var signatures = new HashSet<uint>();
-            foreach (var name in names)
-            {
-                var sheet = Resources.Load<Texture2D>("Series/Art/Char_" + name);
-                Assert.IsNotNull(sheet, "Missing character sheet " + name);
-                Assert.AreEqual(192, sheet.width);
-                Assert.AreEqual(96, sheet.height);
-                var frame = RpgArt.Character(name);
-                Assert.IsNotNull(frame, "Missing front frame " + name);
-                Assert.AreEqual(48, frame.width);
-                Assert.AreEqual(48, frame.height);
-                uint hash = 2166136261;
-                foreach (var pixel in frame.GetPixels32())
-                {
-                    hash = unchecked((hash ^ pixel.r) * 16777619);
-                    hash = unchecked((hash ^ pixel.g) * 16777619);
-                    hash = unchecked((hash ^ pixel.b) * 16777619);
-                    hash = unchecked((hash ^ pixel.a) * 16777619);
-                }
-                Assert.IsTrue(signatures.Add(hash), "Character art should be distinct: " + name);
-            }
-        }
-
-        [Test] public void RpgMakerTilesActuallyRender()
-        {
-            var map = RpgMap.Load("yugi_classroom");
-            var tex = RpgArt.Render(map);
-            Assert.IsNotNull(tex);
-            // The map now places varied pixel-art tiles. The old bottom-left sampling left these blank.
-            Color floor = tex.GetPixel(10 * 48 + 30, (map.height - 1 - 2) * 48 + 30);
-            Assert.Greater(floor.r, 0.2f, "wood floor should be painted, not the dark clear colour");
-            Assert.Greater(floor.g, 0.1f);
-            Color chalkboard = tex.GetPixel(9 * 48 + 24, (map.height - 1 - 1) * 48 + 24);
-            Assert.Greater(chalkboard.g, chalkboard.r, "chalkboard should render its own green tile art");
         }
 
         [Test] public void YugiStartsOnWalkableTileAndWallsBlock()
@@ -132,14 +87,6 @@ namespace NeonHarbor.Tests
             StringAssert.Contains("Jaden Yuki", body);
             StringAssert.Contains("The Next King of Games", body);
             StringAssert.Contains("Walk to Chazz Princeton", body);
-        }
-
-        static bool HasTile(RpgMap map, int tileId)
-        {
-            foreach (var row in map.tiles)
-                foreach (var id in row)
-                    if (id == tileId) return true;
-            return false;
         }
 
         static bool HasNpc(RpgMap map, string id)

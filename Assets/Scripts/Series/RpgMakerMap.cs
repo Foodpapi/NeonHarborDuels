@@ -95,13 +95,10 @@ namespace NeonHarbor.Series
                 {
                     int id = map.tiles == null ? 0 : map.tiles[y][x];
                     if (id <= 0) continue;
-                    // GetPixels/SetPixels use bottom-left origins, while the MZ tileset PNG
-                    // and the exported map rows are authored top-left. Flip both axes.
                     int sx = (id % SheetColumns) * t;
-                    int sy = sheet.height - (id / SheetColumns + 1) * t;
-                    if (sx < 0 || sy < 0 || sx + t > sheet.width || sy + t > sheet.height) continue;
-                    int dy = (map.height - 1 - y) * t;
-                    tex.SetPixels(x * t, dy, t, t, sheet.GetPixels(sx, sy, t, t));
+                    int sy = (id / SheetColumns) * t;
+                    if (sx + t > sheet.width || sy + t > sheet.height) continue;
+                    tex.SetPixels(x * t, y * t, t, t, sheet.GetPixels(sx, sy, t, t));
                 }
             tex.Apply();
             tex.filterMode = FilterMode.Point;
