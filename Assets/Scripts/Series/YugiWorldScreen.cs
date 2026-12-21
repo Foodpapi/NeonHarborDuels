@@ -21,7 +21,7 @@ namespace NeonHarbor.Series
     {
         int TilePx => map == null ? 48 : map.tileSize;
         const float MoveSpeed = 5.5f;
-        const float CharacterSize = 48f;
+        const float CharacterSize = 64f;
 
         sealed class Line
         {
@@ -190,6 +190,7 @@ namespace NeonHarbor.Series
             if (playerImage != null) UnityEngine.Object.Destroy(playerImage.gameObject);
 
             map = RpgMap.Load(id) ?? RpgMap.Load("yugi_classroom");
+            if (mapTexture != null) UnityEngine.Object.Destroy(mapTexture);
             mapTexture = RpgArt.Render(map);
             mapImage = CreateRaw(worldRoot, "Map", mapTexture,
                 new Vector2(map.width * TilePx, map.height * TilePx), Vector2.zero);
@@ -200,12 +201,13 @@ namespace NeonHarbor.Series
                 var image = CreateRaw(worldRoot, "Npc_" + spawn.id, tex,
                     new Vector2(CharacterSize, CharacterSize),
                     new Vector2(spawn.x * TilePx + TilePx * 0.5f, spawn.y * TilePx + TilePx * 0.5f)
-                        - new Vector2(CharacterSize * 0.5f, CharacterSize * 0.5f));
+                        - new Vector2(CharacterSize * 0.5f, TilePx * 0.5f));
                 Label("NpcName", spawn.name, 17, new Color(1f, 0.95f, 0.8f), TextAnchor.MiddleCenter,
-                    0f, 30f, 24f, 170f, image.rectTransform);
+                    0f, 44f, 24f, 170f, image.rectTransform);
                 chars.Add(new CharView { id = spawn.id, name = spawn.name, x = spawn.x, y = spawn.y, image = image });
             }
 
+            facing = Vector2.down;
             yugiTexture = RpgArt.Character("Yugi");
             playerImage = CreateRaw(worldRoot, "Yugi", yugiTexture, new Vector2(CharacterSize, CharacterSize), Vector2.zero);
 
@@ -280,7 +282,12 @@ namespace NeonHarbor.Series
             if (x == 0f && y == 0f) return;
             if (Mathf.Abs(x) > Mathf.Abs(y)) x = Mathf.Sign(x);
             else y = Mathf.Sign(y);
-            facing = new Vector2(x, y);
+            var heading = new Vector2(x, y);
+            if (heading != facing)
+            {
+                facing = heading;
+                playerImage.texture = RpgArt.Character("Yugi", x > 0 ? 1 : x < 0 ? 2 : y > 0 ? 3 : 0);
+            }
 
             Vector2 next = playerCenter + new Vector2(x, y) * MoveSpeed * TilePx * dt;
             if (!Blocked(next)) playerCenter = next;
@@ -308,7 +315,7 @@ namespace NeonHarbor.Series
             float camX = mapW <= viewW ? (mapW - viewW) * 0.5f : Mathf.Clamp(playerCenter.x - viewW * 0.5f, 0f, mapW - viewW);
             float camY = mapH <= viewH ? (mapH - viewH) * 0.5f : Mathf.Clamp(playerCenter.y - viewH * 0.5f, 0f, mapH - viewH);
             worldRoot.anchoredPosition = new Vector2(-camX, -camY);
-            playerImage.rectTransform.anchoredPosition = playerCenter - new Vector2(CharacterSize * 0.5f, CharacterSize * 0.5f);
+            playerImage.rectTransform.anchoredPosition = playerCenter - new Vector2(CharacterSize * 0.5f, TilePx * 0.5f);
 
             var c = Nearby();
             bool show = c != null && !Busy;
@@ -489,7 +496,7 @@ namespace NeonHarbor.Series
             if (line.show != null) line.show();
             speakerText.text = line.speaker ?? "";
             bodyText.text = line.text ?? "";
-            speakerImage.texture = Resources.Load<Texture2D>("Sprites/Actors/" + SpeakerKey(line.speaker));
+            speakerImage.texture = RpgArt.Character(SpeakerKey(line.speaker));
             for (int i = 0; i < choiceButtons.Count; i++)
             {
                 bool on = i < line.options.Length;
@@ -501,12 +508,12 @@ namespace NeonHarbor.Series
 
         static string SpeakerKey(string speaker)
         {
-            if (speaker == null) return "yugi";
-            if (speaker.IndexOf("Joey", StringComparison.OrdinalIgnoreCase) >= 0) return "joey";
-            if (speaker.IndexOf("Kaiba", StringComparison.OrdinalIgnoreCase) >= 0) return "kaiba";
-            if (speaker.IndexOf("Tea", StringComparison.OrdinalIgnoreCase) >= 0) return "tea";
-            if (speaker.IndexOf("Mutou", StringComparison.OrdinalIgnoreCase) >= 0) return "grandpa";
-            return "yugi";
+            if (speaker == null) return "Yugi";
+            if (speaker.IndexOf("Joey", StringComparison.OrdinalIgnoreCase) >= 0) return "Joey";
+            if (speaker.IndexOf("Kaiba", StringComparison.OrdinalIgnoreCase) >= 0) return "Kaiba";
+            if (speaker.IndexOf("Tea", StringComparison.OrdinalIgnoreCase) >= 0) return "Tea";
+            if (speaker.IndexOf("Mutou", StringComparison.OrdinalIgnoreCase) >= 0) return "Grandpa";
+            return "Yugi";
         }
 
         void Advance()
@@ -607,6 +614,7 @@ namespace NeonHarbor.Series
         public void Shutdown()
         {
             if (tick != null) game.StopCoroutine(tick);
+            if (mapTexture != null) UnityEngine.Object.Destroy(mapTexture);
             X = Mathf.FloorToInt(playerCenter.x / TilePx);
             Y = Mathf.FloorToInt(playerCenter.y / TilePx);
         }

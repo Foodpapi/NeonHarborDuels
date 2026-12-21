@@ -36,8 +36,16 @@ namespace NeonHarbor.Tests
 
             var yugi = RpgArt.Character("Yugi");
             Assert.IsNotNull(yugi);
-            Assert.AreEqual(48, yugi.width);
-            Assert.AreEqual(48, yugi.height);
+            Assert.AreEqual(192, yugi.width);
+            Assert.AreEqual(192, yugi.height);
+            foreach (string actor in new[] { "Yugi", "Joey", "Kaiba", "Tea" })
+                for (int facing = 0; facing < 4; facing++)
+                {
+                    var frame = RpgArt.Character(actor, facing);
+                    Assert.AreEqual(0f, frame.GetPixel(0, 0).a);
+                    Assert.Greater(frame.GetPixel(96, 96).a, 0f);
+                    Assert.AreSame(frame, RpgArt.Character(actor, facing));
+                }
 
             var map = RpgMap.Load("yugi_classroom");
             var rendered = RpgArt.Render(map);
