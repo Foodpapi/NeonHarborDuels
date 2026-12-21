@@ -350,12 +350,130 @@ namespace NeonHarbor.Overworld
             return map;
         }
 
+
+        /// <summary>Duel World machine 1: Domino City school. You are Yugi Muto, living episode one.</summary>
+        public static HarborMap YugiClassroom()
+        {
+            var map = FromAscii("yugi_classroom", "Domino City  /  Classroom", new[]
+            {
+            "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "W::::ccccc:::ccccc:::ccccc:::ccccc:::::W",
+            "W::::ccccc:::ccccc:::ccccc:::ccccc:::::W",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "W::::ccccc:::ccccc:::ccccc:::ccccc:::::W",
+            "W::::ccccc:::ccccc:::ccccc:::ccccc:::::W",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "W::::ccccc:::ccccc:::ccccc:::ccccc:::::W",
+            "W::::ccccc:::ccccc:::ccccc:::ccccc:::::W",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "W::::ccccc:::ccccc:::ccccc:::ccccc:::::W",
+            "W::::ccccc:::ccccc:::ccccc:::ccccc:::::W",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "W::::ccccc:::ccccc:::ccccc:::ccccc:::::W",
+            "W::::ccccc:::ccccc:::ccccc:::ccccc:::::W",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+            });
+            map.npcs.Add(new NpcSpawn { id = "joey", name = "Joey Wheeler", role = "Classmate",
+                x = 9, y = 19, dialogue = "yugi_joey", color = new Color(0.72f, 0.42f, 0.24f) });
+            map.npcs.Add(new NpcSpawn { id = "kaiba", name = "Seto Kaiba", role = "Rival",
+                x = 29, y = 19, dialogue = "yugi_kaiba", color = new Color(0.5f, 0.7f, 0.95f) });
+            map.npcs.Add(new NpcSpawn { id = "tea", name = "Tea Gardner", role = "Classmate",
+                x = 19, y = 21, dialogue = "yugi_tea", color = new Color(0.9f, 0.55f, 0.7f) });
+            map.exits.Add(new ExitZone { x = 37, y = 12, targetMap = "yugi_street", spawnX = 3, spawnY = 12 });
+            map.startX = 20; map.startY = 19;
+            return map;
+        }
+
+        /// <summary>The road after school. Walk east to reach the card shop.</summary>
+        public static HarborMap YugiStreet()
+        {
+            var map = FromAscii("yugi_street", "Domino City  /  After School", new[]
+            {
+            "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+            "SRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRS",
+            "SRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRS",
+            "SRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRS",
+            "SRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRS",
+            "SRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRS",
+            "SRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRS",
+            "S======================================S",
+            "S======================================S",
+            "S======================================S",
+            "S======================================S",
+            "S======================================S",
+            "S======================================S",
+            "S======================================S",
+            "S======================================S",
+            "S======================================S",
+            "S======================================S",
+            "SRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRS",
+            "SRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRS",
+            "SRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRS",
+            "SRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRS",
+            "SRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRS",
+            "SRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRS",
+            "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+            });
+            map.exits.Add(new ExitZone { x = 1, y = 12, targetMap = "yugi_classroom", spawnX = 36, spawnY = 12 });
+            map.exits.Add(new ExitZone { x = 38, y = 12, targetMap = "yugi_shop", spawnX = 3, spawnY = 12 });
+            map.startX = 3; map.startY = 12;
+            return map;
+        }
+
+        /// <summary>Sugoroku Mutou's card shop. Grandpa is waiting inside.</summary>
+        public static HarborMap YugiShop()
+        {
+            var map = FromAscii("yugi_shop", "Domino City  /  Grandpa's Card Shop", new[]
+            {
+            "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "W:::c::::::::::::::::::::::::::::::c:::W",
+            "W:::c::::::::::::::::::::::::::::::c:::W",
+            "W:::c::::::::::::::::::::::::::::::c:::W",
+            "W:::c::::::::::::::::::::::::::::::c:::W",
+            "W:::c::::::::::::::::::::::::::::::c:::W",
+            "W:::c::::::::::::::::::::::::::::::c:::W",
+            "W:::c::::::::::::::::::::::::::::::c:::W",
+            "W:::c::::::::::::::::::::::::::::::c:::W",
+            "W:::c::::::::::::::::::::::::::::::c:::W",
+            "W:::c::::::::::::::::::::::::::::::c:::W",
+            "W:::c::::::::::::::::::::::::::::::c:::W",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "W::::::::ccccccccccccccccccccccccc:::::W",
+            "W::::::::ccccccccccccccccccccccccc:::::W",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "W::::::::::::::::::::::::::::::::::::::W",
+            "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+            });
+            map.npcs.Add(new NpcSpawn { id = "grandpa", name = "Sugoroku Mutou", role = "Grandpa",
+                x = 20, y = 10, dialogue = "yugi_grandpa", color = new Color(0.66f, 0.5f, 0.78f) });
+            map.exits.Add(new ExitZone { x = 1, y = 12, targetMap = "yugi_street", spawnX = 36, spawnY = 12 });
+            map.startX = 3; map.startY = 12;
+            return map;
+        }
+
         static readonly Dictionary<string, Func<HarborMap>> Factories = new Dictionary<string, Func<HarborMap>>
         {
             { "ferry_landing", FerryLanding },
             { "cranes_row", CranesRow },
             { "market", Market },
             { "beacon", Beacon },
+            { "yugi_classroom", YugiClassroom },
+            { "yugi_street", YugiStreet },
+            { "yugi_shop", YugiShop },
         };
 
         public static bool TryGet(string id, out HarborMap map)

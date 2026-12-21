@@ -38,11 +38,12 @@ namespace NeonHarborDuels.UI
 
             _newGameButton = Button("NewGameButton", "New Game", 0f, 98f, OnNewGame);
 
-            Button("PlayButton", "Enter the Harbor", 0f, 16f, () => game.ShowOverworld());
-            Button("SacredButton", "Sacred Duel (Modern Rules)", 0f, -66f, () => game.StartSacredDuel());
-            Button("SacredRpgButton", "Sacred RPG", 0f, -148f, () => game.ShowSacredRpg());
-            Button("CollectionButton", "Collection", 0f, -230f, () => game.ShowCollection());
-            Button("QuitButton", "Quit", 0f, -312f, () => game.Quit());
+            Button("DuelWorldButton", "Duel World  ·  Machine 1: Play as Yugi", 0f, 16f, () => game.ShowYugiWorld());
+            Button("PlayButton", "Enter the Harbor", 0f, -66f, () => game.ShowOverworld());
+            Button("SacredButton", "Sacred Duel (Modern Rules)", 0f, -148f, () => game.StartSacredDuel());
+            Button("SacredRpgButton", "Sacred RPG", 0f, -230f, () => game.ShowSacredRpg());
+            Button("CollectionButton", "Collection", 0f, -312f, () => game.ShowCollection());
+            Button("QuitButton", "Quit", 0f, -394f, () => game.Quit());
 
             // In the debug scene this replaces the footer with the .ydk deck picker used by native duels.
             if (DeckDebugAccess.Enabled)

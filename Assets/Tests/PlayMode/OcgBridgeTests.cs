@@ -302,7 +302,7 @@ namespace NeonHarbor.Tests
                 if (files.Count == 0) Assert.Ignore("no .ydk files in Assets/Decks");
                 DeckDebugAccess.SelectedDeckFile = null;
                 Assert.AreNotEqual("(none)", DeckDebugAccess.CycleDeck(), "the first click should pick a deck");
-                for (int i = 1; i < files.Count; i++) DeckDebugAccess.CycleDeck();
+                for (int i = 0; i < files.Count; i++) DeckDebugAccess.CycleDeck();
                 Assert.AreEqual("(none)", DeckDebugAccess.SelectedDeckName, "cycling past the last deck clears the selection");
             }
             finally { DeckDebugAccess.SelectedDeckFile = saved; }

@@ -1,5 +1,5 @@
 from pathlib import Path
-import json,collections,math
+import json,collections,math,re
 from PIL import Image
 root=Path('Assets/Resources/Crown')
 def read(name):return [s.split('|') for s in (root/(name+'.txt')).read_text(encoding='utf8').splitlines()]
@@ -37,14 +37,24 @@ for r,points in rooms.items():
  for pos in points:
   assert any(math.dist(q,marker)>76 and math.dist(q,pos)<105 and min(points,key=lambda p:math.dist(p,q))==pos for q in reachable),(r,pos)
 print(len(story),'lines;',len(route),'beats;',len(rooms),'maps;',len(duels),'distinct decks. All interactions and keepsakes reachable.')
+src=Path('Assets/Scripts/Crown/Simulation.cs').read_text(encoding='utf8')
+counts=[int(x.strip()) for x in re.search(r'Counts\s*=\s*\{([^}]*)\}',src).group(1).split(',')]
+actors=[s.strip().strip('"') for s in re.search(r'actorKeys\s*=\s*\{([^}]*)\}',src).group(1).split(',')]
+presets=[s.strip().strip('"') for s in re.search(r'presets\s*=\s*\{([^}]*)\}',src).group(1).split(',')]
+assert len(counts)==len(actors)==len(presets)==8
 episodes=read('Episodes')
-assert len(episodes)==30
-actors=['puzzle','academy','mechanic','twins','performer','synthetic']
-for i,(hero,enemy,title,opening,closing) in enumerate(episodes):
- assert actors[i//5]==hero and enemy in rivals and enemy not in ('sorn','boss')
- assert all((root/'Actors'/f'{a}.png').exists() for a in (hero,enemy))
- assert all((opening,title,closing))
-assert len({row[2] for row in episodes})==30
-assert all(x in rivals for x in ['king','academy','mechanic','menkheru','performer','synthetic'])
+assert len(episodes)==sum(counts),(len(episodes),sum(counts))
+offset=0
+for m,count in enumerate(counts):
+ for n,row in enumerate(episodes[offset:offset+count]):
+  assert len(row)==5
+  hero,enemy,title,opening,closing=row
+  assert hero==actors[m],(m,hero)
+  assert enemy in rivals and enemy not in ('sorn','boss'),(m,n,enemy)
+  assert all((root/'Actors'/f'{a}.png').exists() for a in (hero,enemy)),(m,n)
+  assert all((opening,title,closing)) and title.startswith(f'Episode {n+1} —'),(m,n)
+ offset+=count
+assert len({row[2] for row in episodes})==len(episodes)
+assert all(x in rivals for x in presets)
 assert [r[6] for r in route if r[1]=='sorn']==['-','boss']
-print('Six simulations, 30 unique stories, all portraits and templates resolved; no early Sorn duel.')
+print(f'Eight simulations, {len(episodes)} unique playable episodes, all portraits and templates resolved; no early Sorn duel.')

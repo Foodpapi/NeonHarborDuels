@@ -177,7 +177,7 @@ namespace NeonHarbor.Crown
             if(Save.crownStep==8)
             {
                 Enter(Current.room);
-                Say("Six machines light up. Choose a life to enter. Switch machines with M between duels. Each seal needs five victories.",Mode.Machines);
+                Say("Eight machines light up. Each holds one anime's duels. Switch machines with M between duels. Clear every episode in all eight to reach Sorn.",Mode.Machines);
                 return;
             }
             if(Current.room!=old){Enter(Current.room);Say(crossings[old]);}
@@ -258,7 +258,7 @@ namespace NeonHarbor.Crown
             Panel(0,0,1280,78);
             Text("CROWN OF MEMORY",24,7,312,34,24,gold);
             Text(places[room],24,40,310,28,18,ice);
-            Text(Done?"After breakfast  /  Free play":Current.action=="boss"&&Locked?"Clear the six simulations   /   M":room==Current.room?Current.goal:"Travel to "+places[Current.room]+" via Menu",340,8,586,60,22,Color.white);
+            Text(Done?"After breakfast  /  Free play":Current.action=="boss"&&Locked?"Clear the eight simulations   /   M":room==Current.room?Current.goal:"Travel to "+places[Current.room]+" via Menu",340,8,586,60,22,Color.white);
             Text(Save.money+" cr",923,8,133,60,20,gold,true);
             if(Btn("Menu   Esc",1070,16,182)){walking=false;mode=mode==Mode.Menu?Mode.Field:Mode.Menu;}
             switch(mode)
@@ -267,7 +267,7 @@ namespace NeonHarbor.Crown
                 case Mode.Episode: EpisodeUI();break;
                 case Mode.Exchange: ExchangeUI();break;
                 case Mode.Field:
-                    if(Connected && Btn("Machines   M    "+Simulation.Clears(Save)+"/6",24,90,244)) {walking=false;mode=Mode.Machines;}
+                    if(Connected && Btn("Machines   M    "+Simulation.Clears(Save)+"/8",24,90,244)) {walking=false;mode=Mode.Machines;}
                     Panel(0,634,1280,86);
                     Text("WASD / arrows   Move      E   Interact      J   Journal      F8   Deck",26,646,785,58,19,Color.white);
                     if(Btn("Journal",842,653,165))mode=Mode.Journal;

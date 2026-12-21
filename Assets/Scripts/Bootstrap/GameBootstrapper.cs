@@ -101,6 +101,15 @@ namespace NeonHarborDuels.Bootstrap
             });
         }
 
+        /// <summary>Enter Duel World machine 1: you become Yugi Muto and walk through episode one.</summary>
+        public void ShowYugiWorld()
+        {
+            SacredRpg.Boot();
+            ShowScreen("YugiWorld", new Color(0.02f, 0.03f, 0.07f, 0.96f),
+                root => new NeonHarbor.Series.YugiWorldScreen(this, root));
+            Log("entered Duel World machine 1 as Yugi Muto.");
+        }
+
         public void ShowMainMenu()
         {
             ShowScreen("MainMenu", new Color(0.02f, 0.03f, 0.07f, 0.96f),

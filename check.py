@@ -16,5 +16,5 @@ for p in root.rglob('*.png'):
  im=Image.open(p);im.load()
  if p.parent.name=='Actors':assert im.getchannel('A').getextrema()==(0,255)
 for p in root.rglob('*.cs'):
- s=p.read_text();assert s.count('{')==s.count('}'),p
+ s=p.read_text(encoding='utf8');assert s.count('{')==s.count('}'),p
 print('assets verified',len(list(root.rglob('*.png'))))

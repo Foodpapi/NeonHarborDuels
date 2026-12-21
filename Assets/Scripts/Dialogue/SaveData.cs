@@ -55,6 +55,7 @@ namespace NeonHarbor
 
         public bool HasFlag(string f) => flags.Contains(f);
         public void SetFlag(string f) => flags.Add(f);
+        public void ClearFlag(string f) => flags.Remove(f);
 
         public void AddCard(uint code, int n)
         {
